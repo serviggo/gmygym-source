@@ -1,0 +1,187 @@
+{
+ "id": "0090",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_seated_good_morning_0090",
+ "name": "Barbell seated good morning",
+ "aliases": [
+  "Seated barbell good morning",
+  "Seated barbell hinge"
+ ],
+ "summary": "A seated hinge where you bend forward at the hips with a barbell on your upper back, training the hamstrings and lower back.",
+ "description": "You sit upright on a flat bench with a barbell across your upper back and hinge forward at the hips, lowering your torso while keeping your back flat. Because the seated position removes the knee drive, the hamstrings and lower back do most of the work. It suits people learning the hip hinge or building posterior chain strength with light to moderate loads.",
+ "instructions": [
+  "Sit on the front edge of a flat bench with your feet flat on the floor and your knees bent to about 90 degrees.",
+  "Rest the barbell on your upper back, across the shoulders, and hold it in place with your hands.",
+  "Sit tall with your chest up and your back straight.",
+  "Slowly hinge forward at the hips, lowering your torso towards the floor while keeping your back flat.",
+  "Pause briefly at the bottom without rounding your lower back.",
+  "Push through your heels and drive your hips back to return to the starting position.",
+  "Repeat for the set, then rack or set the bar down safely."
+ ],
+ "cues": [
+  "Hinge at the hips, not the waist",
+  "Keep the chest up and the spine long",
+  "Lower slowly under control",
+  "Drive through the heels to stand back up"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back at the bottom of the movement",
+  "Lowering too fast and losing control of the bar",
+  "Letting the knees drift forward instead of hinging at the hips",
+  "Using too much load and turning the lift into a bounce"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "spinal_erectors",
+   "hamstrings"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "adductor_magnus"
+  ],
+  "stabilizers": [
+   "abs",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles along the spine that keep your back straight",
+   "the muscles at the back of the thigh"
+  ],
+  "secondary": [
+   "the main buttock muscle",
+   "the inner thigh muscle that helps extend the hip"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscles that brace the trunk",
+   "the deepest abdominal muscle that wraps around the waist"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Load on the back adds effort only modestly; a slow lowering with a pause and an empty or light bar keeps the cost near the low end. Heavier loads and faster sets move it toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.053,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.271,
+   "per_minute": 4.06
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current or recent lower back injury, disc problems, or sciatica",
+   "Anyone with unexplained back pain or numbness, who should see a professional first",
+   "Those new to loaded hinging should start with no load or a light bar"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bar on the rack's safety pins before sitting, and check the pins are at a height that lets you unrack without rounding your back.",
+   "Keep the spine neutral throughout; stop the range where your back starts to round.",
+   "Use a light load first and add weight only when the form stays controlled.",
+   "Keep the bar pad or towel on the upper back, not the neck, and do not bounce at the bottom."
+  ]
+ },
+ "progressions": [
+  "Standing barbell good morning",
+  "Romanian deadlift with a barbell",
+  "Heavier seated good morning with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Seated good morning with an empty bar",
+  "Seated hip hinge with no load, hands on the thighs",
+  "Seated good morning with a broomstick or dowel on the shoulders"
+ ],
+ "alternatives": [
+  "Back extension on a hyperextension bench",
+  "Glute-ham raise",
+  "Romanian deadlift",
+  "Cable pull-through"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "hamstrings",
+  "lower back",
+  "glutes",
+  "hinge",
+  "bench",
+  "barbell",
+  "posterior chain",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

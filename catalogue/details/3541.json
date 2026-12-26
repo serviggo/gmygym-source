@@ -1,0 +1,191 @@
+{
+ "id": "3541",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_y_raise_3541",
+ "name": "Dumbbell incline Y-raise",
+ "aliases": [
+  "Incline dumbbell Y raise",
+  "Incline Y raise",
+  "Prone Y raise with dumbbells"
+ ],
+ "summary": "A seated raise on an inclined bench where the arms lift out and up into a Y shape, training the lower traps and rear shoulders.",
+ "description": "You sit chest-supported on an incline bench holding a dumbbell in each hand, then raise both arms out and up into a Y shape until they reach about shoulder height. The movement strengthens the lower traps and rear shoulders, which help control the shoulder blade and support good posture. It suits people who want to build upper back strength with light loads, and the chest support keeps the work focused on the upper back rather than swinging the weight.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and sit on it, leaning your chest forward onto the pad.",
+  "Hold a dumbbell in each hand with palms facing in, arms hanging straight down with a slight bend in the elbows.",
+  "Raise both arms out to the sides and up in a Y shape, leading with the thumbs.",
+  "Stop when the arms are about parallel to the floor or just below shoulder height.",
+  "Pause briefly at the top while squeezing the shoulder blades down and back.",
+  "Lower the arms slowly back to the starting position without letting the weights drop.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Lead with the thumbs, as if pouring a jug",
+  "Keep the chest on the pad throughout",
+  "Pull the shoulder blades down and back, not up toward the ears",
+  "Use a weight you can control on the way down"
+ ],
+ "common_mistakes": [
+  "Using momentum or swinging the torso to lift the weights",
+  "Shrugging the shoulders up toward the ears",
+  "Lifting the arms above shoulder height, which strains the shoulder joint",
+  "Lifting the chest off the bench to get the arms higher"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal",
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "lower_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the lower trapezius, the muscles low in the upper back",
+   "the rear shoulder muscles, at the back of the shoulders"
+  ],
+  "secondary": [
+   "the middle upper back muscles between the shoulder blades",
+   "the rhomboids, which pull the shoulder blades together"
+  ],
+  "stabilizers": [
+   "the rotator cuff, the small muscles around the shoulder joint",
+   "the lower back muscles that keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Light dumbbells and a controlled pace keep the cost low. Heavier weight or faster reps raise the MET toward the high end. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.324,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.293,
+   "per_minute": 5.03
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Recent shoulder surgery or current shoulder pain",
+   "Neck or upper back problems that make leaning forward uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light weight. Load the back through control, not momentum.",
+   "Do not swing the arms or heave the weight up.",
+   "Stop the raise at shoulder height or just above, and do not force a higher range.",
+   "Keep the neck relaxed and the chest lifted rather than shrugging the shoulders.",
+   "Stop and reduce the weight if you feel a pinch or sharp pain at the front or top of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Perform the raise lying chest-down on an incline bench to remove body swing",
+  "Use a cable Y raise for constant tension"
+ ],
+ "regressions": [
+  "Use very light dumbbells or no weight",
+  "Reduce the range so the arms only rise to about 45 degrees",
+  "Perform the movement seated upright with a shorter range"
+ ],
+ "alternatives": [
+  "Prone incline dumbbell Y raise",
+  "Face pull",
+  "Band pull apart",
+  "Reverse dumbbell fly",
+  "Cable rear delt fly"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "upper back",
+  "lower traps",
+  "rear delts",
+  "shoulder health",
+  "dumbbell",
+  "incline bench",
+  "posture",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

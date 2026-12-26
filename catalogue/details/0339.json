@@ -1,0 +1,175 @@
+{
+ "id": "0339",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_femoral_0339",
+ "name": "Dumbbell lying femoral",
+ "aliases": [
+  "Lying dumbbell leg curl",
+  "Dumbbell hamstring curl",
+  "Supine dumbbell leg curl"
+ ],
+ "summary": "A lying knee curl done with one dumbbell held on the lower abdomen, which trains the back of the thigh muscles that bend the knee.",
+ "description": "You lie on your back and draw a dumbbell held on your lower abdomen toward your glutes by bending your knees, then lower it under control. It isolates the hamstrings, the muscles that bend the knee and help extend the hip, and it is a useful option when a lying leg curl machine is not available. It suits people who want a simple hamstring exercise with light to moderate weight, though the weight should be kept modest because the hold on the abdomen is awkward.",
+ "instructions": [
+  "Lie flat on your back with your legs straight and a dumbbell resting on your lower abdomen, holding it in place with both hands.",
+  "Keep your feet flat on the floor and your hips down.",
+  "Bend your knees and draw your heels toward your glutes, bringing the dumbbell with them.",
+  "Pause briefly when the knees are fully bent and the dumbbell is close to your glutes.",
+  "Slowly straighten your legs back to the starting position under control.",
+  "Repeat for the set, keeping the hips on the floor throughout."
+ ],
+ "cues": [
+  "Keep your hips down on the floor",
+  "Curl with the hamstrings, not by lifting the hips",
+  "Control the lowering phase",
+  "Hold the dumbbell firmly so it does not slip"
+ ],
+ "common_mistakes": [
+  "Lifting the hips off the floor to get the weight moving",
+  "Letting the dumbbell slide off the abdomen",
+  "Using momentum and jerking the legs",
+  "Lowering the legs too fast and losing control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "knee_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "secondary": [
+   "gluteus_maximus"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the thigh muscles (hamstrings)",
+   "Outer back of the thigh (biceps femoris)",
+   "Inner back of the thigh (semitendinosus and semimembranosus)"
+  ],
+  "secondary": [
+   "Buttock muscle (gluteus maximus)"
+  ],
+  "stabilizers": [
+   "Deep trunk muscles (core)"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, free weight, light or moderate effort, body building",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with a heavier dumbbell and a slower lowering. Rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.272
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent hamstring strain or tear, until cleared by a professional",
+   "Lower back pain or disc problems, unless a professional has approved it",
+   "Knee pain under load, which may need a different leg curl variation"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light dumbbell, since holding it on the lower abdomen is awkward to control.",
+   "Hold the dumbbell by the ends of the handle or with both hands, and keep it from sliding off the abdomen.",
+   "Keep the lower back flat on the floor and do not arch to lift the weight.",
+   "Lower slowly so the dumbbell does not drop onto the body.",
+   "Stop if you feel a sharp pain at the back of the thigh."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping slow control.",
+  "Do single-leg lying dumbbell curls, one leg at a time.",
+  "Add a longer pause at the top of the curl.",
+  "Move to a lying leg curl machine with heavier load."
+ ],
+ "regressions": [
+  "Do the lying leg curl with bodyweight only, with heels on the floor.",
+  "Use a lighter dumbbell or a towel under the heels to reduce load.",
+  "Do the curl with a stability ball under the heels."
+ ],
+ "alternatives": [
+  "lying leg curl",
+  "seated leg curl",
+  "stability ball leg curl",
+  "glute ham raise",
+  "single-leg lying leg curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "lying",
+  "dumbbell",
+  "leg curl",
+  "isolation",
+  "knee flexion"
+ ],
+ "source": "exercise-library"
+}

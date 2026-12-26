@@ -1,0 +1,187 @@
+{
+ "id": "0539",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_one_arm_military_press_to_the_side_0539",
+ "name": "Kettlebell one arm military press to the side",
+ "aliases": [
+  "Kettlebell one arm side military press",
+  "One arm kettlebell side press"
+ ],
+ "summary": "A standing single-arm overhead press with a kettlebell that drifts out to the side, training the shoulder and triceps while the trunk resists leaning.",
+ "description": "Hold a kettlebell in one hand at shoulder height and press it overhead, letting the path travel slightly out to the side of the body. It builds shoulder strength and stability on one side at a time, and it also challenges the core to keep the torso upright. It suits lifters who already have basic overhead pressing control and want unilateral shoulder work.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a kettlebell in one hand in the rack position at shoulder height.",
+  "Brace your core and keep your back straight and your ribs down.",
+  "Press the kettlebell overhead on a slight diagonal to the side, extending your arm fully.",
+  "Pause briefly at the top with the arm locked and the kettlebell stacked over your shoulder.",
+  "Lower the kettlebell slowly back to the starting shoulder position.",
+  "Complete the set on one side, then switch hands and repeat."
+ ],
+ "cues": [
+  "Brace the core before you press",
+  "Keep the wrist straight over the forearm",
+  "Press up and slightly out, not forward",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Leaning the torso away from the weight to get it up",
+  "Arching the lower back during the press",
+  "Letting the elbow flare or the wrist bend under load",
+  "Using momentum instead of the shoulder to drive the weight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "deep trunk muscles",
+   "side of the waist",
+   "muscles around the shoulder blade and shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Single arm work with a kettlebell is lighter overall than two arm lifts, so calories rise mainly with heavier bell and slower reps. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.64,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.379,
+   "per_minute": 5.69
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Lower back pain that is active or recent (ask a professional first)"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light kettlebell and add weight only when the press stays strict.",
+   "Keep the wrist straight and stacked over the forearm so the bell does not tip back.",
+   "Do not arch the lower back or lean away to push the bell up; brace the core and keep ribs down.",
+   "Control the drift to the side so the bell does not pull the torso out of line.",
+   "Lower the bell slowly under control rather than letting it drop to the shoulder.",
+   "Switch sides evenly and keep the same reps on each arm."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell with the same controlled form",
+  "Half kneeling one arm kettlebell press to the side",
+  "Single arm press with a slower lowering phase, such as a 3 second lower"
+ ],
+ "regressions": [
+  "Light kettlebell or a dumbbell in the same press path",
+  "Seated one arm kettlebell press to the side with back supported",
+  "Two hand kettlebell press with the bell held at the shoulders"
+ ],
+ "alternatives": [
+  "One arm dumbbell military press",
+  "Landmine press",
+  "One arm dumbbell overhead press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "shoulders",
+  "delts",
+  "one arm",
+  "overhead press",
+  "military press",
+  "core stability",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

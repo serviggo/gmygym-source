@@ -1,0 +1,187 @@
+{
+ "id": "0148",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_alternate_shoulder_press_0148",
+ "name": "Cable alternate shoulder press",
+ "aliases": [
+  "Alternating cable overhead press",
+  "Single arm cable shoulder press"
+ ],
+ "summary": "A standing single arm overhead press on a cable machine, alternating arms, that trains the shoulders and triceps.",
+ "description": "You press one cable handle overhead at a time while standing, then lower it and switch arms. The cable keeps tension on the working shoulder through the movement, and the alternating pattern lets each side work on its own while the trunk resists rotation. It suits lifters who want shoulder and triceps work with controlled load and a stable path.",
+ "instructions": [
+  "Set the cable pulley to shoulder height and pick up one handle with an overhand grip.",
+  "Stand with feet shoulder-width apart and brace your core, keeping your back straight.",
+  "Bring the handle to shoulder height with your palm facing forward.",
+  "Press the handle up and slightly forward until the arm is fully extended overhead.",
+  "Pause briefly at the top, then lower the handle slowly to shoulder height.",
+  "Repeat on the same side for the set, or switch to the other arm and repeat."
+ ],
+ "cues": [
+  "Brace your core and keep your ribs down",
+  "Press in a smooth arc without leaning back",
+  "Keep the wrist stacked over the elbow",
+  "Lower slowly for control"
+ ],
+ "common_mistakes": [
+  "Leaning back to get the weight up",
+  "Letting the elbow drift out of line with the shoulder",
+  "Rushing the lowering phase",
+  "Shrugging the shoulder up toward the ear"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper back and neck muscles"
+  ],
+  "stabilizers": [
+   "core",
+   "deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights or weight machines",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Each rep is one arm, so a set of 10 reps is 10 presses in total. Load, pace and rest between sets change the cost; a heavier cable and a slower lowering raise it toward the high MET.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.454,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.411,
+   "per_minute": 6.17
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or elbow injury, unless cleared by a clinician or physiotherapist",
+   "Shoulder pain during overhead pressing",
+   "Uncontrolled high blood pressure, check with a doctor before loading overhead work"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the cable stack under control and do not let it slam back down.",
+   "Brace the core and keep the ribs down so the lower back does not arch.",
+   "Do not lock the elbow hard at the top; stop just short of full extension.",
+   "Set the cable at shoulder height and choose a weight you can control through the full range.",
+   "Keep the wrist straight and the palm facing forward throughout the press."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping clean form",
+  "Add a one second pause at full extension",
+  "Split stance or half-kneeling stance to challenge the core"
+ ],
+ "regressions": [
+  "Seated cable press with back support",
+  "Light alternating dumbbell shoulder press with support under the back"
+ ],
+ "alternatives": [
+  "Alternating dumbbell shoulder press",
+  "Seated dumbbell shoulder press",
+  "Landmine press",
+  "Cable lateral raise for side delts"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "triceps",
+  "cable",
+  "strength",
+  "standing",
+  "unilateral",
+  "overhead press"
+ ],
+ "source": "exercise-library"
+}

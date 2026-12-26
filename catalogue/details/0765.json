@@ -1,0 +1,181 @@
+{
+ "id": "0765",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_seated_shoulder_press_0765",
+ "name": "Smith seated shoulder press",
+ "aliases": [
+  "Smith machine seated overhead press",
+  "Seated smith press",
+  "Seated Smith machine shoulder press"
+ ],
+ "summary": "A seated overhead press on a Smith machine that trains the shoulders and triceps along a fixed bar path.",
+ "description": "You sit against a back pad and press a bar overhead on a fixed track. The Smith machine guides the path, so the lift is more stable than a free weight press, which suits beginners and people building shoulder strength under control. The seated position takes pressure off the lower back.",
+ "instructions": [
+  "Set the seat so the handles sit at about shoulder height.",
+  "Sit with your back against the pad and your feet flat on the floor.",
+  "Take an overhand grip on the handles and unhook the bar from the supports.",
+  "Lower the bar to shoulder height with the elbows slightly in front of the bar.",
+  "Press the bar straight up until your arms are fully extended overhead.",
+  "Pause briefly at the top, then lower the bar slowly back to shoulder height.",
+  "Rack the bar on the supports once the set is finished."
+ ],
+ "cues": [
+  "Brace your core and keep your back on the pad",
+  "Press in a straight line over your head",
+  "Lower the bar slowly, taking about three seconds",
+  "Keep your wrists stacked over your elbows"
+ ],
+ "common_mistakes": [
+  "Arching the lower back away from the pad to lift heavier",
+  "Letting the elbows flare too wide or drop below the bar",
+  "Locking out with a jerk instead of a smooth press",
+  "Setting the seat so the bar starts too far from the shoulders"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Shoulder muscles"
+  ],
+  "secondary": [
+   "Back of the upper arm",
+   "Upper back and top of the shoulders"
+  ],
+  "stabilizers": [
+   "Core",
+   "Muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the cost. Heavier sets with longer rests cost more per rep, but total energy depends mostly on work time and load lifted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.34,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.374,
+   "per_minute": 6.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the seat so the handles start at shoulder level and the back pad fully supports the spine; do not arch the lower back to press.",
+   "Do not lock the elbows hard at the top or let the handles drop below shoulder level on the way down.",
+   "Lower under control and keep the bar path fixed; stop if the shoulders pinch or ache.",
+   "Use safety stops set just below the lowest comfortable point when loading heavy."
+  ]
+ },
+ "progressions": [
+  "Increase the load in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Switch to a standing barbell overhead press to add balance and core demand"
+ ],
+ "regressions": [
+  "Reduce the load and shorten the range of motion",
+  "Use a seated dumbbell shoulder press with a back support",
+  "Perform the press with light resistance bands"
+ ],
+ "alternatives": [
+  "seated dumbbell shoulder press",
+  "shoulder press machine",
+  "landmine press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "overhead press",
+  "seated",
+  "smith machine",
+  "strength",
+  "triceps"
+ ],
+ "source": "exercise-library"
+}

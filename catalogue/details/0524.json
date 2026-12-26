@@ -1,0 +1,207 @@
+{
+ "id": "0524",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_bent_press_0524",
+ "name": "Kettlebell bent press",
+ "aliases": [
+  "Kettlebell bend press",
+  "Bent press with kettlebell",
+  "Kettlebell side bend press"
+ ],
+ "summary": "A single-arm overhead kettlebell exercise where you press the bell overhead and lean away from it, training the shoulder, trunk and hip stability.",
+ "description": "You hold a kettlebell overhead in one hand while you hinge sideways, lowering your torso toward the floor on the opposite side and then driving back up. The lock-out arm keeps the bell stable overhead, so the work falls on the shoulder, the side trunk and the hips. It suits lifters who already have solid overhead pressing and some hip mobility, and it is usually done lightly to build control and strength through the sides of the body.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a kettlebell in your right hand at shoulder height.",
+  "Press the kettlebell overhead with your right arm, keeping the elbow locked and the bell stacked over your wrist and shoulder.",
+  "Shift your weight onto your left foot and slightly bend your left knee.",
+  "Lean your torso to the left, lowering your left hand toward the floor while your right arm stays straight overhead.",
+  "Pause briefly at the bottom with your chest lifted and your eyes on the bell.",
+  "Push through your left foot to stand back up, driving your hips forward and using your core and right arm to return to standing.",
+  "Complete the set on one side, then switch hands and repeat on the other side."
+ ],
+ "cues": [
+  "Keep the bell stacked over your shoulder",
+  "Look up at the kettlebell throughout",
+  "Lock the elbow out before you start to lean",
+  "Drive the hips through to stand up"
+ ],
+ "common_mistakes": [
+  "Letting the pressing arm bend or the bell drift forward",
+  "Rounding the back instead of hinging at the hips",
+  "Rushing the descent and losing control",
+  "Pushing the bell up with the shoulder rather than locking it out"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal",
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "side_delts",
+   "triceps"
+  ],
+  "secondary": [
+   "abs",
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "erectors",
+   "quadratus_lumborum",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side belly muscles",
+   "side of the shoulder",
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "abs",
+   "buttocks",
+   "back of the thigh"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "lower back muscles",
+   "side of the lower back",
+   "forearms"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "core",
+  "arms",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance training (weight lifting, free weight, nautilus or universal-type), moderate effort",
+  "rep_seconds": 5,
+  "basis": "per_rep",
+  "notes": "Counted per side. Load raises the cost; a light bell at a slow pace sits near the low end, a heavier bell with full control near the high end. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.838,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.48,
+   "per_minute": 5.76
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 5,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder impingement or recent shoulder injury",
+   "Wrist or elbow pain under load",
+   "Low back problems or recent back injury",
+   "Uncontrolled high blood pressure",
+   "Anyone new to overhead pressing should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light bell and master the overhead lock before adding weight.",
+   "Keep the bell arm straight and stacked over the shoulder throughout; never let the bell drift forward.",
+   "Keep your eyes on the bell and your ribs down as you lean, do not arch the lower back.",
+   "Lower the torso only as far as control allows; stop if the hand cannot touch the floor without the back rounding.",
+   "Switch sides evenly and do not let one side become a habit."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell with the same controlled tempo",
+  "Slower lowering tempo, such as 3 to 4 seconds down",
+  "Pause at the bottom of the lean for 2 seconds",
+  "Bent press with a macebell or a heavier single bell"
+ ],
+ "regressions": [
+  "Half kneeling bent press, with the back knee down and the bell arm overhead",
+  "Bent press with a light dumbbell",
+  "Hand on a bench or wall for support during the lean"
+ ],
+ "alternatives": [
+  "Dumbbell bent press",
+  "Landmine press",
+  "Single arm dumbbell overhead press",
+  "Kettlebell windmill",
+  "Turkish get-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "bent press",
+  "overhead",
+  "shoulders",
+  "obliques",
+  "core",
+  "hips",
+  "unilateral",
+  "strength",
+  "mobility"
+ ],
+ "source": "exercise-library"
+}

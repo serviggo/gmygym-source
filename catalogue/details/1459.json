@@ -1,0 +1,193 @@
+{
+ "id": "1459",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_romanian_deadlift_1459",
+ "name": "Dumbbell Romanian deadlift",
+ "aliases": [
+  "DB Romanian deadlift",
+  "Dumbbell RDL",
+  "RDL with dumbbells"
+ ],
+ "summary": "A hip hinge performed with dumbbells that trains the back of the thighs and the glutes through a controlled stretch.",
+ "description": "The dumbbell Romanian deadlift is a hip hinge where you hold weights in front of your thighs and push your hips back while lowering them along your legs with a flat back. The knees bend only slightly, so the load stays on the hips and hamstrings. It builds strength and muscle in the hamstrings and glutes and suits anyone learning to hinge safely, including beginners who want a simple way to load the posterior chain.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold a dumbbell in each hand with an overhand grip, arms straight, against your thighs.",
+  "Brace your core and keep your chest up and your back flat.",
+  "Push your hips back and lower the dumbbells down the front of your legs, letting your knees bend only slightly.",
+  "Lower until you feel a stretch in your hamstrings or your back would begin to round, usually around mid-shin.",
+  "Drive through your heels and squeeze your glutes to stand back up to the starting position.",
+  "Repeat for the set, keeping the dumbbells close to your legs the whole time."
+ ],
+ "cues": [
+  "Push your hips back, not your knees forward",
+  "Keep the dumbbells close to your legs",
+  "Feel the stretch in your hamstrings",
+  "Squeeze your glutes at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back as the weights descend",
+  "Bending the knees so much that it becomes a squat",
+  "Letting the dumbbells drift away from the legs",
+  "Lowering past the point where the back can stay flat",
+  "Jerking the weights up with the back instead of driving with the hips"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "lower_back",
+   "adductor_magnus"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "hamstrings (back of the thighs)",
+   "glutes (buttocks)"
+  ],
+  "secondary": [
+   "lower back",
+   "inner thigh muscles"
+  ],
+  "stabilizers": [
+   "forearms (grip)",
+   "core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting (free weight, bar bell, etc.)",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Cost rises with dumbbell weight and slower lowering. Lighter dumbbells and rest between sets lower the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.408,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.378,
+   "per_minute": 5.82
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain",
+   "Disc problems or sciatica without clearance from a professional",
+   "Recent hamstring strain or tear",
+   "Anyone unsure how to hinge without rounding the spine should learn the pattern first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up. Stop the set if the lower back starts to round.",
+   "Keep the dumbbells close to the legs throughout.",
+   "Bend the knees only slightly. Do not turn it into a squat.",
+   "Stop lowering at the point where the hamstrings stretch but form still holds.",
+   "Do not lock out or hyperextend the knees at the top.",
+   "Choose a weight that keeps the back flat for every rep."
+  ]
+ },
+ "progressions": [
+  "Barbell Romanian deadlift",
+  "Single-leg dumbbell Romanian deadlift",
+  "Deficit Romanian deadlift standing on a low platform",
+  "Slower tempo such as 4-second lowering",
+  "Heavier dumbbells within the rep range"
+ ],
+ "regressions": [
+  "Hip hinge drill with a dowel or stick touching the back of the head, spine and tailbone",
+  "Glute bridge",
+  "Light dumbbells or no weight",
+  "Hinge with hands on a wall or chair for guidance"
+ ],
+ "alternatives": [
+  "Good morning",
+  "Cable pull-through",
+  "Kettlebell deadlift",
+  "Back extension on a hyperextension bench",
+  "Lying or seated leg curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "hip hinge",
+  "posterior chain",
+  "dumbbell",
+  "strength",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "1756",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_single_leg_deadlift_1756",
+ "name": "Barbell single leg deadlift",
+ "aliases": [
+  "Single leg barbell deadlift",
+  "One leg barbell Romanian deadlift",
+  "Single leg hip hinge with barbell"
+ ],
+ "summary": "A one-leg hip hinge holding a barbell that trains the hamstrings and glutes while challenging balance and trunk control.",
+ "description": "You stand on one leg and hinge forward at the hips while holding a barbell in front of your thighs, then return to standing. The free leg extends behind you for balance and counterweight. It suits lifters who already have solid two-leg hinge technique and want to build hamstring and glute strength and single-leg stability. Beginners should start with light weight or no load.",
+ "instructions": [
+  "Stand tall with your feet hip-width apart and hold a barbell in front of your thighs with an overhand grip.",
+  "Shift your weight onto your left foot and lift your right foot slightly off the floor.",
+  "Hinge forward at the hips, keeping your back flat and your right leg extended behind you.",
+  "Lower the barbell toward the floor along your legs, keeping it close to your body and your left knee slightly bent.",
+  "Pause briefly at the bottom, then drive through your left heel and squeeze your glutes to return to standing.",
+  "Complete the set on this side, then lower the foot and switch sides."
+ ],
+ "cues": [
+  "Hinge at the hips, not the lower back",
+  "Keep the bar close to your legs",
+  "Push the hips back and reach the free leg long",
+  "Drive through the standing heel"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back during the lowering phase",
+  "Letting the bar drift away from the body",
+  "Hopping or twisting the hips to stay balanced",
+  "Locking the standing knee rather than keeping a slight bend"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lower_back",
+   "spinal_erectors"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the thighs (hamstrings)",
+   "Buttocks (glutes)"
+  ],
+  "secondary": [
+   "Lower back muscles",
+   "Muscles along the spine"
+  ],
+  "stabilizers": [
+   "Outer hip muscle that keeps the pelvis level",
+   "Deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, hand weight, or bar bell), vigorous effort",
+  "rep_seconds": 4.6,
+  "basis": "per_rep",
+  "notes": "Load and balance demands raise cost. Lighter loads, slower tempo and rest periods lower it toward the low MET. Count each leg's reps separately.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.377,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.513,
+   "per_minute": 6.69
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain or disc problems, until cleared by a professional",
+   "Recent hamstring or hip injury",
+   "Balance disorders or dizziness",
+   "Beginners who have not mastered the two-leg hinge"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and do not round the back, especially when the load is heavy.",
+   "Start with an empty bar or light weight to learn balance and the hinge.",
+   "Keep the barbell close to the legs throughout the movement.",
+   "Use a rack, wall or steady support nearby if balance is poor.",
+   "Stop if you feel sharp pain in the back, hip or hamstring."
+  ]
+ },
+ "progressions": [
+  "Increase the barbell load gradually while keeping form strict",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform the movement with a pause at the bottom for longer",
+  "Move to a single leg deadlift with a heavier trap bar or kettlebell once balance is strong"
+ ],
+ "regressions": [
+  "Single leg bodyweight hip hinge holding a wall or rack for balance",
+  "Two leg barbell Romanian deadlift with light load",
+  "Single leg glute bridge"
+ ],
+ "alternatives": [
+  "Romanian deadlift",
+  "Single leg dumbbell Romanian deadlift",
+  "Glute ham raise",
+  "Single leg hip thrust"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "single leg",
+  "hip hinge",
+  "hamstrings",
+  "glutes",
+  "balance",
+  "unilateral",
+  "core stability"
+ ],
+ "source": "exercise-library"
+}

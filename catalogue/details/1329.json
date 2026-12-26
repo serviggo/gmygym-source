@@ -1,0 +1,201 @@
+{
+ "id": "1329",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_palm_rotational_bent_over_row_1329",
+ "name": "Dumbbell palm rotational bent over row",
+ "aliases": [
+  "Palm rotation dumbbell row",
+  "Rotational dumbbell row",
+  "Bent over dumbbell row with palm rotation"
+ ],
+ "summary": "A hinged dumbbell row where the palms turn during the pull, training the upper back and lats with some biceps help.",
+ "description": "You hinge forward at the hips and pull two dumbbells toward your lower chest or upper abdomen while rotating your palms from facing your body to facing away. The rotation adds a varied path that works the upper back and lats and gives the biceps extra work. It suits lifters who already know a basic bent over row and want more variety for back development.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand with your palms facing your body.",
+  "Hinge forward at the hips with your back flat and your knees slightly bent.",
+  "Let your arms hang straight down under your shoulders.",
+  "Brace your core and pull the dumbbells up toward your sides while keeping your elbows close to your body.",
+  "As you pull, rotate your palms so they face away from your body at the top.",
+  "Squeeze your shoulder blades together at the top of the movement.",
+  "Lower the dumbbells slowly while rotating your palms back to face your body.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Keep your back flat and your chest up",
+  "Pull with your elbows, not your hands",
+  "Turn the palms as you lift, and turn them back as you lower",
+  "Pause briefly when the shoulder blades squeeze together"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to lift heavier weight",
+  "Swinging the torso up to start the pull",
+  "Letting the elbows flare wide away from the body",
+  "Rotating the palms too early so the wrist rolls instead of the arm moving smoothly"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "rear_delts",
+   "biceps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "erectors",
+   "hamstrings",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Wide back muscles (lats)",
+   "Muscles between the shoulder blades (rhomboids)",
+   "Middle upper back muscles (mid traps)"
+  ],
+  "secondary": [
+   "Back of the shoulders (rear delts)",
+   "Front upper arm muscle (biceps)",
+   "Deep elbow bending muscle (brachialis)"
+  ],
+  "stabilizers": [
+   "Lower back muscles (erectors)",
+   "Back of the thighs (hamstrings)",
+   "Forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weights (dumbbell, barbell), light or moderate effort, to vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load and tempo change the cost. Heavier dumbbells and slow lowering raise the MET toward the high end. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.337,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.325,
+   "per_minute": 5.74
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute or recurring lower back pain",
+   "Disc problems or recent back surgery, until cleared by a professional",
+   "Shoulder impingement or rotator cuff injury",
+   "Wrist or elbow pain that worsens with gripping or rotating"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up. Do not let the back round under load.",
+   "Keep the torso angle fixed. If the hips rise or the body swings to lift the weight, the load is too heavy.",
+   "Pull with the back, not by jerking the arms. Keep elbows close to the ribs.",
+   "Rotate the palms slowly and under control to avoid wrist strain.",
+   "Use a load you can control through the full range before adding weight."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping strict form",
+  "Add a 1-second pause with the dumbbells at the chest",
+  "Perform the row one arm at a time with a brace on the bench",
+  "Use a slower lowering tempo such as 3 seconds"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform the row with the chest supported on an incline bench",
+  "Remove the palm rotation and row with a neutral grip",
+  "Use a shorter range of motion while keeping the back flat"
+ ],
+ "alternatives": [
+  "Bent over barbell row",
+  "Dumbbell row",
+  "Seated cable row",
+  "Chest supported dumbbell row",
+  "Lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "rowing",
+  "dumbbell",
+  "palm rotation",
+  "pulling",
+  "hypertrophy",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

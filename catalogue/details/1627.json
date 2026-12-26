@@ -1,0 +1,183 @@
+{
+ "id": "1627",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_close_grip_preacher_curl_1627",
+ "name": "EZ barbell close grip preacher curl",
+ "aliases": [
+  "Close grip EZ bar preacher curl",
+  "EZ bar preacher curl"
+ ],
+ "summary": "A seated isolation curl that uses a fixed pad to keep the upper arms still while the biceps lift an EZ bar.",
+ "description": "This is a preacher curl done with an EZ bar held at a close, underhand grip. The pad locks the upper arms in place, so the elbow bends through the biceps with little help from the shoulders or back. It suits lifters who want controlled, isolated arm work and extra emphasis on the outer biceps.",
+ "instructions": [
+  "Sit at a preacher bench and rest the upper arms on the pad with the chest close to it.",
+  "Hold the EZ bar with a close, underhand grip, arms fully extended.",
+  "Keep the back straight and the upper arms on the pad throughout.",
+  "Curl the bar toward the shoulders by bending the elbows, squeezing the biceps.",
+  "Pause briefly at the top.",
+  "Lower the bar slowly until the arms are fully extended again.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep the upper arms pinned to the pad.",
+  "Lower slowly, taking about three seconds.",
+  "Squeeze the biceps at the top without swinging.",
+  "Keep the wrists neutral and firm."
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the pad to swing the weight up.",
+  "Letting the bar drop quickly on the way down.",
+  "Lowering the arms only partway, which cuts the stretch.",
+  "Leaning back to help the lift."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis under the biceps",
+   "the brachioradialis in the forearm"
+  ],
+  "stabilizers": [
+   "the muscles that grip and steady the wrist"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), bicep curl",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load, slower lowering and shorter rest. Count reps, since the bench and set-up add little to the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.399,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.33,
+   "per_minute": 5.82
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Distal biceps tendon or elbow injury, or pain at the front of the elbow",
+   "Recent biceps tendon rupture or repair",
+   "Wrist pain that is worsened by holding a bar with an underhand grip",
+   "Anyone with shoulder problems who cannot keep the upper arms on the pad comfortably"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not lock out or bounce the bar at the bottom. Lower under control to near full extension, stopping short of a hard snap.",
+   "Use a load you can control through the full range. Heavy loads at the stretched bottom position stress the biceps tendon.",
+   "Keep the upper arms flat on the pad and do not lift the elbows or rock the torso to finish reps.",
+   "Keep the wrists straight and the grip relaxed on the EZ bar's angled section.",
+   "Set the seat so that the armpits sit clear of the pad's top edge, and stop the set if sharp pain appears at the elbow."
+  ]
+ },
+ "progressions": [
+  "Increase the load in small steps while keeping the same reps and form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Switch to a single-arm preacher curl with a dumbbell",
+  "Add a 2-second pause at the top with a squeeze"
+ ],
+ "regressions": [
+  "Use a lighter EZ bar or a short bar",
+  "Perform seated dumbbell curls with the back supported against an upright bench",
+  "Perform the curl with a cable at a light load to limit the stretched-bottom stress"
+ ],
+ "alternatives": [
+  "Dumbbell preacher curl",
+  "Preacher curl machine",
+  "Incline dumbbell curl",
+  "Seated barbell curl",
+  "Cable curl with a rope attachment"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "preacher curl",
+  "ez bar",
+  "arm isolation",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

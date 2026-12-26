@@ -1,0 +1,182 @@
+{
+ "id": "0422",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_one_arm_curl_over_incline_bench_0422",
+ "name": "Dumbbell standing one arm curl (over incline bench)",
+ "aliases": [
+  "Standing one arm dumbbell curl",
+  "Incline bench supported one arm curl"
+ ],
+ "summary": "A single-arm standing dumbbell curl with the upper arm braced on an incline bench, which trains the biceps through elbow flexion while limiting swing.",
+ "description": "You stand beside an incline bench, brace one upper arm on its pad, and curl a dumbbell up toward the shoulder with the other hand on the bench for support. Bracing the upper arm keeps the shoulder still so the biceps does most of the work. It suits lifters who want to isolate one arm at a time and reduce cheating with the body.",
+ "instructions": [
+  "Stand beside an incline bench with your feet about shoulder-width apart.",
+  "Hold a dumbbell in one hand with your palm facing forward and your arm hanging straight down.",
+  "Place your other hand on the incline bench for support and lean slightly forward.",
+  "Rest your working upper arm against the bench pad so it stays still.",
+  "Exhale and curl the dumbbell toward your shoulder by bending the elbow.",
+  "Pause briefly at the top, then inhale and lower the dumbbell slowly to the start.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep your upper arm pinned to the pad",
+  "Curl up with the biceps, not the shoulder",
+  "Lower the weight slowly for a full stretch"
+ ],
+ "common_mistakes": [
+  "Letting the upper arm lift off the pad to swing the weight up",
+  "Leaning back with the torso to get the weight moving",
+  "Dropping the weight quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front upper arm muscle (biceps)"
+  ],
+  "secondary": [
+   "Muscle under the biceps that bends the elbow (brachialis)",
+   "Forearm muscle that helps bend the elbow (brachioradialis)"
+  ],
+  "stabilizers": [
+   "Forearm muscles that grip and hold the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training (weight lifting), light or moderate effort, free weight exercises such as biceps curls",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Rest between sets adds little, so count only working reps and time.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.472,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.303,
+   "per_minute": 4.54
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear",
+   "Elbow or wrist pain such as tendinopathy, until cleared by a professional",
+   "Shoulder injuries that make bracing the upper arm on the bench uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still against the bench pad and do not swing the torso to lift the weight.",
+   "Lower the dumbbell under control, without letting it drop, to protect the elbow and biceps tendon.",
+   "Use a weight you can control through the full range, and avoid jerking the weight up.",
+   "Stop if you feel sharp pain at the elbow or front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight in small steps once you reach the top of the rep range with good form.",
+  "Slow the lowering phase to 4 to 5 seconds.",
+  "Add a longer pause at the top of each rep.",
+  "Use a bench set at a steeper incline to stretch the biceps further at the bottom."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a lower rep target.",
+  "Perform the curl seated on a flat bench with both arms or one arm at a time, without the incline.",
+  "Perform the curl with a resistance band anchored under the foot."
+ ],
+ "alternatives": [
+  "Seated dumbbell curl",
+  "Dumbbell hammer curl",
+  "Cable curl",
+  "Preacher bench curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arm",
+  "single arm",
+  "dumbbell",
+  "isolation",
+  "strength",
+  "beginner",
+  "incline bench",
+  "curl"
+ ],
+ "source": "exercise-library"
+}

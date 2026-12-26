@@ -1,0 +1,178 @@
+{
+ "id": "1726",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_rope_lying_on_floor_tricep_extension_1726",
+ "name": "Cable rope lying on floor triceps extension",
+ "aliases": [
+  "Lying rope triceps extension",
+  "Skull crusher with cable rope",
+  "Cable lying triceps extension"
+ ],
+ "summary": "A cable triceps extension performed lying on the floor that isolates the back of the upper arm.",
+ "description": "You lie on your back and extend your elbows against a rope attached to a low cable, lowering it toward your forehead and then pressing it back up. It builds triceps size and strength in the elbow extension range. It suits lifters who want a controlled isolation movement for the arms without heavy shoulder or back loading.",
+ "instructions": [
+  "Attach a rope to a cable machine set at the lowest position.",
+  "Lie on the floor face up with your head toward the cable machine and grip the rope with both hands, palms facing each other.",
+  "Start with your upper arms vertical and elbows pointing at the ceiling, arms extended.",
+  "Keep your upper arms still and bend your elbows to lower the rope toward your forehead.",
+  "Pause briefly at the bottom, then straighten your elbows to return to the start.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your upper arms still throughout.",
+  "Move only at the elbows.",
+  "Lower with control and press back up smoothly."
+ ],
+ "common_mistakes": [
+  "Letting the upper arms drift back or forward, which turns the lift into a shoulder movement.",
+  "Using momentum to swing the rope instead of controlling it.",
+  "Lowering the rope too far and losing tension in the triceps."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "anconeus"
+  ],
+  "stabilizers": [
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Triceps, the muscles on the back of the upper arm"
+  ],
+  "secondary": [
+   "Anconeus, a small elbow muscle near the back of the elbow"
+  ],
+  "stabilizers": [
+   "Shoulders, which keep the upper arms in place"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell) or Nautilus or universal-type",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Cable load and tempo change the cost. A lighter cable load with a slow lowering phase is low effort; heavier loads with a faster pace move toward the upper end of the range.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.466,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.366,
+   "per_minute": 6.87
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain or tendinitis",
+   "Shoulder instability or recent shoulder injury",
+   "Anyone who cannot safely lie on the floor and get back up"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still and move only the forearms, so the shoulders do not take over.",
+   "Use a load you can control on the way down; do not let the rope drop toward the forehead.",
+   "Set the cable pulley low and check the rope path clears your head before lowering.",
+   "Stop if you feel sharp pain in the elbow; move the rope path or load down before continuing.",
+   "Do not bounce the rope off the floor or lock the elbows hard at the top."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Do the movement one arm at a time",
+  "Use a slower lowering phase of 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Lower the cable load and focus on a full range without momentum",
+  "Do the movement seated or standing with the cable overhead instead of lying down"
+ ],
+ "alternatives": [
+  "Lying dumbbell triceps extension",
+  "EZ bar skull crusher",
+  "Cable rope triceps pushdown",
+  "Close grip push-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "rope",
+  "lying extension",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

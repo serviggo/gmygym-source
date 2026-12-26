@@ -1,0 +1,173 @@
+{
+ "id": "0672",
+ "schema": "afitapp.movement/1",
+ "slug": "reverse_dip_0672",
+ "name": "Reverse dip",
+ "aliases": [
+  "bench dip",
+  "triceps bench dip"
+ ],
+ "summary": "A bodyweight pressing exercise where you lower and raise your body with your hands on a bench behind you, mainly training the triceps.",
+ "description": "Sit on the edge of a bench, place your hands beside your hips with your fingers facing forward, slide your hips off the front edge, and bend your elbows to lower your body. Press back up until your arms are straight. It is a simple way to build triceps and front shoulder strength without extra weight, and it suits beginners who are not yet ready for parallel bar dips. Keep the range comfortable, especially if you have shoulder or elbow pain.",
+ "instructions": [
+  "Sit on the edge of a sturdy bench with your hands gripping the edge beside your hips, fingers pointing forward.",
+  "Slide your hips off the bench so your weight rests on your hands, with your legs extended or knees bent.",
+  "Bend your elbows to lower your body straight down until your upper arms are roughly parallel to the floor or a little lower if comfortable.",
+  "Pause briefly with your elbows pointing back rather than flaring out wide.",
+  "Press through your palms to straighten your arms and return to the start position.",
+  "Repeat for the set, keeping your shoulders down and away from your ears."
+ ],
+ "cues": [
+  "Keep your shoulders down and back, away from your ears",
+  "Keep your elbows pointing straight back, not flared out",
+  "Lower under control, about three seconds",
+  "Keep your hips close to the bench"
+ ],
+ "common_mistakes": [
+  "Letting the shoulders shrug up toward the ears",
+  "Lowering too far and stressing the shoulder joint",
+  "Flaring the elbows out wide",
+  "Bouncing out of the bottom instead of pressing smoothly"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the chest muscles",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep shoulder muscles",
+   "the abdominals"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the cost scales with body weight and reps. Adding a dip belt or holding a lighter tempo raises the effort. Rest between sets does not change the per-rep count.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement, instability, or a history of shoulder dislocation",
+   "Recent elbow, wrist, or shoulder injury",
+   "Elbow tendinopathy",
+   "Anyone who cannot press their body weight with control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lower only as far as your shoulders stay comfortable, usually until upper arms are about parallel to the floor.",
+   "Keep elbows tracking back, not flaring wide, to protect the shoulders.",
+   "Do not shrug the shoulders up toward the ears during the movement.",
+   "Stop if you feel sharp pain at the front or back of the shoulder or in the elbow.",
+   "Keep the chest up and the body controlled to avoid swinging."
+  ]
+ },
+ "progressions": [
+  "Add a dip belt with weight plates",
+  "Slow the lowering phase to a 3 to 4 second tempo",
+  "Pause for 2 seconds at the bottom",
+  "Move to gymnastic rings for added stability demand"
+ ],
+ "regressions": [
+  "Bench dips with feet on the floor and hands on a bench",
+  "Partial range dips within a comfortable depth",
+  "Assisted dip machine with a light assistance setting",
+  "Negative dips: step up, then lower slowly for 3 to 5 seconds"
+ ],
+ "alternatives": [
+  "Bench dip",
+  "Close grip push-up",
+  "Cable triceps pushdown",
+  "Seated dip machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "shoulders",
+  "chest",
+  "bodyweight",
+  "calisthenics",
+  "dips",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

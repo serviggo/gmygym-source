@@ -1,0 +1,186 @@
+{
+ "id": "0549",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_swing_0549",
+ "name": "Kettlebell swing",
+ "aliases": [
+  "Russian kettlebell swing",
+  "Kettlebell hip swing"
+ ],
+ "summary": "A ballistic hip hinge where a kettlebell is swung by driving the hips, training the glutes and hamstrings and building explosive hip power.",
+ "description": "The kettlebell swing starts with the bell between the legs, and you snap the hips forward to swing it up to about chest height, then let it fall back between the legs into another hinge. The power comes from the hips, not the arms, which should stay relaxed and act as hooks for the bell. It suits anyone learning hip hinge mechanics and wanting conditioning with a strong posterior chain, though the movement needs good technique before adding load.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart, toes turned slightly out, with the kettlebell on the floor just in front of you.",
+  "Hinge at the hips and grip the handle with both hands, arms straight, with your back flat.",
+  "Push the hips back and let the kettlebell swing between your legs, keeping your chest up and weight in your heels.",
+  "Drive the hips forward hard and fast so the kettlebell rises by momentum to about chest height.",
+  "Let the bell fall back under control as you hinge again, letting the hips absorb the weight.",
+  "Repeat the hinge and drive for the set, keeping the rhythm smooth and the back flat throughout."
+ ],
+ "cues": [
+  "Hips drive the bell, arms only guide it",
+  "Snap the hips forward, then stop the bell at chest height",
+  "Push the hips back, not the knees forward",
+  "Brace the core before every swing"
+ ],
+ "common_mistakes": [
+  "Squatting the bell up instead of hinging at the hips",
+  "Lifting with the arms and shoulders rather than the hips",
+  "Rounding or arching the lower back during the swing",
+  "Letting the bell go above chest height, which strains the shoulders",
+  "Using a bell that is too heavy for clean reps"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "erectors",
+   "core"
+  ],
+  "stabilizers": [
+   "abs",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the big muscles of the buttocks",
+   "the muscles at the back of the thighs"
+  ],
+  "secondary": [
+   "the muscles along the spine",
+   "the deep trunk muscles"
+  ],
+  "stabilizers": [
+   "the abdominal wall",
+   "the muscles of the forearms and grip"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 6,
+  "met_high": 9.8,
+  "compendium_activity": "kettlebell training, nearest match",
+  "rep_seconds": 1.8,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with bell weight and swing count. Rest between sets lowers the average MET.",
+  "met_base": 6,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.731,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.327,
+   "per_minute": 10.91
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Current low back pain or a history of disc problems, unless cleared by a professional",
+   "Uncontrolled high blood pressure or a heart condition, without medical advice first",
+   "Anyone new to hip hinging should learn the movement with a light bell or a deadlift pattern first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "The movement comes from the hips, not the arms or a squat. Arms are only hooks for the bell.",
+   "Keep the back flat and the core braced throughout. Do not round the lower back to reach the bell down.",
+   "Stop the swing at about chest height. Lifting it higher with the arms strains the shoulders.",
+   "Keep the bell well away from the face, shins and knees at the bottom of the swing.",
+   "Choose a weight you can control for every rep. Drop the bell safely if form breaks down."
+  ]
+ },
+ "progressions": [
+  "Single arm kettlebell swing",
+  "Kettlebell snatch",
+  "Heavier kettlebell with the same rep range"
+ ],
+ "regressions": [
+  "Kettlebell deadlift with a light bell",
+  "Dumbbell hip hinge",
+  "Glute bridge"
+ ],
+ "alternatives": [
+  "Dumbbell swing",
+  "Barbell deadlift",
+  "Hip thrust",
+  "Kettlebell clean"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "hip hinge",
+  "posterior chain",
+  "glutes",
+  "hamstrings",
+  "power",
+  "conditioning",
+  "kettlebell"
+ ],
+ "source": "exercise-library"
+}

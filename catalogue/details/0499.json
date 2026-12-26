@@ -1,0 +1,188 @@
+{
+ "id": "0499",
+ "schema": "afitapp.movement/1",
+ "slug": "inverted_row_0499",
+ "name": "Inverted row",
+ "aliases": [
+  "Bodyweight row",
+  "Bar row",
+  "Australian pull-up",
+  "Reverse row"
+ ],
+ "summary": "A bodyweight pulling exercise where you hang under a bar or handles and pull your chest up to them, training the upper back and biceps.",
+ "description": "You lie or hang beneath a fixed bar or suspension straps with your body held straight and pull your chest up to the handles. It builds upper back strength and the pulling muscles of the arms, and it is a good first step toward pull-ups for people who cannot yet lift their full bodyweight. Make it harder by lowering your body angle, and easier by standing more upright.",
+ "instructions": [
+  "Set a bar at about waist height in a squat rack or Smith machine, or hang a suspension trainer from a fixed anchor.",
+  "Stand facing the bar or handles with your feet shoulder-width apart.",
+  "Grip the bar or handles with an overhand grip, slightly wider than shoulder-width.",
+  "Lean back until your arms are straight, keeping your body in a straight line from head to heels.",
+  "Pull your chest towards the bar, squeezing your shoulder blades together.",
+  "Pause briefly at the top, then lower yourself slowly until your arms are straight again.",
+  "Repeat for the set's target number of repetitions."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Lead with your chest, not your chin",
+  "Pull your elbows down and back toward your hips",
+  "Squeeze your shoulder blades together at the top",
+  "Lower under control for about three seconds"
+ ],
+ "common_mistakes": [
+  "Sagging or piking the hips, which breaks the straight body line",
+  "Shrugging the shoulders up toward the ears",
+  "Pulling the head forward instead of the chest back to the bar",
+  "Stopping short of full arm extension at the bottom of each rep",
+  "Using the feet to push or swing the body"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the muscles at the back of the shoulders"
+  ],
+  "secondary": [
+   "the front upper arm muscles",
+   "the forearm muscles"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscles",
+   "the muscles along the spine",
+   "the buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "suspension_trainer"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack",
+   "smith_machine"
+  ],
+  "other": [
+   "fixed bar at about waist height"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. The load rises as feet move further from the bar, since more of the body weight is lifted. Slower tempo raises the cost slightly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or current shoulder, elbow or wrist injury",
+   "Biceps tendon problems",
+   "Low back pain that worsens when the hips sag or the body is held rigid"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels and do not let the hips sag.",
+   "Check that the bar or suspension trainer is secure and rated for your body weight before each set.",
+   "Pull the chest up to the bar without jerking the head or neck forward.",
+   "Lower under control rather than dropping back to the start."
+  ]
+ },
+ "progressions": [
+  "Lower the bar height or move the feet further away to increase the load",
+  "Elevate the heels on a box to make the body more rigid",
+  "Add a pause of 2 to 3 seconds at the top",
+  "Wear a weight vest",
+  "Move to a single-arm inverted row"
+ ],
+ "regressions": [
+  "Raise the bar or handles so the body is more upright",
+  "Bend the knees and keep the feet closer to the bar",
+  "Use a shorter range and pull only part way up"
+ ],
+ "alternatives": [
+  "Seated row",
+  "Lat pulldown",
+  "Dumbbell row",
+  "Suspension trainer row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "bodyweight",
+  "pulling",
+  "calisthenics",
+  "beginner",
+  "suspension trainer"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,197 @@
+{
+ "id": "0331",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_twisted_flyes_0331",
+ "name": "Dumbbell incline twisted flyes",
+ "aliases": [
+  "Incline twisted fly",
+  "Incline dumbbell fly with wrist twist",
+  "Incline dumbbell fly with rotation"
+ ],
+ "summary": "An incline dumbbell fly with a wrist rotation at the bottom that trains the upper chest through a wide arc of shoulder movement.",
+ "description": "You lie on an incline bench and move two dumbbells in an arc from above the chest out to the sides, turning the wrists at the bottom so the palms face forward. The fly builds the upper chest and stretches it under load, and the wrist turn adds a light squeeze at the bottom. It suits lifters who already know the basic dumbbell fly and have comfortable shoulders, and it works best with moderate weight.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and sit on the end with a dumbbell in each hand, palms facing each other.",
+  "Lie back and press the dumbbells up to the start position, directly above the upper chest, with arms extended and elbows slightly bent.",
+  "Lower the dumbbells out to the sides in a wide arc while keeping the elbows slightly bent.",
+  "As the dumbbells reach the bottom of the arc, rotate the wrists so the palms face forward.",
+  "Reverse the motion and bring the dumbbells back up to the start position, turning the palms back to face each other as you rise.",
+  "Squeeze the chest at the top and repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep elbows soft and fixed throughout",
+  "Lower slowly until you feel a stretch across the chest",
+  "Think of hugging a large tree as you bring the weights up",
+  "Turn the wrists gently, not forcefully"
+ ],
+ "common_mistakes": [
+  "Bending the elbows so much that the movement turns into a press",
+  "Lowering too far and stressing the front of the shoulder",
+  "Using momentum or jerking the weights up",
+  "Twisting the wrists hard at the bottom instead of a light turn"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "other",
+  "planes": [
+   "transverse",
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper chest"
+  ],
+  "secondary": [
+   "front shoulder muscles",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells, bench press, curls)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Rest between sets is short, so effort per minute is steady.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.73,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.399,
+   "per_minute": 6.64
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent pectoral muscle tear",
+   "History of shoulder dislocation or instability",
+   "Painful or unstable elbows or wrists",
+   "Anyone who has had recent chest or shoulder surgery should ask a physiotherapist first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set up the dumbbells on your thighs and lie back carefully, so they are not dropped onto your chest or face.",
+   "Keep a soft bend in the elbows throughout. Do not let the weights drop below shoulder level.",
+   "Lower only as far as a comfortable stretch. Stop short of pain or a feeling of the shoulder rolling forward.",
+   "Turn the wrists slowly and control the rotation. Do not force it.",
+   "Do not bounce the dumbbells off the chest or swing them up.",
+   "Use a weight you can control on every rep. Stop the set if your form breaks down or the shoulder begins to ache."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping the same controlled tempo",
+  "Add a 1 to 2 second pause at the bottom stretch before lifting",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Use a slightly steeper incline within safe shoulder range",
+  "Add a pause with the dumbbells squeezed together at the top"
+ ],
+ "regressions": [
+  "Use lighter dumbbells and a shorter range of motion",
+  "Perform the same fly on a lower incline angle",
+  "Do the movement without the wrist twist, with palms facing each other throughout",
+  "Use cable crossover with light resistance for steady tension",
+  "Use a pec deck machine for a fixed, guided path"
+ ],
+ "alternatives": [
+  "Dumbbell incline fly",
+  "Cable crossover",
+  "Pec deck",
+  "Incline dumbbell press",
+  "Flat dumbbell fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "upper chest",
+  "incline",
+  "dumbbell",
+  "fly",
+  "isolation",
+  "hypertrophy",
+  "wrist rotation"
+ ],
+ "source": "exercise-library"
+}

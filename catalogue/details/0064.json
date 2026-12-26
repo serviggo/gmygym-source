@@ -1,0 +1,201 @@
+{
+ "id": "0064",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_one_arm_bent_over_row_0064",
+ "name": "Barbell one arm bent over row",
+ "aliases": [
+  "One arm barbell row",
+  "Single arm bent over barbell row",
+  "One arm bent over row"
+ ],
+ "summary": "A unilateral pulling exercise where you row a barbell toward your hip with one arm while bent forward, training the upper back and lats.",
+ "description": "One end of a barbell rests on the floor (in a landmine or wedged in a corner) and you hold the other, loaded end in one hand. Standing beside the bar and hinged forward with a flat back, you row the plate end up toward your hip. Working one side at a time lets you focus on each lat and upper back and shows strength differences between the sides.",
+ "instructions": [
+  "Put one end of a barbell on the floor (wedged in a corner or a landmine) and load the other end; stand beside the loaded end with the bar running past your right leg, the empty end behind you.",
+  "Hinge forward at the hips with soft knees until your torso is about 45 degrees to parallel, back flat, and grip the bar just behind the plate with one hand, overhand.",
+  "Rest your free hand on your knee for support.",
+  "Row the plate end up toward your hip, keeping the elbow close to your body and squeezing the shoulder blade back.",
+  "Lower the bar under control until the arm is straight and the shoulder blade has reached forward.",
+  "Complete the set on this side, then switch sides and repeat."
+ ],
+ "cues": [
+  "Keep your back flat and your chest tall",
+  "Lead with the elbow, not the hand",
+  "Pause briefly at the top and squeeze the shoulder blade",
+  "Let the arm stretch fully at the bottom"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to lift heavier weight",
+  "Turning the torso to swing the bar up instead of pulling with the back",
+  "Pulling toward the shoulder with the elbow flared out wide",
+  "Standing too upright so the movement becomes a shrug or a curl"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back that pull the arm down and back",
+   "the muscles between the shoulder blades that squeeze them together",
+   "the rear shoulder muscles"
+  ],
+  "secondary": [
+   "the front upper arm muscles that bend the elbow",
+   "the muscle along the upper forearm",
+   "the forearm muscles that grip the bar"
+  ],
+  "stabilizers": [
+   "the muscles along the spine that keep the back straight",
+   "the deep belly and side muscles that brace the trunk",
+   "the buttock muscles that hold the hips steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "landmine"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per rep, so each arm's reps count separately. Energy cost rises with load and with rest kept short. Lighter loads and longer rests lower the cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "landmine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.268,
+   "measured": "held",
+   "note": "the pivot carries part of the bar: count the plates and about half the bar"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.325,
+   "per_minute": 5.73
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute or recurring lower back pain",
+   "Herniated disc or sciatica",
+   "Shoulder injury that limits overhead or pulling movements",
+   "Anyone who cannot hold a neutral spine while bent forward"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips hinged. Do not let the back round under load.",
+   "Use a light weight first to check form, since the bent position puts strain on the lower back.",
+   "Support your free hand on a bench or the rack to keep your torso still.",
+   "Pull with the elbow, not by swinging the body or jerking the bar up.",
+   "Do not twist the torso to lift the bar higher."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping strict form",
+  "Add a pause of one to two seconds at the top of each rep",
+  "Slow the lowering phase to three or four seconds",
+  "Move to a heavier barbell setup with more controlled reps"
+ ],
+ "regressions": [
+  "Chest-supported one arm dumbbell row on a bench",
+  "One arm dumbbell row with a hand and knee on a bench",
+  "Seated cable one arm row",
+  "Lighter barbell with a slower tempo"
+ ],
+ "alternatives": [
+  "One arm dumbbell row",
+  "Seated cable row",
+  "Barbell bent over row",
+  "T-bar row",
+  "Chest-supported row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "row",
+  "barbell",
+  "unilateral",
+  "pulling",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

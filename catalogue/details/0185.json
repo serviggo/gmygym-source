@@ -1,0 +1,186 @@
+{
+ "id": "0185",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_lying_fly_0185",
+ "name": "Cable lying fly",
+ "aliases": [
+  "Lying cable fly",
+  "Supine cable fly",
+  "Cable chest fly on bench"
+ ],
+ "summary": "A supine cable fly that trains the chest by bringing the arms out wide and back together against cable resistance.",
+ "description": "Lie on a flat bench between two cables and hold the handles with arms extended above the chest. Lower the arms out to the sides in a wide arc with a slight elbow bend, then squeeze the chest to bring them back up. It suits lifters who want chest work with a deep stretch and steady tension, and it is usually done at light to moderate loads.",
+ "instructions": [
+  "Set the cable pulleys at about shoulder height or just above, attach handles, and lie flat on a bench with feet flat on the floor.",
+  "Hold the handles with palms facing each other and arms extended straight above the chest, with a slight bend in the elbows.",
+  "Lower the arms out to the sides in a wide arc until you feel a stretch across the chest, keeping the elbow bend fixed.",
+  "Pause briefly at the bottom without letting the shoulders roll forward.",
+  "Squeeze the chest to bring the arms back up in the same arc to the starting position, then repeat."
+ ],
+ "cues": [
+  "Think of hugging a large tree",
+  "Keep the elbow bend constant",
+  "Keep shoulder blades pulled back and down on the bench",
+  "Control the lowering, do not let the weight drop"
+ ],
+ "common_mistakes": [
+  "Bending the elbows into a press, turning the movement into a pressing exercise",
+  "Lowering too far and stressing the front of the shoulder",
+  "Letting the shoulders lift toward the ears or roll forward",
+  "Using a weight so heavy that the body rocks or the back arches"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles (pectorals)"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Back of the upper arms (triceps)"
+  ],
+  "stabilizers": [
+   "Deep shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Cable handles"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_crossover",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Cable resistance is set by the stack, so energy cost rises with weight and slower tempo. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.541,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.455,
+   "per_minute": 6.5
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or pectoral injury or surgery",
+   "Shoulder instability or history of dislocation",
+   "Elbow pain or tendon problems",
+   "Anyone who should ask a doctor or physiotherapist before loading the chest"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control through the full range; do not let the stack drop or jerk the arms.",
+   "Stop the outward arc before the shoulders feel strained or the chest stretch becomes painful.",
+   "Keep a slight, fixed bend in the elbows so the load sits on the chest rather than the elbow joints.",
+   "Keep the shoulder blades pressed down and back on the bench; do not lift the shoulders toward the ears.",
+   "Do not bounce the arms at the bottom or let the handles pull you off the bench."
+  ]
+ },
+ "progressions": [
+  "Increase cable weight in small steps while keeping the same tempo",
+  "Add a 2-second squeeze at the closing point",
+  "Single-arm cable fly",
+  "Cable fly on an incline bench to bias the upper chest"
+ ],
+ "regressions": [
+  "Lower cable weight with a slower, controlled arc",
+  "Cable fly standing with a slight forward lean, using lighter weight",
+  "Resistance band fly lying on a bench with light tension"
+ ],
+ "alternatives": [
+  "Dumbbell fly on a flat bench",
+  "Pec deck fly",
+  "Cable crossover standing",
+  "Incline dumbbell fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "cable",
+  "fly",
+  "isolation",
+  "bench",
+  "strength",
+  "hypertrophy",
+  "stretch"
+ ],
+ "source": "exercise-library"
+}

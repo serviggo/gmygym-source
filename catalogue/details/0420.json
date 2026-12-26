@@ -1,0 +1,181 @@
+{
+ "id": "0420",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_kickback_0420",
+ "name": "Dumbbell standing kickback",
+ "aliases": [
+  "Standing dumbbell kickback",
+  "Dumbbell triceps kickback"
+ ],
+ "summary": "A standing elbow extension with a dumbbell in each hand that isolates the triceps at the back of the upper arm.",
+ "description": "You hinge forward at the hips with a dumbbell in each hand and straighten the elbows to push the weights back behind the body. The movement works the triceps through the full elbow extension and keeps the upper arm still, so the load stays on the muscle. It suits lifters who want targeted arm work with light to moderate weights and good control.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and hold a dumbbell in each hand with palms facing in.",
+  "Bend the knees slightly and hinge forward at the hips until the torso is near parallel with the floor, keeping the back flat.",
+  "Tuck the upper arms close to the sides so they stay still and only the forearms move.",
+  "Extend both elbows to push the dumbbells straight back until the arms are fully straight behind you.",
+  "Squeeze the triceps and pause briefly at the top.",
+  "Slowly bend the elbows to lower the dumbbells back to the starting position under control."
+ ],
+ "cues": [
+  "Keep the upper arms still and move only the forearms",
+  "Lock the elbows out and squeeze the triceps at the top",
+  "Keep the back flat and the chest up"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arms or torso to lift the weight",
+  "Rounding the back during the hinge",
+  "Using weights too heavy to control the lowering phase",
+  "Letting the elbows drift away from the sides"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the triceps at the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the lower back muscles",
+   "the core"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, light or moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier dumbbells and slower tempo. Rest between sets adds little, so count only working time.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.211,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.247,
+   "per_minute": 4.64
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Existing elbow tendon problems such as tennis or golfer's elbow, unless cleared by a professional",
+   "Shoulder injury or pain when the arm is raised behind the body",
+   "Lower back problems, since the bent-over position loads the spine",
+   "Anyone who cannot hold a flat back while hinged forward"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and hinge from the hips, not the lower back.",
+   "Use a light weight at first and control both the push back and the lowering.",
+   "Keep the upper arm still and close to the side of the body; only the forearm should move.",
+   "Do not swing the weights or jerk the arms up.",
+   "Do not lock out the elbows hard at the top."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Single-arm dumbbell kickback",
+  "Kickback with a longer pause at full extension",
+  "Cable kickback with a cable machine for constant tension"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a resistance band",
+  "Support the free hand and knee on a bench to keep the torso steady",
+  "Seated or supported kickback with the chest resting on a bench"
+ ],
+ "alternatives": [
+  "Cable triceps pushdown",
+  "Overhead dumbbell triceps extension",
+  "Lying triceps extension with an ez bar",
+  "Triceps dips on dip bars",
+  "Close grip bench press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "dumbbell",
+  "arms",
+  "upper arm",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

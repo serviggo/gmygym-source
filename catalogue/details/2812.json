@@ -1,0 +1,189 @@
+{
+ "id": "2812",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_step_up_split_squat_2812",
+ "name": "Dumbbell step-up split squat",
+ "aliases": [
+  "Dumbbell step-up with knee drive",
+  "Dumbbell step-up knee drive"
+ ],
+ "summary": "A step-up onto a bench with a dumbbell in each hand, driving the free knee up as you rise, which trains the glutes and quadriceps of the stepping leg.",
+ "description": "You hold a dumbbell in each hand and step one foot onto a bench or step, then drive up through that heel while lifting the other knee toward your chest. The movement builds strength and balance in the legs and glutes, and it suits people who can already step up and balance on one leg with light weight. Start light to learn the balance, and keep the load under control as you lower back down.",
+ "instructions": [
+  "Stand in front of a bench or step with a dumbbell in each hand, palms facing your body.",
+  "Place one foot fully on the bench or step.",
+  "Press through the heel of that foot to rise up onto the bench while driving the other knee up toward your chest.",
+  "Pause at the top with your body tall and balanced.",
+  "Lower the free foot back to the floor under control, keeping the working foot on the bench.",
+  "Step down to the floor and repeat on the other side, or continue alternating for the set."
+ ],
+ "cues": [
+  "Drive through the whole foot on the bench, not the toes.",
+  "Keep your chest up and your hips level.",
+  "Lift the knee as you rise, then lower with control.",
+  "Pause briefly at the top before stepping down."
+ ],
+ "common_mistakes": [
+  "Pushing off the back foot instead of the working leg.",
+  "Letting the hips tilt or the torso lean far forward.",
+  "Using momentum to bounce up rather than controlling each rep.",
+  "Using a step that is too high, which strains the knee and hip."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large muscles of the buttocks",
+   "the front thigh muscles"
+  ],
+  "secondary": [
+   "the back of the thigh muscles",
+   "the calf muscles"
+  ],
+  "stabilizers": [
+   "the deep muscles of the trunk and core"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "step"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Counts each step as one rep. Calories rise with heavier dumbbells, a higher step and faster pace. Count each leg's step separately when alternating.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.434,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.406,
+   "per_minute": 5.8
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent knee, hip or ankle injury until cleared by a professional",
+   "Balance problems or dizziness",
+   "Limited ability to step up onto a bench safely"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a stable bench or step of a height that lets the working foot sit flat with the knee below the hip at the top.",
+   "Keep the knee tracking over the middle of the foot and avoid letting it cave inward.",
+   "Push through the heel of the working leg rather than using momentum from the back foot.",
+   "Lower under control and do not bounce off the floor.",
+   "Start with light dumbbells to learn balance before adding load."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually",
+  "Use a higher step",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Hold the top position for longer pauses"
+ ],
+ "regressions": [
+  "Bodyweight step-up with the knee drive",
+  "Use a lower step",
+  "Hold a wall or rail for balance",
+  "Step up without the knee drive"
+ ],
+ "alternatives": [
+  "Dumbbell step-up",
+  "Bulgarian split squat",
+  "Walking lunge",
+  "Dumbbell reverse lunge"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "legs",
+  "glutes",
+  "quads",
+  "step-up",
+  "dumbbell",
+  "unilateral",
+  "knee drive",
+  "intermediate"
+ ],
+ "source": "exercise-library"
+}

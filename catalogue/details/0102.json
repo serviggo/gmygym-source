@@ -1,0 +1,195 @@
+{
+ "id": "0102",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_squat_on_knees_0102",
+ "name": "Barbell squat (on knees)",
+ "aliases": [
+  "Kneeling barbell squat",
+  "Knee squat with barbell"
+ ],
+ "summary": "A squat variation done with a barbell on the upper back while kneeling, training the front of the thighs and the glutes.",
+ "description": "This is a squat performed with a barbell resting on the upper back, set up from a kneeling position on a padded surface. Because the knees stay down, the range of motion and load are more limited than a standing back squat, which makes it a useful option for learning the squat pattern or for lighter, controlled work. It suits people building leg strength who need a more stable, supported set-up, and it should be done with a squat rack and safety pins set for the bar.",
+ "instructions": [
+  "Set the safety pins in a squat rack at about chest height and load the barbell to a light, controlled weight.",
+  "Kneel on a padded surface with your knees about hip-width apart and your toes pointing forward or slightly out.",
+  "Place the bar across your upper back on the traps, not on the neck, and grip it with hands slightly wider than shoulder-width.",
+  "Brace your core, lift your chest, and lower your hips slowly by bending the knees and keeping the back straight.",
+  "Lower only as far as you can control without rounding the lower back, pause briefly at the bottom.",
+  "Drive through your heels and hips to stand back up to the starting position, then repeat for the set."
+ ],
+ "cues": [
+  "Keep the chest up and the back flat",
+  "Push through the whole foot, mainly the heels",
+  "Control the lowering phase",
+  "Keep the knees tracking over the toes"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back at the bottom of the movement",
+  "Letting the knees cave inward during the drive up",
+  "Bouncing out of the bottom instead of pausing and controlling",
+  "Placing the bar too high on the neck instead of the upper back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "kneeling"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "rectus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front of the thighs",
+   "Buttock muscles"
+  ],
+  "secondary": [
+   "Back of the thighs",
+   "Calves"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": [
+   "Padded mat or knee pad"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Kneeling position limits load and range compared with a standing squat, so energy cost per rep is lower at the same weight. Heavier loads and longer rest pauses change the total cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.198,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.34,
+   "per_minute": 5.99
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "shoulders",
+   "wrists",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee injury, unless cleared by a professional",
+   "Kneeling discomfort or pain on the shins or knee caps",
+   "Recent lower back injury or disc problems",
+   "Shoulder or wrist mobility limits that stop a comfortable bar position",
+   "Anyone new to loaded squatting should learn the movement with no weight first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use knee pads or a folded mat under the knees to protect the kneecaps.",
+   "Keep the bar balanced over the mid foot and avoid letting the torso collapse forward.",
+   "Keep the back straight and the chest lifted throughout the lowering phase.",
+   "Use a light load first and add weight only when the form stays steady.",
+   "Lower slowly and stop before the lower back rounds or the knees feel strained.",
+   "Place the bar in a safe rack height and set the bar safely before starting and after finishing."
+  ]
+ },
+ "progressions": [
+  "Barbell back squat from a standing position",
+  "Barbell front squat from a standing position",
+  "Pause squat with a longer hold at the bottom",
+  "Tempo squat with a slower lowering phase"
+ ],
+ "regressions": [
+  "Goblet squat on knees holding a dumbbell or kettlebell",
+  "Bodyweight squat on knees with arms crossed",
+  "Box squat on knees to a fixed depth"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Leg press",
+  "Hack squat",
+  "Bodyweight squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "kneeling squat",
+  "quads",
+  "glutes",
+  "barbell",
+  "lower body",
+  "strength",
+  "knee friendly"
+ ],
+ "source": "exercise-library"
+}

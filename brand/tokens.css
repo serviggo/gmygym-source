@@ -1,0 +1,53 @@
+/* afitapp brand tokens. Blue is the brand and every control; coral means "this muscle is working". */
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400..700&display=swap");
+
+:root {
+  /* raw palette */
+  --ink-900: #0E1330;  --ink-800: #171D42;  --ink-700: #232A58;
+  --cobalt-600: #2238D6;  --cobalt-500: #2F4BFF;  --cobalt-300: #8E9DFF;  --cobalt-100: #E3E7FF;
+  --coral-600: #F0492B;  --coral-500: #FF6A52;  --coral-300: #FFA898;  --coral-100: #FFE4DE;
+  --mist-50: #F4F6FB;  --mist-100: #E9EDF6;  --mist-300: #C5CCDD;
+  --slate-500: #6B7391;  --slate-300: #9AA3C4;
+  --mint-500: #1FB57A;  --amber-500: #F5A524;  --rose-600: #D92D5B;
+
+  /* roles, light theme */
+  --bg: var(--mist-50);  --surface: #FFFFFF;  --surface-2: var(--mist-100);  --line: #DCE1EE;
+  --text: var(--ink-900);  --text-muted: var(--slate-500);
+  --brand: var(--cobalt-500);  --brand-hover: var(--cobalt-600);  --brand-soft: var(--cobalt-100);  --on-brand: #FFFFFF;
+  --active: var(--coral-600);  --active-soft: var(--coral-100);
+  --success: #12875A;  --warning: #9A6200;  --danger: var(--rose-600);
+
+  /* muscle activation scale, used on the 3D body and in charts */
+  --muscle-primary: var(--coral-500);  --muscle-secondary: var(--coral-300);
+  --muscle-stabilizer: #FFD3CA;  --muscle-rest: var(--mist-300);
+
+  /* type */
+  --font-display: "Archivo", "Arial Black", system-ui, sans-serif;   /* headings: wdth 112, wght 800 */
+  --font-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;  /* reps, kg, timers */
+
+  /* shape */
+  --radius-sm: 8px;  --radius-md: 14px;  --radius-lg: 22px;  --radius-pill: 999px;
+  --space: 4px;  /* spacing steps: 4 8 12 16 24 32 48 64 */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: var(--ink-900);  --surface: var(--ink-800);  --surface-2: var(--ink-700);  --line: #2C3466;
+    --text: #F4F6FB;  --text-muted: var(--slate-300);
+    --brand: #5468FF;  --brand-hover: var(--cobalt-300);  --brand-soft: #1E2760;  --on-brand: #FFFFFF;
+    --active: var(--coral-500);  --active-soft: #4A2230;
+    --success: #3DD598;  --warning: #FFC14D;  --danger: #FF6B8E;
+    --muscle-stabilizer: #7A4A4C;  --muscle-rest: #2F376B;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: var(--ink-900);  --surface: var(--ink-800);  --surface-2: var(--ink-700);  --line: #2C3466;
+  --text: #F4F6FB;  --text-muted: var(--slate-300);
+  --brand: #5468FF;  --brand-hover: var(--cobalt-300);  --brand-soft: #1E2760;  --on-brand: #FFFFFF;
+  --active: var(--coral-500);  --active-soft: #4A2230;
+  --success: #3DD598;  --warning: #FFC14D;  --danger: #FF6B8E;
+  --muscle-stabilizer: #7A4A4C;  --muscle-rest: #2F376B;
+  color-scheme: dark;
+}

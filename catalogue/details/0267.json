@@ -1,0 +1,171 @@
+{
+ "id": "0267",
+ "schema": "afitapp.movement/1",
+ "slug": "crunch_hands_overhead_0267",
+ "name": "Crunch (hands overhead)",
+ "aliases": [
+  "Overhead arm crunch",
+  "Reaching crunch",
+  "Arms-overhead crunch"
+ ],
+ "summary": "A supine abdominal crunch done with the arms stretched overhead, which trains the rectus abdominis by curling the upper body toward the knees.",
+ "description": "Lie on your back with knees bent and feet flat, then reach your arms straight above your head. Curl your shoulders off the floor toward your knees while keeping the arms long, which adds a lever that makes the move harder. This suits anyone building trunk flexion strength who can control the lower back and neck, and it needs no equipment beyond a floor surface.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Extend both arms straight above your head, keeping them close to your ears.",
+  "Brace your abs and lift your shoulders and upper back off the floor, curling toward your knees.",
+  "Pause briefly at the top with the abs held tight.",
+  "Lower your upper body slowly back to the starting position with control.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Reach long through the fingertips",
+  "Lift with the abs, not the neck",
+  "Exhale as you curl up"
+ ],
+ "common_mistakes": [
+  "Pulling the head forward with the hands or neck",
+  "Letting the arms drop and losing the lever",
+  "Rushing the lowering phase and using momentum"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "squat",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "obliques"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "rectus_femoris"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front stomach muscles"
+  ],
+  "secondary": [
+   "Hip front muscles",
+   "Side stomach muscles"
+  ],
+  "stabilizers": [
+   "Deep stomach wrap muscle",
+   "Front thigh muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), light or moderate effort, general",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Effort rises with slower lowering, longer pauses at the top, or holding a light weight overhead.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Neck pain or neck injury",
+   "Lower back pain or disc problems, unless cleared by a professional",
+   "Recent abdominal surgery or hernia, until cleared by a doctor",
+   "Late pregnancy, or any abdominal discomfort during pregnancy, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back gently pressed toward the floor and stop if it arches sharply as the arms go overhead.",
+   "Keep the neck relaxed and do not pull on the head with the hands.",
+   "Lift with the abs, not by swinging the arms or jerking up.",
+   "Breathe out on the way up and in on the way down.",
+   "Keep the feet flat and the lift short, only as far as the shoulder blades leave the floor."
+  ]
+ },
+ "progressions": [
+  "Hold a light medicine ball or weight plate overhead while crunching",
+  "Perform the movement on a decline bench",
+  "Add a slower lowering phase of 3 to 4 seconds",
+  "Use a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Keep the arms by the sides or crossed over the chest",
+  "Place the hands lightly behind the head instead of fully overhead",
+  "Reduce the range so the shoulder blades lift only slightly",
+  "Perform fewer reps with a shorter pause"
+ ],
+ "alternatives": [
+  "Crunch",
+  "Cable crunch",
+  "Reverse crunch",
+  "Dead bug",
+  "Bicycle crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "crunch",
+  "bodyweight",
+  "beginner",
+  "floor exercise",
+  "abdominals"
+ ],
+ "source": "exercise-library"
+}

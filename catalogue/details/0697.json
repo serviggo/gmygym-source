@@ -1,0 +1,171 @@
+{
+ "id": "0697",
+ "schema": "afitapp.movement/1",
+ "slug": "self_assisted_inverse_leg_curl_0697",
+ "name": "Self assisted inverse leg curl",
+ "aliases": [
+  "Lying leg curl",
+  "Supine heel curl",
+  "Bodyweight hamstring curl"
+ ],
+ "summary": "A lying bodyweight exercise where you bend the knees to draw the heels toward the glutes, training the hamstrings.",
+ "description": "You lie on your back and curl your heels toward your buttocks, using your own body weight as resistance. It is a simple way to build hamstring strength and knee control without machines, and it suits beginners and anyone rehabbing the back of the thigh. Keep the movement slow so the hamstrings do the work rather than momentum.",
+ "instructions": [
+  "Lie flat on your back on a mat or bench with your legs straight and your heels down.",
+  "Rest your hands by your sides or slide them under your glutes for support.",
+  "Bend your knees and draw your heels toward your glutes, lifting your feet off the ground.",
+  "Pause briefly when your heels are as close to your glutes as is comfortable.",
+  "Slowly lower your legs back to the starting position under control.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep your hips down and pressed into the floor",
+  "Drive your heels toward your glutes",
+  "Lower slowly, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Lifting the hips off the floor to get the heels up",
+  "Swinging the legs instead of controlling the movement",
+  "Rushing the lowering phase"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "knee_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "calves"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the thighs"
+  ],
+  "secondary": [
+   "buttocks",
+   "calves"
+  ],
+  "stabilizers": [
+   "lower belly and core"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate, general",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Body weight only, so no added load. Hands under the glutes or at the sides give only light support. Slower tempo or pauses at the top raise the cost slightly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.295
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent hamstring strain or tear until cleared by a professional",
+   "Lower back pain that increases when lying flat with legs lifted",
+   "Hip flexor or hip labral problems",
+   "Knee pain under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back pressed gently into the floor and do not arch it as the legs lift.",
+   "Lift with the hamstrings and glutes, not by swinging or jerking the legs.",
+   "Use the hands only for light support so they do not pull the hips off the floor.",
+   "Lower the legs slowly and under control rather than letting them drop."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights",
+  "Use a stability ball under the heels and curl it toward the glutes",
+  "Perform the movement with slider discs under the heels on a smooth floor",
+  "Increase the number of reps and slow the lowering phase"
+ ],
+ "regressions": [
+  "Reduce the range of motion and curl only part way",
+  "Keep the hands flat on the floor beside the body for more stability",
+  "Perform the movement with a shorter pause at the top"
+ ],
+ "alternatives": [
+  "Lying leg curl",
+  "Stability ball leg curl",
+  "Seated leg curl",
+  "Glute bridge"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "bodyweight",
+  "calisthenics",
+  "beginner",
+  "lower body",
+  "floor exercise",
+  "glutes",
+  "calves"
+ ],
+ "source": "exercise-library"
+}

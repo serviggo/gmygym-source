@@ -1,0 +1,183 @@
+{
+ "id": "0096",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_side_bent_v_2_0096",
+ "name": "Barbell side bent v. 2",
+ "aliases": [
+  "Barbell side bend",
+  "Standing barbell side bend",
+  "Barbell oblique bend"
+ ],
+ "summary": "A standing side bend with a barbell across the upper back that trains the muscles along the sides of the waist.",
+ "description": "You stand tall with a barbell across the upper back and bend the torso sideways, lowering the bar toward one knee before returning upright. It builds strength and control in the side waist muscles, which support posture and force transfer in lifts. It suits lifters who already handle a light barbell safely, and beginners should start with the bar only or no load.",
+ "instructions": [
+  "Set the barbell across the back of your shoulders, with the bar resting on the upper traps, and stand with feet shoulder-width apart.",
+  "Brace your core and keep your chest up with your head facing forward.",
+  "Bend your torso slowly to one side, lowering the bar in line with your body toward that knee.",
+  "Pause briefly at the bottom while keeping your hips square and your shoulders level.",
+  "Return upright under control to the starting position.",
+  "Repeat on the other side, then alternate sides for the set."
+ ],
+ "cues": [
+  "Move sideways, not forward or back",
+  "Keep hips and chest facing forward",
+  "Lower slowly and return smoothly",
+  "Keep the bar level across the shoulders"
+ ],
+ "common_mistakes": [
+  "Leaning forward or backward instead of bending straight to the side",
+  "Rotating the hips or shoulders during the bend",
+  "Using momentum to bounce out of the bottom",
+  "Going too heavy and losing control of the bar"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "quadratus_lumborum"
+  ],
+  "secondary": [
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles (obliques)",
+   "the deep side waist muscle (quadratus lumborum)"
+  ],
+  "secondary": [
+   "the front abdominal muscles"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the deep belly wrap muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell, nautilus or universal-type)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Effort depends on bar load and pause time. A light barbell with a controlled pace sits near the low end. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.11,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.25,
+   "per_minute": 4.68
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current or recent low back pain or disc problems, ask a professional first",
+   "Shoulder impingement or shoulder instability, ask a professional first",
+   "Recent spinal or oblique injury",
+   "Anyone new to loaded trunk work should start with no load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the bar light. Loaded side bending compresses the spine sideways, so do not chase weight.",
+   "Move only through the side bend. Do not rotate or twist the torso.",
+   "Keep the hips square and the feet planted. Do not lean forward or back.",
+   "Control the lowering and avoid bouncing at the bottom.",
+   "Stop if you feel sharp pain in the lower back or shoulders."
+  ]
+ },
+ "progressions": [
+  "Add small increments of bar load over weeks",
+  "Add a 1 to 2 second pause at the bottom of each rep",
+  "Slow the lowering phase to 3 seconds"
+ ],
+ "regressions": [
+  "Bodyweight side bend with hands on the head or across the chest",
+  "Side bend holding a light dumbbell in one hand at the side",
+  "Side bend with an empty bar"
+ ],
+ "alternatives": [
+  "Dumbbell side bend",
+  "Cable side bend",
+  "Bodyweight standing side bend",
+  "Suitcase carry",
+  "Side plank"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "side bend",
+  "barbell",
+  "core",
+  "lateral flexion",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

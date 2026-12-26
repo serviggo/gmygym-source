@@ -1,0 +1,172 @@
+{
+ "id": "1415",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_seated_neutral_wrist_curl_1415",
+ "name": "Dumbbell one arm seated neutral wrist curl",
+ "aliases": [
+  "Seated one arm dumbbell wrist curl",
+  "Palm up dumbbell wrist curl",
+  "Seated dumbbell wrist curl"
+ ],
+ "summary": "A seated single-arm wrist curl with a dumbbell that trains the muscles that bend the wrist, mainly the forearm flexors.",
+ "description": "Sit on a bench with the forearm resting on the thigh so the wrist hangs off the edge, and curl a dumbbell up and down through the wrist with the palm facing up. The forearm stays still so the movement comes only from the wrist. It builds forearm strength and grip and suits lifters who want targeted work for the forearms, as an accessory after heavier pulling or carrying work.",
+ "instructions": [
+  "Sit on a bench with your feet flat on the floor and hold a dumbbell in one hand, palm facing up.",
+  "Rest your forearm on your thigh with the wrist hanging just past the edge of the knee.",
+  "Keep the forearm still and curl the weight up by bending the wrist as far as it comfortably goes.",
+  "Pause briefly at the top while keeping the forearm pinned to the thigh.",
+  "Lower the weight slowly back to the starting position with full control.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep the forearm pinned to the thigh",
+  "Move only the wrist",
+  "Lower slowly for a full stretch",
+  "Use a weight you can control through the full range"
+ ],
+ "common_mistakes": [
+  "Lifting the forearm off the thigh to swing the weight up",
+  "Using a load that is too heavy and cutting the range short",
+  "Dropping the weight quickly on the way down",
+  "Bending the elbow to help the lift"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors"
+  ],
+  "secondary": [],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the underside of the forearm that bend the wrist"
+  ],
+  "secondary": [],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 5,
+  "compendium_activity": "resistance training, light or moderate effort, free weights",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Light load on a small muscle group, so the energy cost is low. Calories rise only modestly with heavier dumbbells or faster reps. Count each arm separately.",
+  "met_base": 2.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.059,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.16,
+   "per_minute": 3.21
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent wrist or forearm injury or fracture",
+   "Wrist tendinitis or pain during wrist flexion",
+   "Carpal tunnel symptoms such as numbness or tingling, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and build up slowly, since forearm tendons adapt more slowly than muscles.",
+   "Move only the wrist; do not lift the forearm off the thigh or swing the weight.",
+   "Stop if you feel sharp pain, pinching or numbness in the wrist or elbow.",
+   "Lower the weight slowly to control the stretch at the bottom."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight in small steps",
+  "Lengthen the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of each rep",
+  "Use a thicker-handled dumbbell or hold the weight near the end of the handle to grip harder"
+ ],
+ "regressions": [
+  "Use a very light dumbbell or a filled water bottle",
+  "Do the movement without weight to learn the range",
+  "Perform the exercise with both hands at once while seated"
+ ],
+ "alternatives": [
+  "Dumbbell reverse wrist curl",
+  "Dumbbell seated wrist curl with palm down",
+  "Towel wrist roller",
+  "Farmer's carry for grip strength"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "wrist",
+  "isolation",
+  "beginner",
+  "dumbbell",
+  "seated",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "0807",
+ "schema": "afitapp.movement/1",
+ "slug": "suspended_reverse_crunch_0807",
+ "name": "Suspended reverse crunch",
+ "aliases": [
+  "Hanging reverse crunch",
+  "Hanging knee tuck",
+  "Hanging reverse curl"
+ ],
+ "summary": "A hanging core exercise where you curl the knees and pelvis up toward the chest, mainly training the lower abs.",
+ "description": "You hang from a bar and draw your knees and hips up toward your chest, rounding the lower back so the pelvis tilts up. It builds lower abdominal strength and control and also works the hip flexors. It suits people who already have a good grip and enough shoulder mobility to hang comfortably, and it can be made easier by bending the knees.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with your palms facing away from you, arms fully extended.",
+  "Let your body hang still with your legs straight or slightly bent, and brace your core.",
+  "Curl your pelvis up and draw your knees toward your chest, rounding your lower back.",
+  "Pause briefly at the top while keeping your upper body relaxed.",
+  "Lower your legs slowly back to the starting position without swinging.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Curl the pelvis up, not just the knees",
+  "Keep the shoulders pulled down away from the ears",
+  "Lower slowly, no swinging",
+  "Exhale as you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the legs to build momentum",
+  "Lifting the knees without rounding the lower back",
+  "Shrugging the shoulders up toward the ears",
+  "Holding the breath through the whole set"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "lats",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the lower front abdominal muscles that curl the pelvis up"
+  ],
+  "secondary": [
+   "the hip flexor muscles at the front of the hips that lift the knees"
+  ],
+  "stabilizers": [
+   "the forearm muscles that grip the bar",
+   "the back muscles that keep you hanging steady",
+   "the side abdominal muscles that brace the trunk"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Calories rise with slower, controlled reps and a pause at the top. Swinging lowers the real effort and should be avoided.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder injury or pain when hanging from the arms",
+   "Low back pain or disc problems, since the pelvis curls under the load",
+   "Weak grip or forearm problems that make hanging unsafe",
+   "Hip flexor strain or recent groin injury",
+   "Pregnancy, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hang from a secure pull-up bar and check it can take your weight.",
+   "Do not swing or use momentum to lift the knees.",
+   "Curl the pelvis up rather than just lifting the legs, and keep the movement controlled on the way down.",
+   "Stop if you feel sharp pain in the lower back or shoulders.",
+   "Keep the shoulders active and avoid hanging fully passive on the joints between sets."
+  ]
+ },
+ "progressions": [
+  "Hanging leg raise with straight legs",
+  "Toes to bar",
+  "Hanging ab wheel rollout from a bar or suspension trainer"
+ ],
+ "regressions": [
+  "Lying reverse crunch on a mat",
+  "Hanging knee tuck with a smaller range",
+  "Captain's chair knee raise with the back supported"
+ ],
+ "alternatives": [
+  "Lying reverse crunch",
+  "Captain's chair knee raise",
+  "Ab wheel rollout",
+  "Decline reverse crunch on a bench"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "hanging",
+  "core",
+  "bodyweight",
+  "pull-up bar",
+  "calisthenics",
+  "reverse crunch"
+ ],
+ "source": "exercise-library"
+}

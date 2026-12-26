@@ -1,0 +1,190 @@
+{
+ "id": "0227",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_fly_0227",
+ "name": "Cable standing fly",
+ "aliases": [
+  "Standing cable fly",
+  "Standing cable chest fly",
+  "Cable chest fly"
+ ],
+ "summary": "A standing cable exercise where you bring the handles together in front of the chest to train the chest muscles under constant tension.",
+ "description": "You stand between two cable towers and bring both arms forward and together in a wide arc, keeping a slight bend in the elbows. The cables keep tension on the chest through the whole range, which makes it a good accessory exercise for chest size and control. It suits lifters who already know basic pressing and want a controlled isolation movement.",
+ "instructions": [
+  "Set the pulleys at about chest height on the cable crossover machine and attach a handle to each side.",
+  "Stand in the middle with one foot slightly forward and your feet about shoulder-width apart, holding the handles with palms facing forward.",
+  "Keep a slight bend in the elbows and a tall, braced torso.",
+  "Bring your arms forward and together in an arc in front of your chest, squeezing the chest at the midpoint.",
+  "Pause briefly while the chest is fully contracted.",
+  "Slowly return the arms out to the sides until you feel a stretch across the chest, without letting the weights touch the stack.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Think of hugging a large tree",
+  "Keep the elbows soft and fixed",
+  "Squeeze the chest, not the hands",
+  "Control the weight on the way out"
+ ],
+ "common_mistakes": [
+  "Turning the movement into a press by bending the elbows too much",
+  "Swinging the torso to move the weight",
+  "Letting the shoulders roll forward and up",
+  "Going too heavy and losing the stretch and control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front shoulder muscles",
+   "Back of the upper arm"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Core"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_crossover"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, bench, stationary machine)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Cable load and tempo change the cost. Heavier stacks and slower lowering raise the MET toward the high end. Light stacks with quick reps sit at the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.753,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.508,
+   "per_minute": 8.02
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent pectoral or rotator cuff injury",
+   "Shoulder instability or a history of dislocation",
+   "Acute elbow pain",
+   "Anyone with a shoulder problem should ask a physiotherapist or doctor before loading this movement"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a slight, fixed bend in the elbows so the load sits on the chest, not the elbow joints.",
+   "Do not let the handles pull your arms behind the line of your torso at the start. Control the stretch.",
+   "Use a weight you can control on the way back. Letting the stack slam is a sign the load is too heavy.",
+   "Stop the stretch short of pain in the front of the shoulder.",
+   "Keep the back flat and the core braced. Do not lean or swing the body to move the load."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a one-second squeeze at the peak of each rep",
+  "Single-arm standing cable fly",
+  "Set the pulleys lower and fly upward to hit the upper chest"
+ ],
+ "regressions": [
+  "Reduce the cable load",
+  "Shorten the range of motion, stopping where the chest feels tension",
+  "Perform the fly seated on a bench to reduce the need for balance and body position",
+  "Use a pec deck machine for a fixed path"
+ ],
+ "alternatives": [
+  "Dumbbell fly on a flat bench",
+  "Pec deck fly",
+  "Machine chest fly",
+  "Incline dumbbell fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pecs",
+  "fly",
+  "cable",
+  "isolation",
+  "strength",
+  "upper_body",
+  "constant_tension"
+ ],
+ "source": "exercise-library"
+}

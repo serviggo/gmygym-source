@@ -1,0 +1,180 @@
+{
+ "id": "2405",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_triceps_pushdown_v_bar_with_arm_blaster_2405",
+ "name": "Cable triceps pushdown (v-bar) (with arm blaster)",
+ "aliases": [
+  "V-bar triceps pushdown",
+  "Cable pushdown",
+  "Triceps pushdown"
+ ],
+ "summary": "A standing cable press-down using a v-bar that isolates the triceps at the elbow.",
+ "description": "You stand facing a cable machine set high and push a v-bar down until the arms are straight, then return it under control. The elbows stay fixed at the sides, so the triceps do nearly all the work. It suits anyone building triceps size and lockout strength, and it is a low-stress way to add elbow extension work to an arm session.",
+ "instructions": [
+  "Attach a v-bar to the cable machine and set the pulley at the highest position.",
+  "Stand facing the machine with feet about shoulder-width apart and a slight forward lean from the hips.",
+  "Grip the v-bar overhand with palms facing down, hands about shoulder-width apart.",
+  "Pin the elbows to the sides and keep the upper arms still throughout.",
+  "Push the bar down by straightening the elbows until the arms are fully extended, then pause briefly.",
+  "Let the bar rise slowly until the forearms are just above horizontal, keeping control, then repeat."
+ ],
+ "cues": [
+  "Keep elbows tucked to your ribs",
+  "Move only the forearms",
+  "Squeeze the triceps at lockout",
+  "Control the return, do not let the stack slam"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning forward to move the weight",
+  "Letting the elbows drift away from the sides",
+  "Cutting the range short by not fully straightening the arms",
+  "Rushing the eccentric and letting the weight pull the arms up"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The forearms"
+  ],
+  "stabilizers": [
+   "The core muscles of the abdomen and lower back"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "arm_blaster"
+  ],
+  "other": [
+   "v-bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Isolation work with light to moderate load. Energy cost rises with heavier load and slower lowering. Rest between sets is not counted in the per-rep figure.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.434,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.355,
+   "per_minute": 6.65
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow or wrist pain, tendinopathy or recent injury: ask a physiotherapist or doctor first",
+   "Shoulder problems that make pushing down painful: use a lighter load or skip the set"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows pinned at your sides and upper arms still; do not lean your torso into the push or swing the weight",
+   "Do not lock out with a hard snap at the bottom; finish with a firm squeeze and keep a slight bend if the elbows feel strained",
+   "Choose a load you can control on the way up, since the return phase is where most of the work happens",
+   "Keep shoulders relaxed and down, not shrugged"
+  ]
+ },
+ "progressions": [
+  "Rope pushdown with the ends pulled apart at the bottom",
+  "Single-arm cable pushdown with the arm blaster",
+  "Heavier load in the 6 to 10 rep range with longer rests"
+ ],
+ "regressions": [
+  "Lighter cable load with a slower tempo",
+  "Resistance band pushdown anchored overhead"
+ ],
+ "alternatives": [
+  "Overhead cable triceps extension",
+  "Dumbbell lying triceps extension",
+  "Close-grip bench press",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "v-bar",
+  "arm blaster",
+  "pushdown",
+  "beginner",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

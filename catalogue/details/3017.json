@@ -1,0 +1,197 @@
+{
+ "id": "3017",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_pendlay_row_3017",
+ "name": "Barbell Pendlay row",
+ "aliases": [
+  "Pendlay row",
+  "Dead-stop barbell row"
+ ],
+ "summary": "A strict horizontal row that starts with the barbell resting on the floor each rep, training the upper back and lats.",
+ "description": "The Pendlay row is a barbell row performed from a dead stop on the floor, so every rep begins from a standstill and is pulled up explosively. The torso stays close to parallel to the floor while the bar is pulled to the lower chest or upper abdomen. It builds upper back thickness and pulling strength and suits lifters who already know a basic hinged row position.",
+ "instructions": [
+  "Stand with the barbell over mid-foot, feet about hip-width apart.",
+  "Hinge at the hips and knees until your torso is near parallel to the floor, with a flat back.",
+  "Grip the bar with an overhand grip slightly wider than shoulder-width and let it rest on the floor.",
+  "Brace your core, then pull the bar explosively toward your lower chest or upper abdomen.",
+  "Squeeze your shoulder blades together at the top, then lower the bar with control back to the floor.",
+  "Reset your back position fully before starting the next rep."
+ ],
+ "cues": [
+  "Bar returns to the floor every rep",
+  "Pull elbows back and up, not out",
+  "Keep the back flat and the chest up",
+  "Squeeze the shoulder blades at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to lift the bar",
+  "Standing up or jerking the torso instead of pulling with the back",
+  "Letting the bar drift away from the shins during the pull",
+  "Bouncing the bar off the floor to start the next rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "glutes",
+   "hamstrings",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Lats (the wide back muscles)",
+   "Rhomboids (between the shoulder blades)",
+   "Middle upper back muscles",
+   "Rear shoulder muscles"
+  ],
+  "secondary": [
+   "Biceps (front of upper arm)",
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Lower back muscles along the spine",
+   "Glutes (buttocks)",
+   "Hamstrings (back of thighs)",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, power lifting or body building, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Each rep starts from a dead stop on the floor, so the load and the explosive pull raise the cost. Heavier loads and longer rest periods change the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.415,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.445,
+   "per_minute": 7.86
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Herniated disc or sciatica",
+   "Shoulder impingement or recent shoulder injury",
+   "Anyone who cannot hold a flat back in a hip hinge",
+   "Anyone with uncontrolled high blood pressure should ask a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the chest up. Do not let the lower back round under load.",
+   "Return the bar to the floor each rep and reset your position before pulling again.",
+   "Do not jerk the bar with momentum from the hips or lower back.",
+   "Pull toward the upper abdomen, not the chest, and keep the elbows close to the body.",
+   "Learn the movement with a light load before adding weight."
+  ]
+ },
+ "progressions": [
+  "Add weight while keeping strict form",
+  "Pause for one second at the floor on each rep",
+  "Use fewer reps with heavier loads once technique is solid"
+ ],
+ "regressions": [
+  "Use an empty barbell or light plates",
+  "Chest-supported dumbbell row",
+  "Barbell bent-over row with a lighter load and a slower tempo"
+ ],
+ "alternatives": [
+  "Barbell bent-over row",
+  "Seal row",
+  "Dumbbell row",
+  "T-bar row",
+  "Chest-supported row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "row",
+  "pendlay",
+  "barbell",
+  "strength",
+  "pulling"
+ ],
+ "source": "exercise-library"
+}

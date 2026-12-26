@@ -1,0 +1,187 @@
+{
+ "id": "1629",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_wide_grip_biceps_curl_1629",
+ "name": "Barbell standing wide grip biceps curl",
+ "aliases": [
+  "Wide grip barbell curl",
+  "Wide grip standing biceps curl"
+ ],
+ "summary": "A standing curl with a barbell held wide, using an underhand grip, that bends the elbows to train the biceps.",
+ "description": "You stand and curl a barbell up toward your shoulders with your hands set wider than shoulder-width. The wide grip shifts more of the work toward the inner part of the biceps. It is a basic arm builder suited to lifters who already know how to curl with control and can hold a steady stance.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold the barbell with an underhand grip, hands wider than shoulder-width.",
+  "Let the bar hang at arm's length in front of your thighs, keeping your elbows close to your sides.",
+  "Brace your core and keep your back straight throughout the set.",
+  "Exhale and curl the bar up toward your shoulders, keeping your upper arms still.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and lower the bar slowly until your arms are fully extended."
+ ],
+ "cues": [
+  "Keep your elbows pinned near your sides",
+  "Move only your forearms",
+  "Lower the bar slowly, taking about three seconds",
+  "Do not swing your torso to lift the weight"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the bar",
+  "Letting the elbows drift forward as the bar rises",
+  "Using a weight too heavy to control, which cuts the range of motion short",
+  "Dropping the bar quickly on the way down instead of resisting it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the large muscle on the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis, a muscle under the biceps",
+   "the forearm muscles"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the lower back"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, bar bells)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with barbell load and slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.436,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.421,
+   "per_minute": 7.43
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy",
+   "Elbow or wrist pain when gripping or curling",
+   "Shoulder impingement, since the wide grip can add strain at the front of the shoulder",
+   "Anyone recovering from elbow or wrist surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the elbows pinned to the sides and do not swing the torso to lift the bar.",
+   "Keep the wrists straight and avoid bending them back at the top.",
+   "Lower the bar slowly and fully straighten the arms at the bottom each rep.",
+   "Choose a weight you can control through the whole range without momentum.",
+   "Use a barbell that is safe to load and unload, and place it on the floor under control."
+  ]
+ },
+ "progressions": [
+  "Increase barbell load in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of each rep",
+  "Move to a single-arm dumbbell curl with a slow negative"
+ ],
+ "regressions": [
+  "Use an EZ bar with a narrower, more comfortable grip",
+  "Perform standing dumbbell curls with a lighter load",
+  "Use a cable curl to keep constant tension with a lighter load",
+  "Curl with a resistance band for light, controlled practice"
+ ],
+ "alternatives": [
+  "barbell curl",
+  "dumbbell hammer curl",
+  "cable curl",
+  "preacher curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "upper arms",
+  "barbell",
+  "strength",
+  "isolation",
+  "curl",
+  "wide grip",
+  "inner biceps"
+ ],
+ "source": "exercise-library"
+}

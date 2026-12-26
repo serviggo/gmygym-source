@@ -1,0 +1,176 @@
+{
+ "id": "2368",
+ "schema": "afitapp.movement/1",
+ "slug": "split_squats_2368",
+ "name": "Split squats",
+ "aliases": [
+  "split squat",
+  "long stance split squat",
+  "bodyweight split squat"
+ ],
+ "summary": "A single-leg bodyweight squat in a long split stance that trains the quads and glutes one leg at a time.",
+ "description": "The split squat is performed with one foot forward and one foot back, lowering the body straight down and back up without moving the feet. It builds leg strength and balance and is useful for people who want single-leg work without equipment. Beginners can start with a shorter stance and a smaller range of motion.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and your hands on your hips.",
+  "Step one foot forward into a long stance so that your feet are roughly two feet apart.",
+  "Bend your knees and hips to lower straight down, keeping your torso upright.",
+  "Lower until your front thigh is close to parallel with the floor and your back knee is hovering just above the ground.",
+  "Pause briefly, then push through the front heel to return to the start.",
+  "Complete the set on one leg, then step back to the start and repeat on the other leg."
+ ],
+ "cues": [
+  "Keep your torso tall and your ribs over your hips.",
+  "Drive through the whole front foot, especially the heel.",
+  "Keep your front knee tracking over your toes.",
+  "Control the descent rather than dropping into the bottom."
+ ],
+ "common_mistakes": [
+  "Stance too short, which pushes the front knee far forward and strains it.",
+  "Front knee caving inward during the press up.",
+  "Leaning the torso far forward instead of staying upright.",
+  "Bouncing off the back knee at the bottom of the rep."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Largest buttock muscle"
+  ],
+  "secondary": [
+   "Back of the thigh",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Hip side muscles of the working leg",
+   "Core muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Holding dumbbells or wearing a weight vest raises the cost. Slower tempo and short rest also raise the total work done.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent knee, hip or ankle injury",
+   "Knee pain when lunging or squatting",
+   "Balance problems that make a long stance unsafe",
+   "Ask a professional first if you have a joint condition"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your front knee tracking over the middle of your front foot and do not let it collapse inward.",
+   "Keep your torso upright and avoid leaning far forward.",
+   "Do not let the back knee slam into the floor; touch lightly or hover.",
+   "Use a wall or chair for balance while learning the movement.",
+   "Push through the whole front foot, mainly the heel and midfoot, to stand up."
+  ]
+ },
+ "progressions": [
+  "Bulgarian split squat with the back foot on a bench",
+  "Dumbbell split squat holding weights at the sides",
+  "Split squat with a pause at the bottom",
+  "Weighted split squat with a weight vest or backpack"
+ ],
+ "regressions": [
+  "Split squat holding a wall or chair for support",
+  "Shorter stance with a smaller range of motion",
+  "Reverse lunge with a hand on a wall",
+  "Split squat to a box or chair without full depth"
+ ],
+ "alternatives": [
+  "Lunge",
+  "Bulgarian split squat",
+  "Reverse lunge",
+  "Step up",
+  "Walking lunge"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lower body",
+  "unilateral",
+  "quads",
+  "glutes",
+  "bodyweight",
+  "legs",
+  "leg strength",
+  "balance"
+ ],
+ "source": "exercise-library"
+}

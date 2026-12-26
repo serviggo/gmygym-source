@@ -1,0 +1,186 @@
+{
+ "id": "0498",
+ "schema": "afitapp.movement/1",
+ "slug": "inverted_row_with_straps_0498",
+ "name": "Inverted row with straps",
+ "aliases": [
+  "Suspension trainer row",
+  "TRX row",
+  "Bodyweight row",
+  "Inverted row"
+ ],
+ "summary": "A bodyweight pulling exercise where you hang under straps and row your chest toward the handles, training the upper back and biceps.",
+ "description": "You hang from straps or a suspension trainer with your body kept in a straight line and pull your chest up toward the handles. The movement builds the muscles between the shoulder blades and the upper back, with the biceps and forearms helping. It suits beginners who cannot yet do pull-ups, and the angle of the body can be adjusted to make it easier or harder.",
+ "instructions": [
+  "Set the suspension trainer or straps at about chest height on a secure anchor point.",
+  "Stand facing the anchor point and grip the handles with an overhand grip, arms straight.",
+  "Walk your feet forward until your body is at an angle with your arms straight and heels on the floor.",
+  "Brace your core and keep your body in one straight line from head to heels.",
+  "Pull your chest toward the handles while squeezing your shoulder blades together.",
+  "Pause briefly at the top, then lower yourself slowly until your arms are straight again.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels.",
+  "Lead with your chest, not your hands.",
+  "Squeeze your shoulder blades together at the top.",
+  "Lower slowly for about three seconds."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike, which breaks the straight body line.",
+  "Shrugging the shoulders up toward the ears instead of pulling the shoulder blades back.",
+  "Pulling with the arms only and not drawing the chest toward the handles.",
+  "Stepping the feet too far forward, which makes the exercise too hard and strains the lower back."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "mid_traps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles between the shoulder blades",
+   "The muscles at the back of the shoulders"
+  ],
+  "secondary": [
+   "The front of the upper arms",
+   "The muscles of the forearms"
+  ],
+  "stabilizers": [
+   "The abdominal muscles",
+   "The muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "suspension_trainer"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "A secure overhead anchor point such as a beam, door anchor or pull-up bar"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so load rises as the body angle becomes more horizontal and as feet move further forward. Slow lowering and a pause at the top raise the cost per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.327
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury: ask a physiotherapist or doctor first",
+   "Shoulder pain or instability when hanging or pulling",
+   "Anyone unable to hold a straight body line for the set",
+   "Anyone using a suspension trainer that cannot be anchored securely"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check that the anchor point is secure and the straps are rated for your body weight before every set.",
+   "Keep the body in one straight line from head to heels; do not let the hips sag or pike.",
+   "Pull with the back and shoulder blades, not by swinging or jerking the hips.",
+   "Keep feet planted and the body angle fixed; stepping feet further forward makes it harder.",
+   "Stop if you feel sharp pain in the shoulders, elbows or wrists."
+  ]
+ },
+ "progressions": [
+  "Walk the feet further forward to make the body more horizontal",
+  "Elevate the feet on a box or bench",
+  "Add a pause of 2 to 3 seconds at the top",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Progress to single-arm rows with the free hand on the hip"
+ ],
+ "regressions": [
+  "Stand with the feet closer under the anchor to make the body more upright",
+  "Bend the knees to reduce the load on the back",
+  "Raise the anchor point so the body angle is steeper",
+  "Use a lower number of reps with longer rest between sets"
+ ],
+ "alternatives": [
+  "Gymnastic ring row",
+  "Bent over barbell row",
+  "Seated cable row",
+  "Dumbbell single-arm row",
+  "Lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "inverted row",
+  "suspension row",
+  "back",
+  "upper back",
+  "bodyweight",
+  "pulling",
+  "biceps",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

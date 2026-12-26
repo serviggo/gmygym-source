@@ -1,0 +1,183 @@
+{
+ "id": "0152",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_concentration_extension_on_knee_0152",
+ "name": "Cable concentration extension (on knee)",
+ "aliases": [
+  "Seated cable concentration extension",
+  "Single-arm cable triceps extension on knee"
+ ],
+ "summary": "A single-arm cable triceps extension performed seated with the elbow braced on the knee, which isolates the triceps.",
+ "description": "You sit on a bench or chair and rest the upper arm on the inside of the knee so the elbow stays fixed while you straighten the arm against a cable. The braced position limits the shoulder and torso from helping, so the triceps does most of the work. It suits lifters who want to add controlled triceps volume or work each arm separately.",
+ "instructions": [
+  "Sit on a bench or chair facing a low cable with the working arm side closest to the machine.",
+  "Hold the cable handle in your working hand and place your elbow on the inside of the same knee.",
+  "Keep the elbow close to the knee and the upper arm still while you extend the forearm.",
+  "Straighten the arm fully until the triceps is fully contracted.",
+  "Pause briefly at the top.",
+  "Slowly lower the handle back to the starting position with control.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep the elbow pinned to the knee",
+  "Move only the forearm",
+  "Squeeze the triceps at lockout",
+  "Lower slowly for a count of two or three"
+ ],
+ "common_mistakes": [
+  "Letting the elbow drift away from the knee",
+  "Swinging the torso or shoulder to move the weight",
+  "Using a weight so heavy that the elbow flares out",
+  "Dropping the handle back quickly instead of controlling the return"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm, which straightens the elbow"
+  ],
+  "secondary": [
+   "The forearms, which hold the handle"
+  ],
+  "stabilizers": [
+   "The abdominal muscles, which keep the torso still"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Light load on a cable stack, so the energy cost is low. Heavier loads, slower tempo or longer rest sets raise the total only slightly.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.471,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.448,
+   "per_minute": 5.97
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows"
+  ],
+  "contraindications": [
+   "Elbow tendinopathy or pain on the inside or outside of the elbow",
+   "Recent elbow or wrist injury",
+   "Anyone with a history of elbow surgery should check with a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still against the knee and move only the forearm.",
+   "Use a weight you can control on the way down rather than letting the stack drop.",
+   "Do not swing the body or lock the elbow hard at the top.",
+   "Keep the back upright and the cable line in front of you to avoid twisting the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase cable load in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Use a single-arm overhead cable triceps extension",
+  "Perform the set with a longer pause at full extension"
+ ],
+ "regressions": [
+  "Use a lighter cable load",
+  "Do the exercise seated upright on a bench without the knee support",
+  "Use a band instead of the cable for light resistance"
+ ],
+ "alternatives": [
+  "cable triceps pushdown",
+  "overhead cable triceps extension",
+  "dumbbell overhead triceps extension",
+  "close grip bench press",
+  "dip bar triceps press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "arms",
+  "upper arms",
+  "kneeling support",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

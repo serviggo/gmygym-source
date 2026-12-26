@@ -1,0 +1,166 @@
+{
+ "id": "1375",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_calf_raise_1375",
+ "name": "Cable standing calf raise",
+ "aliases": [
+  "Cable calf raise",
+  "Standing cable calf raise"
+ ],
+ "summary": "A standing heel raise against cable resistance that trains the calf muscles.",
+ "description": "You stand facing a cable machine and raise your heels against a steady pull from the cable, then lower them under control. The cable keeps tension on the calves through the whole range, including the stretched bottom position. It suits anyone building calf size and strength, and it is a good addition to a leg day.",
+ "instructions": [
+  "Stand facing a cable machine with the cable set at ankle height or low, and your feet about shoulder-width apart.",
+  "Hold the cable handle or attach an ankle strap to your ankle, and stand tall with a soft grip on something steady for balance.",
+  "Raise your heels as high as you can by pushing through the balls of your feet.",
+  "Pause briefly at the top with the calves fully contracted.",
+  "Lower your heels slowly until you feel a stretch in the calves without losing control.",
+  "Repeat for the set, then switch sides if working one leg at a time."
+ ],
+ "cues": [
+  "Push up through the balls of your feet",
+  "Pause at the top",
+  "Lower slowly for a full stretch",
+  "Keep your knees straight but not locked"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the lowering",
+  "Rolling onto the outer edges of the feet",
+  "Cutting the range short at the top or bottom",
+  "Leaning forward or swaying the torso to cheat the weight up"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calf muscles",
+   "the large calf muscle at the back of the lower leg",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "core muscles around the belly and lower back"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "cable ankle strap (optional attachment)"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training (weight lifting), light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and slower tempo. Single-leg work roughly doubles the load per leg and raises the cost per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.257
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury, ask a professional first",
+   "Ankle or foot pain when rising onto toes"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the cable load light enough to control the full range without bouncing.",
+   "Rise and lower slowly, using the calves rather than momentum.",
+   "Hold a stable upright posture and keep the knees soft, not locked.",
+   "Use a support handle for balance if needed, and stay close to the stack so the cable stays taut."
+  ]
+ },
+ "progressions": [
+  "Single-leg cable calf raise",
+  "Increase cable load while keeping a 2 second lowering phase",
+  "Add a 2 second pause at the top of each rep",
+  "Perform the raise on a step with the heel hanging off the edge for a deeper stretch"
+ ],
+ "regressions": [
+  "Bodyweight two-leg calf raise holding a wall or machine for balance",
+  "Lower cable load with the same tempo",
+  "Seated calf raise with light load"
+ ],
+ "alternatives": [
+  "Standing calf raise machine",
+  "Seated calf raise",
+  "Leg press calf raise",
+  "Single-leg bodyweight calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "cable",
+  "lower legs",
+  "isolation",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

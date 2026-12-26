@@ -1,0 +1,179 @@
+{
+ "id": "1739",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_alternating_tricep_kickback_1739",
+ "name": "Dumbbell standing alternating tricep kickback",
+ "aliases": [
+  "Standing one arm dumbbell kickback",
+  "Alternating dumbbell kickback",
+  "Tricep kickback"
+ ],
+ "summary": "A standing elbow extension done one arm at a time with a hinged torso, which trains the triceps at the back of the upper arm.",
+ "description": "You hinge forward at the hips and extend one arm straight back from a dumbbell, then return it under control before switching sides. It is an isolation exercise for the triceps, with the shoulders assisting. It suits lifters who want to add triceps volume with light to moderate loads and good control.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand.",
+  "Bend your knees slightly and hinge forward at the hips until your torso is roughly parallel to the floor, keeping your back flat.",
+  "Bring your upper arms close to your sides with your elbows bent at about 90 degrees.",
+  "Extend one arm straight back until the elbow is fully locked out, keeping the upper arm still.",
+  "Pause briefly at the top, then slowly bend the elbow to return the dumbbell to the starting position.",
+  "Repeat on the other arm, alternating sides with each rep."
+ ],
+ "cues": [
+  "Keep the upper arm still and move only the forearm.",
+  "Squeeze the triceps at full extension.",
+  "Lower the weight slowly and under control."
+ ],
+ "common_mistakes": [
+  "Swinging the torso or using momentum to lift the weight.",
+  "Letting the elbow drift away from the side of the body.",
+  "Rounding the back during the hinge.",
+  "Using a weight too heavy to control, which shortens the range of motion."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the triceps at the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the lower back muscles",
+   "the core muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, moderate effort, free weights",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Each arm's rep counts as one rep, so a set of 10 per side is 20 reps. Heavier dumbbells, slower tempo or shorter rest raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.178,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.319,
+   "per_minute": 4.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with elbow tendon pain or a recent triceps tendon injury should check with a professional first.",
+   "Anyone with shoulder impingement or shoulder pain overhead should avoid heavy loading in this position.",
+   "People with acute low back pain should avoid the hinged position until cleared."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hinge from the hips, not the lower back.",
+   "Use a light dumbbell and control the weight; do not swing the arm back.",
+   "Stop at full elbow extension without forcing or snapping the elbow straight.",
+   "Keep the elbow close to the body and the upper arm still throughout."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form.",
+  "Add a longer pause at full extension.",
+  "Move to a cable kickback for constant tension.",
+  "Perform the exercise with both arms at once for a harder set."
+ ],
+ "regressions": [
+  "Support one hand and knee on a bench to reduce the hinge demand.",
+  "Use a lighter dumbbell or no weight to learn the movement.",
+  "Do the kickback with a resistance band anchored under the foot."
+ ],
+ "alternatives": [
+  "cable triceps pushdown",
+  "overhead dumbbell triceps extension",
+  "close grip bench press",
+  "bench dip",
+  "lying triceps extension with an ez bar"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "dumbbell",
+  "kickback",
+  "arms",
+  "beginner",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

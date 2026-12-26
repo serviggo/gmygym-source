@@ -1,0 +1,176 @@
+{
+ "id": "0484",
+ "schema": "afitapp.movement/1",
+ "slug": "hip_raise_bent_knee_0484",
+ "name": "Hip raise (bent knee)",
+ "aliases": [
+  "Bent knee hip lift",
+  "Lying hip raise",
+  "Hip lift"
+ ],
+ "summary": "A lying bodyweight exercise where you lift the hips off the floor, training the glutes and hamstrings with support from the lower abs.",
+ "description": "You lie on your back with knees bent and feet flat, then lift your hips until your body forms a straight line from knees to shoulders. The movement mainly works the glutes and hamstrings, with the lower abs helping to tilt the pelvis. It suits beginners and anyone building hip and core strength without equipment.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor, about hip width apart.",
+  "Rest your arms by your sides with palms facing down.",
+  "Brace your core and squeeze your glutes.",
+  "Lift your hips off the floor until your body forms a straight line from knees to shoulders.",
+  "Pause briefly at the top without arching your lower back.",
+  "Lower your hips slowly back to the floor and repeat."
+ ],
+ "cues": [
+  "Drive through your heels",
+  "Squeeze your glutes at the top",
+  "Keep your ribs down",
+  "Lower with control"
+ ],
+ "common_mistakes": [
+  "Overarching the lower back at the top",
+  "Pushing through the toes instead of the heels",
+  "Lifting with momentum instead of control",
+  "Letting the hips drop unevenly"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Back of the thigh muscles"
+  ],
+  "secondary": [
+   "Abdominal muscles"
+  ],
+  "stabilizers": [
+   "Deep abdominal muscles",
+   "Lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general (e.g., push ups, sit ups, pull ups, jumping jacks, situps)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only, no added load. Calories rise a little with a slower lowering phase or a longer pause at the top.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent lower back or hip injury, until cleared by a physiotherapist or doctor",
+   "Late pregnancy or pain when lying on the back, ask a professional first",
+   "Anyone with a known spinal condition that makes lifting the hips painful"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Drive the lift through the glutes, not by arching the lower back.",
+   "Stop at the point where the body forms a straight line from knees to shoulders. Do not push the hips higher than that.",
+   "Keep the feet flat and the neck relaxed on the floor, do not push through the head or neck.",
+   "Lower slowly and do not let the hips drop fast onto the floor.",
+   "Stop if you feel pinching in the lower back or hip."
+  ]
+ },
+ "progressions": [
+  "Single-leg hip raise",
+  "Hip raise with feet on a raised surface such as a bench or stability ball",
+  "Hip raise with a weight resting across the hips",
+  "Banded hip raise with a resistance band above the knees"
+ ],
+ "regressions": [
+  "Short range hip raise, lifting only a few centimetres",
+  "Posterior pelvic tilt, flattening the lower back against the floor without lifting the hips",
+  "Glute bridge with a shorter hold at the top"
+ ],
+ "alternatives": [
+  "Glute bridge",
+  "Hip thrust on a bench",
+  "Reverse crunch",
+  "Dead bug",
+  "Lying leg raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "glutes",
+  "hamstrings",
+  "core",
+  "hip raise",
+  "bodyweight",
+  "floor",
+  "lower abs"
+ ],
+ "source": "exercise-library"
+}

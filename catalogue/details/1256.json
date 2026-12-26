@@ -1,0 +1,197 @@
+{
+ "id": "1256",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_reverse_grip_decline_bench_press_1256",
+ "name": "Barbell reverse grip decline bench press",
+ "aliases": [
+  "Reverse grip decline bench press",
+  "Reverse grip decline barbell press",
+  "Underhand grip decline bench press"
+ ],
+ "summary": "A pressing exercise on a decline bench with an underhand barbell grip that trains the lower chest and triceps.",
+ "description": "You lie on a decline bench and press a barbell from your lower chest to arm's length using a reverse, underhand grip. The decline angle shifts emphasis toward the lower part of the chest, while the triceps and front shoulders assist. It suits lifters who already have solid bench press technique and want variety in chest training. Because the lowest point of the bar sits close to the chest and the grip changes wrist and elbow angles, use a lighter load than a standard bench press and keep safety pins set.",
+ "instructions": [
+  "Set a decline bench so your head is lower than your hips, then secure your feet under the foot pads or hooks.",
+  "Set the safety pins in the rack just below the bottom of your press path and lie back with your eyes under the bar.",
+  "Grip the barbell with an underhand, reverse grip, a little wider than shoulder width.",
+  "Unrack the bar with straight arms and hold it over your lower chest.",
+  "Lower the bar slowly to the lower chest while keeping your elbows tucked at roughly 45 degrees from your torso.",
+  "Pause briefly at the bottom without bouncing the bar off your chest.",
+  "Press the bar back up in a smooth arc until your arms are straight, then rack it safely."
+ ],
+ "cues": [
+  "Squeeze the shoulder blades together and keep them pinned to the bench.",
+  "Lower the bar under control, aiming for the lower chest.",
+  "Keep your wrists stacked straight over the forearms.",
+  "Drive the bar up and slightly back toward your eyes."
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide, which strains the shoulders.",
+  "Bouncing the bar off the chest instead of pausing under control.",
+  "Bending the wrists back under load, which increases wrist strain.",
+  "Using a load that is too heavy for the reverse grip and losing control of the bar."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "lower part of the chest",
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "shoulder muscles"
+  ],
+  "stabilizers": [
+   "deep shoulder cuff muscles",
+   "forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": [
+   "decline bench"
+  ]
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), bench press",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load and rest change the cost. Heavier sets with longer rest raise the effort per rep but the total stays modest. Count by reps and sets.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.333,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.413,
+   "per_minute": 7.07
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury",
+   "Wrist or elbow pain, especially with a reverse grip",
+   "Uncontrolled high blood pressure",
+   "Anyone without a reliable spotter or safety bars when working heavy"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety bars or have a spotter ready before unracking, and keep your feet flat and secured on the floor.",
+   "Lower the bar under control to the lower chest with elbows tucked, and do not bounce it off the chest.",
+   "The reverse grip can strain the wrists and biceps tendon, so keep wrists straight and reduce load if you feel pinching.",
+   "Head-down position raises blood pressure in the head. Sit up slowly after each set and stop if you feel dizzy.",
+   "Do not use a load you cannot lower with control."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same tempo",
+  "Lengthen the pause at the chest to 2 seconds",
+  "Move to a heavier set range of 4 to 6 reps"
+ ],
+ "regressions": [
+  "Reverse grip barbell bench press on a flat bench",
+  "Decline dumbbell press with a neutral grip",
+  "Lighter load with a longer pause at the bottom"
+ ],
+ "alternatives": [
+  "Barbell decline bench press",
+  "Decline dumbbell press",
+  "Close grip bench press",
+  "Dips on dip bars"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "lower chest",
+  "triceps",
+  "reverse grip",
+  "decline",
+  "barbell",
+  "strength",
+  "bench press"
+ ],
+ "source": "exercise-library"
+}

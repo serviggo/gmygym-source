@@ -1,0 +1,190 @@
+{
+ "id": "0291",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_bench_squat_0291",
+ "name": "Dumbbell bench squat",
+ "aliases": [
+  "Dumbbell box squat to bench",
+  "Bench squat with dumbbell"
+ ],
+ "summary": "A squat to a bench that you hold a dumbbell for, trains the thighs and glutes with a set depth.",
+ "description": "You squat down until your glutes touch a bench, then stand back up. The bench sets a consistent depth, which makes it a useful way to learn squat depth and to build leg strength with a controlled range. It suits beginners and anyone who wants a repeatable squat depth.",
+ "instructions": [
+  "Set a bench behind you, with a dumbbell on the floor in front of the bench.",
+  "Pick up the dumbbell and hold it at your chest, feet shoulder-width apart.",
+  "Stand facing away from the bench with your back to it.",
+  "Bend at the hips and knees to lower yourself until your glutes touch the bench.",
+  "Push through your heels to stand back up to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your chest up and back straight.",
+  "Sit back onto the bench, do not drop onto it.",
+  "Drive through your heels to stand."
+ ],
+ "common_mistakes": [
+  "Rounding the lower back as you lower down.",
+  "Letting the knees cave inward.",
+  "Dropping onto the bench instead of controlling the descent.",
+  "Rising onto the toes as you stand."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "calves"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "main buttock muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "inner thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (dumbbell, barbell), light or moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Load the dumbbell heavier to raise the cost. Pausing on the bench lowers the average pace but adds time under tension. Rest periods lower calories per minute.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.606,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.345,
+   "per_minute": 5.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back pain",
+   "Recent knee or hip surgery until cleared by a professional",
+   "Balance problems that make standing from a low position unsafe"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your chest up and back flat, and do not round the lower back as you lower.",
+   "Touch the bench lightly and do not drop onto it or bounce off it.",
+   "Keep knees tracking in line with the toes and drive evenly through the whole foot, pushing through the heels.",
+   "Choose a dumbbell you can control through the full range before adding load.",
+   "Set the bench height so your thighs reach roughly parallel to the floor at the bottom, and never go lower than your control allows."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell or hold a dumbbell in each hand.",
+  "Pause for 1 to 2 seconds on the bench before standing.",
+  "Lower the bench height to increase depth.",
+  "Add a slower lowering tempo of 3 to 4 seconds."
+ ],
+ "regressions": [
+  "Use a higher bench or a sturdy chair for a shallower squat.",
+  "Perform the movement without a dumbbell.",
+  "Hold the dumbbell at the chest (goblet position) for better balance."
+ ],
+ "alternatives": [
+  "goblet squat",
+  "box squat",
+  "leg press",
+  "hack squat",
+  "split squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "legs",
+  "dumbbell",
+  "bench",
+  "lower body",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

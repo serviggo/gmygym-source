@@ -1,0 +1,188 @@
+{
+ "id": "1652",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_bicep_curl_on_exercise_ball_with_leg_raised_1652",
+ "name": "Dumbbell bicep curl on exercise ball with leg raised",
+ "aliases": [
+  "Seated ball bicep curl with leg raise",
+  "Stability ball dumbbell curl single leg raise"
+ ],
+ "summary": "A seated dumbbell curl performed on a stability ball while one leg is lifted, training the biceps and challenging balance.",
+ "description": "You sit on a stability ball and curl two dumbbells while lifting one foot off the floor. The curl builds the biceps and the raised leg adds a balance challenge that works the core and hip stabilizers. It suits people who already curl comfortably and want more balance demand, but it is not a way to load heavy curls because the ball limits how much weight is safe.",
+ "instructions": [
+  "Sit on a stability ball with your feet flat on the floor and your back tall.",
+  "Hold a dumbbell in each hand with your palms facing forward and your arms straight at your sides.",
+  "Lift one foot a few centimetres off the floor and hold it there for the set.",
+  "Curl both dumbbells toward your shoulders while keeping your elbows close to your sides.",
+  "Pause briefly at the top, then lower the dumbbells slowly to the start.",
+  "Finish the set, lower the leg, rest, then repeat the set on the other leg."
+ ],
+ "cues": [
+  "Keep elbows pinned to your ribs",
+  "Lift the foot only as high as you can hold steady",
+  "Lower the weights slower than you lift them",
+  "Keep your torso upright and still"
+ ],
+ "common_mistakes": [
+  "Swinging the body to lift the weights",
+  "Letting the elbows drift forward or away from the sides",
+  "Lifting the leg too high and losing balance on the ball",
+  "Using weights too heavy for the unstable ball"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "gluteus_medius",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The biceps on the front of the upper arm, which bend the elbow"
+  ],
+  "secondary": [
+   "The muscle under the biceps that also bends the elbow",
+   "The forearm muscles that grip the dumbbells",
+   "The shoulder muscles that help hold the arms in place"
+  ],
+  "stabilizers": [
+   "The abdominal muscles that keep the trunk steady",
+   "The side muscles of the trunk",
+   "The muscle on the outer hip that holds the raised leg level",
+   "The back muscles that keep the spine upright"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (general)",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Load is light, so the energy cost is modest. Balancing on the ball and holding one leg up adds effort beyond the curl itself. Heavier dumbbells raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.538,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.407,
+   "per_minute": 5.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Anyone with a biceps tendon or elbow injury should ask a professional first.",
+   "Anyone with balance problems, dizziness or a recent back injury should avoid this or try a seated bench version first."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells until balance on the ball feels steady.",
+   "Keep the raised leg at or below hip height so the lower back stays neutral.",
+   "Do not swing the weights or lean back to finish the curl.",
+   "Keep the elbows close to the sides and avoid locking them out hard at the bottom.",
+   "Stop and put the foot down if you feel unsteady or the ball starts to roll."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells once form is stable.",
+  "Hold the raised leg for longer before starting the curls.",
+  "Perform hammer curls on the ball with one leg raised.",
+  "Move to a standing single-leg dumbbell curl."
+ ],
+ "regressions": [
+  "Keep both feet on the floor while curling on the ball.",
+  "Perform the same curl seated on a flat bench.",
+  "Use lighter dumbbells or a slower tempo."
+ ],
+ "alternatives": [
+  "Seated dumbbell curl on a bench",
+  "Standing dumbbell bicep curl",
+  "Hammer curl",
+  "Alternating dumbbell curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "dumbbell",
+  "stability ball",
+  "balance",
+  "core",
+  "arms"
+ ],
+ "source": "exercise-library"
+}

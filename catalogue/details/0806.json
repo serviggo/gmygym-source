@@ -1,0 +1,185 @@
+{
+ "id": "0806",
+ "schema": "afitapp.movement/1",
+ "slug": "suspended_push_up_0806",
+ "name": "Suspended push-up",
+ "aliases": [
+  "TRX push-up",
+  "Suspension trainer push-up",
+  "Suspended press-up"
+ ],
+ "summary": "A push-up performed with the hands in suspension handles, which trains the chest, shoulders and triceps while the core works hard to keep the body stable.",
+ "description": "The hands rest in handles hanging from an anchor point, so the body moves on an unstable base as you lower and press. This makes the push-up harder to balance than a floor version and adds more core work. It suits people who can already do a controlled push-up and want a challenging progression or a variation that is easy to scale by changing body angle.",
+ "instructions": [
+  "Hang the suspension trainer from a secure anchor point and set the handle length so the handles sit about hip height when you lean forward.",
+  "Stand facing away from the anchor with feet hip width apart and hold the handles with an overhand grip.",
+  "Walk your feet back until your body is angled forward with arms straight and weight supported by the handles.",
+  "Keep your body in a straight line from head to heels and brace your core.",
+  "Lower your chest toward the handles by bending your elbows, keeping them at about 45 degrees from your body.",
+  "Press through your chest and arms to return to the starting position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep a straight line from head to heels",
+  "Brace the core as if bracing for a light punch",
+  "Keep your shoulders away from your ears",
+  "Lower slowly and press up with control"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Flaring the elbows out wide",
+  "Letting the shoulders shrug toward the ears",
+  "Setting the feet too close, which makes the movement unstable and risky"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "serratus"
+  ],
+  "stabilizers": [
+   "abs",
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms",
+   "Front of the shoulders"
+  ],
+  "secondary": [
+   "Muscles along the side of the ribs that help push the shoulder blades forward"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Deep core muscles",
+   "Muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "suspension_trainer"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Secure fixed anchor point such as a beam, bar or ceiling mount"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort, push-ups",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with a steeper body angle (feet further back) and with a slower lowering phase. Stability demands raise effort above a standard push-up.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 7.35,
+   "per_rep": 0.416
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current shoulder, elbow or wrist injury or pain",
+   "Recent shoulder or wrist surgery",
+   "Low back pain or disc problems without medical clearance",
+   "Late pregnancy or any condition where lying on the chest or abdomen is uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check that the anchor point is secure and rated for your body weight before loading it.",
+   "Keep the handles at a height where the body can stay straight from head to heels.",
+   "Keep hips level; do not let them sag or pike up.",
+   "Control the lowering phase so the trainer does not swing or shift under you.",
+   "Stop if you feel sharp pain in the shoulders, elbows or wrists."
+  ]
+ },
+ "progressions": [
+  "Walk the feet further back to increase the load on the chest and arms",
+  "Add a 1 to 2 second pause with the chest near the handles",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Wear a weight vest"
+ ],
+ "regressions": [
+  "Walk the feet closer under the anchor point to reduce the load",
+  "Raise the handles higher so the body is more upright",
+  "Perform a standard push-up on the floor or against a bench",
+  "Perform an incline push-up with hands on a bench"
+ ],
+ "alternatives": [
+  "push-up",
+  "incline push-up",
+  "decline push-up",
+  "dip",
+  "chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "push",
+  "calisthenics",
+  "suspension",
+  "core stability",
+  "bodyweight",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

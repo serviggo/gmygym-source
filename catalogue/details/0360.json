@@ -1,0 +1,191 @@
+{
+ "id": "0360",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_shoulder_press_v_2_0360",
+ "name": "Dumbbell one arm shoulder press v. 2",
+ "aliases": [
+  "One arm dumbbell overhead press",
+  "Single arm dumbbell shoulder press"
+ ],
+ "summary": "A single-arm overhead dumbbell press that builds shoulder and triceps strength while the core resists leaning to one side.",
+ "description": "You press one dumbbell straight overhead while the other arm stays free. The movement trains the shoulder and triceps and asks the trunk to stay upright under an uneven load. It suits lifters who want to build pressing strength, correct side-to-side imbalances, or add a challenge to standard overhead pressing.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in one hand at shoulder level, palm facing forward.",
+  "Brace your core and keep your ribs down and your hips level.",
+  "Press the dumbbell straight up overhead until your arm is fully extended.",
+  "Pause briefly at the top while keeping your trunk still.",
+  "Lower the dumbbell slowly back to shoulder level.",
+  "Complete the set on this arm, then switch hands and repeat."
+ ],
+ "cues": [
+  "Brace the core before you press",
+  "Keep the wrist stacked over the elbow",
+  "Press the weight straight up, not forward",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Leaning the torso away from the working arm to get the weight up",
+  "Letting the elbow flare out wide or drift forward",
+  "Arching the lower back as the weight rises",
+  "Rushing the lowering phase and losing control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper back and top of the shoulders"
+  ],
+  "stabilizers": [
+   "belly and side core muscles",
+   "deep shoulder rotator cuff muscles",
+   "muscles along the ribs that steady the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell)",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Counted per arm. Energy cost rises with dumbbell weight and slower lowering. Standing one-arm work also uses core and leg effort to resist leaning.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.506,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.298,
+   "per_minute": 5.41
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone new to overhead pressing should check form with a qualified coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a weight you can press and lower with full control on every rep.",
+   "Keep your ribs down and avoid arching the lower back or leaning sideways to finish the press.",
+   "Keep the wrist stacked over the elbow and the dumbbell over the shoulder.",
+   "Do not lock out with a hard snap at the top. Finish with a steady extension.",
+   "Switch arms only after finishing all reps on the first side, and keep the same load on both sides."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same rep range",
+  "Half-kneeling one-arm press, which adds core and hip stability demand",
+  "Seated one-arm press with back support, once heavier loads are reached",
+  "Slow tempo with a longer pause at the top"
+ ],
+ "regressions": [
+  "Seated one-arm press with back support",
+  "Lighter dumbbell",
+  "Two-arm dumbbell shoulder press",
+  "Partial range press from shoulder height to just below full lockout"
+ ],
+ "alternatives": [
+  "Dumbbell shoulder press",
+  "Arnold press",
+  "Landmine press",
+  "Seated dumbbell shoulder press",
+  "Cable one-arm overhead press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulder press",
+  "one arm",
+  "dumbbell",
+  "overhead press",
+  "delts",
+  "triceps",
+  "unilateral",
+  "core stability"
+ ],
+ "source": "exercise-library"
+}

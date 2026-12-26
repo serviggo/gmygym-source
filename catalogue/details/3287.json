@@ -1,0 +1,176 @@
+{
+ "id": "3287",
+ "schema": "afitapp.movement/1",
+ "slug": "elbow_dips_3287",
+ "name": "Elbow dips",
+ "aliases": [
+  "Bench dips",
+  "Tricep bench dips"
+ ],
+ "summary": "A bodyweight pressing movement done with the hands on a bench or chair edge that trains the triceps, with help from the chest and front of the shoulders.",
+ "description": "You support your body on your hands at the edge of a bench or chair and lower your hips by bending the elbows, then press back up to straight arms. It builds triceps strength and pressing power using only body weight. It suits people who already manage their own body weight comfortably, and it can be made easier by keeping the knees bent or harder by extending the legs further.",
+ "instructions": [
+  "Sit on the edge of a sturdy bench or chair with your hands gripping the edge beside your hips.",
+  "Slide your hips forward off the seat and straighten your legs, keeping your heels on the floor.",
+  "Bend your elbows and lower your body towards the floor, keeping your back close to the bench.",
+  "Pause briefly at the bottom.",
+  "Push through your hands to straighten your arms and lift your body back to the starting position.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Keep your elbows pointing straight back, not flaring out.",
+  "Keep your shoulders down and away from your ears.",
+  "Keep your back close to the bench throughout."
+ ],
+ "common_mistakes": [
+  "Letting the shoulders shrug up towards the ears.",
+  "Lowering too far and straining the front of the shoulders.",
+  "Letting the elbows flare wide instead of tracking back.",
+  "Bending the hips or walking the feet out to make the set easier."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The chest",
+   "The front of the shoulders"
+  ],
+  "stabilizers": [
+   "The core muscles of the belly and trunk",
+   "The muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "A sturdy chair can be used in place of a bench"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate, general",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Body weight only, so cost rises with the number of reps and with lowering deeper and slower. Going to vigorous pace or adding load (weight on the lap or feet raised) moves the MET toward the high end.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.233
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Existing shoulder, elbow or wrist injury or pain",
+   "Recent shoulder or elbow surgery",
+   "Shoulder instability or a history of dislocation",
+   "Anyone who finds bent-elbow loading painful should ask a physiotherapist or doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a sturdy bench or chair that cannot slide or tip, and place it against a wall or lock it in place if possible.",
+   "Keep your hips close to the bench and your elbows pointing straight back, not flaring out to the sides.",
+   "Lower only as far as you can control with comfortable shoulder and elbow range; going very deep strains the shoulders.",
+   "Keep your heels on the ground with knees slightly bent if your legs are straight and strain is building; stop if you feel sharp elbow or shoulder pain.",
+   "Do not let your shoulders shrug up toward your ears during the movement."
+  ]
+ },
+ "progressions": [
+  "Extend your legs further forward so the heels rest on a raised surface",
+  "Place a weight on your lap or wear a weight vest",
+  "Move to parallel bar dips on dip bars",
+  "Perform slower lowering with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Bend your knees and keep your feet flat on the floor",
+  "Lower only a short distance within a comfortable range",
+  "Use a higher, more stable surface such as a sturdy chair seat"
+ ],
+ "alternatives": [
+  "Triceps pushdown on a cable machine",
+  "Close grip push up",
+  "Dip bars dip",
+  "Overhead dumbbell triceps extension",
+  "Skull crusher with an ez bar"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bodyweight",
+  "bench dip",
+  "calisthenics",
+  "beginner",
+  "home",
+  "upper body",
+  "arm"
+ ],
+ "source": "exercise-library"
+}

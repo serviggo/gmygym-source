@@ -1,0 +1,185 @@
+{
+ "id": "1682",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_bar_seated_close_grip_concentration_curl_1682",
+ "name": "EZ bar seated close grip concentration curl",
+ "aliases": [
+  "Seated close grip EZ bar concentration curl",
+  "Seated EZ bar concentration curl"
+ ],
+ "summary": "A seated single-arm style curl done with an EZ bar, held close-grip, that isolates the elbow flexors to build the biceps.",
+ "description": "This is a seated elbow curl where the upper arm is braced against the inner thigh so the biceps does most of the work. The close, underhand grip on the EZ bar keeps the movement controlled and limits body swing. It suits lifters who want to build arm size and strength with strict form and little help from the back or hips.",
+ "instructions": [
+  "Sit on the end of a flat bench with your feet flat on the floor and your back upright.",
+  "Hold the EZ bar with an underhand grip, hands close together on the inner angled section.",
+  "Rest the back of one upper arm on the inside of your thigh, just above the knee, keeping the elbow there.",
+  "Curl the bar up toward your shoulder while keeping the upper arm still.",
+  "Squeeze the biceps at the top of the movement for a moment.",
+  "Lower the bar slowly back to the starting position with the elbow straight but not locked.",
+  "Repeat for the set, then switch to the other arm or complete all reps as set up."
+ ],
+ "cues": [
+  "Keep the upper arm still against the thigh",
+  "Curl the bar, do not swing the torso",
+  "Lower slowly over about three seconds",
+  "Squeeze hard at the top"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the upper arm drift forward or away from the thigh",
+  "Using a load too heavy to control on the way down",
+  "Locking out the elbow hard at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front upper arm muscle that bends the elbow",
+   "the muscle under the biceps that also bends the elbow"
+  ],
+  "secondary": [
+   "the forearm muscles that hold the bar"
+  ],
+  "stabilizers": [
+   "the midsection muscles that keep you upright"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load is light to moderate and the arm works alone, so energy cost stays modest. Heavier loads and faster reps raise the MET. Rest periods between sets lower the total per minute.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.469,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.351,
+   "per_minute": 6.2
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or pain at the front of the elbow",
+   "Elbow or wrist arthritis",
+   "Distal biceps tendon problems",
+   "Anyone who has been told to avoid loaded elbow flexion by a doctor or physiotherapist"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still against the thigh and do not rock the torso to lift the bar.",
+   "Use a load you can control on the way down, lowering for about three seconds.",
+   "Keep the wrist straight and avoid bending it back at the top.",
+   "Do not lock out hard at the bottom of each rep to protect the elbow.",
+   "Sit on a stable bench with feet flat on the floor."
+  ]
+ },
+ "progressions": [
+  "Increase the EZ bar load gradually while keeping strict form",
+  "Use a slower lowering tempo of four to five seconds",
+  "Perform single-arm concentration curls with a dumbbell at a heavier load",
+  "Add a pause and squeeze of two seconds at the top"
+ ],
+ "regressions": [
+  "Use a lighter EZ bar or an empty bar",
+  "Perform seated concentration curls with a dumbbell",
+  "Perform the curl with the elbow supported and a shorter range of motion"
+ ],
+ "alternatives": [
+  "Seated dumbbell concentration curl",
+  "Preacher curl with an EZ bar",
+  "Cable curl with a straight bar",
+  "Standing dumbbell hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "isolation",
+  "strength",
+  "seated",
+  "concentration curl",
+  "ez bar",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

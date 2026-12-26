@@ -1,0 +1,197 @@
+{
+ "id": "1260",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_decline_one_arm_press_1260",
+ "name": "Cable decline one arm press",
+ "aliases": [
+  "One arm decline cable press",
+  "Single arm decline cable chest press"
+ ],
+ "summary": "A one-arm cable press done on a decline bench that trains the lower chest, with the triceps and front shoulders helping.",
+ "description": "You press a single cable handle forward from a decline bench, working one side of the chest at a time. The decline angle shifts the emphasis toward the lower chest. It suits lifters who want to build chest strength and balance out one side at a time.",
+ "instructions": [
+  "Set the cable to a low position and attach a single handle.",
+  "Lie back on the decline bench on the side you are training, with the handle at about chest height.",
+  "Hold the handle with one hand and keep your elbow tucked slightly below shoulder level.",
+  "Press the handle forward and up until your arm is almost straight, keeping your upper arm steady.",
+  "Pause briefly at full extension, then return the handle slowly to the chest.",
+  "Complete the set on one side, then switch arms."
+ ],
+ "cues": [
+  "Keep your shoulder blades pinned to the bench",
+  "Drive the handle forward, not up",
+  "Control the return, resisting the cable",
+  "Keep your torso still and your hips down"
+ ],
+ "common_mistakes": [
+  "Letting the shoulder roll forward off the bench",
+  "Using a weight that makes the torso twist",
+  "Bouncing the handle at the bottom",
+  "Flaring the elbow out wide"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "lower part of the chest"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "front of the shoulder"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side abdominal muscles",
+   "shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "single cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, moderate effort, free weights or machines",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and slower tempo. A one-arm press is lighter than a two-arm press at the same load. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.091,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.283,
+   "per_minute": 4.86
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or recent shoulder surgery; ask a physiotherapist first",
+   "Elbow tendon pain such as tennis or golfer's elbow",
+   "Recent chest or shoulder injury",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the shoulder blade pulled back and down against the bench rather than letting the shoulder roll forward.",
+   "Keep the hips and torso square; do not twist or arch the lower back to push the load.",
+   "Set the bench and cable height so the handle starts at chest level with the arm extended, not overstretched.",
+   "Control the handle on the way back so the cable does not snap the arm straight.",
+   "Use a weight you can control on every rep, and switch arms evenly."
+  ]
+ },
+ "progressions": [
+  "Increase cable load while keeping the same reps and form",
+  "Slow the lowering phase to 3 or 4 seconds",
+  "Add a longer pause at the chest",
+  "Move to a single-arm press with a half-kneeling stance to add core demand"
+ ],
+ "regressions": [
+  "Use a lighter cable load and a shallower decline",
+  "Perform the press on a flat bench",
+  "Use a resistance band anchored at chest height",
+  "Do the press with two arms on the cable to add stability"
+ ],
+ "alternatives": [
+  "Decline dumbbell press",
+  "Decline barbell bench press",
+  "Single-arm dumbbell floor press",
+  "Cable chest press with both arms",
+  "Push-up with feet elevated"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "triceps",
+  "decline",
+  "cable",
+  "unilateral",
+  "single arm",
+  "press",
+  "strength",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

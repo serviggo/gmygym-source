@@ -1,0 +1,193 @@
+{
+ "id": "0533",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_front_squat_0533",
+ "name": "Kettlebell front squat",
+ "aliases": [
+  "Goblet squat",
+  "Kettlebell goblet squat"
+ ],
+ "summary": "A squat holding a kettlebell at chest height that trains the quads and glutes while keeping the torso upright.",
+ "description": "The kettlebell front squat is a squat where you hold a kettlebell close to your chest, which shifts load forward and encourages an upright torso. It builds strength and muscle in the quads and glutes and is a good first squat for beginners or a useful accessory for lifters who want to improve squat depth and posture. Work within a range you can control.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and toes turned out slightly.",
+  "Hold the kettlebell with both hands in front of your chest, close to your body.",
+  "Brace your core and keep your chest up as you push your hips back and bend your knees.",
+  "Lower until your thighs are parallel to the floor, or as deep as you can keep your back neutral.",
+  "Drive through your heels to stand back up, squeezing your glutes at the top.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep the kettlebell close to your chest",
+  "Sit down between your heels",
+  "Keep your chest tall throughout",
+  "Push the knees out in line with your toes"
+ ],
+ "common_mistakes": [
+  "Letting the chest drop and the torso fold forward",
+  "Rising onto the toes or letting the heels lift",
+  "Letting the knees cave inward",
+  "Lowering past the depth you can control with a neutral back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front of the thighs"
+  ],
+  "secondary": [
+   "Buttocks",
+   "Back of the thighs",
+   "Calves"
+  ],
+  "stabilizers": [
+   "Deep abdominal muscles",
+   "Muscles along the spine",
+   "Shoulders"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, or kettlebell), vigorous effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with kettlebell weight and slower lowering. Count reps, not minutes, for sets. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.538,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.35,
+   "per_minute": 5.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back pain",
+   "Recent knee or hip surgery until cleared by a professional",
+   "Limited wrist or shoulder mobility that makes holding the bell at the chest uncomfortable",
+   "Pregnancy without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light kettlebell and add weight only when the rep form stays steady.",
+   "Keep the bell close to your chest and the elbows up so the torso stays upright.",
+   "Keep the whole foot, especially the heels, pressed into the floor.",
+   "Do not let the lower back round at the bottom; stop at the depth you can control.",
+   "Stand up slowly. Do not bounce out of the bottom of the squat.",
+   "Put the kettlebell down with control if you need to stop mid-set."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell or two kettlebells held in a front rack position",
+  "Pause front squat with a one to three second hold at the bottom",
+  "Front squat with a barbell in a front rack position",
+  "Front squat with a weight plate held at the chest"
+ ],
+ "regressions": [
+  "Goblet squat with a lighter kettlebell held at the chest",
+  "Box squat to a bench at a comfortable depth",
+  "Bodyweight squat with arms crossed over the chest"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Barbell front squat",
+  "Leg press",
+  "Hack squat",
+  "Smith machine squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "legs",
+  "quads",
+  "glutes",
+  "front squat",
+  "kettlebell",
+  "strength",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,180 @@
+{
+ "id": "1728",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_two_arm_tricep_kickback_1728",
+ "name": "Cable two arm tricep kickback",
+ "aliases": [
+  "Two arm cable tricep kickback",
+  "Cable two-arm triceps kickback",
+  "Two arm cable triceps extension kickback"
+ ],
+ "summary": "A two-arm cable exercise that straightens the elbows against resistance to train the back of the upper arm.",
+ "description": "You hold a cable handle in each hand and extend your forearms backwards while your upper arms stay still, which keeps tension on the triceps through the movement. It is a simple isolation exercise that suits lifters at any level who want constant tension on the triceps without heavy free weights. Keep the load moderate so the upper arms stay fixed and the elbows do not swing.",
+ "instructions": [
+  "Set the cable pulleys at about head height and attach a handle to each side.",
+  "Stand facing the machine with a slight bend at the knees and hinge forward a little at the hips.",
+  "Hold one handle in each hand with palms facing inwards and elbows bent to about 90 degrees, upper arms beside your torso.",
+  "Keep your upper arms still and straighten your forearms backwards until the arms are fully extended.",
+  "Pause briefly with the triceps fully contracted.",
+  "Slowly bend the elbows and return to the starting position under control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep the upper arms still against the sides of the torso.",
+  "Squeeze the triceps at the end of each rep.",
+  "Move only from the elbow joint.",
+  "Control the return rather than letting the weight pull the arms forward."
+ ],
+ "common_mistakes": [
+  "Swinging the upper arms or torso to move the weight.",
+  "Using too much load and losing the controlled tempo.",
+  "Letting the elbows drift out to the sides.",
+  "Stopping short of full elbow extension."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "anconeus"
+  ],
+  "stabilizers": [
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "a small muscle at the back of the elbow (anconeus)"
+  ],
+  "stabilizers": [
+   "the shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "cable handles"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort, free weights or machines",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Cost depends mostly on load and rest. Light stack and slow reps lower the MET toward 3.0. Heavier stacks and short rest push it toward 5.0.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.07,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.228,
+   "per_minute": 4.14
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow tendinopathy or recent elbow injury, unless cleared by a professional",
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Anyone with pain when extending the elbow under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep upper arms still and move only the forearms. Swinging the body or shoulders turns this into a momentum lift.",
+   "Use a light stack. Load comes from the cable, so heavy weight pulls the torso forward and strains the lower back.",
+   "Do not lock out the elbows hard at the end of each rep. Finish with a controlled extension and a short pause.",
+   "Keep a slight bend at the knees and a neutral spine, and do not lean forward."
+  ]
+ },
+ "progressions": [
+  "Add load gradually on the cable stack",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Single-arm cable kickback to add anti-rotation demand",
+  "Add a pause of 2 seconds at full extension"
+ ],
+ "regressions": [
+  "Use a lighter stack and focus on a full range of motion",
+  "Perform the movement with one hand while supporting the torso on a bench",
+  "Use a resistance band anchored at shoulder height instead of a cable"
+ ],
+ "alternatives": [
+  "Dumbbell triceps kickback",
+  "Cable overhead triceps extension",
+  "Cable triceps pushdown with rope attachment",
+  "Lying triceps extension with an ez bar"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "kickback",
+  "upper arms",
+  "beginner",
+  "constant tension"
+ ],
+ "source": "exercise-library"
+}

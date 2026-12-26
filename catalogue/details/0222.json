@@ -1,0 +1,179 @@
+{
+ "id": "0222",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_side_bend_0222",
+ "name": "Cable side bend",
+ "aliases": [
+  "Standing cable side bend",
+  "Cable lateral bend",
+  "Standing oblique cable crunch"
+ ],
+ "summary": "A standing lateral bend against a cable that trains the obliques and the side of the waist.",
+ "description": "Stand side-on to a low cable and bend sideways at the waist, lowering the handle toward the knee and then returning upright under control. It builds strength in the side abdominal wall and helps resist side bending under load. It suits lifters who want direct oblique work with light to moderate resistance and steady, controlled reps.",
+ "instructions": [
+  "Set a cable handle at the bottom of the pulley and stand side-on to the machine with feet shoulder-width apart.",
+  "Hold the handle with the hand furthest from the stack, arm straight down by your side.",
+  "Brace your core and keep your chest and hips facing forward.",
+  "Slowly bend sideways at the waist, lowering the handle toward your knee.",
+  "Pause briefly at the bottom, then return to the upright start under control.",
+  "Complete the set on one side, then switch sides and repeat."
+ ],
+ "cues": [
+  "Bend sideways, not forward",
+  "Keep hips square to the front",
+  "Slow lowering, controlled return"
+ ],
+ "common_mistakes": [
+  "Rotating or leaning forward instead of bending straight to the side",
+  "Using momentum to swing the weight",
+  "Letting the hips shift away from the cable"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "quadratus_lumborum"
+  ],
+  "stabilizers": [
+   "core",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side belly muscles (obliques)"
+  ],
+  "secondary": [
+   "Front belly muscles",
+   "Deep lower back side muscle"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Hip muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and slow lowering. Light loads and small pulls cost little more than standing.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.163,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.305,
+   "per_minute": 4.57
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current lower back pain or a recent back injury, until cleared by a professional",
+   "Known spinal disc problems or spinal stenosis, unless a clinician approves it"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips square and the torso in the side-bending plane. Do not lean forward or rotate.",
+   "Use a load you can control. Do not jerk the handle or let the weight stack drop.",
+   "Bend only as far as the waist moves cleanly, and stop before any pinching or pain.",
+   "Work both sides evenly and keep the same load on each."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Add a 2-second pause at the bottom of each rep",
+  "Hold a light dumbbell in the free hand to add load",
+  "Perform the side bend from a half-kneeling position for more stability demand"
+ ],
+ "regressions": [
+  "Perform the bodyweight standing side bend with no cable",
+  "Use a lighter cable load and a shorter range of motion",
+  "Do the side bend seated on a bench with feet supported"
+ ],
+ "alternatives": [
+  "Dumbbell side bend",
+  "Standing side bend with a dumbbell",
+  "Side plank",
+  "Suitcase carry"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "core",
+  "waist",
+  "cable",
+  "side bend",
+  "strength",
+  "standing"
+ ],
+ "source": "exercise-library"
+}

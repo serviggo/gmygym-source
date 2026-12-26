@@ -1,0 +1,178 @@
+{
+ "id": "1367",
+ "schema": "afitapp.movement/1",
+ "slug": "wide_grip_rear_pull_up_1367",
+ "name": "Wide grip rear pull-up",
+ "aliases": [
+  "Wide grip pull-up",
+  "Wide overhand pull-up",
+  "Wide pull-up"
+ ],
+ "summary": "A bodyweight pull-up on a wide overhand grip that pulls the body up toward the bar, mainly training the lats and upper back.",
+ "description": "You hang from a pull-up bar with a wide overhand grip and pull your body up until your chin clears the bar, guiding the elbows down and back. The wide grip shifts more of the work onto the lats and upper back than a shoulder-width pull-up does. It suits anyone building pulling strength who can control their own bodyweight, and it can be scaled with assistance or bands.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it overhand, with hands wider than shoulder-width.",
+  "Hang with arms fully extended and your body held straight, with feet off the floor.",
+  "Brace your core and pull your shoulder blades down and back to start the movement.",
+  "Pull your body up by driving your elbows down toward your upper chest until your chin is above the bar.",
+  "Pause briefly at the top, keeping your shoulders away from your ears.",
+  "Lower slowly under control until your arms are fully extended again, then repeat."
+ ],
+ "cues": [
+  "Pull your elbows down and back toward your ribs",
+  "Lead with your chest toward the bar",
+  "Keep your ribs down and core braced",
+  "Lower slowly for a full stretch at the bottom"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking to generate momentum",
+  "Pulling the head forward instead of bringing the chest to the bar",
+  "Pulling behind the neck, which strains the shoulders",
+  "Cutting the lowering short and not returning to full arm extension",
+  "Shrugging the shoulders up toward the ears at the top"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "teres_major"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rhomboids",
+   "rear_delts",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Broad back muscles (lats)",
+   "Teres major, a small muscle under the shoulder blade"
+  ],
+  "secondary": [
+   "Biceps at the front of the upper arm",
+   "Forearm muscles"
+  ],
+  "stabilizers": [
+   "Muscles between the shoulder blades",
+   "Rear shoulder muscles",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Slower lowering and full dead hangs raise the energy cost per rep. Adding a dip belt or weight vest increases it.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Elbow tendinopathy",
+   "Neck problems, since the rep pulls toward the back of the neck",
+   "Anyone who cannot yet do a controlled pull-up or dead hang"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pull to the upper chest, not behind the neck. Behind-neck pulling strains the shoulders and neck.",
+   "Start each rep from a full dead hang with the shoulders active, not shrugged up.",
+   "Avoid kipping or swinging, which shifts load onto the joints and reduces lat work.",
+   "Stop and seek advice if you feel sharp or pinching pain in the shoulder or elbow.",
+   "Check that the bar is secure before hanging from it."
+  ]
+ },
+ "progressions": [
+  "Weighted wide grip pull-up with a dip belt or weight vest",
+  "Slower tempo such as 4 seconds down with a pause at the bottom",
+  "Single-arm pull-up assisted by a towel or ring grip"
+ ],
+ "regressions": [
+  "Wide grip lat pulldown on a cable machine",
+  "Band-assisted wide grip pull-up using a resistance band",
+  "Negative wide grip pull-up, jumping or stepping to the top and lowering slowly"
+ ],
+ "alternatives": [
+  "Wide grip lat pulldown to the upper chest",
+  "Straight arm pulldown on a cable machine",
+  "Inverted row with a barbell or suspension trainer"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "pull-up",
+  "back",
+  "lats",
+  "bodyweight",
+  "upper body",
+  "wide grip",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

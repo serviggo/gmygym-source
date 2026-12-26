@@ -1,0 +1,178 @@
+{
+ "id": "1333",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_back_extension_with_arms_extended_1333",
+ "name": "Exercise ball back extension with arms extended",
+ "aliases": [
+  "Stability ball back extension",
+  "Swiss ball back extension",
+  "Ball back extension with arms extended"
+ ],
+ "summary": "A bodyweight move where you lie face down on a stability ball and lift your upper body, training the lower back and glutes.",
+ "description": "You lie face down over a stability ball with your hips on the ball and your arms reaching out in front of you. You lift your upper body by bending backwards at the spine, then lower it under control. It builds lower back and glute strength and suits people who can already hold a neutral back in a simple back extension. Because the ball is unstable, the range and load should stay modest.",
+ "instructions": [
+  "Sit on the stability ball and walk your feet forward until your hips rest on top of the ball with your body lying face down.",
+  "Place your feet firmly on the floor, optionally against a wall for support.",
+  "Extend your arms straight out in front of you with your palms facing down.",
+  "Brace your core and lift your upper body until your torso is in line with your legs.",
+  "Pause briefly at the top while keeping your back straight and your neck in line with your spine.",
+  "Lower your upper body slowly back to the starting position."
+ ],
+ "cues": [
+  "Lift from the lower back and glutes, not the neck",
+  "Keep the ribs down and the back long",
+  "Move slowly and keep the ball steady"
+ ],
+ "common_mistakes": [
+  "Hyperextending the lower back at the top of the lift",
+  "Looking up and jerking the neck",
+  "Bouncing or rolling on the ball instead of controlling the movement",
+  "Lifting too high beyond a neutral spine"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "spinal_erectors",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "muscles along the spine that straighten the back",
+   "the buttock muscles"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "muscles at the back of the shoulder"
+  ],
+  "stabilizers": [
+   "front abdominal muscles",
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., sit-ups, push-ups, pull-ups, back extensions), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so load does not change the cost. A slower tempo and longer pauses at the top raise the cost a little, and the effort rises with more reps.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Anyone with current or recent low back pain, disc problems, or spinal injury should check with a doctor or physiotherapist first.",
+   "Anyone with recent spine or abdominal surgery should avoid it until cleared.",
+   "Pregnant users should ask a professional before doing it."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only to the point where the back is straight and level with the legs. Do not arch or hyperextend the lower back.",
+   "Keep the neck in line with the spine. Look at the floor rather than craning the head up.",
+   "Keep the ball steady and your feet firmly braced against the wall before you start.",
+   "Move slowly. Stop if you feel sharp pain, numbness, or tingling."
+  ]
+ },
+ "progressions": [
+  "Hold the top position for longer, building up to 10 to 15 seconds.",
+  "Lift the arms overhead rather than straight forward.",
+  "Hold a light weight plate or medicine ball against the chest once the movement feels controlled.",
+  "Slow the lowering phase to 3 to 4 seconds."
+ ],
+ "regressions": [
+  "Keep the arms by the sides or resting on the ball, not extended.",
+  "Reduce the range so only the upper back lifts slightly.",
+  "Do the same movement lying face down on a mat without the ball."
+ ],
+ "alternatives": [
+  "hyperextension bench back extension",
+  "prone back extension on a mat",
+  "superman hold on a mat",
+  "bird dog"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lower back",
+  "glutes",
+  "hamstrings",
+  "stability ball",
+  "bodyweight",
+  "posterior chain",
+  "beginner",
+  "core"
+ ],
+ "source": "exercise-library"
+}

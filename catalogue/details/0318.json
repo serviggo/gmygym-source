@@ -1,0 +1,186 @@
+{
+ "id": "0318",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_curl_0318",
+ "name": "Dumbbell incline curl",
+ "aliases": [
+  "Incline dumbbell curl",
+  "Incline bench dumbbell curl"
+ ],
+ "summary": "A seated curl on a 45-degree incline bench that stretches the biceps at the bottom and works them through a full range of elbow bending.",
+ "description": "You sit back on an incline bench with your arms hanging behind your body, then curl both dumbbells up toward your shoulders. The incline puts the biceps in a stretched position at the start, which makes this a useful movement for building arm size and strength through a long range. It suits anyone who already curls comfortably and wants more emphasis on the lower part of the range.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and sit back on it holding a dumbbell in each hand, palms facing forward.",
+  "Let your upper arms rest against the bench and allow your elbows to hang down so your arms are fully extended.",
+  "Keeping your upper arms still, exhale and curl both dumbbells up by bending at the elbows.",
+  "Continue until your forearms are close to vertical and the dumbbells reach about shoulder level with the biceps fully contracted.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and slowly lower the dumbbells back to the fully extended starting position."
+ ],
+ "cues": [
+  "Keep your upper arms pressed against the bench",
+  "Let the arms fully stretch at the bottom",
+  "Curl up and squeeze at the top",
+  "Lower slowly, about three seconds"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the bench to swing the weight up",
+  "Rocking the torso backward to get the dumbbells moving",
+  "Stopping the lowering phase short of full arm extension",
+  "Letting the shoulders roll forward at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm",
+   "the muscle lying under the biceps near the elbow"
+  ],
+  "secondary": [
+   "the thick muscle along the outer forearm",
+   "the forearm muscles that grip"
+  ],
+  "stabilizers": [
+   "the front of the shoulders"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal machine, hammer strength)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Load and tempo change the cost. Heavier dumbbells and slower reps raise it a little, so treat the figure as an estimate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.411,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.333,
+   "per_minute": 5.26
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear",
+   "Elbow or shoulder pain that worsens with curling",
+   "Shoulder problems that make the arms-back position uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms resting on the pad and do not let the elbows drift forward or swing the torso to lift the weight.",
+   "Lower slowly. The stretch at the bottom is where the biceps are loaded most, so control it rather than dropping the weights.",
+   "Keep the wrists straight and do not let them bend back under load.",
+   "Stop short of full lockout at the bottom if the elbows feel strained.",
+   "Choose a weight you can control through the full range before adding load."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Perform single-arm incline curls",
+  "Add a pause at the top with a firm squeeze"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Reduce the bench angle to make the movement easier",
+  "Perform standing dumbbell curls",
+  "Perform seated cable curls"
+ ],
+ "alternatives": [
+  "Standing dumbbell curl",
+  "Hammer curl",
+  "Preacher curl",
+  "Barbell curl",
+  "Cable curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "curl",
+  "incline",
+  "dumbbell",
+  "arms",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

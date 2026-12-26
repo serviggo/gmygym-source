@@ -1,0 +1,194 @@
+{
+ "id": "0307",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_decline_twist_fly_0307",
+ "name": "Dumbbell decline twist fly",
+ "aliases": [
+  "Decline dumbbell fly",
+  "Decline dumbbell flye",
+  "Decline dumbbell twist flye"
+ ],
+ "summary": "A decline chest fly with a wrist rotation that trains the chest by bringing the arms together in a wide arc.",
+ "description": "You lie on a decline bench and lower two dumbbells out to the sides in a wide arc, turning the palms as you go, then bring them back over the chest. It targets the chest, with extra emphasis on the lower chest because of the decline angle. It suits lifters who already know a basic dumbbell fly and can control the stretch without strain in the shoulders.",
+ "instructions": [
+  "Set a bench to a decline angle and lie on it with your head lower than your hips, holding one dumbbell in each hand.",
+  "Press the dumbbells up over your chest with palms facing each other and elbows slightly bent.",
+  "Lower the dumbbells out to the sides in a wide arc, keeping the elbows slightly bent.",
+  "Turn the wrists so the palms face forward as the dumbbells reach the bottom, where you feel a stretch across the chest.",
+  "Reverse the motion and bring the dumbbells back up in the same arc, turning the palms back to face each other.",
+  "Squeeze the chest at the top, then repeat for the set."
+ ],
+ "cues": [
+  "Keep a soft bend in the elbows throughout",
+  "Move in a wide arc, not a press",
+  "Stop where the stretch is comfortable",
+  "Squeeze the chest to bring the weights together"
+ ],
+ "common_mistakes": [
+  "Bending the elbows so much that the movement turns into a press",
+  "Lowering too far and straining the front of the shoulders",
+  "Swinging the weights or using momentum",
+  "Rotating the wrists too early so the grip shifts before the bottom of the movement"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Lower part of the chest"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Back of the upper arms"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles",
+   "Forearms"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Load changes the cost little because the movement is mostly controlled stretching and squeezing. Heavier dumbbells and longer pauses at the bottom raise the effort. Body weight affects the total, not the MET.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.512,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.358,
+   "per_minute": 5.65
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent pectoral muscle or tendon tear",
+   "Shoulder instability or history of dislocation",
+   "High blood pressure or heart conditions, since the head-down position raises pressure in the head",
+   "Glaucoma or retinal problems",
+   "Pregnancy",
+   "Anyone who cannot safely get onto and off a decline bench with dumbbells"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Keep a soft bend in the elbows throughout so the load rests on the chest, not the joints.",
+   "Stop the lowering short of the point where you feel sharp pain or the shoulder rolls forward.",
+   "Have a spotter hand the dumbbells up to start, and return them to the floor at the end.",
+   "Get up from the decline slowly to avoid dizziness from the head-down position.",
+   "Use a weight you can control on the way down; dropping dumbbells onto the chest or face is the main risk.",
+   "Keep the wrist twist small and smooth so the grip stays secure."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping the range controlled",
+  "Add a 2-second pause at the stretched bottom position",
+  "Slow the lowering phase to 4 seconds",
+  "Use a steeper decline bench to change the angle of loading"
+ ],
+ "regressions": [
+  "Dumbbell fly on a flat bench",
+  "Dumbbell fly on a low incline bench",
+  "Lighter dumbbells with a shorter range of motion",
+  "Cable crossover with light resistance"
+ ],
+ "alternatives": [
+  "Flat dumbbell fly",
+  "Incline dumbbell fly",
+  "Cable crossover",
+  "Pec deck fly",
+  "Decline dumbbell press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "fly",
+  "decline",
+  "dumbbell",
+  "isolation",
+  "upper chest stretch",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

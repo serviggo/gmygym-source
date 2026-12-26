@@ -1,0 +1,173 @@
+{
+ "id": "0469",
+ "schema": "afitapp.movement/1",
+ "slug": "groin_crunch_0469",
+ "name": "Groin crunch",
+ "aliases": [
+  "Knee tuck crunch",
+  "Knee to chest crunch",
+  "Lying knee raise crunch"
+ ],
+ "summary": "A lying core exercise where you curl the chest and knees together to train the abs and hip flexors.",
+ "description": "You lie on your back and lift your chest and legs at the same time until your knees come toward your chest, then lower under control. It builds abdominal strength and works the hip flexors that help draw the thighs up. It suits people with a basic level of core control who can keep the lower back settled on the floor, and it can be made easier by bending the knees less or lifting only the shoulders.",
+ "instructions": [
+  "Lie flat on your back on a mat with your knees bent and feet flat on the floor.",
+  "Place your fingertips lightly behind your head with your elbows pointing out to the sides.",
+  "Brace your abs and lift your shoulders and legs off the floor, bringing your knees toward your chest.",
+  "Pause briefly at the top while keeping your lower back in contact with the floor.",
+  "Lower your shoulders and legs slowly back to the starting position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Pull the ribs down toward the hips",
+  "Lift with the abs, not the neck",
+  "Keep the lower back gently pressed to the floor",
+  "Lower slowly for the same time you lifted"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands",
+  "Swinging the legs or using momentum",
+  "Arching the lower back off the floor as the legs rise",
+  "Holding the breath instead of exhaling on the way up"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The front abdominal wall muscles that bend the spine forward",
+   "The core abs"
+  ],
+  "secondary": [
+   "The hip flexor muscles that lift the thighs",
+   "The deep hip muscle that lifts the thigh"
+  ],
+  "stabilizers": [
+   "The deep belt-like abdominal muscle that stiffens the trunk",
+   "The side abdominal muscles that keep the trunk steady"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Body weight only, so load does not change the cost. Slower lowering and pauses at the top raise the cost somewhat. Holding a light weight on the chest or ankles would add a little.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.295
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current lower back pain or a disc problem; ask a physiotherapist first",
+   "Recent abdominal surgery or a hernia, unless cleared by a doctor",
+   "Hip flexor or groin strain; keep the range comfortable",
+   "Late pregnancy or any pregnancy-related back or pelvic pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back gently pressed into the floor and stop the range where it lifts off.",
+   "Do not swing the legs or yank the neck; lead with the abs and keep hands light behind the head.",
+   "Exhale as the knees come up and lower slowly rather than dropping the legs.",
+   "Keep the feet and hips controlled so the hip flexors do the work, not momentum."
+  ]
+ },
+ "progressions": [
+  "Hanging knee raise",
+  "Lying leg raise with straight legs",
+  "Decline bent-knee leg raise",
+  "Captains chair knee raise with a pause"
+ ],
+ "regressions": [
+  "Heel slides with a shorter range",
+  "Knees bent with feet kept off the floor only a few centimetres",
+  "Crunch with the knees pulled in and the lower back pressed down"
+ ],
+ "alternatives": [
+  "Reverse crunch",
+  "Hanging knee raise",
+  "Lying leg raise",
+  "Ab wheel rollout from the knees"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "hip flexors",
+  "core",
+  "bodyweight",
+  "floor",
+  "lower abs",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

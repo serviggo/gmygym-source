@@ -1,0 +1,192 @@
+{
+ "id": "0216",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_seated_shoulder_internal_rotation_0216",
+ "name": "Cable seated shoulder internal rotation",
+ "aliases": [
+  "Seated cable internal rotation",
+  "Seated cable shoulder internal rotation",
+  "Cable seated internal rotator"
+ ],
+ "summary": "A seated cable exercise where the upper arm turns inward against resistance, training the rotator cuff and the muscles that control the shoulder.",
+ "description": "You sit facing a cable machine and turn one arm inward, drawing the handle across the body while the upper arm stays close to horizontal. It targets the small rotator cuff muscles that stabilise the shoulder joint, which helps with shoulder control, balance of the front and back of the shoulder, and recovery work. It suits lifters who want to build shoulder stability or support overhead and pressing work, and it is usually done with light load and high control.",
+ "instructions": [
+  "Sit on a bench or chair facing the cable machine with your feet flat on the floor.",
+  "Set the cable at about waist or chest height and hold the handle with your working arm straight out in front of you, parallel to the floor.",
+  "Keep your elbow slightly bent and draw your shoulder blades back and down.",
+  "Slowly rotate your forearm inward, moving the handle across towards the centre of your body.",
+  "Pause briefly at the end of the range, keeping the upper arm still.",
+  "Slowly return to the start position under control.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep the upper arm pinned to the side of the body and still.",
+  "Move only the forearm, from the shoulder.",
+  "Control the return rather than letting the weight pull you back.",
+  "Keep the shoulder blades set down and back throughout."
+ ],
+ "common_mistakes": [
+  "Using too much weight and swinging the arm or leaning the torso.",
+  "Letting the upper arm drift away from the body or lift up.",
+  "Shrugging the shoulder up towards the ear.",
+  "Rushing the return, which removes the control the exercise is for."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "shoulder_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "rotator_cuff",
+   "subscapularis"
+  ],
+  "secondary": [
+   "front_delts",
+   "pecs",
+   "teres_major"
+  ],
+  "stabilizers": [
+   "rhomboids",
+   "mid_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the rotator cuff muscles at the back of the shoulder joint",
+   "the subscapularis, the rotator cuff muscle on the front of the shoulder blade"
+  ],
+  "secondary": [
+   "the front of the shoulder",
+   "the chest muscles",
+   "the large muscle along the side of the shoulder blade"
+  ],
+  "stabilizers": [
+   "the muscles between the shoulder blades",
+   "the upper back muscles that hold the shoulder blades in place"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light cable load gives a small energy cost. Heavier loads or faster reps raise it only slightly, since the working muscles are small.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.183,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.275,
+   "per_minute": 4.86
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Shoulder pain that persists during or after the movement",
+   "Shoulder instability or a history of dislocation, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light load. This exercise builds control, not strength, so heavy weight adds risk without benefit.",
+   "Keep the elbow still and the shoulder blades back and down. Do not let the shoulder shrug or the torso twist to move the handle.",
+   "Stop if you feel sharp or pinching pain in the front or top of the shoulder.",
+   "Move slowly through the whole range, especially on the return."
+  ]
+ },
+ "progressions": [
+  "Add a little resistance in small steps while keeping clean form",
+  "Slow the lowering phase and add a longer pause at the end of the movement",
+  "Progress to a standing cable internal rotation or a dumbbell internal rotation on a bench"
+ ],
+ "regressions": [
+  "Use a lighter cable setting or a bodyweight arm position with no load",
+  "Perform the movement with a resistance band anchored at waist height",
+  "Shorten the range of motion to the pain-free part of the movement"
+ ],
+ "alternatives": [
+  "Resistance band internal rotation",
+  "Standing cable internal rotation",
+  "Dumbbell internal rotation lying on the side",
+  "Cable external rotation for balance of the rotator cuff"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulder",
+  "rotator cuff",
+  "internal rotation",
+  "cable",
+  "seated",
+  "rehab",
+  "control",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

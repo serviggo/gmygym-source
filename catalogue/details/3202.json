@@ -1,0 +1,167 @@
+{
+ "id": "3202",
+ "schema": "afitapp.movement/1",
+ "slug": "half_sit_up_male_3202",
+ "name": "Half sit-up (male)",
+ "aliases": [
+  "Half crunch",
+  "Partial sit-up",
+  "Half situp"
+ ],
+ "summary": "A partial sit-up that lifts the upper body to about 45 degrees to train the abdominal muscles.",
+ "description": "The half sit-up is a body-weight trunk flexion done from lying on your back with knees bent and feet flat. You curl the upper body forward to roughly half height, pause, then lower under control, keeping the abs working throughout. It suits beginners and anyone who wants a gentler core exercise than a full sit-up, or who needs to limit spinal range.",
+ "instructions": [
+  "Lie on your back on a mat with your knees bent and feet flat on the floor.",
+  "Place your hands lightly behind your head, elbows pointing out to the sides.",
+  "Brace your abs and lift your shoulders and upper back off the floor, curling forward until your torso is about 45 degrees from the ground.",
+  "Pause briefly at the top while keeping your lower back in contact with the floor.",
+  "Lower your upper body slowly back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead the movement with your ribs, not your head.",
+  "Keep your neck relaxed and your chin slightly tucked.",
+  "Exhale as you curl up and lower with control."
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands.",
+  "Lifting too high and turning it into a full sit-up.",
+  "Dropping back quickly instead of lowering with control.",
+  "Letting the feet lift off the floor."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The front abdominal wall (six-pack muscle)"
+  ],
+  "secondary": [
+   "The hip flexors at the front of the hips"
+  ],
+  "stabilizers": [
+   "The deep corset-like abdominal muscle",
+   "The side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, abdominal exercises",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so no added load. A slower, controlled tempo raises the energy cost a little; rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent abdominal or hernia surgery, ask a doctor first",
+   "Later stages of pregnancy, ask a professional first",
+   "Existing neck or lower back pain, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hands light behind the head and do not pull on the neck.",
+   "Lift with the abs, not by swinging the torso up.",
+   "Keep feet flat on the floor and breathe out as you rise.",
+   "Stop if you feel sharp pain in the back or neck."
+  ]
+ },
+ "progressions": [
+  "Full sit-up",
+  "Sit-up holding a weight plate or dumbbell on the chest",
+  "Decline bench sit-up",
+  "Slow sit-up with a pause at the top for 2 seconds"
+ ],
+ "regressions": [
+  "Abdominal crunch with hands across the chest",
+  "Crunch with hands resting on the thighs",
+  "Supported crunch with a pillow under the head"
+ ],
+ "alternatives": [
+  "Abdominal crunch",
+  "Cable crunch",
+  "Dead bug",
+  "Reverse crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "midsection",
+  "floor",
+  "beginner",
+  "bodyweight",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

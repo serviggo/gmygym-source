@@ -1,0 +1,172 @@
+{
+ "id": "2802",
+ "schema": "afitapp.movement/1",
+ "slug": "twisted_leg_raise_2802",
+ "name": "Twisted leg raise",
+ "aliases": [
+  "Lying twisted leg raise",
+  "Hip twist leg raise",
+  "Alternating twisted leg raise"
+ ],
+ "summary": "A lying leg raise with a hip twist that alternates sides, training the abs and obliques.",
+ "description": "You lie on your back, lift straight legs toward the ceiling, then twist the hips so the legs travel toward the opposite shoulder. The movement combines hip flexion with a controlled rotation of the trunk, which builds strength in the lower abs and obliques. It suits people who already manage basic leg raises with control and want a rotational core challenge. Keep the lower back gently supported and reduce the range if the twist causes any strain.",
+ "instructions": [
+  "Lie flat on your back on a mat with your legs straight and your arms by your sides.",
+  "Place your hands under your glutes or lower back for support.",
+  "Brace your abs and lift both legs off the floor, keeping them straight.",
+  "Twist your hips to one side, guiding your legs toward the opposite shoulder without letting them drop.",
+  "Pause briefly, then return your legs to the centre and lower them with control to just above the floor.",
+  "Repeat the twist to the other side to complete one rep."
+ ],
+ "cues": [
+  "Press your lower back gently into the floor throughout",
+  "Rotate from the hips and ribs, not by swinging the legs",
+  "Lower slowly, keeping the legs straight",
+  "Keep the movement smooth and controlled"
+ ],
+ "common_mistakes": [
+  "Swinging the legs to create momentum",
+  "Letting the lower back arch off the floor",
+  "Lowering the legs too far when the back starts to lift",
+  "Rushing the twist instead of controlling each side"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_rotation",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "obliques"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front abdominal muscles (six-pack)",
+   "Side waist muscles (obliques)"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hips",
+   "Deep hip flexor muscle (iliopsoas)"
+  ],
+  "stabilizers": [
+   "Deep corset-like abdominal muscle",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, abdominal crunches), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so load adds nothing. Slow lowering and a pause at the top raise the cost. Count each leg raise with its twist as one rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or disc problems, unless cleared by a professional",
+   "Hip flexor or groin strain",
+   "Recent abdominal surgery or an abdominal or inguinal hernia",
+   "Later stages of pregnancy or diastasis recti, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Press the lower back into the floor and stop lowering the legs before the back arches off the mat.",
+   "Keep the legs controlled. Do not swing them or use momentum to raise them.",
+   "Twist gently from the hips and keep the shoulders on the floor.",
+   "Stop if you feel sharp pain in the lower back or hips."
+  ]
+ },
+ "progressions": [
+  "Hanging twisted leg raise from a pull up bar or captain's chair",
+  "Twisted leg raise with ankle weights",
+  "Twisted leg raise with a slow three second lower and a longer pause at the top"
+ ],
+ "regressions": [
+  "Bent knee twisted leg raise with knees drawn toward the chest",
+  "Lying knee tuck with a small hip twist",
+  "Heel slides with a small hip twist, legs kept low to the floor"
+ ],
+ "alternatives": [
+  "Russian twist",
+  "Hanging leg raise",
+  "Bicycle crunch",
+  "Lying leg raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "lying",
+  "bodyweight",
+  "hip flexors",
+  "rotation"
+ ],
+ "source": "exercise-library"
+}

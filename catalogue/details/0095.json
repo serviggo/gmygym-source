@@ -1,0 +1,184 @@
+{
+ "id": "0095",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_shrug_0095",
+ "name": "Barbell shrug",
+ "aliases": [
+  "Barbell shrugs",
+  "Bar shrug"
+ ],
+ "summary": "A pulling movement where you lift your shoulders straight up while holding a barbell, training the upper trapezius.",
+ "description": "The barbell shrug is a simple movement where you hold a loaded bar at your sides and raise your shoulders toward your ears. It mainly builds the upper traps, which help give the upper back and neck base their thick look and support heavy pulling and carrying. It suits lifters at any level who want to add upper back size or strengthen the muscles that support the shoulders.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold a barbell in front of your thighs with an overhand grip.",
+  "Let the bar hang with your arms straight and your shoulder blades relaxed down.",
+  "Lift your shoulders straight up toward your ears as high as you can, keeping your arms straight.",
+  "Pause briefly at the top while squeezing your upper traps.",
+  "Slowly lower your shoulders back to the starting position under control.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Lift straight up, not forward or back",
+  "Keep your arms straight and loose",
+  "Pause at the top for a moment",
+  "Lower slowly, feeling the stretch"
+ ],
+ "common_mistakes": [
+  "Rolling the shoulders backward or forward in circles",
+  "Bending the elbows to lift the bar",
+  "Using a load so heavy that the body swings or the back rounds",
+  "Bouncing the weight instead of pausing at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shrug",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "upper_traps"
+  ],
+  "secondary": [
+   "levator_scapulae",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the upper part of the trapezius, the large muscle across the upper back and top of the shoulders"
+  ],
+  "secondary": [
+   "the muscle running from the neck to the shoulder blade",
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the forearm muscles that hold the bar"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells) or Nautilus or Universal-type",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with bar load and with the pause at the top. Light bars with high reps cost less per set than heavy sets of fewer reps.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.077,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.266,
+   "per_minute": 4.99
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Neck pain or cervical problems",
+   "Recent shoulder or upper back injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift straight up and down, do not roll the shoulders in circles, which can pinch the shoulder joint.",
+   "Keep the spine tall and avoid leaning back or hunching forward to get the bar moving.",
+   "Do not jerk the weight up; keep the movement slow and controlled.",
+   "Keep the neck neutral and do not push the head forward to meet the shoulders.",
+   "Choose a load that you can control through the full range, and drop the bar gently at the end of the set."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the full range and a pause at the top",
+  "Use a heavier barbell with a 2-second hold at the top",
+  "Perform paused shrugs with a 3 to 5 second squeeze at the top",
+  "Add a farmer's carry with heavy weights to build grip and upper back endurance"
+ ],
+ "regressions": [
+  "Use dumbbells held at the sides for a lighter, more natural path",
+  "Perform bodyweight shrugs with arms straight and no load",
+  "Use a light barbell or an empty bar to learn the movement"
+ ],
+ "alternatives": [
+  "Dumbbell shrug",
+  "Trap bar shrug",
+  "Cable shrug",
+  "Farmer's carry",
+  "Seated dumbbell shrug"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shrug",
+  "traps",
+  "upper traps",
+  "back",
+  "barbell",
+  "strength",
+  "beginner",
+  "isolation",
+  "neck and shoulders"
+ ],
+ "source": "exercise-library"
+}

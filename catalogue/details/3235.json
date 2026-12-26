@@ -1,0 +1,191 @@
+{
+ "id": "3235",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_assisted_inverse_leg_curl_3235",
+ "name": "Cable assisted inverse leg curl",
+ "aliases": [
+  "Prone cable leg curl",
+  "Cable hamstring curl",
+  "Lying cable leg curl"
+ ],
+ "summary": "A face-down cable leg curl that isolates the hamstrings by bending the knees against steady resistance.",
+ "description": "You lie face down on a bench with an ankle attachment on a low cable and curl your heels toward your glutes. The cable keeps tension on the hamstrings through the whole range, which makes it a good isolation exercise for building the back of the thigh and for knee control. It suits lifters of most levels who want a controlled hamstring movement without heavy hip or back loading.",
+ "instructions": [
+  "Set the cable machine to its lowest setting and attach the ankle strap to your ankles.",
+  "Lie face down on the bench with your hips on the pad and your legs straight.",
+  "Hold the bench handles to keep your upper body still.",
+  "Exhale and curl your heels up toward your glutes by bending your knees.",
+  "Pause briefly at the top while squeezing your hamstrings.",
+  "Inhale and slowly lower your legs back to the start without letting the weight drop."
+ ],
+ "cues": [
+  "Keep your hips pinned to the bench",
+  "Drive the heels toward the glutes",
+  "Lower slowly for two to three seconds",
+  "Squeeze the hamstrings at the top"
+ ],
+ "common_mistakes": [
+  "Lifting the hips off the pad to swing the weight",
+  "Using momentum instead of controlled knee bend",
+  "Letting the weight stack crash down on the return",
+  "Rotating the feet or hips out of line"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "knee_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "secondary": [
+   "calves",
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "gluteus_maximus",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the thigh (hamstrings)",
+   "Outer back thigh muscle (biceps femoris)",
+   "Inner back thigh muscles (semitendinosus and semimembranosus)"
+  ],
+  "secondary": [
+   "Calf muscles",
+   "Main calf muscle (gastrocnemius)"
+  ],
+  "stabilizers": [
+   "Main buttock muscle (gluteus maximus)",
+   "Muscles along the spine (erectors)"
+  ]
+ },
+ "body_parts": [
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "ankle strap"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight, bench, nautilus or universal-type",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Load is the cable stack weight, so the energy cost rises mainly with heavier stacks and slower tempo. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.308,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.345,
+   "per_minute": 5.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips"
+  ],
+  "contraindications": [
+   "Anyone with a recent hamstring strain or tear should ask a professional first",
+   "Anyone with knee pain or a recent knee injury should check with a physiotherapist before loading the knee through a curl",
+   "People with lower back pain should keep the pelvis flat on the bench and may need to skip the exercise if it aggravates their back"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips and pelvis pressed into the bench and do not lift them to gain range",
+   "Use a controlled lift and lowering, not momentum or jerking the stack",
+   "Choose a weight that lets you finish every rep with good form",
+   "Make sure the ankle strap is secure and sits above the ankle bone to avoid slipping"
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack weight in small steps",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Perform one leg at a time to increase the load on each hamstring",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Reduce the cable stack weight",
+  "Use a shorter range of motion while keeping control",
+  "Perform the movement with a light weight and focus on the squeeze at the top"
+ ],
+ "alternatives": [
+  "lying leg curl",
+  "seated leg curl",
+  "stability ball leg curl",
+  "nordic hamstring curl",
+  "romanian deadlift"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "hamstrings",
+  "leg curl",
+  "cable",
+  "isolation",
+  "knee flexion",
+  "bench",
+  "beginner",
+  "low impact"
+ ],
+ "source": "exercise-library"
+}

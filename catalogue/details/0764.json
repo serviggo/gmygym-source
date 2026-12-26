@@ -1,0 +1,186 @@
+{
+ "id": "0764",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_reverse_grip_press_0764",
+ "name": "Smith reverse-grip press",
+ "aliases": [
+  "Smith underhand press",
+  "Reverse-grip smith bar press"
+ ],
+ "summary": "A pressing movement done with an underhand grip on a Smith machine bar that trains the chest, front shoulders and triceps.",
+ "description": "You press a fixed bar on a Smith machine with palms facing you, lowering it to chest height and driving it back out. The underhand grip shifts some work toward the upper chest and triceps compared with an overhand press. It suits lifters who want a controlled pressing movement with a guided bar path.",
+ "instructions": [
+  "Set the Smith machine bar to chest height and load the plates evenly on both sides.",
+  "Stand facing the bar with your feet about shoulder-width apart and a slight bend in your knees.",
+  "Grip the bar with an underhand (reverse) grip, hands a little wider than shoulder-width.",
+  "Unhook the bar and step back so your arms are extended in front of you with the bar at chest level.",
+  "Lower the bar slowly to your upper chest while keeping your elbows tucked in.",
+  "Pause briefly at the bottom, then press the bar back up to the starting position.",
+  "Re-rack the bar on the safety catches once the set is finished."
+ ],
+ "cues": [
+  "Keep your chest up and shoulder blades pulled back.",
+  "Lower the bar under control to the upper chest.",
+  "Keep elbows at roughly 45 degrees to your torso.",
+  "Drive the bar up and slightly back toward your face."
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide, which strains the shoulders.",
+  "Bouncing the bar off the chest instead of pausing.",
+  "Bending the wrists back under load.",
+  "Stepping too far from the bar, which makes the set unstable."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper chest",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "shoulder rotator cuff"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, body building, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and rest is short. Reverse grip shifts more work to the upper chest and triceps, not extra energy.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.25,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.349,
+   "per_minute": 5.81
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a rotator cuff injury",
+   "Recent pectoral muscle tear",
+   "Unstable or painful shoulder or elbow joints",
+   "Anyone recovering from elbow tendon problems should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the smith safety catches just below the bottom of the bar path so the bar can be stopped safely.",
+   "Use the underhand grip named in the exercise, not the overhand grip in the instructions, and keep the wrists straight.",
+   "Lower the bar under control to the upper chest and do not bounce it off the chest.",
+   "Keep the elbows at a comfortable angle and avoid flaring them wide.",
+   "Choose a load you can control fully; stop the set if form breaks down."
+  ]
+ },
+ "progressions": [
+  "Incline reverse-grip smith press",
+  "Add a pause of two seconds at the chest",
+  "Increase load while keeping full control"
+ ],
+ "regressions": [
+  "Reduce the load and use a shorter range of motion",
+  "Dumbbell reverse-grip floor press"
+ ],
+ "alternatives": [
+  "Barbell reverse-grip bench press",
+  "Dumbbell floor press",
+  "Close-grip bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "triceps",
+  "shoulders",
+  "reverse grip",
+  "press",
+  "smith machine",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

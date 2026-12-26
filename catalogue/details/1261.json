@@ -1,0 +1,189 @@
+{
+ "id": "1261",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_decline_press_1261",
+ "name": "Cable decline press",
+ "aliases": [
+  "Decline cable chest press",
+  "Cable lower chest press"
+ ],
+ "summary": "A seated pressing movement done on a decline bench against a cable, targeting the lower chest.",
+ "description": "The cable decline press pushes two handles away from the chest while seated on a decline bench, with the cable set at chest height. It mainly builds the lower chest, with the front shoulders and triceps helping. It suits lifters who want a controlled pressing exercise that keeps constant tension on the chest.",
+ "instructions": [
+  "Set the cable to chest height and attach the handles.",
+  "Sit on the decline bench facing the cable machine, with your back against the pad.",
+  "Grasp both handles with an overhand grip at chest level.",
+  "Keep your feet flat on the floor and your back against the bench.",
+  "Push the handles away from your chest until your arms are almost fully extended.",
+  "Pause briefly, then slowly return the handles to the starting position."
+ ],
+ "cues": [
+  "Drive the handles down and forward toward your lower chest",
+  "Keep your shoulder blades pulled back and down",
+  "Control the return, do not let the weight pull your arms back"
+ ],
+ "common_mistakes": [
+  "Lifting the hips off the bench or arching the lower back",
+  "Letting the elbows flare out wide and strain the shoulders",
+  "Using momentum instead of controlled reps",
+  "Setting the handles too high or too low for the decline angle"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "lower part of the chest"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "muscles along the side of the ribcage",
+   "rotator cuff muscles of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable handles"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "decline bench"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell) or resistance machines",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.159,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.308,
+   "per_minute": 5.28
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent shoulder or chest injury, unless cleared by a professional",
+   "Anyone with uncontrolled high blood pressure should ask a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back and head pressed against the bench throughout the set.",
+   "Set the bench to a shallow decline so the handles start at chest level without strain.",
+   "Do not lock out the elbows hard at the end of the press.",
+   "Control the return to the start rather than letting the stack pull the handles back.",
+   "Keep feet flat on the floor for stability and stop if the shoulders pinch or ache."
+  ]
+ },
+ "progressions": [
+  "Increase cable load in small steps while keeping the tempo controlled",
+  "Use a slower lowering phase of 3 to 4 seconds",
+  "Perform single-arm cable decline presses to challenge core stability",
+  "Add a longer pause at full extension"
+ ],
+ "regressions": [
+  "Reduce cable load and focus on a full, smooth range of motion",
+  "Use a shallower decline angle",
+  "Perform the movement with a lighter tempo until the pattern feels stable"
+ ],
+ "alternatives": [
+  "Decline dumbbell press",
+  "Decline barbell bench press",
+  "Cable chest press",
+  "Chest press machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "lower chest",
+  "cable",
+  "decline",
+  "press",
+  "triceps",
+  "shoulders",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

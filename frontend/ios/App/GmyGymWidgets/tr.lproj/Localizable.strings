@@ -1,0 +1,20 @@
+/* Written by ios/ci/widget-strings.mjs: change it there. */
+"Today’s workout" = "Bugünün antrenmanı";
+"Your plan for today, the week ahead and your streak." = "Bugünkü planın, önündeki hafta ve serin.";
+"Streak" = "Seri";
+"Weeks in a row with a workout." = "Antrenmanlı art arda haftalar.";
+"Open gmygym once to see your plan here." = "Planını burada görmek için gmygym’i bir kez aç.";
+"What to show" = "Ne gösterilsin";
+"And beside it" = "Ve yanında";
+"Week streak" = "Hafta serisi";
+"Weight goal" = "Kilo hedefi";
+"This week" = "Bu hafta";
+"Next workout" = "Sonraki antrenman";
+"Records" = "Rekorlar";
+"Volume" = "Hacim";
+"Your streak, weight goal, week, next workout, records or volume. You pick." = "Serin, kilo hedefin, haftan, sonraki antrenmanın, rekorların ya da hacmin. Sen seç.";
+"Pick what the widget shows." = "Widget’ın ne göstereceğini seç.";
+"Challenges" = "Görevler";
+"Water and caffeine" = "Su ve kafein";
+"Today’s water against your target, your caffeine, and a glass or a coffee in one tap." = "Bugünkü suyun hedefine göre, kafeinin ve tek dokunuşla bir bardak su ya da bir kahve.";
+"Open gmygym once to see your water here." = "Suyunu burada görmek için gmygym’i bir kez aç.";

@@ -1,0 +1,175 @@
+{
+ "id": "3433",
+ "schema": "afitapp.movement/1",
+ "slug": "swimmer_kicks_v_2_male_3433",
+ "name": "Swimmer kicks v. 2 (male)",
+ "aliases": [
+  "Prone flutter kick",
+  "Swimmer kick",
+  "Superman flutter kick"
+ ],
+ "summary": "A face-down flutter kick with the chest and legs lifted off the floor, trains the glutes and lower back.",
+ "description": "The body lies face down and lifts the chest and legs off the floor, then kicks the legs up and down in a small, fast swimming motion. It is a bodyweight move that builds endurance in the lower back, glutes and hamstrings. It suits people who want a simple back and hip exercise with no equipment.",
+ "instructions": [
+  "Lie face down on a mat with your arms extended overhead and legs straight.",
+  "Squeeze your glutes and brace your core.",
+  "Lift your chest and legs off the floor at the same time.",
+  "Flutter the legs up and down in small, fast kicks, as if swimming.",
+  "Keep the kicks controlled and the hips steady for the set.",
+  "Lower your chest and legs back to the floor with control."
+ ],
+ "cues": [
+  "Lift from the upper back and hips, not the neck",
+  "Keep kicks small and fast",
+  "Squeeze the glutes on each kick"
+ ],
+ "common_mistakes": [
+  "Lifting the head or neck too high",
+  "Kicking with bent knees and large swings",
+  "Arching the lower back hard to get height"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "erectors"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quadriceps",
+   "calves"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Lower back muscles"
+  ],
+  "secondary": [
+   "Back of the thigh",
+   "Front of the thigh",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Front abdominal muscles",
+   "Deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "back",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per fluttering kick cycle. Lifting the arms and chest higher or holding the lift longer raises the cost. Lower back control matters more than speed.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "hips"
+  ],
+  "contraindications": [
+   "Active or recent lower back pain or injury",
+   "Recent shoulder injury, especially overhead loading",
+   "Pregnancy, or anyone who finds lying prone uncomfortable",
+   "Anyone with a spinal condition should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only as high as you can keep the lower back comfortable; do not arch hard or throw the legs up.",
+   "Keep the neck long and look at the floor, not forward.",
+   "Kick small and controlled from the hips; avoid bouncing at the top.",
+   "Stop if you feel pinching or sharp pain in the lower back."
+  ]
+ },
+ "progressions": [
+  "Hold the lifted position longer between kicks",
+  "Raise the arms and legs a little higher while keeping the back controlled",
+  "Add a light weight vest for more load on the glutes and back"
+ ],
+ "regressions": [
+  "Prone glute kicks with the chest kept on the floor",
+  "Bird dog hold for a lighter lower back and glute workout",
+  "Alternate arm and leg lifts with a short hold"
+ ],
+ "alternatives": [
+  "Back extension",
+  "Superman hold",
+  "Prone glute kick",
+  "Bird dog"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "lower back",
+  "calisthenics",
+  "bodyweight",
+  "floor",
+  "swimmer kick",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

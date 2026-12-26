@@ -1,0 +1,186 @@
+{
+ "id": "0624",
+ "schema": "afitapp.movement/1",
+ "slug": "march_sit_wall_0624",
+ "name": "March sit (wall)",
+ "aliases": [
+  "Wall sit with alternating knee lift",
+  "Wall sit march"
+ ],
+ "summary": "A wall sit held with knees bent to about 90 degrees while the legs alternate lifting, training leg endurance and strength in the quads and glutes.",
+ "description": "You hold a wall sit position with your back against a wall and knees bent to about 90 degrees, then alternate lifting one foot at a time while the other leg supports the position. It builds muscular endurance in the thighs and glutes and suits people who want leg endurance without weights. Because the lifted foot adds a balance challenge, it is a useful progression from a standard wall sit, but it should be kept shallow or skipped if the knees are painful.",
+ "instructions": [
+  "Stand with your back against a wall and your feet about hip-width apart, a comfortable distance in front of the wall.",
+  "Slide your back down the wall until your knees are bent to about 90 degrees and your thighs are roughly parallel to the floor.",
+  "Hold the position with your weight through your heels and mid-foot, keeping your back flat against the wall.",
+  "Lift your right foot a few centimetres off the floor, bringing the knee slightly toward your chest while the left leg holds.",
+  "Lower the right foot back to the floor and then lift the left foot in the same way.",
+  "Keep alternating legs for the target number of reps or time, then slide up the wall to stand."
+ ],
+ "cues": [
+  "Keep your back flat against the wall",
+  "Keep your knees over your ankles and in line with your toes",
+  "Push through your heels",
+  "Lift only as high as you can keep your hips level"
+ ],
+ "common_mistakes": [
+  "Letting the knees drift inward or past the toes",
+  "Sliding lower than the knees can handle comfortably",
+  "Leaning the hips or shoulders off the wall to balance",
+  "Holding the breath during the hold"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "rectus_femoris",
+   "vastus_lateralis",
+   "vastus_medialis"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "gluteus_medius",
+   "adductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Rectus femoris, the front thigh muscle that crosses the hip and knee",
+   "Outer front thigh muscle",
+   "Inner front thigh muscle near the knee"
+  ],
+  "secondary": [
+   "Buttock muscles",
+   "Back of the thigh muscles",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Deep abdominal and trunk muscles",
+   "Outer hip muscle that keeps the pelvis level",
+   "Inner thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "wall"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "calisthenics (e.g., push-ups, sit-ups, pull-ups, jumping jacks, lunges, situps), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_minute",
+  "notes": "Isometric hold with alternating knee lifts. Effort rises sharply as the thighs fatigue. Costs more with deeper squat and longer holds. Calories scale with time, not reps.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee pain or a recent knee injury",
+   "Patellofemoral pain or knee ligament problems",
+   "Uncontrolled high blood pressure or heart conditions",
+   "Anyone who cannot hold a squat position safely"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep knees in line with toes and do not let them cave inward.",
+   "Keep your back flat against the wall throughout.",
+   "Lower only as far as you can control, stopping before pain.",
+   "Lifting one foot off the floor shifts load onto the other leg; stay balanced and keep the lifts small.",
+   "Stand up slowly afterwards to avoid dizziness.",
+   "Stop if you feel sharp pain in the knee."
+  ]
+ },
+ "progressions": [
+  "Hold the wall sit for longer times",
+  "Lower to a deeper knee angle while keeping the back on the wall",
+  "Hold a weight plate or dumbbell on the thighs",
+  "Single-leg wall sit",
+  "Add more sets or reduce rest between sets"
+ ],
+ "regressions": [
+  "Sit higher with knees at about 120 degrees",
+  "Shorter holds of 10 to 15 seconds",
+  "Use fewer or smaller foot lifts",
+  "Hold a static wall sit without lifting the feet"
+ ],
+ "alternatives": [
+  "Static wall sit",
+  "Isometric leg extension hold",
+  "Split squat hold",
+  "Goblet squat hold"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "wall sit",
+  "isometric",
+  "quads",
+  "endurance",
+  "bodyweight",
+  "legs",
+  "home workout",
+  "glutes"
+ ],
+ "source": "exercise-library"
+}

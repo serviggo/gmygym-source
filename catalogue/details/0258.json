@@ -1,0 +1,178 @@
+{
+ "id": "0258",
+ "schema": "afitapp.movement/1",
+ "slug": "clock_push_up_0258",
+ "name": "Clock push-up",
+ "aliases": [
+  "Clock push up"
+ ],
+ "summary": "A push-up with a rotating arm reach to the side on alternate reps, training the chest, shoulders and core.",
+ "description": "The clock push-up adds a rotation to a standard push-up. You lower and press as usual, then reach one arm out to the side while your body turns, alternating sides each rep. It builds chest and shoulder strength while challenging the core to resist twisting. It suits people who can already do basic push-ups with good form and want more trunk control.",
+ "instructions": [
+  "Start in a high plank with hands under your shoulders and your body in a straight line.",
+  "Lower your chest by bending your elbows, keeping them close to your sides.",
+  "As you lower, rotate your body toward one side and extend that arm straight out to the side.",
+  "Press back up to the start while turning your body back to the centre.",
+  "Lower again and rotate to the other side, extending the opposite arm.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Keep your hips level and your body in one straight line.",
+  "Turn from the trunk, not just the reaching arm.",
+  "Keep the working elbow tucked during the lowering phase.",
+  "Move slowly enough to control the rotation."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike during the rotation.",
+  "Rotating so fast that control is lost.",
+  "Flaring the elbows wide on the lowering phase.",
+  "Reaching the arm out without turning the torso."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts",
+   "abs",
+   "obliques"
+  ],
+  "stabilizers": [
+   "core",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Back of the upper arms",
+   "Front of the shoulders",
+   "Abdominal muscles",
+   "Side abdominal muscles"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Muscles along the ribs at the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous (push-ups, pull-ups, sit-ups)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Counts as a push-up with a rotation. Easier on a bench or incline, harder with a slow lowering or a weight vest. Each rep is one push-up, alternating sides.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury",
+   "Low back pain",
+   "Later pregnancy, where a standard push-up is uncomfortable (use an incline instead)",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels and do not let the hips sag or pike up.",
+   "Keep the elbows about 45 degrees from the body on the way down to protect the shoulders.",
+   "Rotate with the hips and shoulders together and keep the working arm controlled rather than swinging it.",
+   "Stop if you feel sharp pain in the wrists or shoulders."
+  ]
+ },
+ "progressions": [
+  "Clock push-up with feet on a raised surface (decline)",
+  "Clock push-up with a weight vest",
+  "Clock push-up with a slower lowering phase, such as 3 to 4 seconds down",
+  "Clock push-up with hands on a stability ball"
+ ],
+ "regressions": [
+  "Clock push-up with hands on a bench (incline)",
+  "Clock push-up with knees on the floor",
+  "Clock push-up with hands on a wall at a steeper angle"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Incline push-up",
+  "Plank shoulder tap",
+  "Dumbbell bench press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "calisthenics",
+  "chest",
+  "push-up",
+  "core",
+  "rotation",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

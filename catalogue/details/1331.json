@@ -1,0 +1,194 @@
+{
+ "id": "1331",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_reverse_grip_incline_bench_two_arm_row_1331",
+ "name": "Dumbbell reverse grip incline bench two arm row",
+ "aliases": [
+  "Incline dumbbell row",
+  "Reverse grip chest supported dumbbell row",
+  "Underhand grip incline row"
+ ],
+ "summary": "A chest supported two arm dumbbell row with an underhand grip that trains the upper back and biceps.",
+ "description": "You lie chest down on an incline bench and row two dumbbells up toward your ribs with palms facing you. The bench supports your torso, so the work stays in the upper back and removes most of the momentum and lower back strain. It suits lifters who want a strict back session or who have trouble keeping the back still in standing rows.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees.",
+  "Sit on the bench with your chest against the backrest and your feet flat on the floor.",
+  "Hold a dumbbell in each hand with palms facing up.",
+  "Lean forward so your arms hang straight down and fully extended.",
+  "Pull both dumbbells up toward your chest while squeezing your shoulder blades together.",
+  "Pause briefly at the top.",
+  "Lower the dumbbells slowly back to the starting position."
+ ],
+ "cues": [
+  "Keep your chest on the pad",
+  "Lead with your elbows",
+  "Squeeze the shoulder blades at the top",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Lifting your chest off the bench to swing the weight",
+  "Shrugging the shoulders toward the ears",
+  "Letting the elbows flare too wide",
+  "Dropping the weights at the bottom instead of lowering slowly"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "mid_traps",
+   "rhomboids",
+   "rear_delts",
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Middle upper back muscles",
+   "Muscles between the shoulder blades",
+   "Back of the shoulder",
+   "Wide back muscles"
+  ],
+  "secondary": [
+   "Front upper arm muscle",
+   "Upper arm muscle under the biceps",
+   "Forearm muscle near the elbow"
+  ],
+  "stabilizers": [
+   "Muscles that bend the wrist and fingers",
+   "Deep shoulder muscles that keep the arm in its socket"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and shorter rest. The chest support keeps the effort mostly in the upper back and arms.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.352,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.314,
+   "per_minute": 5.9
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a recent biceps tendon injury or ongoing elbow pain should ask a professional first.",
+   "Anyone with shoulder pain should keep the range of motion pain free or skip the exercise."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your chest firmly on the pad so the lower back stays unloaded.",
+   "Set the bench at a stable incline and make sure it cannot slide.",
+   "Pull with the back, not by swinging or jerking the weights.",
+   "Lower the dumbbells under control rather than letting them drop.",
+   "Do not shrug the shoulders up toward the ears at the top."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping strict form.",
+  "Add a two-second pause at the top of each rep.",
+  "Slow the lowering phase to three seconds."
+ ],
+ "regressions": [
+  "Use lighter dumbbells.",
+  "Reduce the range of motion slightly while keeping the back under control.",
+  "Use a shallower incline to take some load off the arms."
+ ],
+ "alternatives": [
+  "chest supported dumbbell row",
+  "seated row",
+  "seated cable row with an underhand grip",
+  "dumbbell one arm row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "biceps",
+  "underhand row",
+  "chest supported",
+  "dumbbell",
+  "incline bench",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

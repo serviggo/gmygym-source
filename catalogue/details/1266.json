@@ -1,0 +1,196 @@
+{
+ "id": "1266",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_incline_press_on_exercise_ball_1266",
+ "name": "Cable one arm incline press on exercise ball",
+ "aliases": [
+  "One arm incline cable press on stability ball",
+  "Single arm incline cable press on exercise ball"
+ ],
+ "summary": "A single-arm cable press performed seated on an exercise ball against an incline bench, training the upper chest with some balance demand.",
+ "description": "This is a one-arm pressing movement where you push a cable handle forward and up while seated on an exercise ball with your back supported by an incline bench. It targets the upper chest and works the front shoulder and triceps, while the unsupported trunk and arm work to keep you steady. It suits lifters who want unilateral chest work and extra balance challenge, but the unstable seat means lighter loads are usually the right choice.",
+ "instructions": [
+  "Set the cable at about chest height and attach a single handle.",
+  "Sit on the exercise ball with your back resting against the incline bench and your feet flat on the floor.",
+  "Hold the handle in one hand with your elbow bent to about 90 degrees and your upper arm level with your shoulder.",
+  "Press the handle forward and upward until your arm is fully extended.",
+  "Pause briefly at the top while keeping your torso steady.",
+  "Lower the handle slowly back to the starting position.",
+  "Complete the set on one arm, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep your shoulder blade set back and down",
+  "Press in the direction of your upper chest, not straight out",
+  "Keep your ribs stacked over your hips",
+  "Lower slowly with control"
+ ],
+ "common_mistakes": [
+  "Rocking or bouncing on the ball to create momentum",
+  "Letting the shoulder roll forward at the bottom",
+  "Twisting the torso toward the working arm",
+  "Using a load too heavy for the unstable seat"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "upper_chest",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "upper chest",
+   "chest muscles"
+  ],
+  "secondary": [
+   "front of the shoulder",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "side waist muscles",
+   "shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, single exercise, light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Single arm, so each side is counted separately. The unstable ball adds some core work and raises effort. Heavier cable loads and faster reps push the MET toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.155,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.277,
+   "per_minute": 4.62
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury",
+   "Recent elbow or wrist injury",
+   "Poor balance or a history of falls",
+   "Uncontrolled high blood pressure",
+   "Lower back pain that worsens when seated on an unsupported ball"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ball stable against the bench and feet firmly on the floor before loading the cable.",
+   "Start with a light load until balance and cable control feel steady.",
+   "Keep the elbow in line with the shoulder at the start and avoid letting the cable pull the arm across the body.",
+   "Do not lock the elbow hard at the top; finish with control.",
+   "Stop if you feel sharp shoulder pain or dizziness."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load while keeping the same controlled tempo.",
+  "Reduce the bench support and sit more upright on the ball.",
+  "Add a slower lowering phase, such as 3 seconds down."
+ ],
+ "regressions": [
+  "Use both arms together on the same cable setup.",
+  "Perform the press seated on a stable incline bench instead of the ball.",
+  "Use a lighter cable load with a shorter range of motion."
+ ],
+ "alternatives": [
+  "One arm incline dumbbell press",
+  "Incline dumbbell press",
+  "Cable chest press",
+  "Incline barbell bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "one arm",
+  "cable",
+  "incline press",
+  "stability ball",
+  "balance",
+  "pectorals"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "0386",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_rotation_reverse_fly_0386",
+ "name": "Dumbbell rotation reverse fly",
+ "aliases": [
+  "Rotating reverse fly",
+  "Bent-over rotation fly",
+  "Dumbbell reverse flye with rotation"
+ ],
+ "summary": "A bent-over dumbbell fly where the arms rotate at the top, training the rear shoulders and upper back.",
+ "description": "You hinge forward with a dumbbell in each hand and raise the arms out to the sides, then turn the palms to face down at the top. The movement targets the rear deltoids and upper back muscles that pull the shoulder blades together, and the rotation adds work for the rotator cuff. It suits lifters who want to build posture and shoulder balance, and it is best done with light to moderate weight.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a dumbbell in each hand, palms facing in.",
+  "Bend your knees slightly and hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat and chest up.",
+  "Let your arms hang straight down under your shoulders with a slight bend in the elbows.",
+  "Raise your arms out to the sides until they are in line with your shoulders, keeping the elbows soft.",
+  "At the top, rotate your arms so the palms turn to face the floor.",
+  "Slowly return the arms to the starting position with control and repeat for the set."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the chest up and the neck long",
+  "Rotate slowly without swinging",
+  "Squeeze the shoulder blades gently at the top"
+ ],
+ "common_mistakes": [
+  "Using momentum or swinging the weights up",
+  "Rounding the lower back during the hinge",
+  "Lifting the arms above shoulder height",
+  "Shrugging the shoulders toward the ears",
+  "Going too heavy and losing the rotation control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts",
+   "posterior_deltoid"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Muscles between the shoulder blades"
+  ],
+  "stabilizers": [
+   "Rotator cuff muscles of the shoulder",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort (free weight, dumbbells)",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the energy cost low. Heavier dumbbells or slower lowering raise the cost somewhat. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.299,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.312,
+   "per_minute": 4.8
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Lower back pain or disc problems, since the hinged position loads the back",
+   "Recent shoulder or elbow surgery, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells. Heavy loads pull the torso up and turn the movement into a swing.",
+   "Keep the back flat and the hips hinged. Do not round the spine.",
+   "Keep a slight bend in the elbows throughout and move the arms with the rear shoulders, not by swinging.",
+   "Do not shrug the shoulders toward the ears during the raise.",
+   "Stop if you feel sharp pain in the shoulder or lower back."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Lengthen the lowering phase to 3 to 4 seconds",
+  "Perform the movement with a pause at the top before rotating",
+  "Move to a cable reverse fly with rotation"
+ ],
+ "regressions": [
+  "Use very light dumbbells or no weight",
+  "Perform the movement seated on a bench with the chest supported",
+  "Do the movement with a resistance band anchored at chest height"
+ ],
+ "alternatives": [
+  "Reverse pec deck fly",
+  "Cable reverse fly",
+  "Face pull",
+  "Bent over dumbbell lateral raise",
+  "Prone reverse fly on an incline bench"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "rear delts",
+  "upper back",
+  "rotator cuff",
+  "dumbbell",
+  "beginner",
+  "isolation",
+  "posture"
+ ],
+ "source": "exercise-library"
+}

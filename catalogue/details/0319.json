@@ -1,0 +1,185 @@
+{
+ "id": "0319",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_fly_0319",
+ "name": "Dumbbell incline fly",
+ "aliases": [
+  "Incline dumbbell fly",
+  "Incline chest fly",
+  "Incline dumbbell flye"
+ ],
+ "summary": "A dumbbell chest exercise done on an incline bench that opens and closes the arms in an arc to train the upper chest.",
+ "description": "You lie on an incline bench and move two dumbbells out to the sides and back over your chest, keeping the elbows mostly fixed in a slight bend. The incline shifts the emphasis toward the upper part of the chest. It suits lifters who want to build chest width and stretch under load, and it is best done with moderate weight since the shoulders are vulnerable when the load is too heavy.",
+ "instructions": [
+  "Set an incline bench to about 30 to 45 degrees.",
+  "Sit on the bench holding a dumbbell in each hand, palms facing each other, with the weights resting on your thighs.",
+  "Lie back on the bench and press the dumbbells up so they are above your upper chest with arms straight.",
+  "Keep a slight bend in your elbows and lower the dumbbells out to the sides in a wide arc until you feel a stretch across your chest.",
+  "Pause briefly at the bottom of the movement.",
+  "Squeeze your chest to bring the dumbbells back up in the same arc to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep a soft bend in the elbows throughout",
+  "Lead with the elbows, not the hands",
+  "Think of hugging a large tree",
+  "Stop before the shoulders feel strained"
+ ],
+ "common_mistakes": [
+  "Bending the elbows so much that the movement turns into a press",
+  "Lowering the dumbbells too far so the shoulders take the stretch",
+  "Letting the dumbbells drift apart or crash together at the top",
+  "Using weights that are too heavy and losing control of the descent"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the chest muscles",
+   "the upper part of the chest"
+  ],
+  "secondary": [
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting (free weight, bench, or machine), light or moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Light dumbbells and rest between sets give a lower average MET; heavier loads and a slower tempo raise the energy cost somewhat.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.593,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.377,
+   "per_minute": 5.96
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent pectoral, rotator cuff or shoulder injury: ask a physiotherapist or doctor first",
+   "Unstable or painful shoulders",
+   "Anyone with a history of shoulder dislocation should check with a professional before loading the stretched position"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a soft bend in the elbows throughout so the load rests on the chest and not the joints.",
+   "Lower only as far as a comfortable stretch allows; do not drop the arms below shoulder level.",
+   "Control the dumbbells on the way down and up; never let them drop or bounce off the chest.",
+   "Choose a weight you can lower under control; heavy dumbbells are hard to stop safely near the face.",
+   "Set the bench firmly and sit with the dumbbells in hand before lying back to avoid strain."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a 2-second pause at the stretched bottom position",
+  "Switch to a cable incline fly for constant tension"
+ ],
+ "regressions": [
+  "Use lighter dumbbells and a shorter range of motion",
+  "Perform the fly on a lower incline bench",
+  "Do the movement with a light resistance band instead of dumbbells"
+ ],
+ "alternatives": [
+  "cable incline fly",
+  "incline dumbbell press",
+  "pec deck fly",
+  "cable crossover"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "incline",
+  "fly",
+  "dumbbell",
+  "isolation",
+  "hypertrophy",
+  "pectorals"
+ ],
+ "source": "exercise-library"
+}

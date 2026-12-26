@@ -1,0 +1,194 @@
+{
+ "id": "0343",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_one_arm_press_0343",
+ "name": "Dumbbell lying one arm press",
+ "aliases": [
+  "one arm dumbbell bench press",
+  "single arm dumbbell bench press",
+  "one arm lying dumbbell press"
+ ],
+ "summary": "A single-arm press performed lying on a flat bench that trains the chest, with the triceps and front shoulder assisting.",
+ "description": "You lie on a flat bench and press one dumbbell straight up from chest-level shoulder height until the arm is locked out. Working one side at a time builds each arm separately and reveals any strength imbalance between sides. It suits lifters who want chest and pressing strength with a load they can control, and it is a useful alternative when a barbell bench press is not suitable.",
+ "instructions": [
+  "Lie flat on a bench with a dumbbell in one hand and your feet flat on the floor.",
+  "Set the dumbbell at shoulder level with your palm facing forward or slightly inward.",
+  "Brace your core and keep your free hand resting on your stomach or the bench.",
+  "Press the dumbbell straight up until your arm is fully extended above the shoulder.",
+  "Pause briefly at the top without shrugging the shoulder.",
+  "Lower the dumbbell slowly back to the starting position.",
+  "Complete the set, then switch the dumbbell to the other arm."
+ ],
+ "cues": [
+  "Keep your shoulder blade pulled back and down on the bench.",
+  "Press the dumbbell up and slightly back over the shoulder.",
+  "Keep your wrist stacked straight over your elbow.",
+  "Lower slowly for about two to three seconds."
+ ],
+ "common_mistakes": [
+  "Letting the torso rotate or lift off the bench to push the weight.",
+  "Flaring the elbow out wide, which strains the shoulder.",
+  "Bouncing the dumbbell off the chest or cutting the range of motion short.",
+  "Arching the lower back excessively to finish the rep."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "front of the shoulder"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "core"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, light or moderate effort (nearest activity)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Single-arm work is done one side at a time, so count each arm's reps separately.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.391,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.298,
+   "per_minute": 5.1
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or chest injury such as a pectoral tear",
+   "Shoulder impingement or rotator cuff problems, unless cleared by a professional",
+   "Uncontrolled high blood pressure",
+   "Anyone new to pressing who has not yet learned to control a dumbbell"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with a light dumbbell so you can control the path before adding load.",
+   "Lower slowly and keep the dumbbell over the shoulder, not drifting toward the face or chest edge.",
+   "Keep the wrist stacked over the elbow and avoid bending the wrist back.",
+   "Do not bounce the weight off the chest or lock out with a jolt.",
+   "Keep your feet planted and your back in a stable position on the bench; if the hips rock, lower the weight.",
+   "Use a bench that is stable and set at a safe height, and hold the dumbbell with both hands when getting into position.",
+   "Because the load is off-centre, the free side of the body can twist the torso; brace the core to limit this."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping the same controlled tempo.",
+  "Add a longer pause at the bottom, with the dumbbell just above the chest.",
+  "Use a slower lowering tempo such as 3 to 4 seconds.",
+  "Move to a decline or incline bench to change the line of pressure."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a lower number of reps.",
+  "Perform the press with both arms using a pair of dumbbells.",
+  "Do an incline push-up or a standard push-up."
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Dumbbell floor press",
+  "Push-up",
+  "Cable chest press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "triceps",
+  "shoulders",
+  "unilateral",
+  "dumbbell",
+  "bench",
+  "press",
+  "strength",
+  "imbalance"
+ ],
+ "source": "exercise-library"
+}

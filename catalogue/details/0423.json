@@ -1,0 +1,184 @@
+{
+ "id": "0423",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_one_arm_extension_0423",
+ "name": "Dumbbell standing one arm extension",
+ "aliases": [
+  "Single arm overhead triceps extension",
+  "One arm dumbbell overhead extension",
+  "Standing one arm triceps extension"
+ ],
+ "summary": "A standing overhead triceps extension done with one dumbbell, one arm at a time, that trains the back of the upper arm.",
+ "description": "You hold one dumbbell overhead and lower it behind the head by bending the elbow, then extend the arm back up. The upper arm stays close to the head so the triceps do the work through a long stretch. It suits anyone building triceps size and strength, and it can be done without a bench.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and hold one dumbbell in one hand.",
+  "Raise the dumbbell overhead and fully extend the arm.",
+  "Keep the upper arm close to the head and roughly vertical.",
+  "Slowly bend the elbow to lower the dumbbell behind the head.",
+  "Pause briefly at the bottom, then extend the elbow to return to the start.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep the upper arm still and close to the ears",
+  "Lower under control, not dropped",
+  "Move only at the elbow"
+ ],
+ "common_mistakes": [
+  "Letting the elbow flare wide",
+  "Arching the lower back to finish the rep",
+  "Swinging the weight with the torso"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The shoulder muscles"
+  ],
+  "stabilizers": [
+   "The abdominals",
+   "The muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Each arm works separately, so a set of one arm is half the work of a two arm exercise. Heavier load, slower lowering, or a longer pause at the bottom raises the cost. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.346,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.287,
+   "per_minute": 4.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow or shoulder pain or recent injury",
+   "Limited overhead shoulder mobility",
+   "Recent elbow or shoulder surgery",
+   "Unstable or painful wrists when holding a dumbbell overhead",
+   "Anyone with a history of shoulder impingement should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until the movement feels controlled.",
+   "Keep the upper arm close to the head and do not let the elbow flare wide.",
+   "Do not arch the lower back or flare the ribs to finish the lift.",
+   "Lower slowly behind the head and stop before the elbow pain or the shoulder stretch becomes sharp.",
+   "Set the dumbbell down with both hands if it is heavy to get it overhead safely.",
+   "Train both arms equally so one side does not lag."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Add a longer pause at the bottom of the rep",
+  "Perform the set on one arm with a single dumbbell in a standing split stance to add balance demand"
+ ],
+ "regressions": [
+  "Perform the movement seated on a bench with back support to reduce lower back stress",
+  "Use a lighter dumbbell or a resistance band anchored overhead",
+  "Support the working elbow with the other hand during the lift",
+  "Shorten the range of motion to the point of comfortable stretch"
+ ],
+ "alternatives": [
+  "dumbbell overhead triceps extension",
+  "cable overhead triceps extension",
+  "ez bar lying triceps extension",
+  "resistance band overhead triceps extension",
+  "dip bars triceps dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "one arm",
+  "overhead",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

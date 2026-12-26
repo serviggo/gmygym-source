@@ -1,0 +1,195 @@
+{
+ "id": "0022",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_pullover_to_press_0022",
+ "name": "Barbell pullover to press",
+ "aliases": [
+  "Lying barbell pullover press",
+  "Barbell pullover and press"
+ ],
+ "summary": "A supine barbell movement where you lower a straight-armed bar overhead and press it back up, training the lats, chest and triceps through a long stretch.",
+ "description": "You lie on a flat bench and hold a barbell above your chest with straight arms, then lower it in a wide arc behind your head until you feel a stretch through the lats. You pause briefly and reverse the path back to the start. It suits lifters who want to build upper-back and chest strength and range of motion, and it should be done with a light to moderate load.",
+ "instructions": [
+  "Lie flat on a bench with your head at one end and your feet flat on the floor.",
+  "Grip the barbell with an overhand grip, slightly wider than shoulder width, and hold it straight above your chest with your arms extended.",
+  "Keeping your elbows nearly straight, lower the bar in an arc behind your head until you feel a stretch in your lats.",
+  "Pause briefly at the bottom without letting the bar drop or your lower back arch.",
+  "Reverse the arc and press the bar back up to the starting position above your chest.",
+  "Repeat for the set, then rack or lower the bar safely to the floor."
+ ],
+ "cues": [
+  "Keep the bar path a smooth arc, not a straight drop.",
+  "Hold the ribs down and keep the lower back in contact with the bench.",
+  "Lead with the elbows staying slightly bent throughout.",
+  "Use a weight you can control on the way down."
+ ],
+ "common_mistakes": [
+  "Letting the lower back arch off the bench as the bar goes overhead.",
+  "Dropping the bar quickly instead of controlling the lowering phase.",
+  "Bending the elbows so much that the movement becomes a triceps press.",
+  "Using a load too heavy to control safely over the head."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "serratus"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lats (the wide back muscles)",
+   "chest muscles",
+   "triceps (back of the upper arm)"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "serratus (muscles along the side of the ribs)"
+  ],
+  "stabilizers": [
+   "abs (front of the trunk)",
+   "rotator cuff (small shoulder muscles)"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 5.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and slower lowering. Heavier sets and longer rest periods shift the total cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.336,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.564,
+   "per_minute": 6.04
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Shoulder instability",
+   "Lower back pain when lying flat with load",
+   "Anyone who cannot control a loaded bar overhead"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with a light barbell and learn the arc before adding weight.",
+   "Use a spotter or set safety bars so a dropped bar cannot reach your face or chest.",
+   "Keep a secure grip and do not let the bar roll toward your head.",
+   "Lower slowly and stop before the shoulders feel strained or the lower back arches off the bench.",
+   "Keep the elbows slightly soft if straight arms cause elbow or shoulder pain.",
+   "Press the bar back over the chest under control rather than bouncing it off the chest."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the tempo controlled.",
+  "Add a pause at the bottom stretch before pressing back up.",
+  "Move to a dumbbell pullover to press for a greater range and stability demand.",
+  "Increase sets or reps once 12 clean reps are easy."
+ ],
+ "regressions": [
+  "Use a lighter barbell or an empty bar.",
+  "Perform a dumbbell pullover with a single light dumbbell held in both hands.",
+  "Do the straight-arm movement on a cable without the press at the end."
+ ],
+ "alternatives": [
+  "Dumbbell pullover",
+  "Cable straight-arm pulldown",
+  "Lying triceps extension",
+  "Bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "chest",
+  "triceps",
+  "barbell",
+  "bench",
+  "pullover",
+  "press",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

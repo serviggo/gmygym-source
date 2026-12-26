@@ -1,0 +1,182 @@
+{
+ "id": "1729",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_alternate_extension_1729",
+ "name": "Dumbbell lying alternate extension",
+ "aliases": [
+  "Lying alternating dumbbell triceps extension",
+  "Alternating dumbbell skullcrusher",
+  "One arm lying dumbbell triceps extension"
+ ],
+ "summary": "A lying triceps isolation exercise where you lower one dumbbell at a time behind the head while the other arm stays extended.",
+ "description": "You lie on a bench holding a dumbbell in each hand and extend both arms over the chest. Each arm then lowers its dumbbell toward the back of the head by bending at the elbow, and returns to the top before the other arm works. It builds the triceps in a lengthened position and lets each arm work on its own, which helps address strength differences between sides. It suits lifters who want focused elbow extension work with light to moderate loads.",
+ "instructions": [
+  "Lie flat on a bench with a dumbbell in each hand, palms facing each other.",
+  "Press both dumbbells up over your chest with arms straight and a slight bend in the elbows.",
+  "Hold one arm still at the top while you lower the other dumbbell toward the back of your head by bending only at the elbow.",
+  "Pause briefly when the dumbbell is just past your head level.",
+  "Extend the elbow to return the dumbbell to the top.",
+  "Switch to the other arm and repeat for the set."
+ ],
+ "cues": [
+  "Keep upper arms still and pointing toward the ceiling",
+  "Move only the forearm",
+  "Lower slowly, pause, then press up with control"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift back over the head",
+  "Swinging the dumbbell instead of controlling the lowering",
+  "Lowering too far and stressing the shoulders or elbows",
+  "Arching the lower back off the bench"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The shoulders"
+  ],
+  "stabilizers": [
+   "The deep abdominal muscles and the small shoulder muscles that hold the arm steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Load is light to moderate dumbbells; alternating arms means each rep counts one arm, so total reps are counted across both sides. Heavier dumbbells and shorter rest raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.439,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.383,
+   "per_minute": 5.1
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with elbow tendinopathy or elbow pain on extension",
+   "Anyone with shoulder impingement or a recent shoulder injury",
+   "Anyone who cannot safely hold a dumbbell over the face and chest",
+   "Anyone with a history of elbow or shoulder surgery should ask a physiotherapist or doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a bench that is stable and set so your head and upper back stay supported without the bench tipping.",
+   "Lower the dumbbell slowly and only as far as the elbow can bend comfortably; stop short of pain.",
+   "Keep the elbows pointing toward the ceiling, not flaring wide, to reduce shoulder strain.",
+   "Choose a weight you can control to the bottom; a dropped dumbbell near the face is a real injury risk.",
+   "Use a spotter or switch to a lighter load if you are working heavy."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight in small steps while keeping form.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Add a longer pause at the bottom of each rep.",
+  "Move to non-alternating, both arms together with a heavier load."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or drop the weight entirely and use a towel or bare arms to learn the path.",
+  "Perform the movement lying on the floor instead of a bench, limiting range of motion.",
+  "Do the exercise seated on a bench with the back supported."
+ ],
+ "alternatives": [
+  "ez bar lying triceps extension",
+  "cable triceps pushdown",
+  "close grip bench press",
+  "dips on dip bars",
+  "overhead dumbbell triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "dumbbell",
+  "bench",
+  "upper arms",
+  "unilateral",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

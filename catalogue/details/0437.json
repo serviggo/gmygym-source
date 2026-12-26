@@ -1,0 +1,189 @@
+{
+ "id": "0437",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_upright_row_0437",
+ "name": "Dumbbell upright row",
+ "aliases": [
+  "upright row",
+  "dumbbell upright rows"
+ ],
+ "summary": "A standing pull where you lift two dumbbells up along the body toward chin height, training the side and front shoulders and upper traps.",
+ "description": "You stand holding a dumbbell in each hand and pull them up close to your body, leading with the elbows until the weights reach about chin height. It builds the side and front shoulders and the upper traps, and it also works the arms. It suits lifters who want shoulder development with free weights, but people with shoulder impingement or limited shoulder mobility should use a narrower grip or skip it.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart, holding a dumbbell in each hand with an overhand grip.",
+  "Let the dumbbells hang in front of your thighs with your arms fully extended and your back straight.",
+  "Brace your core, then exhale and lift the dumbbells straight up along your body, leading with your elbows.",
+  "Stop when the elbows are about shoulder height and the dumbbells are near chin height.",
+  "Pause briefly at the top, then inhale and lower the dumbbells slowly back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead with the elbows",
+  "Keep the weights close to your body",
+  "Keep your back straight and core braced",
+  "Lower with control"
+ ],
+ "common_mistakes": [
+  "Pulling the weights higher than the chin or past comfortable shoulder range",
+  "Swinging the torso or using momentum to lift the weights",
+  "Rounding the lower back under load",
+  "Letting the elbows drop below the weights on the way up"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts",
+   "front_delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "biceps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "core",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side of the shoulders",
+   "the front of the shoulders"
+  ],
+  "secondary": [
+   "the upper part of the trapezius between neck and shoulders",
+   "the front of the upper arm",
+   "the muscle beside the biceps in the upper arm"
+  ],
+  "stabilizers": [
+   "the core muscles around the trunk",
+   "the forearms"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbells, dumbbells, hand weights), light or moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and tempo. Lighter loads at a controlled pace sit nearer the low MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.394,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.41,
+   "per_minute": 5.6
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Neck or upper back problems that make overhead or chin-height lifting painful",
+   "Anyone with a history of shoulder pain under load should ask a physiotherapist or coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lead with the elbows and stop the dumbbells at about chest or chin height. Pulling higher narrows the space under the shoulder bone and can irritate the rotator cuff.",
+   "Use a load you can control. Swinging the dumbbells with the hips or back turns it into a momentum lift and strains the shoulders.",
+   "Keep the dumbbells close to the body on the way up.",
+   "Stop if you feel pinching at the front or top of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled tempo",
+  "Longer pause at the top, such as 2 to 3 seconds",
+  "Single-arm dumbbell upright row",
+  "Cable upright row for constant tension"
+ ],
+ "regressions": [
+  "Lighter dumbbells or a resistance band held at both ends",
+  "Shorter range, stopping just below chest height",
+  "Lateral raise to shoulder height to train the side delts with less load on the wrists"
+ ],
+ "alternatives": [
+  "Cable upright row",
+  "Dumbbell lateral raise",
+  "Face pull",
+  "Dumbbell shrug",
+  "Barbell upright row with an ez_bar"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "side delts",
+  "upper traps",
+  "dumbbell",
+  "upright row",
+  "pulling",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "0101",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_speed_squat_0101",
+ "name": "Barbell speed squat",
+ "aliases": [
+  "Speed squat",
+  "Light fast back squat",
+  "Barbell back squat for speed"
+ ],
+ "summary": "A fast, light back squat that trains leg power and the ability to drive quickly out of the bottom of a squat.",
+ "description": "The barbell sits across the upper back while you squat down under control and then drive up as fast as possible. The load is kept light so bar speed stays high, which builds explosive leg power rather than maximal strength. It suits lifters who already know the back squat well and want to improve speed out of the hole.",
+ "instructions": [
+  "Set the barbell on a rack at about upper chest height, step under it, and place it across your upper back on your traps or rear delts.",
+  "Stand with feet about shoulder-width apart, toes turned slightly out, and brace your core.",
+  "Keep your chest up and lower your hips back and down, as if sitting into a chair.",
+  "Lower until your thighs are parallel to the floor, or as low as you can comfortably go with a neutral spine.",
+  "Drive through your whole foot, especially the heels, and stand back up as fast as you can control.",
+  "Squeeze your glutes at the top, then reset and repeat for the planned number of reps."
+ ],
+ "cues": [
+  "Move the bar fast on the way up",
+  "Brace before you descend",
+  "Push the floor away through your heels",
+  "Keep the bar path over mid-foot"
+ ],
+ "common_mistakes": [
+  "Using a load so heavy that bar speed drops",
+  "Letting the knees cave inward on the way up",
+  "Rounding the lower back at the bottom",
+  "Rising with the hips shooting up before the chest"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, vigorous effort, free weights (barbells, dumbbells, bar bells)",
+  "rep_seconds": 2.8,
+  "basis": "per_rep",
+  "notes": "Light load moved fast, so the energy cost per rep is modest and rest between sets adds most of the total time. Heavier loads or longer sets raise the MET toward the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.442,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.416,
+   "per_minute": 8.91
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 6,
+  "reps_low": 2,
+  "reps_high": 5,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute knee, hip, ankle or lower back injury",
+   "Anyone who cannot squat with a neutral spine or control a barbell on the back",
+   "Anyone with uncontrolled balance problems or who has not yet learned the back squat with light load"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use safety bars or a spotter when loading the bar, since the bar must be controlled on the way down.",
+   "Keep the bar secure on the upper back and brace the core before every rep.",
+   "Move fast only on the way up; lower under control and do not bounce out of the bottom.",
+   "Keep the heels down and the knees tracking over the toes.",
+   "Stop the set if form breaks down or speed drops noticeably, and use a lighter load."
+  ]
+ },
+ "progressions": [
+  "Heavier speed squat at the same low rep count",
+  "Standard barbell back squat",
+  "Box squat to a set depth"
+ ],
+ "regressions": [
+  "Goblet squat with a dumbbell",
+  "Bodyweight squat to a box",
+  "Leg press with controlled tempo"
+ ],
+ "alternatives": [
+  "Back squat",
+  "Front squat",
+  "Goblet squat",
+  "Box squat",
+  "Leg press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "legs",
+  "quads",
+  "speed",
+  "power",
+  "barbell",
+  "strength",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

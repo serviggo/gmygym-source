@@ -1,0 +1,184 @@
+{
+ "id": "0453",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_seated_triceps_extension_0453",
+ "name": "EZ barbell seated triceps extension",
+ "aliases": [
+  "Seated EZ bar overhead triceps extension",
+  "Seated EZ bar overhead tricep extension"
+ ],
+ "summary": "A seated overhead elbow extension with an EZ bar that trains the triceps, the muscles on the back of the upper arm.",
+ "description": "You sit upright and hold an EZ bar overhead, then lower it behind your head by bending the elbows while keeping the upper arms still, and extend back up. It is a useful isolation exercise for building triceps size and strength. It suits lifters who want direct triceps work and can manage the shoulder position comfortably.",
+ "instructions": [
+  "Sit on a bench with your back straight and feet flat on the floor.",
+  "Hold the EZ bar with an overhand grip, hands about shoulder-width apart.",
+  "Raise the bar overhead and fully extend your arms.",
+  "Keep your upper arms still and bend your elbows to lower the bar behind your head.",
+  "Pause briefly at the bottom with a stretch in the triceps.",
+  "Extend your elbows to raise the bar back to the overhead starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your upper arms close to your head and still",
+  "Move only at the elbows",
+  "Lower under control and pause at the stretch",
+  "Keep your back tall and ribs down"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift forward",
+  "Arching the lower back to help the bar up",
+  "Swinging the bar with momentum instead of controlled reps",
+  "Lowering the bar too far if the shoulders feel strained"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the deep abdominal and trunk muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), light or moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Load on the EZ bar raises the cost. Rest between sets adds no energy cost in this count.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.354,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.408,
+   "per_minute": 5.83
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder impingement or pain when the arms are raised overhead",
+   "Elbow tendon pain or recent elbow injury",
+   "Neck or upper back problems that make the head-back position uncomfortable",
+   "Anyone who cannot control the bar overhead without arching the lower back: ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with a light EZ bar and build load slowly; the elbows take more stress than the triceps when the load is heavy.",
+   "Keep the upper arms still and close to the head; do not let the elbows flare wide or drift forward.",
+   "Lower only as far as you can control with a neutral spine. Do not force the bar deeper behind the head.",
+   "Do not bounce the bar at the bottom or jerk it up.",
+   "Use safety bars or a spotter when the load is heavy, because a dropped bar behind the head is dangerous.",
+   "Keep the lower back pressed lightly against the bench and do not arch."
+  ]
+ },
+ "progressions": [
+  "Heavier EZ bar load added in small steps",
+  "Slower lowering phase of 4 to 5 seconds",
+  "Single-arm seated dumbbell overhead triceps extension",
+  "Cable overhead triceps extension with a rope"
+ ],
+ "regressions": [
+  "Seated dumbbell overhead triceps extension with both hands on one dumbbell",
+  "Lighter EZ bar with a shorter range of motion",
+  "Cable triceps pushdown, which keeps the arms below the head"
+ ],
+ "alternatives": [
+  "Seated dumbbell overhead triceps extension",
+  "Cable overhead triceps extension",
+  "Lying triceps extension with an EZ bar",
+  "Close grip bench press",
+  "Triceps pushdown on a cable machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "upper arms",
+  "overhead extension",
+  "EZ bar",
+  "isolation",
+  "strength",
+  "seated",
+  "shoulders secondary"
+ ],
+ "source": "exercise-library"
+}

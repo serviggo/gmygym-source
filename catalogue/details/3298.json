@@ -1,0 +1,189 @@
+{
+ "id": "3298",
+ "schema": "afitapp.movement/1",
+ "slug": "straddle_planche_3298",
+ "name": "Straddle planche",
+ "aliases": [
+  "Wide planche",
+  "Straddle planche hold"
+ ],
+ "summary": "A advanced isometric hold where you support your body on straight arms with hands on the floor and legs spread wide, training the shoulders, chest, triceps and core.",
+ "description": "The straddle planche is a static hold in which you lean forward over your hands with straight arms and spread your legs wide, keeping the body close to parallel with the floor. The wide leg position shortens the lever, which makes the hold easier than a full planche but still very demanding on the shoulders and wrists. It suits experienced trainees who already have strong push-up, pike and lean progressions and healthy wrists and shoulders.",
+ "instructions": [
+  "Place your hands on the floor slightly wider than shoulder-width, fingers pointing forward, and start in a push-up position with arms straight.",
+  "Spread your legs wide to the sides and engage your core and glutes to keep the hips level.",
+  "Slowly lean forward, moving your shoulders ahead of your hands until your weight is over the hands and your arms are still straight.",
+  "Hold the position with elbows locked, shoulders pushed forward and the body close to parallel with the floor.",
+  "Breathe steadily and hold for the target time, then lower your knees or legs back to the floor under control."
+ ],
+ "cues": [
+  "Push the floor away and protract the shoulders",
+  "Lock the elbows and keep the arms straight",
+  "Squeeze the glutes and keep the hips level with the shoulders",
+  "Keep the legs wide and the toes pointed"
+ ],
+ "common_mistakes": [
+  "Leaning forward too far or too fast before the shoulders are ready",
+  "Bending the elbows, which turns the hold into a lean rather than a support",
+  "Letting the hips sag or pike up, which takes load off the shoulders and core",
+  "Holding the breath, which raises pressure and reduces control"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "serratus",
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "transversus_abdominis",
+   "obliques",
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front shoulder muscles",
+   "Chest muscles",
+   "Back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "Muscles along the side of the ribs that hold the shoulder blade forward",
+   "Upper part of the chest"
+  ],
+  "stabilizers": [
+   "Deep abdominal muscles",
+   "Front and side belly muscles",
+   "Small muscles around the shoulder joint",
+   "Forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "chest",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort, pushups, situps, pullups, jumping jacks, burpees",
+  "rep_seconds": 3,
+  "basis": "per_minute",
+  "notes": "Counted by time held. A static hold is hard on the shoulders and wrists even though whole-body energy cost is moderate. Calories rise with a wider lever or a longer hold.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.49
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 10,
+  "rest_seconds": 120,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current wrist, elbow or shoulder injury or pain",
+   "Rotator cuff or shoulder instability problems",
+   "Recent wrist or shoulder surgery",
+   "Anyone without solid push-up and plank strength",
+   "Pregnancy, unless cleared by a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build wrist and shoulder tolerance gradually before holding long positions.",
+   "Keep the shoulders pressed forward of the hands and the body in a straight line; do not let the hips sag.",
+   "Stop if you feel sharp pain in the wrists, elbows or shoulders.",
+   "Start with short holds of a few seconds and add time slowly.",
+   "Warm up the wrists and shoulders before every session.",
+   "Work with a qualified coach if you are new to planche training."
+  ]
+ },
+ "progressions": [
+  "Straddle planche lean with a longer hold",
+  "Straddle planche hold for longer durations",
+  "Tuck planche",
+  "Advanced tuck planche",
+  "Full straddle planche",
+  "Full planche"
+ ],
+ "regressions": [
+  "Planche lean",
+  "Pseudo planche push-up",
+  "Frog stand",
+  "Push-up with forward lean"
+ ],
+ "alternatives": [
+  "Pseudo planche push-up",
+  "Planche lean",
+  "Dips",
+  "Handstand push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "planche",
+  "isometric",
+  "bodyweight",
+  "advanced",
+  "core",
+  "shoulders",
+  "chest",
+  "triceps",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

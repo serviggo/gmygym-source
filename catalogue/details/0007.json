@@ -1,0 +1,183 @@
+{
+ "id": "0007",
+ "schema": "afitapp.movement/1",
+ "slug": "alternate_lateral_pulldown_0007",
+ "name": "Alternate lateral pulldown",
+ "aliases": [
+  "Single arm cable pulldown",
+  "Alternating cable pulldown"
+ ],
+ "summary": "A seated cable pulldown done one arm at a time that trains the lats through a full stretch and squeeze on each side.",
+ "description": "You sit at a cable machine and pull one handle down toward your upper chest while the other arm stays in position, then alternate sides. Working one side at a time lets you focus on each lat, control the stretch at the top, and correct left-right imbalances. It suits anyone building back width who wants a controlled alternative to the standard two-handed pulldown.",
+ "instructions": [
+  "Sit at the cable machine with your back straight, feet flat on the floor, and thighs under the pad.",
+  "Grasp one handle with an overhand grip, slightly wider than shoulder width, and let your arm reach up with control.",
+  "Lean back slightly and pull the handle down toward your upper chest while squeezing your shoulder blade toward your back pocket.",
+  "Pause briefly at the bottom of the pull, then slowly return the handle to the starting position with the lat stretched.",
+  "Complete the set on one side, then switch to the other arm and repeat."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep your chest tall and avoid swinging the torso",
+  "Pull the handle to the upper chest, not behind the neck",
+  "Let the shoulder blade rise fully on the return"
+ ],
+ "common_mistakes": [
+  "Leaning back too far and turning the movement into a row",
+  "Using momentum from the torso instead of the lats",
+  "Letting the shoulder shrug up toward the ears at the top",
+  "Releasing the handle too fast and losing the stretch"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Large back muscles (lats) that pull the arm down"
+  ],
+  "secondary": [
+   "Upper arm front muscles (biceps)",
+   "Muscles between the shoulder blades (rhomboids)"
+  ],
+  "stabilizers": [
+   "Deep belly muscles (core)",
+   "Muscles along the spine (lower back)"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights or machines",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Counted per arm pull. Energy cost rises with cable load and a slower lowering phase. Each side counts separately.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.485,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.447,
+   "per_minute": 6.09
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, until cleared by a physiotherapist or doctor",
+   "Current elbow tendon pain, such as tennis or golfer's elbow"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the torso steady and lean back only slightly. Do not swing the body to move the weight.",
+   "Let the arm reach fully overhead under control. Do not let the weight stack drop or slam.",
+   "Pull to the chest, not behind the neck.",
+   "Start with a light load to find a range of motion that feels comfortable on both sides."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the peak squeeze",
+  "Use a single-arm pulldown from a kneeling position to add core demand"
+ ],
+ "regressions": [
+  "Reduce the load until the full stretch and squeeze feel controlled",
+  "Use an assisted machine to reduce the load",
+  "Use a resistance band pulldown anchored overhead"
+ ],
+ "alternatives": [
+  "Lat pulldown with a wide bar",
+  "Seated cable row",
+  "Straight-arm pulldown",
+  "Single-arm dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lats",
+  "back",
+  "cable",
+  "pulldown",
+  "single arm",
+  "upper body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

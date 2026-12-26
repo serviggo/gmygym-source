@@ -1,0 +1,184 @@
+{
+ "id": "0378",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_rear_fly_0378",
+ "name": "Dumbbell rear fly",
+ "aliases": [
+  "Bent over dumbbell fly",
+  "Reverse fly",
+  "Rear delt fly"
+ ],
+ "summary": "A bent-over raise that moves the arms out to the sides to train the rear shoulders and upper back.",
+ "description": "You hinge forward at the hips and raise two dumbbells out to the sides with a slight elbow bend, keeping the movement controlled. It targets the rear deltoids and works the muscles between the shoulder blades that help pull them back. It suits anyone building shoulder balance and posture, and it is usually done with light to moderate weight.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a dumbbell in each hand.",
+  "Bend your knees slightly and hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat.",
+  "Let your arms hang straight down under your shoulders with palms facing each other.",
+  "Keeping a slight bend in your elbows, raise your arms out to the sides until they are in line with your shoulders.",
+  "Pause briefly and squeeze your shoulder blades together at the top.",
+  "Lower the dumbbells slowly back to the starting position."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the chest up and the back flat",
+  "Think of pushing the dumbbells out wide, not up",
+  "Pause for a moment at the top"
+ ],
+ "common_mistakes": [
+  "Swinging the weights with body momentum",
+  "Rounding the lower back",
+  "Lifting the arms above shoulder height",
+  "Bending the elbows too much so the triceps take over"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Rear shoulder muscles"
+  ],
+  "secondary": [
+   "Muscles between the shoulder blades",
+   "Rhomboids"
+  ],
+  "stabilizers": [
+   "Lower back muscles",
+   "Rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, moderate effort, free weights",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the cost near the low end. Heavier loads, slower tempo or shorter rest raise it. Count reps and rest time for a closer estimate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.475,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.324,
+   "per_minute": 5.72
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder or rotator cuff injury",
+   "Shoulder impingement or pain when lifting arms overhead",
+   "Lower back pain or disc problems, unless cleared by a professional",
+   "Anyone who cannot hold a flat back while hinged forward"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips hinged, not the lower back rounded.",
+   "Use light weights and control the movement. Do not swing the dumbbells with momentum.",
+   "Keep the elbows softly bent and do not lock them.",
+   "Do not shrug the shoulders up toward the ears.",
+   "Stop if you feel sharp pain in the shoulder or lower back."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Chest-supported rear fly on an incline bench to remove lower back load",
+  "Cable reverse fly with constant tension"
+ ],
+ "regressions": [
+  "Use lighter dumbbells or no weight to learn the path",
+  "Seated rear fly with the torso supported on a bench",
+  "Band pull apart at chest height"
+ ],
+ "alternatives": [
+  "Reverse pec deck",
+  "Cable face pull",
+  "Band pull apart",
+  "Chest-supported rear fly"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rear delts",
+  "upper back",
+  "shoulders",
+  "posture",
+  "dumbbell",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "0489",
+ "schema": "afitapp.movement/1",
+ "slug": "hyperextension_0489",
+ "name": "Hyperextension",
+ "aliases": [
+  "back extension",
+  "45 degree back extension",
+  "roman chair sit-up"
+ ],
+ "summary": "A hip hinge performed on a hyperextension bench that trains the lower back, glutes and hamstrings.",
+ "description": "You lie face down on a hyperextension bench with your upper thighs on the pad and your feet secured, then lower your torso toward the floor and raise it back until your body lines up with your legs. The movement builds strength in the spinal erectors, glutes and hamstrings and supports a stronger, more stable lower back. It suits beginners learning to hinge at the hips as well as lifters who want extra posterior chain work.",
+ "instructions": [
+  "Set the hyperextension bench so your upper thighs rest on the pad with your hips at the edge.",
+  "Hook your feet under the foot supports and tighten your legs.",
+  "Cross your arms over your chest or place your hands lightly behind your head.",
+  "Lower your upper body toward the floor by bending at the hips while keeping your back flat.",
+  "Pause briefly at the bottom without rounding your lower back.",
+  "Raise your torso by squeezing your glutes and lower back until it is in line with your legs.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Hinge at the hips, not the lower back",
+  "Squeeze the glutes to lift",
+  "Keep the spine neutral throughout",
+  "Move slowly on the way down"
+ ],
+ "common_mistakes": [
+  "Hyperextending past a straight line with the legs at the top",
+  "Rounding the lower back during the descent",
+  "Swinging or bouncing out of the bottom position",
+  "Setting the pad too high or too low so the hips do not move freely"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "spinal_erectors",
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "quadratus_lumborum"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the long muscles running up either side of the spine",
+   "the large muscles of the buttocks",
+   "the muscles at the back of the thighs"
+  ],
+  "secondary": [
+   "the deep muscles at the sides of the lower back"
+  ],
+  "stabilizers": [
+   "the deep muscles wrapping around the trunk like a belt"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "hyperextension_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight only at the bench. Holding a weight plate or dumbbell against the chest raises the energy cost, and slow lowering with a pause adds time under tension.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Anyone with acute or recent low back pain, a recent back surgery, or a known disc problem should ask a doctor or physiotherapist first.",
+   "Anyone with a recent hernia or unexplained back pain that spreads down a leg should avoid it until cleared."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back straight and move from the hips, not by arching the lower back.",
+   "Raise only to a line with the legs. Do not hyperextend past it, as this compresses the lower back.",
+   "Do not swing or bounce at the bottom. Use a slow, controlled tempo.",
+   "Check that the ankle pads or foot supports are locked before you start.",
+   "Stop if you feel sharp pain in the lower back or pain that travels into the legs."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate against the chest",
+  "Hold a dumbbell against the chest",
+  "Hold a weight plate behind the head",
+  "Slow the lowering phase to three or four seconds with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Perform a partial range of motion, raising only a little above the floor line",
+  "Perform the movement with the hands crossed and a shorter range, building up gradually",
+  "Do glute bridges on a mat to build the same muscles with less load on the lower back"
+ ],
+ "alternatives": [
+  "Back extension on a mat",
+  "Glute bridge",
+  "Good morning with a light barbell",
+  "Reverse hyperextension",
+  "Cable pull through"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lower back",
+  "glutes",
+  "hamstrings",
+  "bodyweight",
+  "bench",
+  "posterior chain",
+  "spinal erectors",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

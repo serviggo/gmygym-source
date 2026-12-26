@@ -1,0 +1,187 @@
+{
+ "id": "0115",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_stiff_leg_good_morning_0115",
+ "name": "Barbell stiff leg good morning",
+ "aliases": [
+  "Stiff leg good morning",
+  "Barbell good morning",
+  "Straight leg good morning"
+ ],
+ "summary": "A hip hinge with a barbell on the upper back that trains the hamstrings and glutes, with the lower back working to hold the torso.",
+ "description": "The bar rests on the upper back while you push the hips backward and lower the torso with only a slight knee bend. It builds strength in the hamstrings and glutes and loads the lower back, so it suits lifters who already have solid hinge technique. Start light to learn the pattern before adding weight.",
+ "instructions": [
+  "Set the bar on a rack at about upper chest height, step under it, and rest it across your upper back on the traps.",
+  "Stand with feet about shoulder-width apart and knees slightly bent.",
+  "Keep your back flat and your chest up while you push your hips straight back.",
+  "Lower your torso until it is roughly parallel to the floor or you feel a firm stretch in the hamstrings.",
+  "Drive your hips forward by squeezing the glutes and hamstrings to return to standing.",
+  "Repeat for the set, then rack the bar."
+ ],
+ "cues": [
+  "Push the hips back, not the knees forward",
+  "Keep a flat back from head to tailbone",
+  "Feel the stretch in the hamstrings",
+  "Squeeze the glutes to stand up"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back under load",
+  "Bending the knees into a squat instead of hinging at the hips",
+  "Lowering past the point where the back can stay flat",
+  "Bouncing at the bottom to use momentum"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "spinal_erectors"
+  ],
+  "stabilizers": [
+   "abs",
+   "upper_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the thighs (hamstrings)",
+   "Buttock muscles (glutes)"
+  ],
+  "secondary": [
+   "Muscles along the spine (lower back)"
+  ],
+  "stabilizers": [
+   "Abdominals",
+   "Upper back and shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell, universal, or Nautilus), light or moderate effort",
+  "rep_seconds": 5,
+  "basis": "per_rep",
+  "notes": "Load raises the cost sharply. Slow lowering and pauses at the bottom add effort. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.342,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.524,
+   "per_minute": 6.29
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Low back pain, disc problems or sciatica without clearance from a professional",
+   "Recent hamstring or lower back injury",
+   "Anyone new to hip hinging should learn it with a light load first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Keep the bar on the upper back and the spine neutral. Stop if the lower back rounds.",
+   "Use a light weight to learn the hinge before adding load.",
+   "Set the bar in a rack at a safe height and use safety pins or bars when working heavy.",
+   "Do not bounce out of the bottom position. Keep the movement slow and controlled."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping a neutral spine",
+  "Add a pause of 2 to 3 seconds at the bottom",
+  "Use a slower lowering tempo such as 4 to 5 seconds",
+  "Move to a single-leg good morning"
+ ],
+ "regressions": [
+  "Bodyweight good morning with hands on the hips or behind the head",
+  "Light dumbbell good morning held at the chest",
+  "Resistance band good morning anchored under the feet",
+  "Hip hinge practice with a dowel along the spine"
+ ],
+ "alternatives": [
+  "Romanian deadlift",
+  "Back extension on a hyperextension bench",
+  "Glute ham raise",
+  "Kettlebell deadlift"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "lower back",
+  "hip hinge",
+  "barbell",
+  "posterior chain",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

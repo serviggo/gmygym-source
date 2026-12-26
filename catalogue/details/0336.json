@@ -1,0 +1,191 @@
+{
+ "id": "0336",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lunge_0336",
+ "name": "Dumbbell lunge",
+ "aliases": [
+  "Dumbbell forward lunge",
+  "Dumbbell step lunge"
+ ],
+ "summary": "A single-leg strength exercise where you step forward and lower the hips with a dumbbell in each hand, training the thighs and glutes.",
+ "description": "The dumbbell lunge steps forward with one leg, lowers the body until both knees bend, then pushes back up and alternates legs. Holding dumbbells adds load while the stance challenges balance and control. It suits anyone building leg and hip strength who can already squat or lunge with good control.",
+ "instructions": [
+  "Stand tall with your feet hip to shoulder width and a dumbbell in each hand at your sides.",
+  "Step forward with your right foot until your shin is roughly vertical.",
+  "Lower your hips until both knees are bent near 90 degrees, keeping your torso upright.",
+  "Push through your right heel and mid foot to rise back to the starting position.",
+  "Repeat the same movement with your left leg.",
+  "Alternate legs until you complete the set."
+ ],
+ "cues": [
+  "Keep your front shin mostly vertical",
+  "Keep your chest up and back neutral",
+  "Drive through the whole front foot",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Stepping too short so the knee travels far past the toes",
+  "Leaning the torso forward excessively",
+  "Letting the back knee crash into the floor",
+  "Pushing off the back foot instead of the front leg"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps",
+   "hamstrings"
+  ],
+  "secondary": [
+   "adductor_magnus",
+   "gluteus_medius",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "abductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Front thigh muscles",
+   "Back thigh muscles"
+  ],
+  "secondary": [
+   "Inner thigh muscle",
+   "Side hip muscle",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Outer hip muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weight exercises, vigorous effort",
+  "rep_seconds": 7.2,
+  "basis": "per_rep",
+  "notes": "Counted per step, so each leg adds a rep. Heavier dumbbells and a slower lowering raise the cost. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.344,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.598,
+   "per_minute": 4.99
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee or hip pain, or a recent knee or hip injury, until cleared by a physiotherapist or doctor",
+   "Poor balance or dizziness",
+   "Pregnancy, unless a qualified professional has approved it"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells to learn balance and knee tracking before adding load.",
+   "Keep the front knee in line with the toes and do not let it cave inward.",
+   "Step far enough that the front shin stays close to vertical and the front heel stays down.",
+   "Keep the torso upright and do not let the back knee slam into the floor.",
+   "Push through the whole front foot, not just the toes, to stand up."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells held at the sides",
+  "Walking lunges across the floor",
+  "Reverse lunges with a dumbbell in each hand",
+  "Deficit lunges standing on a low step or plate"
+ ],
+ "regressions": [
+  "Bodyweight lunges with a hand on a wall or chair for balance",
+  "Split squats in a fixed stance",
+  "Lunges with a light dumbbell held at one side only"
+ ],
+ "alternatives": [
+  "bulgarian split squat",
+  "reverse lunge",
+  "step-up",
+  "goblet squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "legs",
+  "glutes",
+  "quads",
+  "hamstrings",
+  "unilateral",
+  "lower body",
+  "dumbbell",
+  "lunge",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

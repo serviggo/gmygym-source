@@ -1,0 +1,179 @@
+{
+ "id": "3019",
+ "schema": "afitapp.movement/1",
+ "slug": "bench_pull_ups_3019",
+ "name": "Bench pull-ups",
+ "aliases": [
+  "Bodyweight bench rows",
+  "Inverted rows",
+  "Bar rows"
+ ],
+ "summary": "A bodyweight pulling exercise done hanging beneath a bar at chest height, trained mainly for the lats and biceps.",
+ "description": "You lie or hang beneath a bar or sturdy horizontal surface set at chest height and pull your body up toward it using your back and arms. It builds pulling strength and back thickness with no added weight, and it suits beginners who cannot yet do a full vertical pull-up. Adjust the body angle to make it harder or easier.",
+ "instructions": [
+  "Set yourself under a bar or sturdy horizontal surface at about chest height, lying or sitting with your heels on the floor.",
+  "Grip the bar with an overhand grip, slightly wider than shoulder width.",
+  "Hold your body straight from heels to shoulders with your arms fully extended.",
+  "Pull your chest toward the bar by squeezing your shoulder blades together and bending your elbows.",
+  "Keep pulling until your chin is above the bar.",
+  "Lower yourself back to the starting position under control.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Pull your chest to the bar, not your chin.",
+  "Squeeze the shoulder blades together at the top.",
+  "Keep your body in one straight line.",
+  "Lower slowly over about three seconds."
+ ],
+ "common_mistakes": [
+  "Sagging or piking the hips, which lets the lower back do the work.",
+  "Shrugging the shoulders up toward the ears.",
+  "Pulling only the head forward instead of the chest back.",
+  "Dropping quickly at the bottom instead of lowering with control."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "rhomboids"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles of the back that pull the arms down and in"
+  ],
+  "secondary": [
+   "The front upper arm muscles that bend the elbow",
+   "The muscles of the forearm that grip the bar"
+  ],
+  "stabilizers": [
+   "The abdominal muscles that keep the body straight",
+   "The muscles between the shoulder blades that pull them together"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "a sturdy bar or horizontal surface set at chest height"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Effort rises with a slower lowering, a higher pulling angle is easier, and feet raised or added load increase the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.347
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injuries, ask a professional first",
+   "Elbow tendon pain such as tendinopathy",
+   "People who cannot hold their body weight in a hanging or angled position"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check that the bar or rack is secure and rated for body weight before pulling.",
+   "Keep the body straight and avoid sagging the hips or swinging.",
+   "Lower under control rather than dropping back into the start position.",
+   "Do not use a bench or surface that can tip, slide or move under load."
+  ]
+ },
+ "progressions": [
+  "Raise the feet onto a bench or box to make the body more horizontal",
+  "Use a lower bar and a straighter body line",
+  "Perform standard pull-ups",
+  "Add a dip belt or weight vest"
+ ],
+ "regressions": [
+  "Bend the knees and keep the feet on the floor",
+  "Use a higher bar so the body is more upright",
+  "Use a resistance band for assistance",
+  "Perform the lowering phase only"
+ ],
+ "alternatives": [
+  "Inverted row",
+  "Suspension trainer row",
+  "Gymnastic rings row",
+  "Seated cable row",
+  "Lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "back",
+  "lats",
+  "biceps",
+  "pulling",
+  "calisthenics",
+  "beginner",
+  "horizontal pull"
+ ],
+ "source": "exercise-library"
+}

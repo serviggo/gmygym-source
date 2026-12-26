@@ -1,0 +1,183 @@
+{
+ "id": "3166",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_standing_row_3166",
+ "name": "Bodyweight standing row",
+ "aliases": [
+  "Standing bar row",
+  "Standing bent-over row",
+  "Standing horizontal row"
+ ],
+ "summary": "A standing horizontal pull where you draw a fixed bar or handles toward your torso, training the upper back and the muscles that pull the shoulder blades together.",
+ "description": "You stand with your body leaning forward and pull a bar or handles at about waist height toward your ribs, using your body weight as the resistance. It builds the upper back and helps posture and shoulder health. It suits beginners and anyone who needs a pulling exercise without loading a barbell, and the difficulty is easy to adjust by changing your body angle.",
+ "instructions": [
+  "Set a bar or handles at about waist height and stand facing it with your feet shoulder-width apart.",
+  "Hold the bar or handles with an overhand grip, arms straight, and walk your feet forward until your body leans at an angle.",
+  "Brace your core and keep your back flat and your hips in line with your shoulders.",
+  "Pull the bar or handles toward your lower chest or ribs, leading with your elbows.",
+  "Squeeze your shoulder blades together at the top and pause briefly.",
+  "Slowly extend your arms back to the starting position without letting your torso sag or your hips move."
+ ],
+ "cues": [
+  "Pull your elbows back and down",
+  "Keep your body in one straight line",
+  "Squeeze the shoulder blades together at the top"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or hips to move the weight",
+  "Shrugging the shoulders up toward the ears",
+  "Letting the lower back sag or arch during the pull"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back",
+   "the muscles between the shoulder blades",
+   "the middle of the upper back"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the back of the shoulder"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "suspension_trainer"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "fixed bar or handles set at about waist height"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Body weight only, so effort rises as the body angle becomes more horizontal or the feet move further from the anchor. Adding a weight vest or slowing the tempo increases the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.295
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury, especially pain when reaching overhead or pulling",
+   "Current low back pain or disc problems",
+   "Anyone who cannot hold a straight body line under load",
+   "Anyone with a recent elbow or wrist injury should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check that the bar, handles or anchor is secure and at a height that cannot move, tip or slip before every set",
+   "Keep the back flat and the hips level, do not let the lower back sag or round",
+   "Pull with the shoulder blades, not by swinging or jerking the torso",
+   "Lower under control, do not drop the body back to the start",
+   "Stop if the grip slips or the anchor shifts"
+  ]
+ },
+ "progressions": [
+  "Lower the body angle so the torso is more horizontal",
+  "Slow the lowering phase and add a pause at the top",
+  "Use one arm at a time",
+  "Add a weight vest or elevate the feet on a box",
+  "Use a narrower or underhand grip for a different pull"
+ ],
+ "regressions": [
+  "Raise the anchor so the body is more upright",
+  "Bend the knees more and keep the torso closer to vertical",
+  "Shorten the range of motion and pull only partway",
+  "Hold the top position for longer while doing fewer reps"
+ ],
+ "alternatives": [
+  "Inverted row",
+  "Seated cable row",
+  "Dumbbell bent-over row",
+  "Single-arm dumbbell row",
+  "Seated row machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "bodyweight",
+  "beginner",
+  "pulling",
+  "posture"
+ ],
+ "source": "exercise-library"
+}

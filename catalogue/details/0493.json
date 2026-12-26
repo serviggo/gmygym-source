@@ -1,0 +1,180 @@
+{
+ "id": "0493",
+ "schema": "afitapp.movement/1",
+ "slug": "incline_push_up_0493",
+ "name": "Incline push-up",
+ "aliases": [
+  "Hands-elevated push-up",
+  "Bench push-up"
+ ],
+ "summary": "A push-up performed with the hands on an raised surface, which lowers the load and trains the chest, front shoulders and triceps.",
+ "description": "The incline push-up is a body-weight pressing movement done with the hands on a bench or step and the body in a straight line. Raising the hands reduces the load compared with a floor push-up, which makes it a good starting point for beginners or a useful option for higher reps. It builds pressing strength in the chest, shoulders and triceps while the core keeps the body rigid.",
+ "instructions": [
+  "Place your hands on a bench or step, slightly wider than shoulder-width apart.",
+  "Step your feet back so your body forms a straight line from head to heels, resting on the balls of your feet.",
+  "Brace your core and squeeze your glutes to keep your hips level.",
+  "Bend your elbows and lower your chest toward the surface, keeping your body straight.",
+  "Pause briefly when your chest is close to the surface.",
+  "Press through your palms to straighten your arms and return to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Lower under control, about the pace of a three-second count",
+  "Keep elbows at roughly 45 degrees from your torso",
+  "Press the floor away rather than pushing your head forward"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Flaring the elbows out to the sides",
+  "Stopping with the chest far from the surface or locking out with a rushed rep",
+  "Holding the breath through the whole set"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "muscles along the side of the ribs"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "step or other raised surface"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Body weight only. Effort rises as the surface gets lower and the body angle becomes more horizontal. Slower lowering adds a little cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.233
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury without clearance from a professional",
+   "Shoulder impingement or rotator cuff pain",
+   "Wrist pain when bearing weight on the hands",
+   "Recent surgery on the chest, shoulders or arms"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels and do not let the hips sag or pike.",
+   "Use a stable, non-sliding surface such as a sturdy bench or step.",
+   "Keep elbows at roughly 45 degrees from the torso rather than flared wide.",
+   "Lower with control and stop short of pain in the shoulders or wrists.",
+   "Stop the set if form breaks down before the target reps."
+  ]
+ },
+ "progressions": [
+  "Lower the incline gradually until the hands are on the floor, which becomes a standard push-up",
+  "Standard push-up",
+  "Decline push-up with feet raised",
+  "Push-up with a pause at the bottom"
+ ],
+ "regressions": [
+  "Use a higher surface such as a counter or table",
+  "Wall push-up",
+  "Hold the incline position with a slow negative lowering only"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Dumbbell bench press",
+  "Chest press machine",
+  "Cable chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "push",
+  "bodyweight",
+  "beginner",
+  "upper body",
+  "calisthenics",
+  "triceps",
+  "shoulders"
+ ],
+ "source": "exercise-library"
+}

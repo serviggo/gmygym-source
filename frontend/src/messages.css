@@ -1,0 +1,121 @@
+/* The Message Center (views/MessageCenter.jsx): a pane collapsed to avatars on the left, which opens over the chat on a
+   phone and stays open on a wide screen. Orange is its colour, as on its tongue in the tab bar. */
+body.in-mc{--mc-rail:62px;position:fixed;inset:0;width:100%;height:100%;min-height:0;overflow:hidden}
+:root body.in-mc #app{max-width:none;margin:0;padding:0!important}
+/* The whole screen is one fixed box on the part the keyboard leaves free: title, messages (the only
+   thing that scrolls), text box. --mc-h and --mc-top follow the keyboard (lib/message-center.js). */
+.mc{position:fixed;left:0;right:0;top:var(--mc-top,0px);height:calc(var(--mc-h,100dvh) - var(--native-kb,0px));overflow:hidden;background:var(--bg)}
+.mc-main{position:absolute;inset-block:0;inset-inline-start:var(--mc-rail);inset-inline-end:0;display:flex;flex-direction:column;min-width:0;padding:0 12px}
+.mc-main>.chat.ag{flex:1;min-height:0;display:flex;flex-direction:column;width:100%;max-width:720px;margin:0 auto;padding:0}
+.mc .chat-hdr{position:relative;top:auto;flex:none;margin:0 -12px 8px;padding:calc(var(--sat) + var(--conn) + 8px) 12px 8px}
+.mc .ag-note{flex:none}
+.mc .msgs{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:2px 0 10px}
+.mc .chat.ag.with-chips .msgs{padding-bottom:10px}
+.mc .msgs>*{flex:none}
+.mc-main>.sp-empty,.mc-empty{flex:1;min-height:0;overflow-y:auto}
+.mc-pane{position:absolute;z-index:70;inset-block:0;inset-inline-start:0;width:var(--mc-rail);display:flex;flex-direction:column;gap:4px;
+  padding:calc(var(--sat) + 8px) 6px calc(var(--sab) + 8px);background:var(--bg-el);border-inline-end:var(--hair) solid var(--sep-op);
+  overflow:hidden;transition:width .24s cubic-bezier(.3,.8,.3,1)}
+body.mc-kb .mc-pane{padding-bottom:8px}
+body.mc-kb .mc-pane-end{display:none}
+.mc-pane.open{width:min(86vw,320px);box-shadow:8px 0 32px rgba(0,0,0,.42)}
+.mc-scrim{position:absolute;z-index:69;inset:0;background:rgba(0,0,0,.45);border:0}
+.mc-pane-top{display:flex;flex-direction:column;align-items:center;gap:4px;flex:none}
+.mc-pane.open .mc-pane-top{flex-direction:row;padding:0 2px 6px}
+.mc-pane-title{display:none;flex:1;min-width:0;font-size:17px;white-space:nowrap}
+.mc-pane.open .mc-pane-title{display:block}
+.mc-tool{width:36px;height:36px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--surface);color:var(--label);border:0}
+.mc-scroll{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;gap:2px;scrollbar-width:none}
+.mc-scroll::-webkit-scrollbar{display:none}
+.mc-sec{height:1px;margin:6px 8px;background:var(--sep-op);overflow:hidden;color:transparent;flex:none}
+.mc-pane.open .mc-sec{height:auto;margin:10px 8px 3px;background:none;color:var(--label-2);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.mc-item{display:flex;align-items:center;gap:10px;width:100%;padding:4px;border:0;border-radius:14px;background:none;color:var(--label);text-align:start;flex:none}
+.mc-item.on{background:rgba(255,159,10,.26);background:color-mix(in srgb,var(--orange) 26%,transparent)}
+.mc-item-av{position:relative;flex:none;width:42px;height:42px;display:flex;align-items:center;justify-content:center}
+.mc-item-m{display:none;flex:1;min-width:0;flex-direction:column}
+.mc-pane.open .mc-item-m{display:flex}
+.mc-item-m b{display:flex;align-items:center;gap:5px;font-size:14px;min-width:0;white-space:nowrap;overflow:hidden}
+.mc-item-m small{color:var(--label-2);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mc-dot{position:absolute;top:-2px;inset-inline-end:-3px;min-width:17px;height:17px;padding:0 4px;box-sizing:border-box;border-radius:9px;background:var(--orange);color:#000;font-size:10px;font-style:normal;font-weight:800;line-height:17px;text-align:center;box-shadow:0 0 0 2px var(--bg-el)}
+.mc-av{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--surface-3);color:var(--label);font-weight:700;flex:none}
+.mc-av.pro{background:rgba(255,159,10,.3);background:color-mix(in srgb,var(--orange) 32%,var(--surface));color:var(--orange)}
+.mc-av.add{background:var(--orange);color:#000}
+.mc-av.tool{background:var(--surface);color:var(--label-2)}
+.mc-pane-end{flex:none;display:flex;flex-direction:column;gap:2px;border-top:var(--hair) solid var(--sep-op);padding-top:5px}
+.mc-badge{display:inline-block;flex:none;padding:1px 6px;border-radius:6px;font-size:10px;font-style:normal;font-weight:800;line-height:1.5;vertical-align:middle;background:var(--surface-3);color:var(--label-2)}
+.mc-badge.ai{background:rgba(47,75,255,.26);background:color-mix(in srgb,var(--acc) 26%,transparent);color:var(--acc-ink)}
+.mc-badge.pro{background:rgba(255,159,10,.24);background:color-mix(in srgb,var(--orange) 24%,transparent);color:var(--orange)}
+.mc-empty{display:flex;flex-direction:column;align-items:center;gap:10px;padding:12vh 8px 0;text-align:center}
+.mc-empty h2{margin:6px 0 0}
+.mc-legend{display:grid;gap:6px;margin:6px 0 12px;font-size:13px;color:var(--label-2);text-align:start}
+:root body.in-mc .ag-compose{position:relative;inset:auto;flex:none;width:auto;margin:0 -12px;padding:8px 12px calc(10px + var(--sab))}
+:root body.in-mc.mc-kb .ag-compose{padding-bottom:8px}
+.mc-thread .chat-hdr h1{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.mc-files{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.mc-file{display:flex;align-items:center;gap:8px;width:100%;min-width:190px;padding:8px;border:0;border-radius:12px;background:rgba(127,127,127,.16);color:inherit;text-align:start}
+.mc-file-ic{flex:none;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:9px;background:var(--orange);color:#000}
+.mc-file-m{flex:1;min-width:0;display:flex;flex-direction:column}
+.mc-file-m b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mc-file-m small{font-size:11px;opacity:.75}
+.mc-photo{display:block;padding:0;border:0;background:none;border-radius:12px;overflow:hidden}
+.mc-photo img{display:block;max-width:220px;max-height:260px;border-radius:12px}
+.mc-attached{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.mc-attached .chip{display:inline-flex;align-items:center;gap:4px;max-width:200px}
+.mc-attached button{background:none;border:0;color:inherit;display:inline-flex}
+.mc-report{margin-inline-start:8px;padding:0;border:0;background:none;color:var(--label-2);font-size:10px;text-decoration:underline}
+.mc-notice-t{display:block;margin-bottom:3px}
+.mc-code{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:12px;border:1.5px dashed var(--orange);border-radius:12px;background:none;color:var(--label);font-size:20px;letter-spacing:.14em}
+.mc-warn{display:flex;gap:8px;align-items:flex-start;margin:10px 0;padding:9px 10px;border-radius:10px;background:var(--surface);font-size:13px}
+.mc-warn svg{flex:none;color:var(--orange)}
+.mc-field{display:block;margin:10px 0}
+.mc-field span{display:block;margin-bottom:4px;font-size:12px;color:var(--label-2)}
+.mc-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.mc-status{display:inline-block;margin:6px 0 12px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;background:var(--surface-3)}
+.mc-status.approved{background:rgba(52,199,89,.26);background:color-mix(in srgb,var(--green) 26%,transparent);color:var(--green)}
+.mc-status.pending{background:rgba(255,159,10,.24);background:color-mix(in srgb,var(--orange) 24%,transparent);color:var(--orange)}
+.mc-admin{padding:10px;border-bottom:var(--hair) solid var(--sep-op);font-size:14px}
+@media (min-width:900px){
+  body.in-mc{--mc-rail:300px}
+  .mc-pane,.mc-pane.open{width:var(--mc-rail);box-shadow:none}
+  .mc-pane .mc-pane-top{flex-direction:row;padding:0 2px 6px}
+  .mc-pane .mc-pane-title{display:block}
+  .mc-toggle,.mc-scrim{display:none}
+  .mc-pane .mc-item-m{display:flex}
+  .mc-pane .mc-sec{height:auto;margin:10px 8px 3px;background:none;color:var(--label-2);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+}
+/* The tongue beside Start: orange, into the Message Center. The two sit side by side on the bar's middle, so the five
+   tabs below keep their even spacing. */
+:root #tabbar.has-msgc.has-msgc button.start,:root #tabbar.has-msgc.has-msgc button.msgc{
+  position:absolute;z-index:2;bottom:calc(100% - 1px);top:auto;flex:none;flex-direction:row;justify-content:center;align-items:center;gap:5px;
+  width:136px;min-width:0;max-width:44%;height:36px;margin:0;padding:2px 12px 0;border-radius:20px 20px 0 0;
+  background:var(--tongue);color:var(--tongue-ink);font-size:14px;font-weight:600;white-space:nowrap;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 -5px 16px -6px var(--tongue);
+  transform:none;transform-origin:50% 100%;transition:transform .22s cubic-bezier(.3,1.6,.5,1)
+}
+:root #tabbar.has-msgc.has-msgc button.start{--tongue:var(--acc);--tongue-ink:var(--on-acc);left:auto;right:calc(50% + 2px)}
+:root #tabbar.has-msgc.has-msgc button.start.rec{--tongue:var(--red);--tongue-ink:#fff}
+:root #tabbar.has-msgc.has-msgc button.msgc{--tongue:var(--orange);--tongue-ink:#000;left:calc(50% + 2px);right:auto}
+:root[dir="rtl"] #tabbar.has-msgc.has-msgc button.start{right:auto;left:calc(50% + 2px)}
+:root[dir="rtl"] #tabbar.has-msgc.has-msgc button.msgc{left:auto;right:calc(50% + 2px)}
+:root #tabbar.has-msgc.has-msgc button.start:active,:root #tabbar.has-msgc.has-msgc button.msgc:active{transform:scaleY(1.1)}
+:root #tabbar.has-msgc.has-msgc button.start .cir{width:18px;height:18px;flex:none;background:none;box-shadow:none;color:inherit}
+:root #tabbar.has-msgc.has-msgc button.start .cir .icn,:root #tabbar.has-msgc.has-msgc button.msgc .icn{font-size:17px;color:inherit;opacity:1}
+:root #tabbar.has-msgc.has-msgc button.start span:not(.cir),:root #tabbar.has-msgc.has-msgc button.msgc span{color:inherit;overflow:hidden;text-overflow:ellipsis}
+/* Only the outer foot of each melts into the bar: on the inner side they stand against each other. */
+:root #tabbar.has-msgc.has-msgc button.start::before,:root #tabbar.has-msgc.has-msgc button.msgc::after{content:"";position:absolute;bottom:0;width:14px;height:14px;pointer-events:none}
+:root #tabbar.has-msgc.has-msgc button.start::before{right:100%;left:auto;background:radial-gradient(circle at 0 0,transparent 13.5px,var(--tongue) 14px)}
+:root #tabbar.has-msgc.has-msgc button.msgc::after{left:100%;background:radial-gradient(circle at 100% 0,transparent 13.5px,var(--tongue) 14px)}
+:root #tabbar.has-msgc.has-msgc button.start::after{display:none}
+#tabbar .msgc-n{position:absolute;top:-7px;inset-inline-end:-2px;min-width:18px;height:18px;padding:0 4px;box-sizing:border-box;border-radius:9px;background:#fff;color:#000;font-size:11px;font-weight:800;line-height:18px;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.mc-nums-4{grid-template-columns:repeat(4,1fr)}
+.mc-days{margin:6px 0 10px;overflow-x:auto;flex-wrap:nowrap}
+.mc-days .chip{flex:none}
+/* With the keyboard up the room goes to the conversation. */
+body.mc-kb .mc .ag-note{display:none}
+body.mc-kb .mc .chat-hdr{margin-bottom:2px;padding-bottom:4px}
+/* The suggested questions: a small handle above the text box, and the row one more scroll brings up. */
+.ag-ideas-grab{display:block;width:64px;height:16px;margin:-4px auto 2px;padding:6px 14px;border:0;background:none}
+.ag-ideas-grab i{display:block;width:36px;height:4px;border-radius:2px;background:var(--label-2);opacity:.45}
+.ag-ideas{animation:ag-ideas-in .22s cubic-bezier(.3,.9,.3,1)}
+@keyframes ag-ideas-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ag-ideas{animation:none}}

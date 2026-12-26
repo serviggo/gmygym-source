@@ -1,0 +1,194 @@
+{
+ "id": "1617",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_decline_one_arm_hammer_press_1617",
+ "name": "Dumbbell decline one arm hammer press",
+ "aliases": [
+  "One arm decline hammer press",
+  "Decline single arm neutral grip dumbbell press",
+  "Single arm decline dumbbell press"
+ ],
+ "summary": "A single-arm dumbbell press on a decline bench with a neutral grip that mainly trains the lower chest, with the triceps and front shoulder helping.",
+ "description": "This is a one-arm pressing movement done lying on a decline bench, holding a dumbbell with a neutral grip where the palm faces your body. It is aimed mainly at the lower part of the chest, with the triceps and front of the shoulder assisting. It suits lifters who want to build chest strength and work each side on its own to spot imbalances.",
+ "instructions": [
+  "Set a decline bench at a low to moderate angle and lie back with your head at the lower end.",
+  "Hold one dumbbell in the working hand with a neutral grip, and rest it on the upper chest with the elbow tucked in.",
+  "Plant your feet firmly on the floor or bench supports and brace your core.",
+  "Press the dumbbell straight up until the arm is nearly extended, keeping the elbow slightly bent.",
+  "Lower the dumbbell under control toward the shoulder on the same side, keeping the elbow close to your body.",
+  "Press back up to the starting position for the set, then switch arms."
+ ],
+ "cues": [
+  "Keep the wrist stacked over the elbow",
+  "Lower the weight slowly over about two seconds",
+  "Keep your shoulder blade pulled back and down on the bench",
+  "Press in a line over the lower chest, not toward the face"
+ ],
+ "common_mistakes": [
+  "Letting the elbow flare wide out to the side",
+  "Arching the lower back and lifting the hips off the bench",
+  "Using a weight too heavy to control, which turns the press into a bounce",
+  "Letting the non-working side of the body twist or drift"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lower part of the chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "front of the shoulder"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator cuff muscles of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, light or moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Counted per arm and per rep. Heavier loads, slower lowering and pauses raise the cost. Rest between sets is not counted in the per-rep figure.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.367,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.316,
+   "per_minute": 4.99
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a rotator cuff injury",
+   "Recent pectoral muscle tear",
+   "Elbow pain or instability",
+   "Uncontrolled high blood pressure",
+   "Anyone new to decline pressing should ask a coach or physiotherapist first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a dumbbell you can control on the way down. A dropped dumbbell on a decline can hit the face or head.",
+   "Set the bench firmly and keep the feet anchored on the floor or the bench support.",
+   "Keep the elbow in and avoid letting the shoulder roll forward at the bottom.",
+   "Stop if you feel sharp pain in the shoulder or elbow.",
+   "Switch arms evenly and keep the load matched to the weaker side."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight gradually",
+  "Add a pause of one to two seconds at the bottom",
+  "Slow the lowering phase to three or four seconds",
+  "Perform the press with a heavier dumbbell for fewer reps"
+ ],
+ "regressions": [
+  "Use a flat bench instead of a decline",
+  "Use a lighter dumbbell",
+  "Perform the press with both arms at once",
+  "Use a shorter range of motion while keeping control"
+ ],
+ "alternatives": [
+  "Dumbbell decline press with two arms",
+  "Decline barbell bench press",
+  "Dumbbell floor press",
+  "Cable chest press",
+  "Close-grip bench press for more triceps emphasis"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "triceps",
+  "decline",
+  "dumbbell",
+  "one arm",
+  "unilateral",
+  "hammer grip",
+  "press",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

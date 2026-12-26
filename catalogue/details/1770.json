@@ -1,0 +1,182 @@
+{
+ "id": "1770",
+ "schema": "afitapp.movement/1",
+ "slug": "biceps_leg_concentration_curl_1770",
+ "name": "Biceps leg concentration curl",
+ "aliases": [
+  "Seated concentration curl",
+  "Leg-braced concentration curl",
+  "Seated one-arm dumbbell concentration curl"
+ ],
+ "summary": "A seated single-arm dumbbell curl with the elbow braced on the inner thigh, which isolates the biceps.",
+ "description": "This is a seated, one-arm dumbbell curl where the upper arm rests against the inner thigh to keep it still. Bracing the arm stops the body from swinging, so the biceps does most of the work. It suits anyone building arm strength and muscle who wants a controlled, isolated elbow curl with a clear focus on each side.",
+ "instructions": [
+  "Sit on the end of a flat bench with your feet flat on the floor and your legs apart.",
+  "Hold a dumbbell in one hand with your palm facing up.",
+  "Rest the back of your upper arm on the inside of the thigh, just above the knee.",
+  "Curl the dumbbell up toward your shoulder while keeping your upper arm still against your leg.",
+  "Squeeze the biceps briefly at the top of the movement.",
+  "Lower the dumbbell slowly until your arm is fully straight.",
+  "Finish the set on this arm, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep your upper arm pinned to your thigh.",
+  "Turn your palm up as you curl.",
+  "Lower the weight slowly, taking about three seconds.",
+  "Let the biceps do the lifting, not your torso."
+ ],
+ "common_mistakes": [
+  "Lifting the elbow off the thigh to swing the weight up.",
+  "Leaning the torso back to get the weight moving.",
+  "Dropping the weight quickly on the way down instead of controlling it.",
+  "Not fully straightening the arm at the bottom of each rep."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The biceps, the front of the upper arm, which bends the elbow"
+  ],
+  "secondary": [
+   "The brachialis, a muscle under the biceps that also bends the elbow",
+   "The brachioradialis, a muscle in the forearm that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "The forearm muscles that hold the dumbbell steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Load changes the cost little at light weights. Heavier dumbbells, slower lowering, and taking sets close to failure raise the effort toward the high MET.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.465,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.302,
+   "per_minute": 4.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a current or recent biceps tendon injury or distal biceps tendon pain should ask a physiotherapist or doctor first",
+   "Anyone with painful elbows should use a light weight or skip the exercise until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still against the thigh and do not swing the weight up with the body",
+   "Use a weight you can control on the way down, and do not let the dumbbell drop",
+   "Keep the wrist straight and avoid bending it back at the top",
+   "Stop if you feel sharp pain at the elbow or front of the shoulder"
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a pause at the top of each rep",
+  "Move to a barbell or cable curl for heavier loading"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a water bottle",
+  "Do the curl with both arms at once while seated, keeping the elbows still",
+  "Use a resistance band held under the foot instead of a dumbbell"
+ ],
+ "alternatives": [
+  "seated dumbbell curl",
+  "preacher curl on a preacher bench",
+  "standing dumbbell hammer curl",
+  "cable curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "isolation",
+  "arms",
+  "curl",
+  "dumbbell",
+  "seated",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,166 @@
+{
+ "id": "3016",
+ "schema": "afitapp.movement/1",
+ "slug": "curl_up_3016",
+ "name": "Curl-up",
+ "aliases": [
+  "Crunch",
+  "Abdominal curl",
+  "Partial sit-up"
+ ],
+ "summary": "A short-range trunk flexion where you lift the shoulders off the floor to train the abdominals.",
+ "description": "The curl-up is a body weight floor exercise that flexes the spine by lifting the shoulders and upper back off the ground while the lower back stays in contact with the floor. It targets the upper abdominals and is a common choice for beginners because the range of motion is small and kind to the lower back. It suits anyone building core strength who wants a controlled, low-impact ab exercise.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Place your hands lightly behind your head or across your chest, with elbows pointing out to the sides.",
+  "Brace your abs and slowly lift your shoulders and upper back off the floor, curling forward until your torso is about 45 degrees.",
+  "Pause briefly at the top while keeping your lower back in contact with the floor.",
+  "Lower your upper body slowly back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lift with your abs, not your neck.",
+  "Keep your ribs moving down toward your hips.",
+  "Exhale as you curl up and inhale as you lower."
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands.",
+  "Lifting too high, which turns the movement into a sit-up and loads the hip flexors.",
+  "Dropping back quickly instead of lowering with control."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front ab muscles"
+  ],
+  "secondary": [
+   "the hip flexor muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "the deep ab muscles and the side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Abdominal crunches, general",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Body weight only. Slower tempo and pauses raise the cost a little. Counting by reps is the simplest way to log it.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.272
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Recent abdominal or spinal surgery, or a hernia, until cleared by a doctor",
+   "Current lower back disc problems or sciatica, unless a professional approves",
+   "Neck pain or injury, since pulling on the head can strain it",
+   "Pregnancy or abdominal separation (diastasis recti), ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hands light on the head or across the chest and do not pull the neck forward.",
+   "Lift with the abs, not by swinging the torso up.",
+   "Exhale as you curl up and keep the lower back in contact with the floor during the lowering.",
+   "Stop if you feel pinching or pain in the lower back or neck."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or medicine ball on the chest for added load",
+  "Decline curl-up on a slight incline bench",
+  "Cable crunch with a rope attachment",
+  "Slow tempo with a longer pause at the top"
+ ],
+ "regressions": [
+  "Half curl-up with hands resting on the thighs",
+  "Heel slides while keeping the lower back pressed to the floor",
+  "Dead bug to build core control first",
+  "Reduce the range so the shoulders lift only slightly off the mat"
+ ],
+ "alternatives": [
+  "Crunch",
+  "Reverse crunch",
+  "Bicycle crunch",
+  "Dead bug"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "bodyweight",
+  "beginner",
+  "floor",
+  "calisthenics",
+  "crunch"
+ ],
+ "source": "exercise-library"
+}

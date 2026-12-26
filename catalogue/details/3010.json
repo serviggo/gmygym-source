@@ -1,0 +1,188 @@
+{
+ "id": "3010",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_bar_lying_bent_arms_pullover_3010",
+ "name": "EZ bar lying bent arms pullover",
+ "aliases": [
+  "Lying EZ bar pullover",
+  "Bent arm EZ bar pullover",
+  "Supine EZ bar pullover"
+ ],
+ "summary": "A lying pullover done with an EZ bar and slightly bent elbows that moves the arms in an arc over the head to train the lats and stretch the chest.",
+ "description": "You lie on a bench and hold an EZ bar above your chest, then lower it in a controlled arc behind your head and bring it back up. The lats do most of the work, with the chest and triceps helping, and the elbows stay slightly bent throughout. It suits lifters who want to build back width and upper body strength, and the EZ bar's angled grip can be easier on the wrists than a straight bar.",
+ "instructions": [
+  "Lie flat on a bench with your head at one end and your feet flat on the floor.",
+  "Hold the EZ bar with a pronated grip, palms facing away from you, hands shoulder-width apart.",
+  "Extend your arms straight above your chest with a slight bend in the elbows.",
+  "Lower the bar in an arc behind your head, keeping the same slight elbow bend.",
+  "Pause briefly when you feel a stretch in your lats and chest.",
+  "Reverse the arc to return the bar to the start position and repeat for the target reps."
+ ],
+ "cues": [
+  "Keep the elbows fixed at a slight bend",
+  "Move the bar in a smooth arc, not a straight drop",
+  "Pull the bar back with your lats, not your arms",
+  "Keep your ribs down and your lower back pressed gently into the bench"
+ ],
+ "common_mistakes": [
+  "Bending or straightening the elbows during the movement",
+  "Letting the lower back arch off the bench",
+  "Going too heavy and losing control of the lowering phase",
+  "Dropping the bar fast behind the head instead of lowering under control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "pecs",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Latissimus dorsi (the broad muscles of the upper back and sides)"
+  ],
+  "secondary": [
+   "Pectoralis major (chest muscles)",
+   "Triceps (back of the upper arm)"
+  ],
+  "stabilizers": [
+   "Rotator cuff (small muscles around the shoulder)",
+   "Abdominal muscles (front of the core)"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells) or Nautilus or Universal-type machines",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and slower lowering. The EZ bar is light, so effort depends mostly on the weight chosen and the tempo.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.223,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.282,
+   "per_minute": 4.84
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability or a history of shoulder dislocation",
+   "Rotator cuff injury or pain under overhead loading",
+   "Elbow tendinopathy or recent elbow injury",
+   "Lower back problems that make lying flat with a loaded bar uncomfortable"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light weight until the movement feels controlled, and add load gradually.",
+   "Lower the bar only as far behind the head as your shoulders allow without pain or strain.",
+   "Keep your hips and lower back on the bench and do not arch to chase range.",
+   "Use collars or secure the bar so it cannot slide off your hands or chest.",
+   "Get a spotter to hand you the bar when using heavier weights.",
+   "Stop if you feel sharp shoulder or elbow pain."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping the 8 to 12 rep range with good control",
+  "Slow the lowering phase to 4 seconds",
+  "Switch to a straight barbell or a dumbbell held with both hands"
+ ],
+ "regressions": [
+  "Use a lighter EZ bar or an empty bar",
+  "Do the lying dumbbell pullover with one dumbbell held in both hands",
+  "Do a band-resisted pullover anchored above the head"
+ ],
+ "alternatives": [
+  "Lying dumbbell pullover",
+  "Cable straight arm pulldown",
+  "Lat pulldown",
+  "Band straight arm pulldown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "pullover",
+  "ez bar",
+  "bench",
+  "upper body",
+  "strength",
+  "chest",
+  "triceps"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "0078",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_rear_lunge_0078",
+ "name": "Barbell rear lunge",
+ "aliases": [
+  "Barbell reverse lunge",
+  "Back squat reverse lunge"
+ ],
+ "summary": "A reverse lunge with a barbell across the upper back that trains the glutes and legs while the bar adds load.",
+ "description": "You step back into a lunge with the barbell resting on your upper back, then drive back up through the front leg. It builds leg and glute strength and balance, and it is a common alternative to forward lunges for lifters who want to train one leg at a time under load. Start with light weight to learn balance and bar control.",
+ "instructions": [
+  "Set the bar on a rack at upper-chest height, step under it, and rest it across your upper back with a grip wide enough to feel stable.",
+  "Stand tall with feet about shoulder-width apart and brace your core.",
+  "Step backward with your right foot and lower it until the ball of the foot touches the floor.",
+  "Bend both knees and lower until your left thigh is roughly parallel to the floor and your right knee is near the floor.",
+  "Push through the left heel to drive back up to the starting stance.",
+  "Complete the reps on the left leg, then repeat the same pattern on the other side."
+ ],
+ "cues": [
+  "Keep your chest up and torso upright",
+  "Drive through the front heel",
+  "Keep the front knee tracking over the middle of the foot"
+ ],
+ "common_mistakes": [
+  "Letting the front knee cave inward",
+  "Leaning the torso forward and losing balance",
+  "Stepping back too far or too short, which strains the knees",
+  "Pushing off the back foot instead of driving through the front leg"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "gluteus_maximus",
+   "quads"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "buttock muscles",
+   "large thigh muscles in front"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep trunk muscles",
+   "lower back muscles that keep the spine straight"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Count each leg as one rep. Heavier loads and slower lowering raise the cost. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.374,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.497,
+   "per_minute": 6.77
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee or hip pain or recent injury, until cleared by a professional",
+   "Lower back problems or a history of back injury, until cleared by a professional",
+   "Poor balance or limited hip mobility",
+   "Anyone new to loading the spine with a barbell"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with the bar only or light load, and set the bar in a rack at upper chest height so you can unrack it safely.",
+   "Keep the torso upright and the bar steady across the upper back, not the neck.",
+   "Keep the front knee tracking over the middle of the foot and do not let it cave inward.",
+   "Lower under control and push through the whole front foot to stand, without bouncing off the back leg.",
+   "Use a rack with safety pins or bars set just below the bottom position."
+  ]
+ },
+ "progressions": [
+  "Increase the barbell load in small steps while keeping clean form",
+  "Barbell reverse lunge with the back foot on a low step for a deeper stretch",
+  "Barbell Bulgarian split squat with the rear foot elevated",
+  "Barbell reverse lunge with a pause at the bottom"
+ ],
+ "regressions": [
+  "Bodyweight reverse lunge with a hand on a wall or rack for balance",
+  "Reverse lunge holding dumbbells at the sides",
+  "Reverse lunge with a light barbell held on the front shoulders"
+ ],
+ "alternatives": [
+  "Barbell hip thrust",
+  "Barbell Romanian deadlift",
+  "Dumbbell reverse lunge",
+  "Step-up with dumbbells"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lunge",
+  "glutes",
+  "barbell",
+  "unilateral",
+  "legs",
+  "strength",
+  "reverse lunge"
+ ],
+ "source": "exercise-library"
+}

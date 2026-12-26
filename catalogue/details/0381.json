@@ -1,0 +1,188 @@
+{
+ "id": "0381",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_rear_lunge_0381",
+ "name": "Dumbbell rear lunge",
+ "aliases": [
+  "Dumbbell reverse lunge",
+  "Dumbbell backward lunge",
+  "Step-back lunge with dumbbells"
+ ],
+ "summary": "A single-leg lunge done by stepping backward while holding a dumbbell in each hand, training the glutes and thighs.",
+ "description": "You step one leg back into a lunge while holding a dumbbell in each hand, then push back up to standing. The backward step puts less strain on the front knee than a forward lunge, which suits many lifters with knee discomfort. It builds strength and balance in the glutes, quads and hamstrings.",
+ "instructions": [
+  "Stand tall with your feet hip-width apart, holding a dumbbell in each hand at your sides.",
+  "Step your right foot back about one long step, keeping your torso upright.",
+  "Lower your body until your left thigh is roughly parallel to the floor and your right knee nears the ground.",
+  "Pause briefly, keeping your front knee over your ankle.",
+  "Push through your left heel to drive back up to the starting position.",
+  "Complete the reps on one side, then repeat stepping back with the left foot."
+ ],
+ "cues": [
+  "Keep your chest tall",
+  "Step back far enough that your front shin stays near vertical",
+  "Drive through the front heel",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Letting the front knee cave inward",
+  "Leaning the torso too far forward",
+  "Stepping back too short, which pushes the knee past the toes",
+  "Bouncing off the back knee instead of controlling the descent"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductor_magnus"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "core",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscle",
+   "Front thigh muscles"
+  ],
+  "secondary": [
+   "Back of the thigh",
+   "Inner thigh muscle"
+  ],
+  "stabilizers": [
+   "Outer hip muscle",
+   "Core",
+   "Calf muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), moderate to vigorous effort",
+  "rep_seconds": 4.3,
+  "basis": "per_rep",
+  "notes": "Calories rise with dumbbell weight and slower lowering. Count each leg as one rep, so a set of 10 per side is 20 reps.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.345,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.391,
+   "per_minute": 5.46
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent knee, hip or ankle injury until cleared by a physiotherapist",
+   "Knee pain when bending deeply",
+   "Balance problems, unless doing the wall or rack supported version"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells to learn balance and knee tracking before adding load.",
+   "Keep your torso upright and your front knee tracking over your toes, not caving inward.",
+   "Lower with control and do not let the back knee slam into the floor.",
+   "Push through the whole front foot, not just the toes, to return to standing."
+  ]
+ },
+ "progressions": [
+  "Hold heavier dumbbells",
+  "Hold a barbell on the back in a rear lunge",
+  "Rear foot elevated lunge on a bench",
+  "Add a pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Bodyweight rear lunge",
+  "Rear lunge holding a wall or squat rack for balance",
+  "Shorter step back with a smaller range of motion"
+ ],
+ "alternatives": [
+  "Dumbbell reverse lunge",
+  "Bulgarian split squat",
+  "Dumbbell forward lunge",
+  "Goblet squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lower body",
+  "glutes",
+  "quads",
+  "unilateral",
+  "lunge",
+  "knee friendly",
+  "dumbbell",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,178 @@
+{
+ "id": "3561",
+ "schema": "afitapp.movement/1",
+ "slug": "glute_bridge_march_3561",
+ "name": "Glute bridge march",
+ "aliases": [
+  "Marching glute bridge",
+  "Bridge march",
+  "Alternating knee march bridge"
+ ],
+ "summary": "A bodyweight glute bridge held at the top while the knees are marched in turn, training the glutes and trunk stability.",
+ "description": "You lie on your back, drive the hips up into a bridge, and hold that position while lifting one knee toward your chest and then the other. The bridge keeps the glutes and hamstrings working against gravity, while the alternating knee lift adds a demand on the core to keep the pelvis level. It suits beginners learning hip extension and people building glute and core control before adding load.",
+ "instructions": [
+  "Lie on your back on a mat with knees bent and feet flat on the floor, hip-width apart.",
+  "Squeeze your glutes and lift your hips until your body forms a straight line from knees to shoulders.",
+  "Keeping the hips level, lift one foot off the floor and bring that knee toward your chest.",
+  "Lower that foot back to the floor under control, keeping the hips up.",
+  "Lift the other foot and repeat the knee march, alternating legs.",
+  "Continue marching for the set count, then lower the hips slowly to the floor."
+ ],
+ "cues": [
+  "Push through your heels",
+  "Squeeze the glutes at the top",
+  "Keep the hips level as you march",
+  "Breathe out as you lift the knee"
+ ],
+ "common_mistakes": [
+  "Letting the hips drop or tilt toward the side of the lifted knee",
+  "Arching the lower back instead of driving from the glutes",
+  "Rushing the marches and losing the hold at the top",
+  "Pushing through the toes rather than the heels"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus",
+   "quads"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large buttock muscle"
+  ],
+  "secondary": [
+   "the back of the thigh (hamstrings)",
+   "the front of the thigh (quadriceps)"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the obliques at the sides of the waist",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, abdominal, back exercises",
+  "rep_seconds": 4.3,
+  "basis": "per_rep",
+  "notes": "Body weight only. Holding the bridge while marching raises the effort above a plain glute bridge. Faster marching or a longer hold at the top increases the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.334
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 16,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute lower back pain or a recent back injury, until cleared by a professional",
+   "Recent hip or knee injury or surgery, until cleared by a professional",
+   "Late pregnancy or any pregnancy-related pelvic discomfort, unless a doctor has approved it"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips level as you march. Do not let one side drop.",
+   "Do not arch the lower back at the top. Squeeze the glutes and keep the ribs down.",
+   "Keep the bridge steady. If the hips sag or wobble badly, lower the bridge and slow the march.",
+   "Stop if you feel pinching in the hip or back."
+  ]
+ },
+ "progressions": [
+  "Single-leg glute bridge",
+  "Glute bridge march with a resistance band above the knees",
+  "Weighted glute bridge march with a dumbbell or plate on the hips",
+  "Bridge march with a pause of several seconds at the top"
+ ],
+ "regressions": [
+  "Glute bridge with both feet on the floor",
+  "Supine march without lifting the hips",
+  "Glute bridge hold with a short pause at the top"
+ ],
+ "alternatives": [
+  "Glute bridge",
+  "Single-leg glute bridge",
+  "Hip thrust",
+  "Dead bug",
+  "Side-lying hip abduction"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "bridge",
+  "core stability",
+  "hamstrings",
+  "bodyweight",
+  "beginner",
+  "floor exercise",
+  "hip extension"
+ ],
+ "source": "exercise-library"
+}

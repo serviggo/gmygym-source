@@ -1,0 +1,197 @@
+{
+ "id": "1717",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_squat_row_with_rope_attachment_1717",
+ "name": "Cable squat row (with rope attachment)",
+ "aliases": [
+  "Squat to cable row",
+  "Cable squat and row",
+  "Rope squat row"
+ ],
+ "summary": "A squat combined with a seated-height cable row, pulling a rope toward the chest, that trains the legs and upper back together.",
+ "description": "You squat down while holding a rope attached to a cable at waist height, then row the rope toward your chest as you stand back up. It builds leg and back strength in one movement and suits people who want a combined lower and upper body exercise. Keep the load moderate while you learn to coordinate the squat and the pull.",
+ "instructions": [
+  "Attach a rope to a cable machine set at waist height.",
+  "Stand facing the machine with feet about shoulder-width apart and grip the rope with both hands, palms facing down.",
+  "Brace your core and keep your chest up as you lower into a squat.",
+  "Drive through your feet to stand back up while pulling the rope toward your chest.",
+  "Squeeze your shoulder blades together at the end of the pull.",
+  "Slowly extend your arms and return to the starting position before the next rep."
+ ],
+ "cues": [
+  "Keep your chest tall throughout",
+  "Pull with your elbows, not your hands",
+  "Squeeze the shoulder blades together at the top of the row",
+  "Push the floor away as you stand"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back during the squat",
+  "Pulling with the arms alone and not finishing the squat",
+  "Letting the rope drag the torso forward when returning",
+  "Using too much load and losing control of the pull"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes",
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles",
+   "broad muscles of the back"
+  ],
+  "secondary": [
+   "upper arm front muscles",
+   "muscles between the shoulder blades",
+   "back of the shoulder"
+  ],
+  "stabilizers": [
+   "deep trunk muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance (weight) training, free weight or machine, vigorous effort, closest match for a squat and row combined",
+  "rep_seconds": 4.6,
+  "basis": "per_rep",
+  "notes": "Load comes from the cable stack, so heavier settings raise the energy cost. Count each squat and row together as one rep. Slower tempo and short rest between sets raise total cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.479,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.504,
+   "per_minute": 6.57
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "knees",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current or recent low back pain or disc problems, ask a professional first",
+   "Knee pain or instability during squats",
+   "Shoulder injury that limits pulling overhead or to the chest",
+   "Pregnancy, unless cleared by a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your spine neutral and chest up throughout the squat. Do not round the lower back.",
+   "Stand up through your heels and keep the rope path close to your body.",
+   "Do not lean back or jerk the weight. Use controlled pulls and returns.",
+   "Set a load you can control on the way back. Do not let the stack slam.",
+   "Stop if you feel sharp pain in the back, knees or shoulders."
+  ]
+ },
+ "progressions": [
+  "Increase cable load while keeping strict form",
+  "Slow the tempo to 3 seconds on the way down and add a longer pause at the squat bottom",
+  "Perform the squat row with a single-leg squat or split stance",
+  "Hold a heavier weight plate or dumbbell in front while squatting and rowing"
+ ],
+ "regressions": [
+  "Use a lighter cable load or a resistance band in place of the cable",
+  "Perform the squat without the row, or the row alone seated",
+  "Reduce squat depth to a comfortable range while keeping the back neutral"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Seated cable row",
+  "Band squat row",
+  "Dumbbell squat to row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "legs",
+  "squat",
+  "row",
+  "cable",
+  "compound",
+  "strength",
+  "rope"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,185 @@
+{
+ "id": "0543",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_pirate_supper_legs_0543",
+ "name": "Kettlebell pirate supper legs",
+ "aliases": [],
+ "summary": "A single-arm kettlebell overhead press done from a hinged, standing position that builds shoulder strength while the core keeps the trunk steady.",
+ "description": "Hold one kettlebell at shoulder height, then press it overhead while the hips stay hinged and the trunk stays braced. The work falls mainly on the shoulder and the triceps, with the core and grip resisting side and forward bending. It suits lifters who want unilateral shoulder strength and trunk control, and it should be done with a light to moderate weight until the pattern is solid.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a kettlebell in one hand at shoulder height.",
+  "Bend your knees slightly and hinge forward at the hips, keeping your back flat and your core braced.",
+  "Press the kettlebell up toward the ceiling, keeping your elbow close to your body.",
+  "Lock out your arm fully overhead without letting your torso lean to the side.",
+  "Lower the kettlebell back to shoulder height under control.",
+  "Complete the set, then stand tall and switch to the other arm."
+ ],
+ "cues": [
+  "Brace your core before you press",
+  "Keep the wrist stacked over the elbow",
+  "Press straight up, not out to the side",
+  "Lower slowly to shoulder height"
+ ],
+ "common_mistakes": [
+  "Arching the lower back during the hinge",
+  "Leaning the torso to the side to get the weight up",
+  "Letting the elbow flare away from the body",
+  "Using momentum instead of shoulder control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "erectors",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "abs",
+   "side abdominal muscles",
+   "lower back muscles",
+   "forearms"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Counted per rep, one arm at a time, so a set on both sides is double. Energy cost rises with kettlebell weight and with a faster tempo.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.506,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.31,
+   "per_minute": 5.63
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder pain or impingement",
+   "Current low back pain or a recent back injury",
+   "Recent elbow or wrist injury",
+   "Anyone with a history of shoulder instability should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral during the hinge and do not round or arch the lower back.",
+   "Keep the kettlebell close to the body on the way up and control the lowering.",
+   "Start with a light bell and build slowly, since a heavy kettlebell overhead strains the shoulder and lower back.",
+   "Do not lock out the elbow hard at the top.",
+   "Brace the core and keep the ribs down so the lower back does not take the load.",
+   "Stop if you feel sharp pain in the shoulder or back."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell",
+  "Add a pause at the top of each rep",
+  "Slower lowering tempo",
+  "Move to a longer set on each side before switching"
+ ],
+ "regressions": [
+  "Lighter kettlebell",
+  "Seated single-arm overhead press with the kettlebell",
+  "Do the press without the hinge, standing upright"
+ ],
+ "alternatives": [
+  "Single-arm dumbbell overhead press",
+  "Landmine press",
+  "Half-kneeling single-arm dumbbell press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "shoulders",
+  "overhead press",
+  "single arm",
+  "delts",
+  "unilateral",
+  "hinge",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

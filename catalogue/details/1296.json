@@ -1,0 +1,185 @@
+{
+ "id": "1296",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_pike_push_up_1296",
+ "name": "Exercise ball pike push up",
+ "aliases": [
+  "Stability ball pike push-up",
+  "Feet on ball pike push-up",
+  "Swiss ball pike push-up"
+ ],
+ "summary": "A pike push-up with the shins resting on a stability ball, which builds the shoulders and triceps and asks the core to keep the ball steady.",
+ "description": "You start in a push-up position with your hands on the floor and your shins on a stability ball, then lift your hips into an inverted V and lower your head toward the floor by bending the elbows. It is mainly a shoulder and triceps exercise, with the chest and core working to control the movement. It suits people who already manage basic push-ups and want a harder pressing variation that loads the shoulders more than a flat push-up.",
+ "instructions": [
+  "Set a stability ball on the floor and place your hands flat on the floor, shoulder width apart.",
+  "Rest your shins on top of the ball, with your legs straight and your body in a plank position.",
+  "Engage your core and lift your hips toward the ceiling, rolling the ball slightly toward your hands.",
+  "Hold a pike position with your body forming an inverted V, keeping your legs straight.",
+  "Bend your elbows and lower your head toward the floor between your hands, keeping your neck in line with your spine.",
+  "Push through your hands to straighten your arms and return to the starting position."
+ ],
+ "cues": [
+  "Keep your hips high and your legs straight throughout",
+  "Move your head toward the floor, not your chest down in a line",
+  "Push the floor away to finish each rep",
+  "Keep the ball steady and move slowly"
+ ],
+ "common_mistakes": [
+  "Letting the ball roll or shift, which makes the set unstable",
+  "Bending the knees to make the movement easier",
+  "Dropping the hips and turning it into a regular push-up",
+  "Letting the head drop forward instead of staying in line with the hands"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "triceps"
+  ],
+  "secondary": [
+   "pecs"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front of the shoulders",
+   "Back of the upper arms"
+  ],
+  "secondary": [
+   "Chest"
+  ],
+  "stabilizers": [
+   "Abdominals",
+   "Muscles around the shoulder blade",
+   "Rotator cuff muscles of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "chest",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Balancing the feet on a stability ball adds core work and raises the effort above a standard pike push-up on the floor.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent or current shoulder injury or pain",
+   "Wrist pain or wrist injuries that limit weight bearing",
+   "Lower back pain that worsens with core loading",
+   "Beginners who cannot yet hold a plank, should ask a professional or build core strength first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your hands planted and your shoulders stacked over your wrists as you lower.",
+   "Do not let the ball roll away; set it on a mat or a smooth, level floor.",
+   "Keep your hips up and your back flat, do not let the lower back sag.",
+   "Lower only as far as your shoulders allow without pain.",
+   "Go slowly, the unstable ball can shift under your shins."
+  ]
+ },
+ "progressions": [
+  "Slower tempo pike push-up on the stability ball with a 3 second lowering phase",
+  "Pike push-up with the hands raised on a low step to increase the range of motion",
+  "Elevated pike push-up with the feet on the stability ball and the hands on a raised surface",
+  "Pike push-up with a pause at the bottom"
+ ],
+ "regressions": [
+  "Pike push-up with the feet on a bench instead of a stability ball",
+  "Pike push-up with the hands on a raised surface such as a bench",
+  "Pike hold with the feet on a stability ball, then lower only partway",
+  "Incline pike push-up with the hands on a box"
+ ],
+ "alternatives": [
+  "Dumbbell shoulder press",
+  "Floor pike push-up",
+  "Wall-supported handstand push-up",
+  "Arm circles with light dumbbells",
+  "Stability ball plank"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "exercise ball pike push up",
+  "stability ball",
+  "shoulders",
+  "chest",
+  "core",
+  "calisthenics",
+  "bodyweight",
+  "push up",
+  "pike",
+  "delts",
+  "triceps"
+ ],
+ "source": "exercise-library"
+}

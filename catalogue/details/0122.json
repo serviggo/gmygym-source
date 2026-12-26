@@ -1,0 +1,190 @@
+{
+ "id": "0122",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_wide_bench_press_0122",
+ "name": "Barbell wide bench press",
+ "aliases": [
+  "Wide grip bench press",
+  "Wide grip barbell bench press"
+ ],
+ "summary": "A barbell press lying on a bench with a wide grip, which shifts more work onto the chest and shortens the range of the press.",
+ "description": "You lie on a flat bench and press a barbell up from your chest with a grip wider than shoulder width. The wide grip emphasises the chest muscles and reduces the involvement of the triceps compared with a standard grip. It suits lifters who want to build chest strength and size and who have shoulders that tolerate a wide grip comfortably.",
+ "instructions": [
+  "Set the bench under a squat rack with the bar at about chest height and lie on the bench with your eyes under the bar.",
+  "Plant your feet flat on the floor and keep your upper back and head pressed against the bench.",
+  "Grip the bar a little wider than shoulder width and unrack it with straight arms, holding it over your chest.",
+  "Lower the bar slowly to the middle of your chest while keeping your elbows slightly flared out.",
+  "Pause briefly when the bar touches your chest.",
+  "Press the bar back up to straight arms in a smooth path over your chest, then rack it."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down throughout the set.",
+  "Drive your feet into the floor to keep your body tight.",
+  "Lower the bar under control and touch your chest without bouncing it.",
+  "Keep your wrists stacked over your elbows."
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift too far out, which strains the shoulders.",
+  "Lifting the hips or head off the bench to get the bar moving.",
+  "Bouncing the bar off the chest.",
+  "Gripping so wide that the bar path becomes uncomfortable or the wrists bend."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles that keep the joint steady"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench",
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell, or universal machine), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load, rest between sets and the number of sets change the total cost. Heavier sets with long rests cost more per rep than light, fast sets, but the total depends mostly on how much work is done overall.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.311,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.395,
+   "per_minute": 6.96
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or a history of shoulder impingement or rotator cuff injury, since the wide grip adds stress to the shoulder",
+   "Recent chest, shoulder or elbow injury or surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone who has not been shown safe bar handling or does not have a spotter for heavy sets"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use safety bars or a spotter, especially when the bar is heavy or you are training to failure.",
+   "Keep the bar path over the shoulders and lower it to the mid chest, not the neck or throat.",
+   "Do not bounce the bar off your chest.",
+   "Keep your feet flat and your back in a stable position on the bench throughout.",
+   "Keep wrists straight and stacked over the elbows so the bar does not roll into the hands.",
+   "Go wide only as far as your shoulders comfortably allow, since a very wide grip increases shoulder strain.",
+   "Re-rack the bar with the spotter's help or with the safety bars set just below chest height."
+  ]
+ },
+ "progressions": [
+  "Heavier load with the same reps",
+  "Paused barbell bench press with a 1 to 2 second pause on the chest",
+  "Tempo bench press with a slower 3 to 4 second lowering phase",
+  "Close-grip barbell bench press for more triceps work"
+ ],
+ "regressions": [
+  "Dumbbell bench press with a wide grip",
+  "Chest press machine",
+  "Wide-hand push-up on the floor or a bench"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Chest press machine",
+  "Pec deck",
+  "Cable crossover",
+  "Incline barbell bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "loud"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "bench press",
+  "barbell",
+  "wide grip",
+  "strength",
+  "upper body",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

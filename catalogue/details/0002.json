@@ -1,0 +1,168 @@
+{
+ "id": "0002",
+ "schema": "afitapp.movement/1",
+ "slug": "45_side_bend_0002",
+ "name": "45° side bend",
+ "aliases": [
+  "standing side bend",
+  "side bend",
+  "oblique side bend"
+ ],
+ "summary": "A side bend on a 45-degree back-extension bench, lying on one side, that trains the obliques.",
+ "description": "Lying side-on on a 45-degree hyperextension bench with the hip on the pad and the feet stacked on the foot plate, the trunk lowers sideways toward the line of the legs and is lifted back up by the side abdominal muscles. Hands stay behind the head. Body weight only; the angle of the bench makes it harder than a standing side bend.",
+ "instructions": [
+  "Set the pad just below your hip and lie on your side on a 45-degree back-extension bench: the side of your hip on the pad, feet stacked on the foot plate (lower foot first).",
+  "Keep your legs straight and in line, and put your hands behind your head with the elbows wide.",
+  "Lift your trunk sideways toward the ceiling until it is close to upright.",
+  "Lower it slowly sideways until it is in line with your legs.",
+  "Lift back up with your obliques without twisting or rolling forward.",
+  "Finish your reps, then turn over and work the other side."
+ ],
+ "cues": [
+  "Move straight sideways, not forward or back",
+  "Keep the chest facing forward",
+  "Lower slowly and pause",
+  "Keep the hips level"
+ ],
+ "common_mistakes": [
+  "Rotating or leaning the torso forward",
+  "Bending too fast and using momentum",
+  "Letting the hips shift sideways instead of bending the spine",
+  "Bending the knees to get lower"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "one side at a time",
+  "position": "lying on one side on a 45-degree bench"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "quadratus_lumborum",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side abdominal muscles"
+  ],
+  "secondary": [
+   "front abdominal muscles"
+  ],
+  "stabilizers": [
+   "lower back side muscles",
+   "buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "hyperextension bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 2.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the cost is low. Each side counts as one rep. Holding a dumbbell in the free hand raises the cost somewhat and adds load to the obliques.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent or current lower back injury or pain",
+   "Spinal or disc conditions, unless cleared by a clinician or physiotherapist first",
+   "Recent abdominal or oblique strain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the movement in the frontal plane. Do not rotate or twist the torso.",
+   "Keep hips level and do not let the hip shift sideways to gain range.",
+   "Move slowly and do not bounce at the bottom of the bend.",
+   "Stop the bend short of pain. Range should be comfortable, not forced."
+  ]
+ },
+ "progressions": [
+  "Hold a dumbbell or kettlebell in the hand on the working side",
+  "Hold a dumbbell in the hand on the opposite side, if the grip is comfortable",
+  "Cable side bend with a light load",
+  "Lengthen the tempo to a 3-second lowering phase"
+ ],
+ "regressions": [
+  "Reduce the range of motion by bending only as far as is comfortable",
+  "Place the free hand on the hip instead of letting it hang",
+  "Perform the movement seated on a bench"
+ ],
+ "alternatives": [
+  "Side plank",
+  "Suitcase carry",
+  "Cable woodchop",
+  "Dumbbell side bend"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "core",
+  "bodyweight",
+  "standing",
+  "beginner",
+  "waist",
+  "side bend",
+  "lateral flexion"
+ ],
+ "source": "exercise-library"
+}

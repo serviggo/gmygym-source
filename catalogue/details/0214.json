@@ -1,0 +1,192 @@
+{
+ "id": "0214",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_seated_one_arm_alternate_row_0214",
+ "name": "Cable seated one arm alternate row",
+ "aliases": [
+  "Seated one arm cable row",
+  "Alternating single arm seated cable row",
+  "Single arm seated cable row"
+ ],
+ "summary": "A seated cable row done one arm at a time that trains the upper back, with the arms alternating each rep.",
+ "description": "You pull a single cable handle toward your ribs while seated, then switch arms. Working one side at a time lets you focus on squeezing the shoulder blade back and keeping the torso still. It suits anyone building upper back strength and posture, and it is a good option when you want to correct a strength imbalance between the sides.",
+ "instructions": [
+  "Sit on a bench facing the cable machine with your feet flat on the floor and knees slightly bent.",
+  "Grasp the single handle with one hand and let that arm reach fully forward with the shoulder relaxed.",
+  "Pull the handle toward your body, retracting the shoulder blade and keeping the elbow close to your side.",
+  "Pause briefly at the top and squeeze your back muscles.",
+  "Slowly return the handle to the starting position without letting the weight pull your shoulder forward.",
+  "Switch to the other arm and repeat, alternating for the set."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand.",
+  "Pull your shoulder blade back and down.",
+  "Keep your chest tall and your torso still.",
+  "Control the weight on the way back."
+ ],
+ "common_mistakes": [
+  "Leaning back far to move the weight instead of pulling with the back.",
+  "Shrugging the shoulder up toward the ear.",
+  "Letting the arm fully round the shoulder forward at the bottom, which loads the front of the shoulder.",
+  "Rushing the reps and using momentum."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "lats"
+  ],
+  "secondary": [
+   "rear_delts",
+   "biceps"
+  ],
+  "stabilizers": [
+   "erectors",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the broad muscles of the back"
+  ],
+  "secondary": [
+   "the back of the shoulder",
+   "the front of the upper arm"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the side muscles of the belly"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "single grip handle attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Counted per rep, one rep per arm. Each rep is light to moderate load on a cable stack; heavier loads or faster sets push the MET toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.22,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.325,
+   "per_minute": 4.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury until cleared by a professional",
+   "Acute lower back pain, which calls for a lighter load or a chest-supported version"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the torso still and do not rock backwards to move the weight; that shifts load onto the lower back.",
+   "Let the arm straighten fully on the return without letting the stack slam.",
+   "Pull with the shoulder blade, not by shrugging the shoulder up towards the ear.",
+   "Sit tall with a neutral spine and keep the knees soft on the bench."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping the same controlled tempo",
+  "Add a longer pause at the top of each rep",
+  "Half-kneeling one arm cable row to add balance demand",
+  "Slow the lowering phase to 3 seconds"
+ ],
+ "regressions": [
+  "Lighter load with the same controlled tempo",
+  "Chest-supported seated row using a bench with the chest against the pad",
+  "Band-resisted one arm row while seated"
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "Dumbbell one arm row",
+  "Chest-supported row",
+  "Lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "cable",
+  "unilateral",
+  "seated",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,169 @@
+{
+ "id": "0738",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_45_calf_press_0738",
+ "name": "Sled 45° calf press",
+ "aliases": [
+  "45 degree sled calf press",
+  "sled calf press",
+  "leg press calf raise"
+ ],
+ "summary": "A seated-style calf press on an inclined sled that works the calf muscles by pushing the platform away with the toes and ankles.",
+ "description": "You sit on a 45 degree sled and press the platform away from you using only your ankles and calves. The movement isolates the calf muscles, mainly the gastrocnemius and soleus, and builds calf size and strength. It suits anyone who wants direct calf work with a heavier load than standing calf raises can usually allow.",
+ "instructions": [
+  "Set the sled to a 45 degree incline and load the plates you want to use.",
+  "Sit on the seat facing the platform and place the balls of your feet on the lower part of the platform, toes pointing forward.",
+  "Release the safety catches and keep your knees straight or only slightly bent.",
+  "Press the platform away by pushing through the balls of your feet until your ankles are fully extended.",
+  "Pause briefly at the top with the calves fully contracted.",
+  "Lower the platform slowly until your heels drop below the platform and your calves feel a full stretch.",
+  "Repeat for the set, then reset the safety catches before standing up."
+ ],
+ "cues": [
+  "Push through the balls of the feet, not the toes",
+  "Pause and squeeze at the top",
+  "Lower slowly and feel the full stretch",
+  "Keep the knees locked or nearly locked"
+ ],
+ "common_mistakes": [
+  "Bouncing off the bottom instead of controlling the stretch",
+  "Bending the knees and turning it into a leg press",
+  "Rolling the feet outward or inward",
+  "Cutting the range of motion short",
+  "Lifting the hips off the seat to push the weight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large calf muscle at the back of the lower leg",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [
+   "the muscles at the back of the thigh"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "sled"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Cost rises with sled load and slower tempo. A heavy load with long pauses at the top and bottom costs more than a light, quick set.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury, or a tendon problem, until cleared by a professional",
+   "Knee pain under load",
+   "Anyone with low back problems who finds the seated position uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the safety stops before loading the sled so the platform cannot drop onto your legs.",
+   "Keep the knees soft and do not lock them at the top.",
+   "Press through the balls of the feet and control the lowering phase instead of letting the weight drop.",
+   "Do not bounce at the bottom, which places sudden stress on the Achilles tendon.",
+   "Start with a light load and build up slowly, since calves recover well but tendons adapt more slowly.",
+   "Place your feet and reset your position fully before releasing the safety stops."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping the full range and pauses",
+  "Use a longer pause at the top and a slower lowering phase",
+  "Perform single-leg presses on the sled",
+  "Add a deliberate stretch pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Reduce the load and use a shorter range",
+  "Perform bodyweight calf raises on a step with support",
+  "Use a seated calf raise machine with a lighter load"
+ ],
+ "alternatives": [
+  "standing calf raise",
+  "seated calf raise",
+  "calf raise on the leg press",
+  "donkey calf raise",
+  "single-leg calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "calves",
+  "calf press",
+  "sled",
+  "lower legs",
+  "isolation",
+  "machine",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

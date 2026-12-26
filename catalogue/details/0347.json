@@ -1,0 +1,172 @@
+{
+ "id": "0347",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_pronation_0347",
+ "name": "Dumbbell lying pronation",
+ "aliases": [
+  "Lying dumbbell forearm rotation",
+  "Dumbbell forearm pronation",
+  "Lying dumbbell wrist rotation"
+ ],
+ "summary": "A lying forearm rotation that turns the palm from facing up to facing down while holding a dumbbell, training the muscles that rotate the forearm.",
+ "description": "You lie face down on a bench with the arms hanging off one side and a dumbbell in each hand. The elbows stay fixed while the forearms rotate, turning the palms from up to down and back. It is a targeted isolation movement for forearm rotation strength and control, suited to lifters who want to build forearm and elbow stability with light to moderate loads.",
+ "instructions": [
+  "Lie face down on a bench with your chest on the pad and your arms hanging over the side.",
+  "Hold a dumbbell in each hand with your palms facing up, elbows bent and upper arms resting still.",
+  "Keep your upper arms still and slowly rotate both forearms so your palms turn to face down.",
+  "Pause briefly at the end of the rotation, keeping the grip relaxed and the wrists neutral.",
+  "Slowly rotate your palms back to face up under control.",
+  "Repeat for the set, keeping the upper arms still throughout."
+ ],
+ "cues": [
+  "Keep the upper arms still against the bench",
+  "Rotate from the forearm, not the shoulder",
+  "Move slowly and under control",
+  "Keep the wrists straight"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arms or shoulders to force the rotation",
+  "Using a load too heavy to control, which turns the movement into a jerk",
+  "Bending or flicking the wrists instead of rotating the forearm",
+  "Rushing the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "other",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "pronator_teres",
+   "supinator"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "biceps",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "forearm_extensors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles that turn the forearm so the palm faces down"
+  ],
+  "secondary": [
+   "the muscle along the thumb side of the forearm",
+   "the front upper arm muscle",
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the muscles on the palm side of the forearm",
+   "the muscles on the back of the forearm"
+  ]
+ },
+ "body_parts": [
+  "forearms",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (dumbbell, barbell or bar bell)",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Light dumbbells and slow tempo keep the cost low. Heavier loads, faster reps and higher sets raise it. Energy cost is small because only the forearms work.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.214
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent elbow or wrist injury",
+   "Tennis or golfer's elbow, or other forearm tendon pain, unless cleared by a professional",
+   "Wrist or elbow instability"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell. Loads that are too heavy strain the elbow and wrist.",
+   "Keep the upper arms still on the bench and turn only the forearms.",
+   "Rotate slowly. Fast twisting of the wrist can irritate the tendons.",
+   "Stop if you feel sharp pain in the elbow or wrist."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform one arm at a time to increase control"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a bodyweight-free rotation with the arm resting on your thigh",
+  "Perform the rotation seated on a chair with the forearm supported on the knee"
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Dumbbell reverse curl",
+  "Seated dumbbell supination curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "pronation",
+  "wrist rotation",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "forearm flexors"
+ ],
+ "source": "exercise-library"
+}

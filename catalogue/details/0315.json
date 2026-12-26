@@ -1,0 +1,189 @@
+{
+ "id": "0315",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_biceps_curl_0315",
+ "name": "Dumbbell incline biceps curl",
+ "aliases": [
+  "Incline dumbbell curl",
+  "Incline curl",
+  "Seated incline dumbbell curl"
+ ],
+ "summary": "A seated curl with dumbbells on an inclined bench that works the biceps through a long stretch at the bottom of the lift.",
+ "description": "You sit on an incline bench with your arms hanging behind your body and curl both dumbbells toward your shoulders while your upper arms stay still. Because the bench holds your arms behind the torso, the biceps start in a stretched position, which makes the curl harder at the bottom and builds muscle length as well as strength. It suits lifters of most levels who want focused arm work, though beginners should use lighter weights to keep control.",
+ "instructions": [
+  "Set an incline bench to a moderate angle, sit back against it, and hold a dumbbell in each hand with palms facing forward and arms fully extended.",
+  "Keep your upper arms still against your sides or slightly behind your torso throughout the set.",
+  "Exhale and curl both dumbbells up by bending at the elbows until they reach about shoulder height.",
+  "Pause briefly at the top while squeezing the biceps.",
+  "Inhale and lower the dumbbells slowly back to the fully extended starting position.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Let the arms hang fully straight at the bottom",
+  "Keep elbows still and move only the forearms",
+  "Turn the palms up as you lift",
+  "Lower slowly, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the elbows drift forward or flare out",
+  "Stopping the lowering before the arms are fully straight",
+  "Using weights too heavy for controlled reps"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front upper arm muscle (biceps)"
+  ],
+  "secondary": [
+   "Muscle under the biceps that bends the elbow (brachialis)",
+   "Muscle on the outer forearm that helps bend the elbow (brachioradialis)"
+  ],
+  "stabilizers": [
+   "Forearm muscles that grip the dumbbells"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weights (barbells, dumbbells, bar bells), light or moderate effort",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Load matters most: heavier dumbbells raise the cost. Slow lowering and pauses add time under tension, but the MET stays close to the same. Rest between sets lowers the average per minute.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.55,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.373,
+   "per_minute": 5.74
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Biceps tendon injury or recent tendon repair, ask a professional first",
+   "Shoulder pain or instability, especially at the stretched bottom position",
+   "Elbow pain or tendinopathy",
+   "Anyone with a recent pectoral or biceps tear"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight at the bottom stretch, since the incline puts the biceps under high stretch and can strain the shoulder and biceps tendon.",
+   "Keep the upper arms still and do not swing the body or lean back to lift the weights.",
+   "Lower the weights slowly and under control rather than letting them drop.",
+   "Stop if you feel sharp pain at the front of the shoulder or the elbow.",
+   "Keep wrists straight and do not let the dumbbells roll toward the fingers."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Add a longer pause at the top of each rep",
+  "Perform one arm at a time to increase the load on each side",
+  "Combine with a hammer curl or reverse curl in the same set"
+ ],
+ "regressions": [
+  "Seated dumbbell curl on a flat bench with lighter weights",
+  "Standing dumbbell curl with the upper arms kept at the sides",
+  "Cable curl with a light load",
+  "Shorter range of motion without reaching the full stretch at the bottom"
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Standing dumbbell biceps curl",
+  "Preacher curl",
+  "Cable curl",
+  "Ez bar curl",
+  "Concentration curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "dumbbell",
+  "incline bench",
+  "isolation",
+  "strength",
+  "upper arms",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

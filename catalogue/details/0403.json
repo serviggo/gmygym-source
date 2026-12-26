@@ -1,0 +1,186 @@
+{
+ "id": "0403",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_revers_grip_concentration_curl_0403",
+ "name": "Dumbbell seated reverse grip concentration curl",
+ "aliases": [
+  "Seated reverse grip concentration curl",
+  "Seated reverse dumbbell concentration curl",
+  "Reverse grip seated dumbbell curl"
+ ],
+ "summary": "A seated single-arm dumbbell curl with the palm facing down and the elbow braced on the thigh, which isolates the elbow flexors and loads the forearm.",
+ "description": "You sit on a bench and curl one dumbbell toward your shoulder while your elbow rests against the inside of your thigh. The palm faces down, which shifts more work to the forearm muscles and the brachioradialis than a standard curl. The brace keeps the upper arm still, so the biceps does the lifting. It suits lifters who want controlled, strict arm work or who are adding variety to their arm training.",
+ "instructions": [
+  "Sit on the end of a bench with your feet flat on the floor and hold a dumbbell in one hand with your palm facing down.",
+  "Rest the back of your upper arm against the inside of your thigh, just above the knee, with your elbow close to your body.",
+  "Keep your upper arm still and exhale as you curl the dumbbell toward your shoulder.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Inhale and lower the dumbbell slowly until your arm is fully straight.",
+  "Complete your reps on one arm, then switch sides."
+ ],
+ "cues": [
+  "Keep your elbow pinned to your thigh",
+  "Lower the weight slowly, taking about three seconds",
+  "Keep your wrist straight and avoid rocking your torso"
+ ],
+ "common_mistakes": [
+  "Lifting the elbow off the thigh and swinging the weight up",
+  "Leaning the torso back or forward to get the weight moving",
+  "Using a weight too heavy to control, which cuts the range of motion short",
+  "Letting the wrist bend backward at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearm_extensors",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm"
+  ],
+  "secondary": [
+   "the muscles on the top of the forearm",
+   "the brachialis under the biceps"
+  ],
+  "stabilizers": [
+   "the front of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell)",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Single arm, so each rep counts one side. Energy cost rises with dumbbell weight and tempo. Reverse grip is lighter than a standard curl, so use a lighter dumbbell.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.199,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.282,
+   "per_minute": 4.02
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow tendinopathy or distal biceps tendon pain, until cleared by a physiotherapist or doctor",
+   "Recent elbow, wrist or forearm injury",
+   "Anyone with a history of distal biceps tendon rupture should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still against the thigh. Do not swing the torso or lift the elbow to finish the rep.",
+   "Use a weight you can control on the way down, especially on the lowering phase.",
+   "Keep the wrist straight and avoid bending it back while the reverse grip is loaded.",
+   "Stop if you feel sharp elbow or wrist pain, as opposed to normal muscle burn.",
+   "Switch arms evenly so one side does not become stronger than the other."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of each rep",
+  "Perform the curl with a standard underhand grip once the reverse grip is comfortable"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a light resistance band",
+  "Perform the curl with both elbows supported on the thighs for balance",
+  "Perform the curl with the elbow supported on a bench instead of the thigh"
+ ],
+ "alternatives": [
+  "dumbbell standing hammer curl",
+  "dumbbell incline curl",
+  "olympic barbell hammer curl",
+  "cable curl",
+  "preacher curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "reverse grip",
+  "reverse curl",
+  "concentration curl",
+  "isolation",
+  "dumbbell",
+  "seated",
+  "forearms",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

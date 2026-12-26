@@ -1,0 +1,168 @@
+{
+ "id": "2429",
+ "schema": "afitapp.movement/1",
+ "slug": "frog_crunch_2429",
+ "name": "Frog crunch",
+ "aliases": [
+  "Frog sit-up",
+  "Bent-knee frog crunch"
+ ],
+ "summary": "A bent-knee crunch in which the upper body curls up from the floor to work the abdominal muscles.",
+ "description": "The frog crunch is a floor exercise where you lie on your back with your knees bent and feet flat, then curl your upper body forward toward your knees. It trains the front of the abdominal wall through spinal flexion, with the hip flexors helping at the start of the lift. It suits beginners and intermediate trainees who want a simple core exercise that needs no equipment, though the range should stay modest to protect the lower back.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Place your hands behind your head with your elbows pointing outwards, without pulling on your neck.",
+  "Brace your abs and lift your shoulders and upper back off the floor, curling forward until your torso is around 45 degrees.",
+  "Pause briefly at the top while keeping your lower back in contact with the floor as much as is comfortable.",
+  "Lower your upper body slowly back to the starting position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Lead the movement with your ribs moving toward your hips.",
+  "Exhale as you curl up.",
+  "Keep your neck relaxed and your gaze toward the ceiling.",
+  "Lower slowly, taking about three seconds."
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands, which strains the neck.",
+  "Using momentum or swinging the upper body up.",
+  "Lifting too high and letting the lower back arch off the floor under load.",
+  "Letting the feet lift off the floor."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall (the six-pack muscle)",
+   "the abs"
+  ],
+  "secondary": [
+   "the hip flexors at the front of the hips",
+   "the deep hip muscle that lifts the thigh"
+  ],
+  "stabilizers": [
+   "the deep corset-like abdominal muscle",
+   "the side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the load is the torso and head. Calories rise slightly with a weight plate held on the chest and with a faster tempo. Rest between sets does not change the per-rep cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent abdominal, hernia or spinal surgery, until cleared by a doctor",
+   "Current neck or lower back pain, until checked by a professional",
+   "Pregnancy or diastasis recti, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not pull on the head or neck with the hands; keep the hands light behind the head or across the chest.",
+   "Lift by curling the ribs toward the hips, not by swinging the torso up.",
+   "Keep the lower back controlled and the feet flat to protect the lower back.",
+   "Exhale on the way up and breathe normally on the way down."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or dumbbell on the chest while curling",
+  "Slow the lowering phase to 3 to 4 seconds with a one-second pause at the top",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Reduce the range of motion and stop when the shoulder blades leave the floor",
+  "Cross the arms over the chest instead of placing the hands behind the head",
+  "Place the feet on a low stable surface to shorten the lever"
+ ],
+ "alternatives": [
+  "crunch",
+  "reverse crunch",
+  "dead bug",
+  "bicycle crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "crunch",
+  "core",
+  "bodyweight",
+  "beginner",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

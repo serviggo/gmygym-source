@@ -1,0 +1,181 @@
+{
+ "id": "3234",
+ "schema": "afitapp.movement/1",
+ "slug": "hyght_dumbbell_fly_3234",
+ "name": "Hyght dumbbell fly",
+ "aliases": [
+  "Flat bench dumbbell fly",
+  "Dumbbell chest fly",
+  "Dumbbell pec fly"
+ ],
+ "summary": "A lying chest exercise where the arms open and close in an arc with dumbbells, training the chest muscles through shoulder movement.",
+ "description": "Lie flat on a bench and hold a dumbbell in each hand above your chest, with a soft bend in the elbows. Lower the weights out to the sides in a wide arc until you feel a stretch across the chest, then bring them back up over the chest. It is an isolation movement for the pecs that suits lifters who want chest width and stretch, and it works best with light to moderate loads because the elbows and shoulders take a lot of strain at the bottom.",
+ "instructions": [
+  "Lie flat on a bench with a dumbbell in each hand, palms facing each other.",
+  "Press the dumbbells up so your arms are straight over your chest, with a slight bend in the elbows.",
+  "Keep the elbow bend fixed and lower the dumbbells out to the sides in a wide arc until you feel a stretch in your chest.",
+  "Pause briefly at the bottom of the stretch.",
+  "Reverse the arc and bring the dumbbells back up over your chest to the start."
+ ],
+ "cues": [
+  "Think of hugging a large tree as the weights travel out and in.",
+  "Keep the elbows soft and fixed, not bending or straightening during the set.",
+  "Stop the descent where you feel a stretch, not where the shoulders hurt.",
+  "Keep your shoulder blades pulled back and down on the bench."
+ ],
+ "common_mistakes": [
+  "Turning the movement into a press by bending and straightening the elbows.",
+  "Lowering the weights too far, which strains the front of the shoulders.",
+  "Using a load too heavy to control, so the dumbbells drop quickly.",
+  "Lifting the hips or arching the back off the bench to reach the weights."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles (pecs)"
+  ],
+  "secondary": [
+   "front shoulder muscles"
+  ],
+  "stabilizers": [
+   "deep shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Light dumbbells and a slow tempo keep the cost near the low end. Heavier loads or faster sets push it toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.481,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.35,
+   "per_minute": 5.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent pectoral muscle tear",
+   "Unstable or recently dislocated shoulder",
+   "Anyone with shoulder or elbow pain when lowering the arms out to the sides should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Keep a slight, fixed bend in the elbows throughout so the load sits on the chest, not the elbow joints.",
+   "Lower only as far as a comfortable stretch. Stop before the shoulders feel strained.",
+   "Use a weight you can control on the way down. Do not let the dumbbells drop.",
+   "Get the dumbbells into position with a spotter or by bringing them up from the thighs, not by swinging them.",
+   "Do not bounce the dumbbells off the chest at the bottom."
+  ]
+ },
+ "progressions": [
+  "Incline dumbbell fly",
+  "Cable crossover fly with a slow tempo",
+  "Longer pause at the stretch position",
+  "Heavier dumbbells for fewer reps"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Shorter range of motion",
+  "Fly done with a smaller arc and a deeper elbow bend"
+ ],
+ "alternatives": [
+  "Cable crossover",
+  "Pec deck fly",
+  "Dumbbell bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pecs",
+  "isolation",
+  "dumbbell",
+  "bench",
+  "fly",
+  "hypertrophy",
+  "flat bench"
+ ],
+ "source": "exercise-library"
+}

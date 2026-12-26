@@ -1,0 +1,177 @@
+{
+ "id": "3291",
+ "schema": "afitapp.movement/1",
+ "slug": "stalder_press_3291",
+ "name": "Stalder press",
+ "aliases": [
+  "Stalder press from support",
+  "Gymnastics straight-arm press"
+ ],
+ "summary": "A gymnastics pressing skill that lifts the body from a low support position to straight arms, training the triceps and shoulders.",
+ "description": "The stalder press starts from a low squat-like support with the hands on the floor or on parallettes, then leans the shoulders forward and straightens the arms to raise the hips and body. It builds pressing strength and shoulder control with body weight alone, and suits people who already have solid strength in the arms and shoulders. It is an advanced skill, so beginners should build up with push-ups, pike push-ups and support holds first.",
+ "instructions": [
+  "Set up in a low squat with the hands on the floor or parallettes, shoulder-width apart, and the feet flat.",
+  "Lean the chest and shoulders forward over the hands and keep the arms straight.",
+  "Brace the core and keep the hips low while the shoulders move past the hands.",
+  "Press through the hands to straighten the arms and lift the body and hips up.",
+  "Pause briefly at the top with straight arms and the shoulders in control.",
+  "Lower slowly back to the starting squat with control and repeat."
+ ],
+ "cues": [
+  "Lean forward before you press",
+  "Push the floor away with straight arms",
+  "Keep the shoulders over the hands",
+  "Lower slowly, do not drop"
+ ],
+ "common_mistakes": [
+  "Bending the arms to lift the body instead of pressing with straight arms",
+  "Leaning back so the press has no forward lean",
+  "Letting the hips sag or the lower back arch",
+  "Dropping down quickly and losing control at the bottom"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "pecs",
+   "abs"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "chest",
+   "stomach muscles"
+  ],
+  "stabilizers": [
+   "deep trunk muscles",
+   "rotator cuff of the shoulders",
+   "forearms"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "parallettes"
+  ]
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort (e.g., push-ups, sit-ups, pull-ups, jumping jacks, burpees, squats)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Rep counts are low because each press is slow and strict. Add load with a dip belt or weight vest for more cost. Rest between sets raises total time but not energy per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.621
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current or recent wrist, elbow or shoulder injury",
+   "Limited wrist extension or shoulder flexibility",
+   "Anyone without solid pike push-up or dip strength",
+   "Anyone who has not yet held a straight-arm support or L-sit"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build strength first with pike push-ups, tuck presses and L-sit holds before attempting full range.",
+   "Keep wrists stacked under the hands and fingers spread to reduce wrist strain.",
+   "Press up slowly and avoid bouncing or kicking the legs to gain height.",
+   "Stop if you feel sharp pain in the wrists, elbows or shoulders.",
+   "The catalogue instructions describe a squat, but the real movement starts from a supported L-sit or tuck with the body leaning forward; follow the coached form."
+  ]
+ },
+ "progressions": [
+  "Stalder press on parallettes",
+  "Full straight-arm stalder press to handstand on rings",
+  "Weighted stalder press with a dip belt"
+ ],
+ "regressions": [
+  "Tuck stalder press with knees bent",
+  "Pike push-up",
+  "Straight-arm plank press with feet elevated on a box"
+ ],
+ "alternatives": [
+  "Pike push-up",
+  "Handstand push-up",
+  "Parallel bar dip",
+  "Straight-arm press on parallettes"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "gymnastics",
+  "calisthenics",
+  "triceps",
+  "shoulders",
+  "press",
+  "advanced",
+  "bodyweight",
+  "core"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,191 @@
+{
+ "id": "0036",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_decline_wide_grip_press_0036",
+ "name": "Barbell decline wide-grip press",
+ "aliases": [
+  "Wide-grip decline barbell press",
+  "Decline wide grip bench press"
+ ],
+ "summary": "A barbell pressing movement on a decline bench that trains the chest, with an emphasis on the lower chest, plus the triceps and front shoulders.",
+ "description": "You press a loaded barbell up from a decline bench, held with a grip wider than shoulder width. The wide grip and downward angle shift more of the work onto the outer and lower chest. It suits lifters who already know the flat bench press and want variety for chest development, and it needs a stable setup with a safe way to rack the bar.",
+ "instructions": [
+  "Set the bench to a decline, lie back, and secure your feet under the pads.",
+  "Grip the barbell slightly wider than shoulder width, with your wrists stacked over your elbows.",
+  "Unrack the bar with straight arms and hold it above the lower chest.",
+  "Lower the bar slowly to the lower chest, keeping your elbows out to the sides at roughly 45 degrees.",
+  "Press the bar back up until your arms are straight, without locking the elbows hard.",
+  "Return the bar to the rack when the set is finished."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down throughout",
+  "Lower the bar to the lower chest with control",
+  "Drive the bar up along the same path",
+  "Keep your wrists straight and over your elbows"
+ ],
+ "common_mistakes": [
+  "Bouncing the bar off the chest",
+  "Flaring the elbows out to 90 degrees, which strains the shoulders",
+  "Losing shoulder blade position and letting the shoulders roll forward",
+  "Using a grip so wide that the wrists bend back under load",
+  "Attempting to unrack or rerack without a spotter or safety pins"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles (pecs), especially the lower part"
+  ],
+  "secondary": [
+   "back of the upper arms (triceps)",
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles that keep the shoulder joint steady"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Heavier loads and longer rest between sets raise the total cost per set. Count reps done at a controlled pace.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.324,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.408,
+   "per_minute": 7
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or pectoral injury or surgery",
+   "History of pectoral tendon tear",
+   "Uncontrolled high blood pressure",
+   "Anyone new to heavy pressing who has no spotter available"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety bars or have a spotter ready before loading heavy weight.",
+   "Secure your feet and legs firmly against the bench so you cannot slide down it.",
+   "Keep wrists stacked over the elbows and the bar path over the lower chest.",
+   "Lower under control and do not bounce the bar off your chest.",
+   "On a decline, the bar is harder to get off if you fail, so start light and rack carefully.",
+   "Keep your head and upper back supported; do not lift your hips off the bench."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping strict form.",
+  "Add a 1 to 2 second pause on the chest before pressing.",
+  "Move to heavier sets of 4 to 6 reps once technique is solid."
+ ],
+ "regressions": [
+  "Decline dumbbell press, which lets each arm move freely.",
+  "Floor press, which limits shoulder range and stress.",
+  "Flat or incline barbell press with a shorter grip if wide grip causes shoulder pain."
+ ],
+ "alternatives": [
+  "Barbell decline press with standard grip",
+  "Decline dumbbell press",
+  "Incline barbell bench press",
+  "Flat barbell bench press",
+  "Chest press machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "lower chest",
+  "decline",
+  "barbell",
+  "bench press",
+  "strength",
+  "wide grip"
+ ],
+ "source": "exercise-library"
+}

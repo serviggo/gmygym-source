@@ -1,0 +1,192 @@
+{
+ "id": "1277",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_fly_on_exercise_ball_1277",
+ "name": "Dumbbell fly on exercise ball",
+ "aliases": [
+  "Dumbbell flye on stability ball",
+  "Swiss ball dumbbell fly",
+  "Dumbbell fly on Swiss ball"
+ ],
+ "summary": "A chest isolation exercise done lying back on a stability ball that trains the chest through a wide arc while the core works to keep the body steady.",
+ "description": "You lie back on an exercise ball with a dumbbell in each hand and open your arms out to the sides, then bring them back together over your chest. The movement stretches and loads the chest muscles, and the unstable ball adds demand on the core and shoulders. It suits lifters who already know basic pressing and want a controlled chest exercise, but it is not a heavy lift and is best done with moderate weights.",
+ "instructions": [
+  "Sit on the exercise ball and hold a dumbbell in each hand.",
+  "Walk your feet forward and roll back until your head, neck and upper back rest on the ball.",
+  "Press the dumbbells up above your chest with palms facing each other and elbows slightly bent.",
+  "Lower your arms out to the sides in a wide arc until you feel a stretch across your chest.",
+  "Pause briefly at the bottom of the movement.",
+  "Squeeze your chest to bring the dumbbells back up over your chest, then repeat for the set."
+ ],
+ "cues": [
+  "Keep a slight bend in the elbows throughout",
+  "Move the weights in a wide arc, not a press",
+  "Keep hips level and body still on the ball",
+  "Squeeze the chest at the top"
+ ],
+ "common_mistakes": [
+  "Bending the elbows too much so the movement turns into a press",
+  "Lowering the weights too far and straining the shoulders",
+  "Letting the hips sag or the ball roll from side to side",
+  "Using weights too heavy for control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "other",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "stomach muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball",
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the cost near the low end. Balancing on the ball adds some effort, so a hard set with heavier dumbbells moves toward the high end. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.542,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.365,
+   "per_minute": 5.76
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability, rotator cuff injury, or a history of shoulder dislocation",
+   "Recent chest or shoulder surgery or injury",
+   "Poor balance or a history of falls, since the ball is unstable",
+   "Neck or upper back problems that make lying on the ball uncomfortable",
+   "Anyone who has not been cleared by a professional after a heart or blood pressure condition"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a stability ball that is fully inflated and sits on a non-slip floor.",
+   "Start with light dumbbells, because the ball makes it hard to control heavy weight.",
+   "Keep the elbows slightly bent and stop the lowering arc before you feel strain or pinching in the front of the shoulder.",
+   "Lower the dumbbells slowly and keep them under control, especially near the bottom of the movement.",
+   "Keep hips level and do not let the ball roll under the shoulders, since this can cause a fall.",
+   "Stop the set if you feel sharp pain, numbness, or a clicking or catching in the shoulder."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping control through the full range",
+  "Add a 2-second pause at the bottom stretch before reversing",
+  "Move to a single-arm version to increase the balance demand",
+  "Perform the fly on an incline bench with the chest supported"
+ ],
+ "regressions": [
+  "Perform the fly lying flat on a bench, which gives a more stable base",
+  "Use lighter dumbbells and a shorter range of motion",
+  "Use a cable crossover set to a low height for smooth, constant tension",
+  "Do the movement lying on the floor with the back fully supported"
+ ],
+ "alternatives": [
+  "Dumbbell fly on flat bench",
+  "Cable crossover",
+  "Pec deck",
+  "Dumbbell bench press",
+  "Low-to-high cable fly"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pecs",
+  "fly",
+  "dumbbell",
+  "stability ball",
+  "isolation",
+  "upper body",
+  "core stability"
+ ],
+ "source": "exercise-library"
+}

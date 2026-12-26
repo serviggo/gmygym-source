@@ -1,0 +1,188 @@
+{
+ "id": "0452",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_reverse_grip_preacher_curl_0452",
+ "name": "EZ barbell reverse grip preacher curl",
+ "aliases": [
+  "reverse grip EZ bar preacher curl",
+  "reverse grip preacher curl",
+  "reverse preacher curl"
+ ],
+ "summary": "A seated isolation curl on a preacher bench, done with an overhand grip, that trains the biceps and the muscles of the forearm.",
+ "description": "You sit at a preacher bench with your upper arms resting on the pad and curl an EZ bar with your palms facing down. The overhand grip shifts more of the work onto the brachialis and forearm muscles than a standard curl does. The pad fixes the upper arms, so the movement comes from the elbow alone, which makes it useful for building arm size and controlled strength. It suits lifters who want to add forearm and brachialis work to their arm training.",
+ "instructions": [
+  "Sit on a preacher bench with your chest against the pad and your feet flat on the floor.",
+  "Grasp the EZ bar with an overhand grip, palms facing down, hands shoulder-width apart.",
+  "Rest your upper arms on the pad and let the bar hang at arm's length with your forearms down.",
+  "Keeping your upper arms on the pad, exhale and curl the bar up towards your shoulders.",
+  "Pause briefly at the top, then inhale and slowly lower the bar back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your upper arms glued to the pad",
+  "Squeeze the bar up without swinging",
+  "Lower slowly for a count of three",
+  "Keep your wrists straight and firm"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the pad to swing the weight up",
+  "Letting the bar drop fast on the way down",
+  "Bending the wrists back instead of keeping them straight",
+  "Going too heavy and losing control of the bottom of the movement"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "forearm_extensors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm",
+   "the brachialis under the biceps"
+  ],
+  "secondary": [
+   "the brachioradialis on the outer forearm",
+   "the forearm muscles that bend the wrist and fingers"
+  ],
+  "stabilizers": [
+   "the forearm muscles on the back of the forearm that keep the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and with slower lowering. Rest between sets adds little. Calories per rep are small at light loads.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.321,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.306,
+   "per_minute": 5.4
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Distal biceps tendon or elbow pain or injury, ask a professional first",
+   "Recent biceps or pectoral tendon injury, ask a professional first",
+   "Wrist pain when gripping or bending the wrist under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your upper arms on the pad and do not swing or jerk the bar up.",
+   "Lower under control. Stop short of a hard lockout at the bottom to protect the elbows and biceps tendon.",
+   "Use a load you can control through the full range, especially on the way down.",
+   "Use a safe, controlled way to get out of the bench and set the bar down, so the bar does not drop onto your legs or face.",
+   "The name says reverse (overhand) grip but the instructions say underhand. Pick one grip before you start and keep the wrists neutral to slightly bent."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping strict form",
+  "Use a slower lowering phase, such as 4 seconds down",
+  "Single-arm dumbbell preacher curl",
+  "Cable preacher curl for constant tension"
+ ],
+ "regressions": [
+  "Use a lighter EZ bar or lighter plates",
+  "Dumbbell preacher curl with a lighter weight",
+  "Seated dumbbell curl with back support"
+ ],
+ "alternatives": [
+  "Hammer curl",
+  "Incline dumbbell curl",
+  "Cable curl",
+  "Concentration curl",
+  "Barbell curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "ez bar",
+  "reverse grip",
+  "preacher curl",
+  "biceps",
+  "forearms",
+  "arm",
+  "strength",
+  "isolation",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

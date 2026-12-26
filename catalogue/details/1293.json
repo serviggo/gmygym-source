@@ -1,0 +1,192 @@
+{
+ "id": "1293",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_press_on_exercise_ball_1293",
+ "name": "Dumbbell press on exercise ball",
+ "aliases": [
+  "Stability ball dumbbell press",
+  "Dumbbell chest press on ball",
+  "Swiss ball dumbbell press"
+ ],
+ "summary": "A seated-to-supine dumbbell press performed with the upper back supported on a stability ball, which trains the chest and shoulders while challenging balance and core control.",
+ "description": "You press two dumbbells up from shoulder height while your upper back rests on an exercise ball. The unstable support asks your core and stabilizers to keep you steady, so the chest works under a balance demand. It suits people who already know basic dumbbell pressing and can control a light to moderate load, and it is a useful variation when a flat bench is not available.",
+ "instructions": [
+  "Sit on the exercise ball with your feet flat on the floor and a dumbbell in each hand resting on your thighs.",
+  "Walk your feet forward slowly, rolling onto the ball until your upper back and shoulders are supported, with your head resting comfortably and your knees at about 90 degrees.",
+  "Lift the dumbbells to shoulder height with your palms facing forward and elbows bent below the bar line.",
+  "Press the dumbbells up until your arms are fully extended above your chest without locking the elbows hard.",
+  "Pause briefly at the top while keeping your hips steady and your body balanced.",
+  "Lower the dumbbells slowly back to shoulder height under control.",
+  "Repeat for the set, then walk your feet back and sit up to finish."
+ ],
+ "cues": [
+  "Support on the upper back, not the lower back",
+  "Keep your hips level and avoid sagging",
+  "Press up and slightly back over the shoulders",
+  "Lower slowly for about two to three seconds"
+ ],
+ "common_mistakes": [
+  "Resting the lower back on the ball, which strains the spine",
+  "Letting the hips drop or the ball roll out of position",
+  "Using a load too heavy to control balance",
+  "Flaring the elbows wide and stressing the shoulders",
+  "Locking the elbows hard at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "obliques",
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front shoulder muscles",
+   "Back of the upper arm"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Side abdominal muscles",
+   "Muscles along the spine",
+   "Deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell or dumbbell)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Effort rises with heavier dumbbells and with the extra balance and core work a stability ball demands. Counting by reps is approximate, so treat the figure as a rough guide.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.53,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.337,
+   "per_minute": 5.96
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Neck or lower back injury, or current back pain",
+   "Anyone new to balance training should ask a qualified trainer to check their setup first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light pair of dumbbells until you can hold the ball steady and control the press.",
+   "Keep the ball under your upper back, not your neck, and do not roll so far that your head drops toward the floor.",
+   "Move the feet slowly and keep the hips level; a rolling ball can throw you off balance.",
+   "Press up and down in a controlled way and do not bounce the weight off the top or the ball.",
+   "Stop if you feel sharp pain in the shoulder or lower back and reset your position."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping the same controlled tempo",
+  "Move to a flat bench dumbbell press once the stability demand is mastered",
+  "Single-arm dumbbell press on the stability ball to add core and balance demand"
+ ],
+ "regressions": [
+  "Seated dumbbell press on a bench with back support",
+  "Chest press machine",
+  "Push-up on the floor with hands elevated"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Chest press machine",
+  "Push-up",
+  "Cable chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "stability ball",
+  "dumbbell press",
+  "core",
+  "balance",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

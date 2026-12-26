@@ -1,0 +1,193 @@
+{
+ "id": "0554",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_windmill_0554",
+ "name": "Kettlebell windmill",
+ "aliases": [
+  "Kettlebell windmill squat-free side bend",
+  "Single-arm kettlebell windmill",
+  "KB windmill"
+ ],
+ "summary": "A single-arm overhead hold with a hip hinge and side bend that trains trunk stability, shoulder control and hamstring and oblique flexibility.",
+ "description": "The kettlebell windmill keeps one weight locked overhead while you push your hips out to the side and lower your free hand down the leg on that side. The overhead arm stays straight throughout, so the shoulder has to stabilise the weight while the trunk and hips move. It suits people who already have basic shoulder and hip control and want to build core strength, lateral flexibility and overhead stability. Start with a light kettlebell and a short range.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a kettlebell in your right hand, pressed overhead with your arm straight.",
+  "Turn your left foot out about 45 degrees and keep your right foot pointing forward.",
+  "Look up at the kettlebell and keep your right arm locked overhead.",
+  "Push your hips out to the left while bending your torso to the left side.",
+  "Slide your left hand down your left leg as far as you can while keeping the overhead arm straight.",
+  "Pause briefly at the bottom, then drive through your right foot to return to standing.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Keep the kettlebell arm locked and the weight stacked over your hand",
+  "Push the hips out rather than just leaning the shoulders",
+  "Eyes stay on the kettlebell",
+  "Move slowly and only as far as you can control"
+ ],
+ "common_mistakes": [
+  "Letting the kettlebell arm bend or drift forward",
+  "Bending forward at the waist instead of sideways",
+  "Dropping the hand too fast or bouncing at the bottom",
+  "Locking the knee of the reaching leg hard or rounding the back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "quadratus_lumborum"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "shoulders",
+   "quads",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side belly muscles",
+   "deep side waist muscles"
+  ],
+  "secondary": [
+   "buttocks",
+   "back of the thighs",
+   "front belly muscles"
+  ],
+  "stabilizers": [
+   "shoulder cuff muscles",
+   "shoulder muscles",
+   "front thigh muscles",
+   "ribcage muscles that hold the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Slow controlled reps with a heavier kettlebell raise the cost. Count each side as its own set of reps.",
+  "met_base": 3,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.073,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.256,
+   "per_minute": 3.84
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Recent or current shoulder injury, or limited overhead mobility",
+   "Lower back pain or a recent back injury",
+   "Anyone who cannot keep the arm locked overhead without pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light kettlebell and build up only once the overhead position feels stable.",
+   "Keep the working arm locked overhead and look up at the bell throughout.",
+   "Bend from the hips and keep the spine long. Do not round or twist the lower back.",
+   "Lower only as far as you can control, and never bounce off the floor or the leg.",
+   "Stop if you feel pinching in the shoulder or sharp pain in the lower back."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell",
+  "Slower lowering with a pause at the bottom",
+  "Windmill with a bottom-up grip on the kettlebell"
+ ],
+ "regressions": [
+  "Half windmill with the free hand on the hip and a light kettlebell",
+  "Windmill with a dumbbell held overhead",
+  "Standing side bend with a light weight at the side"
+ ],
+ "alternatives": [
+  "Dumbbell side bend",
+  "Suitcase carry",
+  "Half kneeling landmine rotation"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "core",
+  "obliques",
+  "shoulder stability",
+  "mobility",
+  "unilateral",
+  "standing"
+ ],
+ "source": "exercise-library"
+}

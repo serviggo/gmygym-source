@@ -1,0 +1,161 @@
+{
+ "id": "1490",
+ "schema": "afitapp.movement/1",
+ "slug": "standing_calf_raise_on_a_staircase_1490",
+ "name": "Standing calf raise (on a staircase)",
+ "aliases": [
+  "Stair calf raise",
+  "Heels-off-step calf raise",
+  "Standing calf raise on step"
+ ],
+ "summary": "A bodyweight standing calf raise performed with the heels hanging off a stair edge to add stretch, training the calves.",
+ "description": "You stand on the edge of a stair with the balls of your feet on the step and your heels hanging over the edge. You rise onto your toes as high as you can, pause, then lower your heels below the step to feel a deep stretch in the calves. It suits anyone building calf strength and range, and a railing or wall can give balance support when needed.",
+ "instructions": [
+  "Stand on the edge of a step or sturdy platform with the balls of your feet on the step and your heels hanging off.",
+  "Hold a railing or wall lightly for balance if needed.",
+  "Slowly raise your heels as high as possible, rising onto the balls of your feet.",
+  "Pause briefly at the top.",
+  "Slowly lower your heels below the step until you feel a stretch in the calves.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Pause at the top before lowering",
+  "Lower slowly to feel the full stretch",
+  "Keep knees straight but not locked",
+  "Use a rail only for balance, not to lift"
+ ],
+ "common_mistakes": [
+  "Bouncing through the bottom of the rep",
+  "Bending the knees and letting the hips drop",
+  "Rolling onto the outer edges of the feet",
+  "Using a rail to pull the body up"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "tibialis_anterior"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the two main calf muscles"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "the muscle along the front of the shin"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "a staircase or sturdy step"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, situps, lunges), moderate effort",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Slow tempo and a pause at the top raise the effort per rep. Holding a dumbbell at the side or wearing a weight vest raises the energy cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.287
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf strain, tear or Achilles tendon injury, or pain in the Achilles tendon",
+   "Ankle instability or balance problems that make standing on a step unsafe",
+   "Anyone who has had recent heel or foot surgery without clearance from their doctor or physiotherapist"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold a rail or wall for balance and keep the step edge stable before you start.",
+   "Lower slowly to a full stretch but do not bounce at the bottom.",
+   "Keep your heels in a controlled range. Dropping them below the step edge too far can strain the Achilles tendon.",
+   "Stop if you feel sharp pain in the calf or Achilles tendon rather than a normal burn."
+  ]
+ },
+ "progressions": [
+  "Single-leg stair calf raise",
+  "Hold a dumbbell at your side while doing the raise",
+  "Slow the lowering phase further with a longer pause at the bottom",
+  "Wear a weight vest or use a weighted dip belt"
+ ],
+ "regressions": [
+  "Standing calf raise on a flat floor with the heels on the ground",
+  "Double-leg raise with a wall for support while you build balance"
+ ],
+ "alternatives": [
+  "Seated calf raise",
+  "Leg press calf raise",
+  "Donkey calf raise",
+  "Single-leg calf raise on a flat floor"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "stairs",
+  "bodyweight",
+  "beginner",
+  "lower legs",
+  "ankles"
+ ],
+ "source": "exercise-library"
+}

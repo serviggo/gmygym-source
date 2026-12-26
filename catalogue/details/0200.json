@@ -1,0 +1,175 @@
+{
+ "id": "0200",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_pushdown_with_rope_attachment_0200",
+ "name": "Cable pushdown (with rope attachment)",
+ "aliases": [
+  "Rope pushdown",
+  "Triceps pushdown",
+  "Cable triceps pressdown"
+ ],
+ "summary": "A standing cable exercise that straightens the elbows against resistance to train the triceps.",
+ "description": "The cable pushdown is an isolation exercise for the back of the upper arm. You push a rope attached to a high pulley downward until the elbows are straight, then let it return under control. It suits lifters at any level who want direct triceps work with adjustable resistance and low joint stress.",
+ "instructions": [
+  "Attach the rope to the high pulley of a cable machine and choose a working weight.",
+  "Stand facing the machine with feet about shoulder-width apart and knees slightly bent.",
+  "Grip the rope with both hands, palms facing each other, and keep your elbows close to your sides.",
+  "Brace your core and keep your upper arms still throughout the set.",
+  "Exhale and push the rope down by straightening your elbows until the arms are fully extended.",
+  "Pause briefly at the bottom, then inhale and let the elbows bend slowly to return to the start."
+ ],
+ "cues": [
+  "Pin your elbows to your sides",
+  "Move only the forearms",
+  "Squeeze the triceps at lockout",
+  "Control the return, do not let the weight yank you up"
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift forward or flare out",
+  "Leaning the torso forward to move the weight",
+  "Using shoulder and body momentum instead of the triceps",
+  "Cutting the range short and not fully straightening the elbows"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles on the back of the upper arm"
+  ],
+  "secondary": [
+   "the forearm muscles that grip the rope"
+  ],
+  "stabilizers": [
+   "the deep core muscles that keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with a heavier stack and a longer squeeze at the bottom. A light stack adds little energy.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.293,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.315,
+   "per_minute": 5.57
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow pain or tendon problems, ask a professional first",
+   "Recent wrist or elbow injury, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows pinned to your sides and let only the forearms move.",
+   "Do not lean your body weight into the rope to move the stack.",
+   "Stop short of hard elbow lockout if it aches.",
+   "Choose a stack you can control on the way back up."
+  ]
+ },
+ "progressions": [
+  "Heavier stack with the same controlled tempo",
+  "Single arm cable pushdown",
+  "Straight bar pushdown with a longer pause at full extension"
+ ],
+ "regressions": [
+  "Resistance band pushdown with the band anchored high",
+  "Lighter stack with a shorter range"
+ ],
+ "alternatives": [
+  "Triceps dip on bench",
+  "Close grip push-up",
+  "Overhead dumbbell triceps extension",
+  "Ez_bar skull crusher"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "beginner",
+  "arms",
+  "pushdown"
+ ],
+ "source": "exercise-library"
+}

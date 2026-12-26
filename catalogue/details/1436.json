@@ -1,0 +1,201 @@
+{
+ "id": "1436",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_high_bar_squat_1436",
+ "name": "Barbell high bar squat",
+ "aliases": [
+  "high bar back squat",
+  "high bar barbell squat"
+ ],
+ "summary": "A back squat with the bar resting high on the upper traps, which keeps the torso more upright and emphasises the quads.",
+ "description": "The bar sits high across the upper back on the traps, so the torso stays more upright than in a low bar squat. This shifts more of the work onto the quads and makes it a staple for building quad and glute strength. It suits lifters who want a strong, upright squat pattern and have the mobility to hold the bar comfortably in that position.",
+ "instructions": [
+  "Set the bar on a squat rack at about upper chest height and step under it.",
+  "Place the bar high on the upper traps and grip it with hands wider than shoulder width.",
+  "Unrack the bar, take two or three steps back and set your feet shoulder-width apart with toes slightly turned out.",
+  "Brace your core, keep your chest up and push your hips back as you bend your knees to lower.",
+  "Lower until your thighs are about parallel to the floor, or as low as you can keep good form.",
+  "Drive through your whole foot, especially the heels, to stand back up by extending the hips and knees.",
+  "Rack the bar once the set is finished."
+ ],
+ "cues": [
+  "Keep the bar high and level across the upper traps",
+  "Brace the core before you descend",
+  "Keep the chest up and the torso steady",
+  "Drive the knees out in line with the toes",
+  "Push the floor away through the heels"
+ ],
+ "common_mistakes": [
+  "Letting the torso lean too far forward and turning the lift into a good morning",
+  "Caving the knees inward on the way up",
+  "Letting the heels lift or the weight shift onto the toes",
+  "Bouncing out of the bottom instead of controlling the descent",
+  "Setting the bar too low on the neck, which pushes the body forward"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "calves"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of thigh muscles",
+   "inner thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "abdominal muscles",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": [
+   "barbell"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, power lifting or bodybuilding, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and rest is usually 2 to 3 minutes between heavy sets, so count the working sets and the rest time rather than reps alone. Lighter sets with short rest sit nearer the low MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.395,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.436,
+   "per_minute": 7.69
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "hips",
+   "ankles",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back injury until cleared by a physiotherapist or doctor",
+   "Recent shoulder or wrist injury that makes holding a bar on the upper back painful",
+   "Uncontrolled high blood pressure or heart condition without medical clearance",
+   "Beginners who have not yet learned to brace and hold a neutral spine under light load"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety bars just below the bottom of your squat before you start, and use a spotter when going heavy.",
+   "Brace your core before each rep and keep your spine neutral; stop the set if your lower back starts to round.",
+   "Keep knees tracking in line with your toes and do not let them cave inward.",
+   "Go only as deep as you can control; forcing extra depth under load raises knee and lower back strain.",
+   "Build up load gradually and warm up with empty bar sets before working weight."
+  ]
+ },
+ "progressions": [
+  "Paused high bar squat with a 2 to 3 second pause at the bottom",
+  "Tempo squat with a 3 to 4 second lowering phase",
+  "Front squat to add more quad demand and a more upright torso",
+  "Heavier loading in lower rep ranges as technique stays solid"
+ ],
+ "regressions": [
+  "Goblet squat holding a dumbbell or kettlebell at the chest",
+  "Box squat to a bench at a set depth",
+  "Bodyweight squat with arms held forward for balance",
+  "Leg press with controlled depth"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Front squat",
+  "Leg press",
+  "Hack squat",
+  "Smith machine squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "glutes",
+  "lower body",
+  "barbell",
+  "strength",
+  "compound",
+  "high bar"
+ ],
+ "source": "exercise-library"
+}

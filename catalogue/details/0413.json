@@ -1,0 +1,192 @@
+{
+ "id": "0413",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_squat_0413",
+ "name": "Dumbbell squat",
+ "aliases": [
+  "Weighted squat",
+  "Dumbbell bodyweight squat"
+ ],
+ "summary": "A squat performed while holding a dumbbell in each hand at the sides, training the quads and glutes with added load.",
+ "description": "You hold a dumbbell in each hand at your sides and squat down by bending at the hips and knees, then stand back up. The weights add resistance to a movement that is also a basic everyday action, so it builds strength and size in the thighs and glutes. It suits anyone who has learned a bodyweight squat with good form and wants to progress with load.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart, holding a dumbbell in each hand at your sides.",
+  "Brace your core and keep your chest up.",
+  "Bend at the hips and knees to lower your body, as if sitting back into a chair.",
+  "Lower until your thighs are parallel to the floor, or only as far as you can keep good form.",
+  "Pause briefly at the bottom.",
+  "Push through your heels to stand back up to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Chest up, core braced",
+  "Sit back and down",
+  "Knees track over toes",
+  "Drive through the whole foot, mostly the heels"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward",
+  "Rounding the lower back at the bottom",
+  "Rising onto the toes",
+  "Letting the dumbbells pull the torso forward",
+  "Cutting depth short without control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "calves"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the thighs",
+   "buttocks"
+  ],
+  "secondary": [
+   "back of the thighs",
+   "inner thighs",
+   "calves"
+  ],
+  "stabilizers": [
+   "lower back",
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), moderate to vigorous effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight, depth and tempo. Long rests between sets lower the calories per minute.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.44,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.429,
+   "per_minute": 5.72
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back pain until cleared by a professional",
+   "Recent knee or hip surgery without medical clearance",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the chest up and the spine neutral; do not round the lower back at the bottom.",
+   "Let the knees track in line with the toes and keep the heels planted.",
+   "Choose a weight you can control through the full range before adding load.",
+   "Stop and reduce the range or load if you feel sharp joint pain."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells or a kettlebell goblet squat",
+  "Barbell back squat or front squat",
+  "Pause squat with a 2 to 3 second hold at the bottom",
+  "Bulgarian split squat"
+ ],
+ "regressions": [
+  "Bodyweight squat to a box or bench",
+  "Bodyweight squat with arms forward for balance",
+  "Partial-range squat within comfortable depth"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Leg press",
+  "Hack squat",
+  "Front squat",
+  "Smith machine squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "glutes",
+  "legs",
+  "lower body",
+  "strength",
+  "dumbbell",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

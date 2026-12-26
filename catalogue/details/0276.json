@@ -1,0 +1,171 @@
+{
+ "id": "0276",
+ "schema": "afitapp.movement/1",
+ "slug": "dead_bug_0276",
+ "name": "Dead bug",
+ "aliases": [
+  "Alternating dead bug",
+  "Supine dead bug"
+ ],
+ "summary": "A lying core exercise where you move opposite arm and leg while keeping the lower back pressed to the floor, training the abs to resist extension.",
+ "description": "The dead bug is a floor-based core drill that teaches you to keep your trunk still while your limbs move. You lie on your back with hips and knees bent and alternate lowering an arm and the opposite leg toward the floor. It suits beginners and anyone rebuilding core control, and it is a common choice for building the stability needed before heavier loaded core and lifting work.",
+ "instructions": [
+  "Lie on your back on a mat with your arms reaching toward the ceiling and your hips and knees bent to 90 degrees, shins parallel to the floor.",
+  "Press your lower back gently into the floor and brace your abs before you move.",
+  "Slowly lower your right arm overhead and your left leg toward the floor, stopping just above the ground.",
+  "Pause briefly while keeping your lower back in contact with the floor.",
+  "Return your right arm and left leg to the starting position.",
+  "Repeat on the other side with your left arm and right leg.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Keep your lower back pressed into the floor",
+  "Move slowly and breathe out as you lower",
+  "Reach through your fingers and heel rather than letting the limbs drop",
+  "Keep your ribs down and do not arch the back"
+ ],
+ "common_mistakes": [
+  "Lower back arching off the floor as the leg or arm drops",
+  "Lowering the limbs too far and losing core control",
+  "Holding the breath instead of exhaling on each reach",
+  "Moving too fast so the trunk rocks and the core does no work"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "anti_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques",
+   "lower_back"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall (six-pack muscle)"
+  ],
+  "secondary": [
+   "the hip flexors at the front of the hips",
+   "the deep hip flexor muscle that lifts the thigh"
+  ],
+  "stabilizers": [
+   "the deep abdominal corset muscle",
+   "the side abdominal muscles",
+   "the lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 2.8,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, etc.), moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Each rep is one arm and opposite leg, so counting both sides roughly doubles the work per round. Slower tempo and holds raise the cost a little.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Recent lower back injury until cleared by a professional",
+   "Hip flexor strain or pain during leg lowering",
+   "Later pregnancy: ask a professional and use a modified version"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back pressed into the floor throughout. If it arches or lifts, reduce the range of motion.",
+   "Lower the arm and leg only as far as you can keep the back flat.",
+   "Breathe out as you lower, and do not hold your breath.",
+   "Move slowly; speed makes it easy to lose back control."
+  ]
+ },
+ "progressions": [
+  "Hold a light dumbbell or water bottle in the reaching hand",
+  "Lengthen the pause at the bottom of each rep",
+  "Use a resistance band pulled against the extended arm and leg",
+  "Lower the legs and arms closer to the floor while keeping the back flat"
+ ],
+ "regressions": [
+  "Move only the arms, keeping the legs bent at 90 degrees",
+  "Rest the heels on a chair or bench instead of lifting them",
+  "Tap one heel to the floor at a time instead of extending the leg"
+ ],
+ "alternatives": [
+  "bird dog",
+  "plank",
+  "hollow body hold",
+  "pallof press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "abs",
+  "anti-extension",
+  "stability",
+  "bodyweight",
+  "beginner",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

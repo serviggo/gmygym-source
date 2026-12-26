@@ -1,0 +1,171 @@
+{
+ "id": "0443",
+ "schema": "afitapp.movement/1",
+ "slug": "elbow_to_knee_0443",
+ "name": "Elbow to knee",
+ "aliases": [
+  "Alternating elbow to knee crunch",
+  "Bicycle crunch",
+  "Elbow to opposite knee crunch"
+ ],
+ "summary": "A floor crunch where you bring each elbow toward the opposite knee, training the abs and obliques through trunk flexion and rotation.",
+ "description": "You lie on your back and lift your upper body while alternating elbow and knee touches across your body. The movement mainly works the abs and obliques, with the hip flexors helping to bring the knees up. It suits people building core strength and rotation control, and it can be scaled by slowing the pace or keeping the feet on the floor.",
+ "instructions": [
+  "Lie on your back with your knees bent and feet flat on the floor.",
+  "Place your fingertips lightly behind your head with your elbows pointing out to the sides.",
+  "Brace your abs and lift your shoulders off the floor, bringing your right elbow toward your left knee.",
+  "Lower under control and bring your left elbow toward your right knee while extending the right leg.",
+  "Keep alternating sides for the set, pausing briefly at the top of each rep."
+ ],
+ "cues": [
+  "Lift from the ribs, not the neck",
+  "Rotate from the torso, not by pulling on the head",
+  "Move slowly and keep the lower back in contact with the floor",
+  "Exhale as the elbow comes toward the knee"
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands",
+  "Rushing the reps and using momentum",
+  "Letting the lower back arch off the floor at the bottom",
+  "Turning only the elbows instead of the whole upper body"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "obliques"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Abdominal muscles",
+   "Side abdominal muscles"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "Deep abdominal wall muscle that wraps the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Body weight only. Faster alternating reps and a pause at the top raise the cost. Count each side as one rep or log total reps consistently.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.326
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Neck pain or recent neck injury",
+   "Current lower back pain or disc problems",
+   "Recent abdominal surgery or hernia, until cleared by a professional",
+   "Late pregnancy or diastasis recti, unless a qualified professional approves"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the neck relaxed and let the abs lift the shoulders, do not pull on the head with the hands.",
+   "Keep the lower back in contact with the floor or stay in a controlled range if it arches.",
+   "Exhale as you lift and move slowly rather than swinging the elbow and knee together.",
+   "Stop if you feel sharp pain in the neck or lower back."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate or medicine ball on the chest during the crunch",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Perform on a decline bench to increase the range of motion",
+  "Add a longer pause at the top with a full twist each rep"
+ ],
+ "regressions": [
+  "Keep the hands lightly on the thighs or across the chest instead of behind the head",
+  "Reduce the range so only the shoulders leave the floor",
+  "Perform slow alternating heel taps as a warm-up",
+  "Do the movement with the knees bent and feet supported on a chair"
+ ],
+ "alternatives": [
+  "Bicycle crunch",
+  "Cable woodchop",
+  "Dead bug",
+  "Hanging knee raise",
+  "Russian twist"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "crunch",
+  "bodyweight",
+  "beginner",
+  "floor exercise",
+  "rotation"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "0116",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_straight_leg_deadlift_0116",
+ "name": "Barbell straight leg deadlift",
+ "aliases": [
+  "Stiff leg deadlift",
+  "Straight leg deadlift",
+  "Stiff legged deadlift"
+ ],
+ "summary": "A hip hinge performed with the legs nearly straight that mainly trains the hamstrings and glutes.",
+ "description": "The barbell is lowered down the front of the legs by pushing the hips back while the knees stay soft and only slightly bent. Lifting is driven by squeezing the glutes and hamstrings to return the hips forward to standing. It builds the back of the legs and teaches a strong hinge pattern, and it suits lifters who can keep a flat back through a full hamstring stretch.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart, toes pointing forward, with the barbell resting over mid-foot.",
+  "Hold the bar with an overhand grip, hands slightly wider than shoulder-width, and stand tall with your chest up.",
+  "Push your hips back and lower the bar down the front of your legs, keeping the bar close to your body.",
+  "Keep your back flat and your knees slightly bent, and stop when you feel a firm stretch in your hamstrings or your back begins to round.",
+  "Squeeze your glutes and hamstrings to drive your hips forward and return to standing.",
+  "Repeat for the set, then lower the bar back to the floor under control."
+ ],
+ "cues": [
+  "Push the hips back, not the knees forward",
+  "Keep the bar in contact with your legs",
+  "Keep a flat back from head to tailbone",
+  "Squeeze the glutes to stand up"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to reach further down",
+  "Locking the knees out fully or bending them too much, turning it into a squat",
+  "Letting the bar drift away from the legs",
+  "Lowering past the point of flexibility and losing control of the back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "erectors",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "abs",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the thighs (hamstrings)",
+   "the buttocks (glutes)"
+  ],
+  "secondary": [
+   "the muscles along the spine",
+   "the lower back"
+  ],
+  "stabilizers": [
+   "the forearm muscles that grip the bar",
+   "the abdominal muscles",
+   "the deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, bench press, curl, squat, deadlift), moderate to vigorous effort",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and with the speed of the lowering phase. Rest between sets is not counted per rep.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.376,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.462,
+   "per_minute": 7.11
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Disc problems or sciatica, until cleared by a professional",
+   "Recent hamstring or proximal hamstring tendon injury",
+   "Anyone new to hinging who has not learned a neutral spine first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and chest proud; never round the lower back to reach lower.",
+   "Keep the bar close to the legs throughout.",
+   "Stop the descent at the point where a stretch is felt in the hamstrings, not where the back starts to change shape.",
+   "Use a load you can control on the way down; do not bounce the bar off the floor or the legs.",
+   "Keep the knees soft and unlocked, not fully straight.",
+   "Use an overhand grip with hands just outside the legs; switch to mixed grip or straps only if the grip is the limit."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell load with the same controlled tempo",
+  "Slower eccentric tempo such as 4 or 5 seconds on the way down",
+  "Single leg straight leg deadlift with a light load",
+  "Deficit straight leg deadlift standing on a low platform or plate"
+ ],
+ "regressions": [
+  "Dumbbell straight leg deadlift with light weights",
+  "Hip hinge with a resistance band anchored at the hips",
+  "Hip hinge with a broomstick held against the back of the body",
+  "Bodyweight hip hinge with hands sliding down the legs"
+ ],
+ "alternatives": [
+  "Romanian deadlift",
+  "Glute ham raise",
+  "Lying leg curl",
+  "Good morning",
+  "Back extension on a hyperextension bench"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "hinge",
+  "posterior chain",
+  "strength",
+  "barbell",
+  "deadlift"
+ ],
+ "source": "exercise-library"
+}

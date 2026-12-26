@@ -1,0 +1,183 @@
+{
+ "id": "0874",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_crunch_with_rope_attachment_0874",
+ "name": "Cable standing crunch (with rope attachment)",
+ "aliases": [
+  "Standing cable crunch",
+  "Rope cable crunch",
+  "Standing rope crunch"
+ ],
+ "summary": "A standing cable exercise where you curl your torso forward against a rope held behind your head, training the abs.",
+ "description": "You stand facing away from a cable stack and hold a rope behind your head, then crunch your torso forward so your elbows move toward your knees. The movement loads the abdominal muscles through spinal flexion against resistance. It suits people who want to add weighted ab work and progress load in small steps.",
+ "instructions": [
+  "Attach a rope to a cable machine set at or just above chest height.",
+  "Stand facing away from the machine with your feet about shoulder-width apart.",
+  "Hold the rope with both hands and bring it behind your head with your elbows bent.",
+  "Brace your abs, then crunch your torso forward, bringing your elbows toward your knees.",
+  "Pause briefly at the bottom of the crunch.",
+  "Slowly return to the starting position under control and repeat for the set."
+ ],
+ "cues": [
+  "Crunch with your belly, not your arms.",
+  "Keep your hips still and your feet planted.",
+  "Exhale as you curl forward.",
+  "Control the return so the stack does not pull you back up."
+ ],
+ "common_mistakes": [
+  "Pulling with the arms or shoulders instead of crunching the abs.",
+  "Bending at the hips and sitting back rather than flexing the spine.",
+  "Using so much weight that the torso swings or the stance shifts.",
+  "Letting the elbows drift out to the sides, which reduces ab focus."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front stomach muscles"
+  ],
+  "secondary": [
+   "side stomach muscles"
+  ],
+  "stabilizers": [
+   "deep belly wall muscle",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the cable stack and with slower lowering. Light loads on a controlled tempo sit near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.321,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.338,
+   "per_minute": 5.63
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Anyone with current lower back or neck pain or a recent injury to either should ask a professional first.",
+   "Anyone with a history of disc problems should avoid heavy loading of the spine in this movement."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Crunch with the abs, not by pulling with the arms or yanking the rope.",
+   "Keep the neck in line with the spine and do not pull the head forward.",
+   "Keep hips still and avoid swinging or leaning back to move the weight.",
+   "Use a load you can control on the way back up; do not let the stack drop.",
+   "Stop if you feel sharp pain in the lower back."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping clean form.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Hold a short pause at the bottom of the crunch with the abs tight.",
+  "Move to a higher load for lower reps, such as 6 to 8."
+ ],
+ "regressions": [
+  "Use a lighter stack or reduce the range of the crunch.",
+  "Perform the crunch kneeling with the cable at chest height for better control.",
+  "Practise the crunch without load first, cueing the abs to curl the ribcage toward the hips."
+ ],
+ "alternatives": [
+  "Kneeling cable crunch",
+  "Ab crunch machine",
+  "Hanging knee raise",
+  "Ab wheel rollout from the knees"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "cable",
+  "crunch",
+  "obliques",
+  "standing",
+  "rope",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

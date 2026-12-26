@@ -1,0 +1,179 @@
+{
+ "id": "0809",
+ "schema": "afitapp.movement/1",
+ "slug": "suspended_split_squat_0809",
+ "name": "Suspended split squat",
+ "aliases": [
+  "Suspension trainer split squat",
+  "TRX split squat",
+  "Rear foot elevated split squat with strap"
+ ],
+ "summary": "A single-leg squat where the rear foot rests in a suspension strap, training the quads and glutes while challenging balance.",
+ "description": "The rear foot is held in a suspension trainer so the back leg stays off the floor while the front leg bends and straightens. It builds strength and size in the front leg, with the glutes and hamstrings helping, and asks for more balance than a standard split squat. It suits people who already have basic lunge control and want a harder single-leg option that needs little equipment.",
+ "instructions": [
+  "Set the suspension trainer to about knee height and stand facing away from it, with your feet about shoulder-width apart.",
+  "Lift one foot and place the top of it in the foot cradle, then step the other foot forward into a split stance.",
+  "Keep your chest up and bend your front knee to lower your body until the back knee is close to the floor.",
+  "Drive through the heel of your front foot to stand back up to the starting position.",
+  "Complete the set on one leg, then move the cradle to the other foot and repeat."
+ ],
+ "cues": [
+  "Keep your front knee tracking over your toes",
+  "Keep your chest tall and your torso upright",
+  "Drive through the heel of the front foot",
+  "Hold the handles lightly for balance rather than pulling on them"
+ ],
+ "common_mistakes": [
+  "Standing too close to the anchor so the back knee drops too far and the trunk leans forward",
+  "Letting the front knee cave inward",
+  "Pushing off the back foot instead of driving through the front heel",
+  "Using the handles to pull the body up instead of driving with the legs"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "abductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "core muscles",
+   "outer hip muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "suspension_trainer"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "a fixed overhead or wall anchor point for the suspension trainer"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.8,
+  "met_high": 6,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the cost is set by how far you lower and how slowly you move. Holding a dumbbell or wearing a weight vest raises the MET and the calories.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.312
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle pain or a recent injury to these joints; check with a physiotherapist first",
+   "Poor balance or dizziness; use a wall or rail for support or skip the exercise",
+   "Unstable or damaged suspension straps or anchor points"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check the anchor and straps before every set and make sure the trainer is firmly fixed.",
+   "Keep the strap at about ankle height so the rear foot stays secure.",
+   "Keep your front knee in line with your toes and do not let it cave inward.",
+   "Keep your torso upright and avoid leaning hard onto the strap.",
+   "Stop the set if the rear foot slips out of the cradle."
+  ]
+ },
+ "progressions": [
+  "Hold dumbbells in each hand",
+  "Wear a weight vest",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Pause for 2 seconds at the bottom of each rep",
+  "Move to a bulgarian split squat with the rear foot on a bench"
+ ],
+ "regressions": [
+  "Use a shorter range with a smaller lunge",
+  "Hold a suspension trainer handle or wall for balance",
+  "Perform a standard split squat with the rear foot on the floor",
+  "Perform a split squat with the rear foot on a low step"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Split squat",
+  "Reverse lunge",
+  "Step-up",
+  "Goblet squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "legs",
+  "quads",
+  "glutes",
+  "unilateral",
+  "suspension",
+  "bodyweight",
+  "balance",
+  "lunge"
+ ],
+ "source": "exercise-library"
+}

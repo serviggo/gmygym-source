@@ -1,0 +1,197 @@
+{
+ "id": "3299",
+ "schema": "afitapp.movement/1",
+ "slug": "full_planche_3299",
+ "name": "Full planche",
+ "aliases": [
+  "Planche",
+  "Full planche hold"
+ ],
+ "summary": "A static gymnastics hold with the body straight and parallel to the floor, supported only on the hands, that builds extreme shoulder, chest, triceps and core strength.",
+ "description": "The full planche is an advanced isometric hold in which the whole body is kept horizontal and balanced on straight arms, with the hands on the floor. It is a demanding skill that needs a lot of shoulder and wrist strength and very good body tension, so it suits experienced athletes who have already built strong push-up, lean and pike variations. Beginners should work on prerequisite progressions such as lean holds, tuck planche and advanced push-ups first, and should keep holds short and controlled to protect the shoulders, elbows and wrists.",
+ "instructions": [
+  "Place your hands on the floor slightly wider than shoulder-width, fingers pointing forward, in a push-up position.",
+  "Brace your core and squeeze your glutes and legs tight so the body forms one straight line.",
+  "Shift your weight forward slowly, leaning the shoulders past the hands while keeping the arms straight.",
+  "Lift your feet off the floor and keep the hips level with the shoulders as the body moves toward horizontal.",
+  "Hold the body parallel to the floor with the arms locked and the shoulders pushed forward over the hands.",
+  "Breathe steadily and hold only for a short, controlled time that you can maintain with good form.",
+  "Lower the feet slowly back to the floor and return to the starting push-up position."
+ ],
+ "cues": [
+  "Lean the shoulders well past the hands",
+  "Keep the body one straight line from head to heels",
+  "Push the floor away and protrude the shoulder blades",
+  "Squeeze the glutes and quads to stay rigid",
+  "Breathe steadily and do not hold your breath"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag below the body line",
+  "Bending the elbows instead of keeping the arms locked",
+  "Holding too long and losing form, which strains the shoulders and wrists",
+  "Attempting the full version before building the prerequisite progressions",
+  "Shrugging the shoulders up toward the ears"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "upper_chest",
+   "rectus_abdominis",
+   "serratus"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques",
+   "rotator_cuff",
+   "forearm_flexors",
+   "glutes",
+   "quads"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles",
+   "chest muscles",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "upper chest",
+   "abdominal muscles",
+   "muscles along the side of the ribs"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "side waist muscles",
+   "shoulder rotator cuff",
+   "forearm muscles",
+   "buttock muscles",
+   "front thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders",
+  "chest",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 8,
+  "compendium_activity": "gymnastics, general",
+  "rep_seconds": 4.5,
+  "basis": "per_minute",
+  "notes": "Counted by hold time. Effort is very high while holding, and calorie cost is modest because the hold is short and interrupted by rest. Body weight is the only load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 5,
+  "rest_seconds": 180,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injuries or rotator cuff problems",
+   "Wrist pain or limited wrist extension",
+   "Lower back problems",
+   "Anyone without a solid base of push-ups, pike push-ups and plank holds",
+   "Anyone with high blood pressure or heart conditions should check with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build up slowly through lean and tuck progressions before attempting the full hold.",
+   "Keep the body straight with hips level. Do not let the hips sag or pike up.",
+   "Warm up the wrists, elbows and shoulders thoroughly before every session.",
+   "Lower the feet back to the floor with control rather than dropping out of the hold.",
+   "Stop the set when form breaks down. Never hold through sharp joint pain.",
+   "Pair with rest days, since the shoulders and wrists need recovery between sessions."
+  ]
+ },
+ "progressions": [
+  "Straddle planche hold",
+  "Full planche with longer holds",
+  "Planche push-up",
+  "Full planche with feet raised on blocks in a press-up"
+ ],
+ "regressions": [
+  "Planche lean",
+  "Tuck planche hold",
+  "Pseudo planche push-up",
+  "Elevated pike push-up",
+  "Plank hold with hands turned forward"
+ ],
+ "alternatives": [
+  "Pseudo planche push-up",
+  "Hollow body hold",
+  "Elevated pike push-up",
+  "Parallel bar support hold"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "planche",
+  "gymnastics",
+  "isometric",
+  "bodyweight",
+  "calisthenics",
+  "shoulders",
+  "core",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

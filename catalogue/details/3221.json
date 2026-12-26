@@ -1,0 +1,172 @@
+{
+ "id": "3221",
+ "schema": "afitapp.movement/1",
+ "slug": "half_knee_bends_male_3221",
+ "name": "Half knee bends (male)",
+ "aliases": [
+  "Half squat",
+  "Partial squat"
+ ],
+ "summary": "A shallow body weight squat that bends the knees only partway, training the legs and hips with low load.",
+ "description": "Half knee bends are a partial squat done with body weight only. You lower the hips a short way by bending the knees, then push back up through the heels. It suits warm ups, beginners, and higher rep sets where a full squat depth is not needed or not comfortable.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and toes turned slightly out.",
+  "Brace your core and keep your chest up.",
+  "Bend your knees and sit your hips back as if lowering into a chair, stopping partway down.",
+  "Pause briefly at the bottom while keeping your weight over your heels.",
+  "Push through your heels to straighten your legs and return to the start.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Sit hips back, not straight down",
+  "Keep your weight in your heels",
+  "Chest up, back neutral",
+  "Stop at a depth you can control"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward",
+  "Rising onto the toes",
+  "Rounding the lower back or leaning too far forward",
+  "Bouncing out of the bottom instead of pausing briefly"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "core",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the thighs",
+   "buttocks"
+  ],
+  "secondary": [
+   "back of the thighs"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "calves"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general (e.g., push ups, sit ups, pull ups, jumping jacks, situps, lunges, wall squats)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only and shallow, so the energy cost per rep is modest. Faster reps or a deeper range raise the cost. Holding dumbbells or a kettlebell adds load and raises it further.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute knee, hip or ankle pain or injury; check with a professional first",
+   "Recent knee or hip surgery until cleared by a clinician",
+   "Severe balance problems without support nearby"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your knees tracking in line with your toes and do not let them cave inward.",
+   "Keep your weight through the whole foot, mostly in the heels and midfoot, and avoid rising onto the toes.",
+   "Keep your chest up and your back neutral throughout the movement.",
+   "Stop the set if you feel sharp joint pain rather than muscle burn."
+  ]
+ },
+ "progressions": [
+  "Full depth bodyweight squat",
+  "Goblet squat holding a dumbbell or kettlebell",
+  "Tempo squat with a slower lowering phase",
+  "Squat with a barbell on the back in a squat rack",
+  "Pause squat with a longer hold at the bottom",
+  "Single-leg box squat"
+ ],
+ "regressions": [
+  "Squat to a chair or bench using it as a target",
+  "Squat holding onto a sturdy support for balance",
+  "Partial range squat with a shorter depth"
+ ],
+ "alternatives": [
+  "Wall sit",
+  "Leg press",
+  "Goblet squat",
+  "Hack squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "bodyweight",
+  "legs",
+  "warm up",
+  "beginner",
+  "knees",
+  "glutes",
+  "quadriceps",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

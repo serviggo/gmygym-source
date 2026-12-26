@@ -1,0 +1,182 @@
+{
+ "id": "1733",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_two_arm_extension_1733",
+ "name": "Dumbbell incline two arm extension",
+ "aliases": [
+  "Incline dumbbell triceps extension",
+  "Two arm dumbbell overhead extension",
+  "Incline dumbbell lying triceps extension"
+ ],
+ "summary": "A lying elbow extension on an incline bench that works the triceps with both arms holding dumbbells.",
+ "description": "You lie back on an incline bench and straighten both elbows to press the dumbbells from behind the head up toward the ceiling. The movement isolates the triceps, which are the muscles on the back of the upper arm, and the incline keeps the upper arm in a stretched position at the bottom. It suits lifters who want direct triceps work and can control a light to moderate load with good shoulder comfort.",
+ "instructions": [
+  "Set an incline bench to a low to moderate angle and sit on it with a dumbbell in each hand resting on your thighs.",
+  "Hold the dumbbells close to your chest and lie back slowly until your back is fully supported by the bench.",
+  "Bring the dumbbells up over your chest with your palms facing each other or toward your feet, elbows pointing toward the ceiling.",
+  "Lower the dumbbells slowly by bending the elbows, letting the weights travel back over and slightly behind your head.",
+  "Pause briefly when the triceps feel a stretch, keeping the upper arms still.",
+  "Straighten the elbows to press the dumbbells back up to the starting position over the chest."
+ ],
+ "cues": [
+  "Keep your upper arms still and move only at the elbows",
+  "Lower under control until you feel a stretch in the triceps",
+  "Keep a slight bend in the elbows at the top",
+  "Lift the weights back over the chest, not toward the face"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift forward and out of line",
+  "Swinging the weights and using momentum instead of the triceps",
+  "Lowering the dumbbells too far and straining the shoulders or elbows",
+  "Locking the elbows hard at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "triceps (back of the upper arm)"
+  ],
+  "secondary": [
+   "shoulder muscles"
+  ],
+  "stabilizers": [
+   "rotator cuff (deep shoulder muscles)",
+   "forearms"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training (weight lifting), free weight, light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Count the pause at the top as rest time, not work.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.359,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.308,
+   "per_minute": 5.13
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain or tendon problems",
+   "Shoulder impingement or limited overhead mobility",
+   "Recent triceps or elbow injury",
+   "Anyone with a history of wrist or shoulder surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control on the way down. Keep the dumbbells from drifting toward your face or forehead.",
+   "Sit up with the dumbbells held close to your chest, not by swinging them up.",
+   "Keep elbows slightly bent at the top and avoid locking them hard.",
+   "Lower the bench to a slight incline if your shoulders feel strained.",
+   "Stop if you feel sharp elbow pain."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Perform one arm at a time",
+  "Lengthen the pause at the bottom stretch"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Lower the bench incline or perform the movement lying flat",
+  "Use a cable overhead triceps extension instead"
+ ],
+ "alternatives": [
+  "Dumbbell lying triceps extension",
+  "Cable overhead triceps extension",
+  "Overhead dumbbell triceps extension",
+  "Close grip bench press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "incline",
+  "dumbbell",
+  "isolation",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

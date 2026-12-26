@@ -1,0 +1,182 @@
+{
+ "id": "3161",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_standing_one_arm_row_with_towel_3161",
+ "name": "Bodyweight standing one arm row (with towel)",
+ "aliases": [
+  "Standing towel row",
+  "One arm towel row",
+  "Towel row"
+ ],
+ "summary": "A standing one arm pulling exercise where the towel is anchored and pulled toward the chest, training the upper back with minimal equipment.",
+ "description": "You stand with one hand holding a towel that is anchored to a fixed point, hinge slightly forward at the hips, and pull the towel toward your ribs or chest. It builds upper back strength and balance between the two sides, and it suits anyone who wants a simple pulling exercise without a gym machine.",
+ "instructions": [
+  "Anchor one end of the towel to a fixed point at about hip height, such as a sturdy door handle or post, or hold the towel end under one foot.",
+  "Stand with your feet shoulder-width apart and knees slightly bent, holding the towel in one hand with your arm straight.",
+  "Hinge forward at the hips until your torso is angled, keeping your back flat and your core braced.",
+  "Pull the towel toward your chest or ribs, leading with the elbow and squeezing your shoulder blade back.",
+  "Pause briefly at the top, then slowly extend your arm to return to the starting position.",
+  "Complete the set on one side, then switch to the other arm."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep your back flat and neck neutral",
+  "Squeeze the shoulder blade back at the top",
+  "Lower slowly under control"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to pull farther",
+  "Turning the torso to swing the towel instead of pulling with the back",
+  "Letting the shoulder shrug up toward the ear",
+  "Using a towel anchor that slips or is too loose"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad back muscles under the arm",
+   "the muscles between the shoulder blades",
+   "the middle of the upper back"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the forearm"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the abdominal muscles",
+   "the side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "towel"
+  ],
+  "optional": [],
+  "other": [
+   "a fixed anchor point such as a door handle or post"
+  ]
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Light load from a towel, so energy cost is modest. Cost rises if you hold a heavier object or use a faster tempo, and rest periods between sets do not add to the count.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.233
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recent lower back injury, sciatica or disc problems, unless cleared by a professional",
+   "Shoulder injury that makes overhead or pulling movements painful",
+   "Dizziness or light-headedness when bending forward"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and hinge from the hips rather than rounding the back",
+   "Pull with the back, not by jerking the arm or swinging the torso",
+   "Hold the towel firmly and use a grip that will not slip",
+   "Keep the non-working hand on a stable support or your thigh if balance is poor",
+   "Lower the towel under control to protect the shoulder"
+  ]
+ },
+ "progressions": [
+  "Hold a dumbbell instead of a towel to add load",
+  "Use a resistance band anchored under the foot or to a rack for a stronger pull",
+  "Add a pause of two to three seconds at the top of each rep",
+  "Slow the lowering phase to four seconds"
+ ],
+ "regressions": [
+  "Rest the free hand on a bench or chair for support while bending forward",
+  "Reduce the hinge angle so the torso is closer to upright",
+  "Perform the row seated on a chair with the towel anchored under the foot"
+ ],
+ "alternatives": [
+  "Dumbbell one arm row",
+  "Resistance band row",
+  "Cable single arm row",
+  "Seated row with a single handle"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "pulling",
+  "towel",
+  "bodyweight",
+  "home workout",
+  "beginner",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

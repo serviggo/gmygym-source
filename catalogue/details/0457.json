@@ -1,0 +1,175 @@
+{
+ "id": "0457",
+ "schema": "afitapp.movement/1",
+ "slug": "flexion_leg_sit_up_straight_arm_0457",
+ "name": "Flexion leg sit up (straight arm)",
+ "aliases": [
+  "Straight arm sit up",
+  "Straight arm leg raise sit up",
+  "Arms overhead sit up"
+ ],
+ "summary": "A bodyweight floor exercise that combines a sit up with a leg raise, training the abs and hip flexors.",
+ "description": "Lie on your back with the legs straight and the arms reaching overhead, then curl the upper body and lift the legs toward the chest at the same time. Keeping the arms straight lengthens the lever and makes the movement harder for the abs. It suits people who already have a solid sit up and want a more demanding core exercise, but it is best kept controlled and within a comfortable range for the lower back.",
+ "instructions": [
+  "Lie flat on your back on a mat with your legs straight and your arms extended overhead.",
+  "Brace your abs and draw your ribs down toward your hips.",
+  "Lift your upper body off the floor while bending your hips and knees to bring your legs toward your chest.",
+  "Reach your hands toward your toes as your torso and legs rise together.",
+  "Pause briefly at the top with your torso and legs as close together as you can control.",
+  "Lower your upper body and legs slowly back to the starting position without letting them drop.",
+  "Repeat for the target number of repetitions, resting your back flat between reps if needed."
+ ],
+ "cues": [
+  "Brace the abs before you lift.",
+  "Reach the arms forward as the torso rises.",
+  "Lower slowly, taking about three seconds."
+ ],
+ "common_mistakes": [
+  "Swinging the legs or arms to generate momentum.",
+  "Pulling on the neck with the hands instead of letting the abs do the lifting.",
+  "Letting the lower back arch hard off the floor on the way down.",
+  "Holding the breath through the whole set."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "quadriceps"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front abdominal muscles (six pack muscles)"
+  ],
+  "secondary": [
+   "hip flexors at the front of the hips",
+   "muscles at the front of the thighs"
+  ],
+  "stabilizers": [
+   "deep abdominal wall muscles",
+   "side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general, to vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Cost rises with faster reps, longer holds at the top, or a weight held on the chest or hands. Slower controlled reps cost less.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.331
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or disc problems",
+   "Neck problems, as the neck tends to pull forward",
+   "Recent abdominal or hernia surgery, until cleared by a doctor or physiotherapist",
+   "Hip flexor strain",
+   "Pregnancy, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not pull on the neck or yank with the hands. Reach forward with the arms and let the abs lift the trunk.",
+   "Keep the lower back controlled. Stop if it arches sharply or pain appears.",
+   "Breathe out as you lift and in as you lower.",
+   "Lower slowly. Dropping back quickly loads the lower back and hip flexors."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate or dumbbell on the chest or overhead",
+  "Add a pause of 2 to 3 seconds at the top with legs and trunk raised",
+  "Use a slower lowering tempo of 3 to 4 seconds",
+  "Perform as a V-up, with the body lifted to meet the hands at the top"
+ ],
+ "regressions": [
+  "Bend the knees to shorten the lever",
+  "Keep the arms crossed on the chest instead of reaching overhead",
+  "Lift only the head and shoulders, keeping the legs on the floor, before adding the legs",
+  "Perform the movement with a smaller range and stop at a comfortable height"
+ ],
+ "alternatives": [
+  "V-up",
+  "Hollow body hold",
+  "Dead bug",
+  "Lying leg raise",
+  "Reverse crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "hip flexors",
+  "bodyweight",
+  "calisthenics",
+  "sit up",
+  "leg raise",
+  "intermediate"
+ ],
+ "source": "exercise-library"
+}

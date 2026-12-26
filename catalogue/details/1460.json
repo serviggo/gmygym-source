@@ -1,0 +1,175 @@
+{
+ "id": "1460",
+ "schema": "afitapp.movement/1",
+ "slug": "walking_lunge_1460",
+ "name": "walking lunge",
+ "aliases": [
+  "forward lunge walk",
+  "lunge walk",
+  "walking lunges"
+ ],
+ "summary": "A bodyweight lunge done one leg at a time while stepping forward across the floor, training the legs and glutes with a balance challenge.",
+ "description": "The walking lunge moves you forward with a lunge on each step, alternating legs as you go. It builds strength and control in the quads and glutes and improves single-leg balance and coordination. It suits anyone who can lunge with control and wants a functional leg exercise that needs no equipment.",
+ "instructions": [
+  "Stand tall with your feet hip-width apart and your hands on your hips or at your sides.",
+  "Step forward with your right leg and lower your body until both knees are bent to about 90 degrees.",
+  "Keep your torso upright and your front knee in line with your ankle as you lower.",
+  "Push through the front foot to stand up and bring your left foot forward into the next lunge.",
+  "Alternate legs and keep walking forward at a steady, controlled pace.",
+  "Stop after the set number of steps or distance."
+ ],
+ "cues": [
+  "Take a long enough step that your front shin stays near vertical.",
+  "Keep your chest up and your ribs stacked over your hips.",
+  "Drive through the whole front foot to stand.",
+  "Pause briefly in the bottom position before stepping on."
+ ],
+ "common_mistakes": [
+  "Taking steps that are too short, so the front knee travels far past the toes.",
+  "Leaning the torso forward or letting the back knee crash down hard.",
+  "Rushing the steps and losing balance instead of controlling each lunge.",
+  "Letting the front knee collapse inward."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "main buttock muscle"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "hip side muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "medium",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, moderate, general (e.g., push ups, sit ups, lunges, back extensions)",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Counted per step, alternating legs. Body weight only. Holding dumbbells or wearing a weight vest raises the cost, and a faster or more powerful pace moves it toward the high MET.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.233
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute knee, hip or ankle pain or recent injury to these joints",
+   "Balance disorders or dizziness",
+   "Recent surgery on the lower limb, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the front knee tracking over the middle of the foot and do not let it cave inward.",
+   "Keep the torso upright and the core braced.",
+   "Take a step length you can control so the back knee lowers toward the floor without slamming down.",
+   "Use a clear, non-slip floor and a steady pace, and hold a wall or rack if balance fails."
+  ]
+ },
+ "progressions": [
+  "Hold dumbbells at the sides",
+  "Barbell walking lunge with the bar on the upper back",
+  "Deficit walking lunge stepping onto a low platform",
+  "Walking lunge with a short pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Stationary split squat",
+  "Reverse lunge in place with a wall or chair for balance",
+  "Shorter step lunge with a smaller range of motion"
+ ],
+ "alternatives": [
+  "Reverse lunge",
+  "Bulgarian split squat",
+  "Split squat",
+  "Step-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lunge",
+  "walking lunge",
+  "legs",
+  "glutes",
+  "quadriceps",
+  "hamstrings",
+  "bodyweight",
+  "balance",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

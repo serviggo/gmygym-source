@@ -1,0 +1,210 @@
+{
+ "id": "0551",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_turkish_get_up_squat_style_0551",
+ "name": "Kettlebell turkish get up (squat style)",
+ "aliases": [
+  "Turkish get up",
+  "TGU",
+  "squat style turkish get up",
+  "kettlebell get up"
+ ],
+ "summary": "A full body get up from the floor to standing with a kettlebell held overhead, which builds shoulder stability, core control and single leg strength.",
+ "description": "The kettlebell is held locked out overhead while you roll from lying on your back to standing and back down again, one side at a time. The squat style transition brings the working leg under the body to reach a kneeling position. It suits people who want to build shoulder stability, trunk control and coordination, and it is a useful skill for anyone who needs to move safely off the floor.",
+ "instructions": [
+  "Lie on your back with the kettlebell in your right hand, arm straight and locked out above your shoulder, and your left leg extended.",
+  "Bend your right knee and plant your right foot flat on the floor.",
+  "Press through your right foot to lift your hips into a bridge while keeping the arm overhead.",
+  "Slide your left leg under your body, bend the left knee and plant the left foot flat.",
+  "Rotate your torso to the left and push up onto your left hand for support.",
+  "Press through your right foot and left hand to lift into a kneeling position, then stand up with the kettlebell still overhead.",
+  "Reverse the movement step by step back to the starting position.",
+  "Repeat on the other side with the kettlebell in your left hand."
+ ],
+ "cues": [
+  "Keep your eyes on the kettlebell the whole time",
+  "Keep the arm locked and the weight stacked over the shoulder",
+  "Move slowly and pause at each position",
+  "Push through the heel of the working foot"
+ ],
+ "common_mistakes": [
+  "Letting the kettlebell drift forward or away from the shoulder",
+  "Bending the elbow of the overhead arm",
+  "Rushing the transitions instead of controlling each position",
+  "Pressing the hips up with the back arched instead of using the leg"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "core",
+   "shoulders",
+   "glutes"
+  ],
+  "secondary": [
+   "quads",
+   "hamstrings",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "midsection",
+   "shoulders",
+   "buttocks"
+  ],
+  "secondary": [
+   "front of the thighs",
+   "back of the thighs",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "side belly muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "full_body",
+  "core",
+  "shoulders",
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6.5,
+  "compendium_activity": "weight lifting, free weight, moderate effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "One rep is a full get up and return to the floor on one side, taking about 30 seconds at a controlled pace. Heavier bells raise the cost. Long pauses between reps lower the average MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 1.78,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.582,
+   "per_minute": 7.76
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 1,
+  "reps_high": 5,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "lower_back",
+   "knees",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent or current shoulder, elbow or wrist injury",
+   "Lower back problems or recent disc issues",
+   "Uncontrolled high blood pressure",
+   "Anyone still learning basic overhead pressing or floor transitions should ask a qualified coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light kettlebell and master the movement before adding load.",
+   "Keep your eyes on the bell at all times while it is overhead.",
+   "Keep the bell locked out over the shoulder and wrist, with the forearm stacked vertically.",
+   "Move slowly through each transition and do not rush the floor positions.",
+   "Never let the bell drop onto your body; if you lose control, lower it to the side away from your face.",
+   "Stop if you feel sharp shoulder, wrist or lower back pain."
+  ]
+ },
+ "progressions": [
+  "Use a heavier kettlebell once the form is stable",
+  "Full get up with no pauses between positions",
+  "Slow the lowering phase to a controlled return with more time in each position"
+ ],
+ "regressions": [
+  "Half Turkish get up that stops at the elbow or the sitting position",
+  "Turkish get up with a lighter kettlebell or a dumbbell",
+  "Practice the bridge and the half kneel positions separately before combining them",
+  "Turkish get up without the overhead lock, bell held at the chest"
+ ],
+ "alternatives": [
+  "Half Turkish get up",
+  "Kettlebell windmill",
+  "Goblet squat",
+  "Bulgarian split squat",
+  "Dead bug",
+  "Bird dog"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "turkish get up",
+  "full body",
+  "stability",
+  "shoulder stability",
+  "core",
+  "mobility",
+  "strength",
+  "unilateral",
+  "floor work"
+ ],
+ "source": "exercise-library"
+}

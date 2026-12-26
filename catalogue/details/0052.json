@@ -1,0 +1,189 @@
+{
+ "id": "0052",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_jm_bench_press_0052",
+ "name": "Barbell JM bench press",
+ "aliases": [
+  "JM press",
+  "JM bench press"
+ ],
+ "summary": "A lying barbell press with a narrow-to-medium grip and tucked elbows that mainly builds the triceps, with some help from the chest and front shoulders.",
+ "description": "The JM press is a hybrid of a close-grip bench press and a skull crusher. You lower the bar toward the upper chest with the elbows kept close to the body, then press it back up by straightening the arms. Because the elbows stay tucked, the triceps do most of the work. It suits lifters who want heavy triceps training with a load they can progress, though the elbows and shoulders need to be warmed up first.",
+ "instructions": [
+  "Lie flat on a bench with your feet flat on the floor and your back pressed into the bench.",
+  "Take the barbell with an overhand grip slightly wider than shoulder width and unrack it with arms extended.",
+  "Lower the bar toward your upper chest while keeping your elbows tucked in close to your sides.",
+  "Pause briefly when the bar is near your chest without bouncing it off the body.",
+  "Press the bar back up by extending your elbows until your arms are straight over your chest.",
+  "Rack the bar at the end of the set once the planned repetitions are done."
+ ],
+ "cues": [
+  "Keep elbows tucked close to your ribs",
+  "Lower the bar to the upper chest, not the neck",
+  "Press up in a smooth, controlled line",
+  "Keep wrists stacked over the elbows"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out wide, which shifts the load to the shoulders",
+  "Bouncing the bar off the chest",
+  "Letting the elbows drift forward so the shoulders take over",
+  "Lowering the bar too far toward the neck or throat",
+  "Using a grip so wide that the wrists and elbows feel strained"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the chest muscles (pecs)",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint (rotator cuff)"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and shorter rest. Heavy sets with 2 to 3 minutes of rest cost more per rep than light sets with short rest. Counting by reps understates effort on heavy work.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.28,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.38,
+   "per_minute": 6.7
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with current elbow or shoulder pain or a history of elbow or shoulder surgery should ask a professional first.",
+   "Anyone recovering from a recent triceps or pectoral tear should avoid it until cleared.",
+   "People with uncontrolled high blood pressure should check with a doctor before heavy pressing.",
+   "Beginners should learn the standard bench press before using this variation."
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use safety bars or a spotter when working near your limit.",
+   "Keep elbows tucked toward the body rather than flaring them out wide, to protect the shoulders.",
+   "Lower the bar to the upper chest or lower chest under control. Do not bounce it off the body.",
+   "Keep wrists straight and stacked over the forearms.",
+   "Keep the bar path over the chest and do not let it drift toward the face or neck.",
+   "Use collars on the barbell and keep feet flat on the floor for stability."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping the same rep range and form.",
+  "Add a 1 to 2 second pause at the bottom before pressing.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Move to a heavier, lower rep range once the lighter range feels controlled."
+ ],
+ "regressions": [
+  "Use an EZ bar with a lighter load.",
+  "Use dumbbells in a skull crusher style lift.",
+  "Use a cable triceps pushdown.",
+  "Reduce the load and use a narrower grip with a controlled tempo."
+ ],
+ "alternatives": [
+  "Close-grip bench press",
+  "Lying triceps extension (skull crusher)",
+  "Cable triceps pushdown",
+  "Bench dips"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "barbell",
+  "bench",
+  "strength",
+  "hypertrophy",
+  "upper body",
+  "pressing",
+  "JM press"
+ ],
+ "source": "exercise-library"
+}

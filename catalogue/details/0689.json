@@ -1,0 +1,170 @@
+{
+ "id": "0689",
+ "schema": "afitapp.movement/1",
+ "slug": "seated_leg_raise_0689",
+ "name": "Seated leg raise",
+ "aliases": [
+  "Seated knee raise",
+  "Bench leg raise"
+ ],
+ "summary": "A bodyweight core exercise where you sit on a bench and raise straight legs in front of you, training the lower abs and hip flexors.",
+ "description": "You sit upright on a flat bench, hold the sides for support, and raise your straight legs until they are roughly level with the floor, then lower them under control. It builds lower abdominal strength and hip flexor endurance, and suits people who want a core exercise that needs little setup. Those with lower back pain or limited hip flexibility should start with a smaller range of motion.",
+ "instructions": [
+  "Sit on the front edge of a flat bench with your back tall and your feet flat on the floor.",
+  "Place your hands on the sides of the bench for support and lean slightly back.",
+  "Keep your legs straight and raise them in front of you until they are about parallel to the floor.",
+  "Pause briefly at the top while keeping your torso still.",
+  "Lower your legs slowly back to the starting position without letting your feet touch the floor.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep your back tall and avoid rocking backward.",
+  "Lift with your lower abs, not by swinging your legs.",
+  "Lower slowly, taking about as long as the lift.",
+  "Keep your legs straight but your knees unlocked."
+ ],
+ "common_mistakes": [
+  "Swinging the legs up with momentum instead of using the abs.",
+  "Leaning too far back and losing control of the torso.",
+  "Letting the lower back arch or round as the legs drop.",
+  "Lowering the legs so fast that the abs do little work."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "obliques",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lower stomach muscles",
+   "front stomach wall muscle"
+  ],
+  "secondary": [
+   "hip flexors at the front of the upper thigh"
+  ],
+  "stabilizers": [
+   "side waist muscles",
+   "deep belly wrap muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), light or moderate effort, general",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Cost rises with slower lowering, longer pauses at the top, or added ankle weights.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.233
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Hip flexor strain or groin injury",
+   "Current lower back pain",
+   "Recent abdominal or hernia surgery, or an abdominal hernia",
+   "Anyone unable to sit upright without support, who should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your lower back pressed into the bench and do not lean back to swing the legs up.",
+   "Lower the legs under control rather than letting them drop.",
+   "Stop the set if you feel sharp pain in the lower back or hip.",
+   "Keep the range comfortable; stopping short is better than arching the back."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights",
+  "Lie on a bench and raise straight legs",
+  "Hanging leg raise from a pull up bar",
+  "Slower lowering with a longer pause at the top"
+ ],
+ "regressions": [
+  "Bent-knee seated knee raise",
+  "Smaller range, raising only until thighs are level or slightly below",
+  "Shorter sets with more rest"
+ ],
+ "alternatives": [
+  "Captains chair leg raise",
+  "Lying leg raise",
+  "Hanging knee raise",
+  "Reverse crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "hip flexors",
+  "core",
+  "bodyweight",
+  "bench",
+  "beginner friendly",
+  "seated"
+ ],
+ "source": "exercise-library"
+}

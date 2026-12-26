@@ -1,0 +1,189 @@
+{
+ "id": "0205",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_rear_pulldown_0205",
+ "name": "Cable rear pulldown",
+ "aliases": [
+  "High pulley pulldown",
+  "Behind the head pulldown alternative"
+ ],
+ "summary": "A seated cable pull that brings a high-pulley bar down toward the chest to train the lats and upper back.",
+ "description": "This is a vertical pulling exercise done seated at a cable machine with the pulley set high. You pull the attachment down to the upper chest while leaning back slightly and keeping the torso tall. It builds back width and pulling strength and suits anyone learning to pull down before moving to heavier pull-up work.",
+ "instructions": [
+  "Set the pulley to its highest position and choose a light weight.",
+  "Sit facing the machine with your feet flat on the floor and knees slightly bent.",
+  "Grip the attachment with an overhand grip, hands a little wider than shoulder width.",
+  "Lean back slightly, keep your chest up and your back straight.",
+  "Pull the attachment down toward your upper chest while squeezing your shoulder blades together.",
+  "Pause briefly at the bottom, then slowly let the weight return to the start under control."
+ ],
+ "cues": [
+  "Drive the elbows down and back",
+  "Chest up, shoulders down away from the ears",
+  "Pull with the back, not the arms",
+  "Control the return"
+ ],
+ "common_mistakes": [
+  "Leaning back too far and turning it into a row",
+  "Pulling with the arms and ignoring the shoulder blades",
+  "Shrugging the shoulders up toward the ears",
+  "Using momentum by swinging the torso",
+  "Letting the weight slam back up without control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Latissimus dorsi, the broad muscles of the upper back and sides"
+  ],
+  "secondary": [
+   "Biceps, the front of the upper arm",
+   "Rhomboids, the muscles between the shoulder blades",
+   "Rear shoulder muscles"
+  ],
+  "stabilizers": [
+   "Core muscles of the trunk",
+   "Rotator cuff muscles around the shoulder"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Cable bar or straight attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "lat_pulldown"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load and the speed of the pull. Rest between sets adds little. Heavier stacks at a slow tempo push the cost toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "lat_pulldown",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.54,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.406,
+   "per_minute": 7.16
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a current shoulder injury, rotator cuff problem or shoulder impingement should ask a physiotherapist or doctor first.",
+   "Anyone with recent elbow or wrist pain should check with a professional before loading the grip heavily."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pull the bar to the upper chest, not behind the neck, to protect the shoulders.",
+   "Control the weight on the way up. Do not let the stack drop or slam.",
+   "Keep the lean back small. Excess swinging turns the lift into a momentum exercise and strains the lower back.",
+   "Stop if you feel sharp pain in the shoulder or elbow rather than muscle fatigue.",
+   "Choose a load you can control through the full range before adding weight."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping the tempo controlled",
+  "Single-arm cable pulldown",
+  "Slow eccentric pulldown with a three to four second lowering phase",
+  "Work toward unassisted pull-ups"
+ ],
+ "regressions": [
+  "Reduce the load and focus on a full range of motion",
+  "Straight-arm cable pulldown",
+  "Assisted pull-up on an assisted machine"
+ ],
+ "alternatives": [
+  "Lat pulldown",
+  "Straight-arm pulldown",
+  "Pull-up",
+  "Seated row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "pulldown",
+  "cable",
+  "upper back",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

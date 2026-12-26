@@ -1,0 +1,175 @@
+{
+ "id": "0709",
+ "schema": "afitapp.movement/1",
+ "slug": "side_hip_on_parallel_bars_0709",
+ "name": "Side hip (on parallel bars)",
+ "aliases": [
+  "Parallel bar side leg raise",
+  "Supported side leg raise",
+  "Parallel bar hip abduction"
+ ],
+ "summary": "A supported bodyweight exercise where you raise straight legs out to the side while held up on parallel bars, training the hip abductors and the trunk.",
+ "description": "You hold your body up on parallel bars and raise your straight legs out to the side, away from the midline. The movement mainly works the muscles that move the hip away from the body, with the obliques and deep core working to keep the torso still. It suits people who want a harder hip and core exercise than standing side leg raises, provided they can support their body weight on their arms.",
+ "instructions": [
+  "Stand between the parallel bars with your feet about shoulder-width apart.",
+  "Grip the bars and press up until your arms are straight and your body is off the ground.",
+  "Brace your abs, keep your torso upright and your legs straight and together.",
+  "Raise both legs out to the side to a comfortable height without leaning your torso.",
+  "Pause briefly at the top.",
+  "Lower your legs slowly back to the starting position.",
+  "Repeat for the target number of reps."
+ ],
+ "cues": [
+  "Keep the torso still and tall",
+  "Lift with the outer hips, not by swinging",
+  "Pause at the top, lower under control"
+ ],
+ "common_mistakes": [
+  "Swinging the body or using momentum to lift the legs",
+  "Leaning the torso to one side to raise the legs higher",
+  "Letting the shoulders shrug up toward the ears"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "hip_abduction",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "abductors",
+   "gluteus_medius"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "stabilizers": [
+   "obliques",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the outside of the hip that lift the leg out to the side",
+   "The gluteus medius, a hip muscle that helps hold the pelvis level"
+  ],
+  "secondary": [
+   "The abdominal muscles at the front of the belly"
+  ],
+  "stabilizers": [
+   "The side muscles of the waist that keep the torso steady",
+   "The deep core muscles that keep the body straight"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "dip_bars"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Harder with straight legs, slower lowering and no swinging. Effort rises a lot if the legs are swung fast. Count by reps and keep the pace controlled.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury",
+   "Current low back pain or disc problems",
+   "Hip flexor or groin strain",
+   "Elbow or wrist pain that makes gripping the bars uncomfortable",
+   "Pregnancy or recent abdominal surgery: ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing the legs to build momentum; move slowly and under control.",
+   "Keep the torso still and avoid leaning or arching the lower back.",
+   "Keep the shoulders pulled down and away from the ears, not hunched.",
+   "Stop if you feel sharp pain in the shoulders, elbows or lower back.",
+   "Only use parallel bars that are secure and at a safe height."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Keep the legs straighter and raise them higher to the side",
+  "Add light ankle weights once the form is solid",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Side-lying leg raise on a mat",
+  "Bent-knee side raises while supported on the bars",
+  "Standing hip abduction with a resistance band"
+ ],
+ "alternatives": [
+  "Hanging leg raise",
+  "Side plank",
+  "Pallof press",
+  "Copenhagen plank"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "core",
+  "hip flexors",
+  "parallel bars",
+  "calisthenics",
+  "side bend",
+  "bodyweight"
+ ],
+ "source": "exercise-library"
+}

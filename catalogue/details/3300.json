@@ -1,0 +1,183 @@
+{
+ "id": "3300",
+ "schema": "afitapp.movement/1",
+ "slug": "lean_planche_3300",
+ "name": "Lean planche",
+ "aliases": [
+  "Planche lean",
+  "Forward lean plank",
+  "Straight arm lean"
+ ],
+ "summary": "A static bodyweight hold in which the shoulders travel forward past the hands, training the shoulders, wrists and core in preparation for the planche.",
+ "description": "The lean planche starts from a straight-arm plank and shifts the body forward so the shoulders move ahead of the hands, loading the front of the shoulders, the chest and the triceps while the core keeps the body rigid. It is a progression toward the full planche and suits people who already hold a strong plank and can tolerate load through the wrists. Keep the holds short and build up gradually, because wrist and shoulder tolerance usually limits progress before strength does.",
+ "instructions": [
+  "Set your hands on the floor slightly wider than shoulder-width, with fingers spread and wrists under the shoulders.",
+  "Squeeze your glutes and brace your core so the body forms a straight line from head to heels.",
+  "Slowly shift your weight forward, letting the shoulders move ahead of the hands while the hips stay in line with the body.",
+  "Keep the elbows slightly bent and the arms firm as you lean forward.",
+  "Hold the position for a few seconds while breathing steadily.",
+  "Slowly return your shoulders back over your hands to the starting plank."
+ ],
+ "cues": [
+  "Push the floor away with your hands",
+  "Keep the body in one straight line",
+  "Lean from the shoulders, not the hips",
+  "Breathe steadily and do not hold your breath"
+ ],
+ "common_mistakes": [
+  "Sagging or piking the hips instead of keeping the body straight",
+  "Locking the elbows or letting them flare out",
+  "Leaning too far forward before the shoulders are strong enough",
+  "Holding the breath and losing core tension"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "abs",
+   "serratus"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "transversus_abdominis",
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the shoulders",
+   "chest",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "abdominal muscles",
+   "muscles along the side of the ribcage"
+  ],
+  "stabilizers": [
+   "deep abdominal wall",
+   "muscles around the shoulder joint",
+   "forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "chest",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_minute",
+  "notes": "Isometric hold with no load beyond body weight. Cost rises with effort and with how far forward the shoulders travel. Count time held, not reps.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 10,
+  "rest_seconds": 90,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist, elbow or shoulder injury or pain",
+   "Shoulder instability or recent rotator cuff problems",
+   "Anyone who cannot yet hold a solid plank or push-up with good form",
+   "Pregnancy or recent surgery to the upper body: ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a small lean and increase it slowly over weeks.",
+   "Keep the body in one straight line; do not let the hips sag or pike up.",
+   "Stop if wrists, elbows or shoulders feel sharp pain.",
+   "Build wrist strength first; loading the wrists in extension is the usual weak point.",
+   "Hold only as long as form stays clean, then rest."
+  ]
+ },
+ "progressions": [
+  "Lean further so the shoulders move farther past the hands",
+  "Lean on the fingertips",
+  "Hold for longer periods",
+  "Move toward a full planche lean with straight arms"
+ ],
+ "regressions": [
+  "Incline plank lean with hands on a raised surface",
+  "Wall lean with hands on the floor and feet against a wall",
+  "Standard plank hold",
+  "Shorter holds with a smaller forward lean"
+ ],
+ "alternatives": [
+  "Plank",
+  "Push-up",
+  "Pike push-up",
+  "Hollow body hold",
+  "Ab wheel rollout"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "isometric",
+  "bodyweight",
+  "core",
+  "shoulders",
+  "planche progression",
+  "advanced calisthenics"
+ ],
+ "source": "exercise-library"
+}

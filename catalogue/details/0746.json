@@ -1,0 +1,178 @@
+{
+ "id": "0746",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_back_shrug_0746",
+ "name": "Smith back shrug",
+ "aliases": [
+  "Smith machine shrug",
+  "Barbell shrug on smith machine"
+ ],
+ "summary": "A shoulder elevation exercise done on a smith machine that trains the upper trapezius, the muscles on the top of the back and shoulders.",
+ "description": "You hold a bar fixed to a smith machine with straight arms and lift your shoulders straight up toward your ears, then lower them under control. The guided bar path makes it easy to load the upper traps without balancing the weight. It suits lifters who want to build upper back and shoulder size or strength, and the movement is simple enough for most people to learn quickly.",
+ "instructions": [
+  "Stand in front of the smith machine with the bar at about thigh height, feet shoulder-width apart and knees slightly bent.",
+  "Grasp the bar with an overhand grip, hands a little wider than shoulder-width.",
+  "Unhook the bar and let it hang in front of your thighs with your arms straight.",
+  "Lift your shoulders straight up toward your ears without bending your elbows.",
+  "Pause briefly at the top while squeezing your upper traps.",
+  "Lower your shoulders back to the starting position under control.",
+  "Re-rack the bar on the smith machine when the set is finished."
+ ],
+ "cues": [
+  "Lift straight up, not forward or back",
+  "Keep arms straight throughout",
+  "Pause and squeeze at the top",
+  "Lower slowly over about three seconds"
+ ],
+ "common_mistakes": [
+  "Rolling the shoulders in circles, which strains the shoulder joint",
+  "Bending the elbows so the arms do the work",
+  "Using momentum or jerking the bar up",
+  "Going too heavy and losing control of the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shrug",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "upper_traps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "upper trapezius, the upper back muscles that lift the shoulders"
+  ],
+  "secondary": [
+   "shoulder muscles that help lift the shoulders"
+  ],
+  "stabilizers": [
+   "forearm muscles that hold the grip"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights or machines",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Load is the bar weight, which is usually modest for shrugs. Heavier loads and longer pauses at the top raise the cost per rep. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.1,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.233,
+   "per_minute": 4.36
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Neck pain or cervical disc problems",
+   "Recent shoulder or neck surgery or injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift the shoulders straight up and straight down. Do not roll them forward or backward, which pinches the neck and shoulder joint.",
+   "Keep the arms straight and let the bar hang. Do not bend the elbows to lift the weight.",
+   "Set the bar at a height where you can unrack it without straining, and use the safety catches.",
+   "Start light. Loaded shrugs can strain the upper traps and neck quickly if the weight is too heavy.",
+   "Stop if you feel sharp pain or numbness in the neck, shoulder or arm."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping strict form",
+  "Add a 1 to 2 second pause at the top of each rep",
+  "Switch to dumbbell shrugs for a freer range of motion"
+ ],
+ "regressions": [
+  "Bodyweight shrugs with arms hanging at the sides",
+  "Lighter bar or a smaller load",
+  "Shrugs with a slower tempo and no load"
+ ],
+ "alternatives": [
+  "Barbell shrug",
+  "Dumbbell shrug",
+  "Trap bar shrug",
+  "Farmer's carry for upper trap endurance"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shrug",
+  "traps",
+  "upper traps",
+  "smith machine",
+  "back",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

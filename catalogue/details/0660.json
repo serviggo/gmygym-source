@@ -1,0 +1,178 @@
+{
+ "id": "0660",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_close_grip_off_dumbbell_0660",
+ "name": "Push-up close-grip off dumbbell",
+ "aliases": [
+  "Close-grip push-up on dumbbells",
+  "Dumbbell close-grip push-up",
+  "Close-grip push-up with dumbbells"
+ ],
+ "summary": "A push-up with the hands close together on two dumbbells, which mainly trains the triceps and also works the chest and shoulders.",
+ "description": "This is a push-up done with the hands close together, gripping a dumbbell in each hand so the wrists sit on a firm, raised handle. Bringing the hands closer shifts more of the work onto the triceps, and the dumbbells allow a deeper range of motion than a floor push-up. It suits lifters who want more triceps work using only body weight and a pair of dumbbells, but it is harder on the wrists, so those with wrist pain should start with a lighter variation.",
+ "instructions": [
+  "Set two dumbbells on the floor, one per hand, and place them under your shoulders with the hands close together.",
+  "Get into a plank position with arms straight and body in one line from head to heels.",
+  "Bend your elbows to lower your chest toward the dumbbells, keeping the elbows close to your sides.",
+  "Pause briefly when your chest is near the dumbbells, keeping your hips and trunk stiff.",
+  "Push through your palms to straighten your arms and return to the starting position.",
+  "Repeat for the target number of repetitions, then place the dumbbells down under control."
+ ],
+ "cues": [
+  "Hands close together under the shoulders",
+  "Elbows tucked close to the sides",
+  "Keep the body in one straight line",
+  "Press the floor away with the palms"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out wide, which shifts load to the shoulders",
+  "Sagging or arching the hips during the set",
+  "Letting the wrists bend sharply on the dumbbell handles",
+  "Cutting the depth short instead of lowering with control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the chest muscles",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep abdominal and trunk muscles",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight is the load. The dumbbells add range of motion, not resistance, so the cost barely changes. Faster reps or a weighted vest raise the effort.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Wrist, elbow or shoulder pain or recent injury; check with a physiotherapist first",
+   "Anyone who cannot hold a standard push-up with good form",
+   "Anyone with a history of tendon problems in the elbow or triceps"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the dumbbells hexagonal or on a non-rolling surface so they cannot roll under your hands.",
+   "Keep elbows tucked toward your sides, not flared, to protect the shoulders.",
+   "Only go as deep as you can control; the extra range should not cause sharp elbow or shoulder pain.",
+   "Keep the body in a straight line from head to heels and do not let the hips sag.",
+   "Stop the set if the wrists or elbows hurt rather than just feel worked."
+  ]
+ },
+ "progressions": [
+  "Raise the feet on a bench to increase load on the upper body",
+  "Add a weight vest",
+  "Slow the lowering phase to a 3 to 4 second tempo",
+  "Pause for 2 seconds at the bottom of each rep"
+ ],
+ "regressions": [
+  "Do the push-up with hands on a bench or stable chair with the body at an incline",
+  "Perform the push-up from the knees",
+  "Reduce the depth of each rep and keep control"
+ ],
+ "alternatives": [
+  "Bench dip",
+  "Triceps pushdown on a cable machine",
+  "Standard close-grip push-up on the floor",
+  "Overhead dumbbell triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "push-up",
+  "calisthenics",
+  "bodyweight",
+  "upper body",
+  "dumbbell",
+  "close grip",
+  "chest",
+  "shoulders"
+ ],
+ "source": "exercise-library"
+}

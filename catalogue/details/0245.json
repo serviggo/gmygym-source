@@ -1,0 +1,189 @@
+{
+ "id": "0245",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_underhand_pulldown_0245",
+ "name": "Cable underhand pulldown",
+ "aliases": [
+  "Reverse grip lat pulldown",
+  "Supinated lat pulldown",
+  "Underhand lat pulldown"
+ ],
+ "summary": "A seated cable pull in which you draw a bar down to the chest with palms facing you, training the lats and biceps.",
+ "description": "You sit at a lat pulldown machine and pull a bar down to your upper chest with your palms facing you. The underhand grip brings the biceps into the pull more than an overhand grip does, and the movement builds back width and pulling strength. It suits lifters at any level who want a controlled vertical pull that can be loaded gradually.",
+ "instructions": [
+  "Set the pulldown bar's cable height above your head and sit with your thighs under the pads.",
+  "Grip the bar with palms facing you, hands slightly wider than shoulder width.",
+  "Sit tall, lean back slightly, and keep your chest up.",
+  "Pull the bar down toward your upper chest while driving your elbows down and back.",
+  "Pause briefly when the bar reaches your chest.",
+  "Let the bar rise slowly until your arms are fully extended and the lats are stretched."
+ ],
+ "cues": [
+  "Drive elbows down toward your hips",
+  "Keep your chest tall and proud",
+  "Pull with your back, not by swinging",
+  "Control the bar on the way up"
+ ],
+ "common_mistakes": [
+  "Leaning back too far and turning the movement into a row",
+  "Pulling the bar behind the neck or pulling it too low onto the stomach",
+  "Using momentum and swinging the torso instead of controlling the load",
+  "Letting the bar yank the shoulders up at the top instead of letting the lats stretch"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms",
+   "rhomboids",
+   "lower_traps"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Broad back muscles (lats)"
+  ],
+  "secondary": [
+   "Upper arm front muscles (biceps)",
+   "Forearms",
+   "Muscles between the shoulder blades",
+   "Lower trapezius"
+  ],
+  "stabilizers": [
+   "Abdominals",
+   "Lower back muscles",
+   "Rear shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "lat_pulldown"
+  ],
+  "optional": [],
+  "other": [
+   "pulldown bar on a cable"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights or resistance machines",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load and pace change the cost. Heavier sets with short rest push the effort toward the vigorous end. Light, slow reps sit near the low end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "lat_pulldown",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.433,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.401,
+   "per_minute": 7.08
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with a current shoulder injury, rotator cuff problem or shoulder impingement should ask a professional first",
+   "Anyone with recent elbow or wrist injury should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pull the bar to the upper chest, not behind the neck.",
+   "Keep the lean back small. Do not swing the torso to move the weight.",
+   "Control the bar on the way up. Do not let the stack drop and jerk the shoulders.",
+   "Choose a weight you can control through the full range without shrugging the shoulders up to the ears."
+  ]
+ },
+ "progressions": [
+  "Underhand chin-up",
+  "Weighted underhand chin-up",
+  "Single-arm underhand cable pulldown"
+ ],
+ "regressions": [
+  "Band-assisted underhand pulldown",
+  "Straight-arm cable pulldown",
+  "Lighter load with a slower tempo"
+ ],
+ "alternatives": [
+  "Chin-up",
+  "Seated cable row",
+  "Dumbbell pullover",
+  "Assisted pull-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lats",
+  "back",
+  "underhand",
+  "pulldown",
+  "cable",
+  "biceps",
+  "upper back",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

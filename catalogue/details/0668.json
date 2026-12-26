@@ -1,0 +1,168 @@
+{
+ "id": "0668",
+ "schema": "afitapp.movement/1",
+ "slug": "rear_decline_bridge_0668",
+ "name": "Rear decline bridge",
+ "aliases": [
+  "Glute bridge hold",
+  "Hip raise hold"
+ ],
+ "summary": "A lying hip-raise hold, done with the feet on the floor, that trains the glutes, hamstrings and lower back.",
+ "description": "You lie on your back with your knees bent and feet flat, then lift your hips until your body forms a straight line from knees to shoulders and hold. It builds hip extension strength and endurance in the glutes and hamstrings, and it suits anyone learning to control the hips and lower back. Because it needs no equipment, it is easy to add to a warm-up or a home routine.",
+ "instructions": [
+  "Lie on your back with your feet flat on the floor and your knees bent.",
+  "Rest your arms by your sides with your palms facing down.",
+  "Squeeze your glutes and hamstrings and lift your hips until your body forms a straight line from knees to shoulders.",
+  "Hold the top position for a few seconds while breathing steadily.",
+  "Lower your hips slowly back to the floor.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Drive through your heels",
+  "Squeeze your glutes at the top",
+  "Keep your ribs down and do not overarch the lower back"
+ ],
+ "common_mistakes": [
+  "Arching the lower back instead of lifting through the hips",
+  "Pushing through the toes rather than the heels",
+  "Letting the hips sag at the top of the hold",
+  "Dropping the hips quickly instead of lowering with control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "erectors"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The large buttock muscle that extends the hip"
+  ],
+  "secondary": [
+   "The back of the thigh muscles and the muscles along the spine"
+  ],
+  "stabilizers": [
+   "The deep abdominal and trunk muscles that keep the pelvis level"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight only. Slow tempo with a brief hold at the top raises the cost somewhat. Adding a barbell or dumbbell on the hips raises it considerably.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent or ongoing lower back injury (check with a physiotherapist or doctor first)",
+   "Late pregnancy or pelvic girdle pain (ask a healthcare professional first)",
+   "Recent hip or knee surgery until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift with the glutes and hamstrings, not by arching the lower back.",
+   "Keep the ribs down and do not overextend at the top.",
+   "Keep feet flat and heels under the knees; push through the heels.",
+   "Stop if you feel sharp pain in the lower back or hamstring."
+  ]
+ },
+ "progressions": [
+  "Single-leg glute bridge",
+  "Glute bridge with a dumbbell or barbell across the hips",
+  "Barbell hip thrust with bench support",
+  "Longer hold at the top of each rep"
+ ],
+ "regressions": [
+  "Partial range glute bridge",
+  "Glute bridge with a shorter hold",
+  "Glute bridge with a resistance band just above the knees"
+ ],
+ "alternatives": [
+  "Barbell hip thrust",
+  "Glute bridge march",
+  "Cable pull-through",
+  "Hip thrust machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "hamstrings",
+  "lower back",
+  "bodyweight",
+  "beginner",
+  "isometric",
+  "hip extension",
+  "home workout",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

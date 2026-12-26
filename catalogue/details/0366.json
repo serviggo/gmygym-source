@@ -1,0 +1,165 @@
+{
+ "id": "0366",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_over_bench_one_arm_neutral_wrist_curl_0366",
+ "name": "Dumbbell over bench one arm neutral wrist curl",
+ "aliases": [
+  "One arm neutral wrist curl over bench",
+  "Seated one arm neutral grip wrist curl"
+ ],
+ "summary": "A seated one-arm wrist curl with the forearm supported on a bench, trained with a neutral grip to build the forearm muscles that bend the wrist.",
+ "description": "Rest one forearm on a bench with the hand hanging off the edge and the palm facing in, then move the dumbbell only by bending and straightening the wrist. The forearm stays still on the bench, so the work stays at the wrist. It builds grip strength and forearm size, and it suits anyone who wants to add direct forearm work after the main pulling and lifting exercises.",
+ "instructions": [
+  "Sit on a bench and rest one forearm on the bench, with the wrist and hand hanging off the far edge and the palm facing in.",
+  "Hold a dumbbell with a relaxed grip and let the wrist lower to a comfortable stretch at the bottom.",
+  "Keep the forearm pressed on the bench and curl the wrist up as far as it will go, moving only the hand.",
+  "Pause briefly at the top, then slowly lower the wrist back to the starting stretch.",
+  "Complete the set on this side, then switch arms."
+ ],
+ "cues": [
+  "Keep the forearm flat on the bench",
+  "Move only the wrist",
+  "Lower slowly for control",
+  "Use a weight you can control through the full range"
+ ],
+ "common_mistakes": [
+  "Lifting the elbow or upper arm off the bench to swing the weight",
+  "Using too heavy a dumbbell and bouncing at the bottom",
+  "Cutting the range short instead of using a full stretch and full curl",
+  "Letting the wrist drop fast on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "forearm_extensors",
+   "biceps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the inside of the forearm that bend the wrist"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "The muscles on the top of the forearm that keep the wrist steady",
+   "The biceps that keep the upper arm still"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, etc.)",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Light load on one arm, so the energy cost per rep is small. Cost rises only slightly with heavier dumbbells and rest between sets adds nothing to the count.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.214
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist or elbow pain, tendinopathy or recent injury: check with a physiotherapist or doctor first",
+   "Carpal tunnel or numbness and tingling in the hand: avoid or get medical advice first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and build up slowly, since forearm tendons adapt more slowly than muscles.",
+   "Keep the forearm fully supported on the bench and move only the wrist; do not swing the weight or lift from the elbow.",
+   "Lower under control and avoid letting the wrist drop hard at the bottom.",
+   "Stop if you feel sharp pain in the wrist or elbow."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight in small steps while keeping clean form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of each rep",
+  "Move to a barbell wrist curl or a heavier single-arm set"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or no weight at all for practice",
+  "Perform the movement with both wrists at once over the bench",
+  "Reduce the number of reps and sets until the grip feels steady"
+ ],
+ "alternatives": [
+  "Seated dumbbell wrist curl with forearms on thighs",
+  "Dumbbell reverse wrist curl with palms facing down",
+  "Barbell wrist curl over bench",
+  "Farmer's carry for grip and forearm strength"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "wrist",
+  "isolation",
+  "single arm",
+  "beginner",
+  "dumbbell",
+  "bench",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

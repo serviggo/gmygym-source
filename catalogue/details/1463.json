@@ -1,0 +1,189 @@
+{
+ "id": "1463",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_45_leg_press_side_pov_1463",
+ "name": "Sled 45° leg press (side pov)",
+ "aliases": [
+  "45 degree leg press",
+  "sled leg press",
+  "incline leg press"
+ ],
+ "summary": "A seated-back incline press where you push a footplate away with your legs, mainly training the quads and glutes.",
+ "description": "This is a leg press on a 45 degree sled, with your back supported against the backrest. You push the footplate away with both feet until your legs are nearly straight, then control it back down. It builds leg and glute strength without loading the spine, which suits lifters who want heavy leg work with back support, though it still needs a sensible starting weight and careful setup.",
+ "instructions": [
+  "Set the seat so that your knees bend comfortably when your feet rest on the footplate, without your hips lifting off the backrest.",
+  "Sit with your back flat against the backrest and place your feet about shoulder-width apart on the footplate.",
+  "Hold the handles on the sides of the seat for stability and release the safety stops.",
+  "Push through your whole foot to extend your legs, stopping just short of locking your knees.",
+  "Pause briefly at the top, then slowly bend your knees to lower the footplate back toward your chest.",
+  "Stop the lowering when your hips begin to lift or your lower back starts to round, then press again."
+ ],
+ "cues": [
+  "Keep your whole foot pressed into the plate",
+  "Push through the heel and midfoot",
+  "Keep your back flat against the pad",
+  "Control the lowering phase",
+  "Do not lock out hard at the top"
+ ],
+ "common_mistakes": [
+  "Letting the hips or lower back peel off the backrest at the bottom",
+  "Locking the knees hard at the top of each rep",
+  "Placing the feet too high or too low on the plate",
+  "Bouncing the weight off the bottom position"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "hamstrings",
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "core",
+   "adductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles"
+  ],
+  "secondary": [
+   "Buttock muscles",
+   "Back thigh muscles",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Deep belly and trunk muscles",
+   "Inner thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "leg_press"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, moderate effort, free weights or weight machines (nearest Compendium value)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the sled. Slower lowering and a pause at the top add time under load but little extra calorie cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "leg_press",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.085,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.26,
+   "per_minute": 4.87
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee injury, ask a professional first",
+   "Recent hip or knee surgery, ask a professional first",
+   "Low back pain, unless the back stays fully supported on the pad",
+   "Uncontrolled high blood pressure, ask a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the seat so your knees are at about 90 degrees with feet on the footplate before loading.",
+   "Keep your lower back and hips pressed into the backrest throughout. Do not let them lift off the pad.",
+   "Do not lock your knees hard at the top. Stop just short of full straight legs.",
+   "Lower the footplate under control and keep your knees tracking in line with your toes.",
+   "Use the sled's safety stops and set them before each set. Do not work below the safe stop position."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping control",
+  "Add a longer pause at the bottom of each rep",
+  "Move to single-leg leg press",
+  "Use a slower lowering tempo, such as 4 seconds"
+ ],
+ "regressions": [
+  "Lower the load and focus on full control",
+  "Reduce the range of motion to a comfortable depth",
+  "Practise the movement first with bodyweight squats"
+ ],
+ "alternatives": [
+  "goblet squat",
+  "hack squat",
+  "leg extension",
+  "barbell back squat",
+  "bulgarian split squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "leg press",
+  "quads",
+  "glutes",
+  "sled",
+  "machine",
+  "lower body",
+  "compound",
+  "seated"
+ ],
+ "source": "exercise-library"
+}

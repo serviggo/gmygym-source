@@ -1,0 +1,197 @@
+{
+ "id": "0431",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_step_up_0431",
+ "name": "Dumbbell step-up",
+ "aliases": [
+  "Dumbbell box step-up",
+  "Dumbbell step up",
+  "Weighted step-up"
+ ],
+ "summary": "A single-leg step onto a bench or box while holding dumbbells, which trains the glutes and thighs.",
+ "description": "You hold a dumbbell in each hand and step one foot up onto a bench or box, then drive up until that leg is straight. Bring the other foot up, then step down under control and repeat on the same side before switching. It builds strength and balance in each leg separately, which helps with stairs, hills and single-leg control. It suits anyone who can manage stepping onto a surface at a comfortable height.",
+ "instructions": [
+  "Stand facing a sturdy bench or box with a dumbbell in each hand, arms at your sides and palms facing your body.",
+  "Place one whole foot flat on the bench or box.",
+  "Push through the heel of that foot to lift your body up until that leg is straight.",
+  "Bring the other foot up onto the bench or box so you stand fully upright.",
+  "Step back down with the same foot you lifted last, then the other foot, to return to the start.",
+  "Complete the set on one leg, then switch sides."
+ ],
+ "cues": [
+  "Drive through the whole foot, mainly the heel.",
+  "Keep your chest up and torso steady.",
+  "Lower yourself slowly rather than dropping down.",
+  "Keep your knee tracking over your middle toes."
+ ],
+ "common_mistakes": [
+  "Pushing off the back foot instead of driving up through the front leg.",
+  "Choosing a box so high that the hips tip or the back rounds.",
+  "Letting the front knee cave inward.",
+  "Dropping quickly onto the floor on the way down."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscle",
+   "Front thigh muscles"
+  ],
+  "secondary": [
+   "Back thigh muscles",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Hip side muscle",
+   "Core muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "plyo_box"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "sturdy step or box"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 4,
+  "met_high": 6,
+  "compendium_activity": "Resistance training, free weights, moderate to vigorous effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Counted per leg. Heavier dumbbells and a higher step raise the cost. Lowering slowly adds time under load.",
+  "met_base": 4,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.399,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.457,
+   "per_minute": 6.23
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee or hip pain or recent surgery on either joint, until cleared by a physiotherapist or doctor",
+   "Balance problems or dizziness",
+   "Poor control when stepping up or down without weight"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a step height where the whole foot sits flat and the working knee stays in line with the toes.",
+   "Push through the front heel and do not use the back foot to kick off.",
+   "Keep your torso upright and avoid leaning forward onto the back leg.",
+   "Step down under control rather than dropping onto the floor.",
+   "Start with light dumbbells and a low step until balance and knee tracking are steady.",
+   "Keep a stable step or bench that will not slide or tip."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells",
+  "Higher step or box",
+  "Slower lowering phase with a pause on the step",
+  "Barbell step-up with the bar on the back",
+  "Step-up with a knee drive at the top"
+ ],
+ "regressions": [
+  "Bodyweight step-up with no dumbbells",
+  "Lower step or stair",
+  "Holding a rail or wall for balance",
+  "Step-up with the trailing foot only lightly touching the floor"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Goblet squat",
+  "Reverse lunge",
+  "Leg press",
+  "Hip thrust"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "quads",
+  "unilateral",
+  "legs",
+  "dumbbell",
+  "step-up",
+  "strength",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

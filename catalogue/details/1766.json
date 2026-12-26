@@ -1,0 +1,176 @@
+{
+ "id": "1766",
+ "schema": "afitapp.movement/1",
+ "slug": "self_assisted_inverse_leg_curl_1766",
+ "name": "Self assisted inverse leg curl",
+ "aliases": [
+  "Lying leg curl with bodyweight",
+  "Bodyweight lying leg curl",
+  "Prone leg curl"
+ ],
+ "summary": "A bodyweight knee curl done face down on a leg curl machine that trains the hamstrings.",
+ "description": "You lie face down on a lying leg curl machine and curl your lower legs up against the padded lever, using your own body weight as the resistance. It builds hamstring strength and knee flexion control, and suits people who want a leg curl with little or no added load. Keep the movement slow and controlled, and use the side handles only for steadying yourself.",
+ "instructions": [
+  "Lie face down on the leg curl machine with your legs straight and your ankles under the padded lever.",
+  "Hold the side handles to keep your upper body still.",
+  "Exhale and curl your heels up toward your glutes as far as you can while keeping your hips down.",
+  "Pause briefly at the top and squeeze your hamstrings.",
+  "Inhale and lower your legs slowly back to the start without letting the weight stack or pad drop.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your hips pressed into the pad",
+  "Curl with the hamstrings, not by lifting the hips",
+  "Lower slowly for a count of three",
+  "Pause and squeeze at the top"
+ ],
+ "common_mistakes": [
+  "Lifting the hips off the pad to cheat the curl",
+  "Using momentum and swinging the legs",
+  "Rushing the lowering phase",
+  "Gripping the handles so hard that the upper body moves"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "knee_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "glutes",
+   "calves"
+  ],
+  "stabilizers": [
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the thighs"
+  ],
+  "secondary": [
+   "buttocks",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "lying_leg_curl"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the load is the weight of the legs. Effort rises with slower lowering, pauses at the top, or added ankle weight, and falls with a light pin or partial range.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.295
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent hamstring strain or tear until cleared by a professional",
+   "Knee pain or knee surgery history without medical advice first",
+   "Lower back pain that is aggravated by lying face down or arching the back",
+   "Pregnancy in later stages, when lying face down is uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips pressed into the pad and the upper body still; do not lift the hips or arch the lower back to gain height.",
+   "Curl with control and avoid jerking the legs up.",
+   "Lower slowly over about three seconds rather than letting the weight drop.",
+   "Set the machine so the ankle pad sits just above the heel and the knees line up with the pivot.",
+   "Stop if you feel sharp pain behind the knee or in the lower back."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights or a light resistance band around the ankles",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Pause for 2 seconds at the top of each curl",
+  "Perform one leg at a time",
+  "Move to a heavier pin or a seated leg curl machine as strength improves"
+ ],
+ "regressions": [
+  "Use a partial range of motion, curling only through the comfortable part",
+  "Use the lightest pin setting or assist with the hands on the handles",
+  "Perform the movement with a lighter tempo and fewer reps",
+  "Try the bridge or glute bridge with a hamstring focus as a warm-up"
+ ],
+ "alternatives": [
+  "Lying leg curl machine with a loaded pin",
+  "Seated leg curl machine",
+  "Stability ball leg curl",
+  "Nordic hamstring curl",
+  "Glute ham raise",
+  "Romanian deadlift"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "leg curl",
+  "bodyweight",
+  "machine",
+  "isolation",
+  "beginner",
+  "knee flexion",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

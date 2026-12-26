@@ -1,0 +1,198 @@
+{
+ "id": "1344",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_bar_reverse_grip_bent_over_row_1344",
+ "name": "EZ bar reverse grip bent over row",
+ "aliases": [
+  "Reverse grip EZ bar bent over row",
+  "Underhand EZ bar bent over row",
+  "EZ bar supinated bent over row"
+ ],
+ "summary": "A hip hinge row with an EZ bar held palms up that trains the upper back and lats, with extra work for the biceps.",
+ "description": "You bend forward at the hips with a flat back and pull an EZ bar held with an underhand grip toward your lower chest. The movement builds back thickness and pulling strength through the lats and mid back, and the supinated grip adds more work for the biceps. It suits lifters who have learned a stable hinge and can row without rounding the lower back.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and knees slightly bent.",
+  "Hold the EZ bar with an underhand grip, palms facing up, hands about shoulder-width apart.",
+  "Hinge forward at the hips with your back flat and chest up until your torso is close to parallel with the floor.",
+  "Pull the bar toward your lower chest, squeezing your shoulder blades together.",
+  "Pause briefly at the top.",
+  "Lower the bar slowly back to the starting position with control and repeat."
+ ],
+ "cues": [
+  "Hinge at the hips, not the lower back",
+  "Lead with the elbows and pull the bar to the lower ribs",
+  "Keep the chest up and the neck neutral",
+  "Squeeze the shoulder blades at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back under load",
+  "Standing too upright so the row becomes a shrug",
+  "Swinging the torso to lift the bar",
+  "Letting the bar drift away from the body on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "mid_traps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "hamstrings",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Lats, the broad muscles of the upper back and sides",
+   "Middle upper back muscles between the shoulder blades",
+   "Rhomboids, the muscles that pull the shoulder blades together",
+   "Rear shoulder muscles"
+  ],
+  "secondary": [
+   "Biceps, the front of the upper arm",
+   "Muscles of the forearm that close the grip"
+  ],
+  "stabilizers": [
+   "Muscles along the spine that keep the back straight",
+   "Hamstrings at the back of the thigh",
+   "Glute muscles around the hips"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, etc.) or nautilus/universal-type machine, light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Heavier load and faster pace raise the cost toward the high end. Rest between sets is not counted in the per-rep estimate.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.31,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.337,
+   "per_minute": 5.95
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Herniated disc or sciatica",
+   "Recent shoulder or elbow injury",
+   "Anyone unable to hold a hip hinge with a flat back"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up throughout; do not round the lower back.",
+   "Use a load you can control. Do not jerk the bar up or swing the torso to finish reps.",
+   "Pull toward the lower chest or upper abdomen, keeping elbows close to the body, to limit shoulder strain.",
+   "The underhand grip can strain the wrists and biceps if the load is too heavy; keep wrists straight.",
+   "Stop if you feel sharp pain in the lower back."
+  ]
+ },
+ "progressions": [
+  "Barbell bent over row with a straight bar",
+  "Heavier load with the same rep range",
+  "Paused rows holding the top position for 2 seconds",
+  "Single-arm dumbbell row with heavier load"
+ ],
+ "regressions": [
+  "Chest-supported dumbbell row on an incline bench",
+  "Resistance band row",
+  "Lighter EZ bar load with slower tempo",
+  "Seated cable row"
+ ],
+ "alternatives": [
+  "Underhand dumbbell row",
+  "Seated cable row",
+  "T-bar row",
+  "Chest-supported row",
+  "Inverted row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "biceps",
+  "rowing",
+  "ez bar",
+  "underhand grip",
+  "hip hinge",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

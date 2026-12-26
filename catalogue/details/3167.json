@@ -1,0 +1,185 @@
+{
+ "id": "3167",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_squatting_row_with_towel_3167",
+ "name": "Bodyweight squatting row (with towel)",
+ "aliases": [
+  "Towel squat row",
+  "Squat and towel row"
+ ],
+ "summary": "A squat combined with a towel row that trains the legs and upper back together.",
+ "description": "You squat down while pulling a towel toward your chest, so the legs and the muscles between the shoulder blades work at the same time. It suits people building leg strength and upper back control with minimal equipment, and it is a useful home or warm-up option. Keep the towel tension light and the movement controlled.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and hold a towel in front of you with both hands, palms facing down.",
+  "Brace your core and keep your chest up as you bend your knees and hips to lower into a squat.",
+  "As you lower, pull the towel toward your chest and squeeze your shoulder blades together.",
+  "Pause briefly at the bottom with your heels flat and your back straight.",
+  "Stand back up while extending your arms and returning the towel to the starting position.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Sit the hips back and down",
+  "Pull the elbows back, not up",
+  "Keep the chest tall throughout",
+  "Drive through the whole foot to stand"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back at the bottom of the squat",
+  "Shrugging the shoulders up toward the ears when pulling",
+  "Letting the knees cave inward",
+  "Rising before the arms have fully extended"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "biceps",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "spinal_erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles",
+   "muscles between the shoulder blades",
+   "middle upper back muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "upper arm front muscles",
+   "back of the shoulders"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "towel"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, situps), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight plus a light towel, so the load is mostly the lifter's own weight. Effort rises with slower reps, deeper squats and a longer pause at the bottom.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back pain",
+   "Recent surgery or injury to the knees, hips or spine",
+   "Shoulder pain or impingement when pulling with the arms overhead or in front",
+   "Anyone who has not yet been cleared to squat"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the chest up and the back neutral. Do not round the lower back as you sink.",
+   "Squat only as deep as you can control with heels flat.",
+   "Pull with the shoulder blades and elbows, not by jerking the arms.",
+   "Keep the towel taut and the grip firm so it does not slip.",
+   "Stop if you feel sharp pain in the knees, lower back or shoulders."
+  ]
+ },
+ "progressions": [
+  "Squatting row with a resistance band anchored at chest height",
+  "Goblet squat to dumbbell row",
+  "Squatting row with a slower tempo or a pause at the bottom",
+  "Squatting row holding a weighted backpack or dumbbells"
+ ],
+ "regressions": [
+  "Squatting row with a chair or box behind you to control depth",
+  "Partial range squat with the towel row",
+  "Towel row performed seated on a chair"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Seated cable row",
+  "Dumbbell bent-over row",
+  "Assisted bodyweight squat with towel row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "squat",
+  "row",
+  "upper back",
+  "legs",
+  "beginner",
+  "home",
+  "towel",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,173 @@
+{
+ "id": "3288",
+ "schema": "afitapp.movement/1",
+ "slug": "korean_dips_3288",
+ "name": "Korean dips",
+ "aliases": [
+  "Korean dip",
+  "Parallel bar dips with forward lean"
+ ],
+ "summary": "A bodyweight dip on parallel bars with a forward lean and flared elbows that trains the chest and triceps.",
+ "description": "Korean dips are a dip variation done on parallel bars with the torso leaning forward and the elbows flared out to the sides. The forward lean shifts more work onto the chest, while the triceps still extend the elbows to press up. It suits lifters who already manage basic dips and want more chest emphasis, but it puts extra strain on the shoulders, so go gently if you have shoulder issues.",
+ "instructions": [
+  "Grip the parallel bars and support your body with straight arms, shoulders pulled down away from the ears.",
+  "Lean your torso forward slightly and let your elbows flare out to the sides.",
+  "Lower your body by bending the elbows until you reach a comfortable depth, where the shoulders feel stretched but not painful.",
+  "Pause briefly at the bottom without letting the shoulders sink forward.",
+  "Press back up by straightening the arms until you return to the starting position.",
+  "Repeat for the set, then step off the bars once finished."
+ ],
+ "cues": [
+  "Keep the shoulders down and away from the ears",
+  "Lean forward from the hips to load the chest",
+  "Lower under control rather than dropping",
+  "Press the bars away to finish the rep"
+ ],
+ "common_mistakes": [
+  "Going too deep and overstretching the front of the shoulders",
+  "Shrugging the shoulders up toward the ears",
+  "Swinging or kicking the legs to get out of the bottom",
+  "Flaring the elbows so wide that the shoulder joint feels strained"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arm muscles"
+  ],
+  "secondary": [
+   "front of the shoulder muscles"
+  ],
+  "stabilizers": [
+   "shoulder cuff muscles",
+   "abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "dip_bars"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, push-ups, pull-ups, sit-ups",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the load is the lifter's body weight. Deeper range and a pause at the bottom raise the cost. Adding a dip belt increases it further.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 7.35,
+   "per_rep": 0.416
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Shoulder instability or a history of shoulder dislocation",
+   "Recent elbow, wrist or shoulder surgery",
+   "Significant pain in the shoulders or elbows",
+   "Beginners with limited upper body strength should build up with easier variations first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lower only as far as the shoulders stay comfortable, since the deep range loads the front of the shoulder heavily",
+   "Keep the shoulders down and away from the ears throughout",
+   "Do not let the elbows flare wide or drop below a controlled range",
+   "Stop if you feel sharp pain in the shoulder or elbow",
+   "Use the bars with a secure grip and a stable, controlled descent rather than bouncing at the bottom"
+  ]
+ },
+ "progressions": [
+  "Add load with a dip belt",
+  "Slow the lowering phase and add a pause at the bottom",
+  "Move to a deeper range once the shoulders tolerate it well"
+ ],
+ "regressions": [
+  "Assisted dips on an assisted machine",
+  "Bench dips with feet on the floor",
+  "Partial range dips with a shorter descent",
+  "Negative-only dips with a slow lowering phase"
+ ],
+ "alternatives": [
+  "Parallel bar dip",
+  "Bench dip",
+  "Chest press machine",
+  "Pec deck"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "triceps",
+  "calisthenics",
+  "dips",
+  "bodyweight",
+  "upper body",
+  "parallel bars"
+ ],
+ "source": "exercise-library"
+}

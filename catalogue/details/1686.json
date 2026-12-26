@@ -1,0 +1,180 @@
+{
+ "id": "1686",
+ "schema": "afitapp.movement/1",
+ "slug": "squat_to_overhead_reach_with_twist_1686",
+ "name": "Squat to overhead reach with twist",
+ "aliases": [
+  "Squat with overhead reach and twist",
+  "Squat to overhead reach and rotation"
+ ],
+ "summary": "A bodyweight squat that adds an overhead reach and a torso twist on each rise, training the legs while mobilising the upper back and trunk.",
+ "description": "You squat down with control, then drive back up while reaching both arms overhead and rotating the torso to one side. Alternate the twist side on each rep. It suits people who want leg work combined with thoracic mobility and trunk rotation, and it needs no equipment.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and toes turned slightly out.",
+  "Brace your core and bend your knees to lower into a squat, pushing your hips back.",
+  "Stand up while raising both arms overhead.",
+  "As you rise, twist your torso toward one side while keeping your arms overhead.",
+  "Return to standing with arms back in the starting position.",
+  "Squat again and twist to the opposite side on the next rep.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Keep your chest tall through the squat",
+  "Drive through the whole foot",
+  "Rotate from the upper back, not the lower back",
+  "Keep the heels down"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward on the way up",
+  "Rounding the lower back at the bottom of the squat",
+  "Twisting through the lower back instead of the upper spine",
+  "Rushing the reps and losing control of the descent"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "obliques",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the thighs",
+   "buttocks"
+  ],
+  "secondary": [
+   "back of the thighs",
+   "side abdominal muscles",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "deep trunk muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, squats, situps), moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Body weight only. Effort rises with faster reps, deeper squats and a longer reach. Slow, controlled reps sit at the lower end.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.326
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee, hip or lower back pain or a recent injury in these areas: ask a physiotherapist or doctor first",
+   "Limited ankle or hip mobility that stops a comfortable squat",
+   "Recent surgery or balance problems: use a chair or support"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the heels flat and the knees tracking over the toes.",
+   "Keep the chest up and the spine neutral throughout the squat.",
+   "Twist from the upper back and ribs, not by forcing the lower back.",
+   "Reduce the depth or the twist if you feel sharp pain in the knees, hips or back.",
+   "Move slowly so the twist does not pull you off balance."
+  ]
+ },
+ "progressions": [
+  "Hold a dumbbell or kettlebell at the chest (goblet squat with rotation)",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a light medicine ball to hold overhead during the reach",
+  "Deepen the squat while keeping control"
+ ],
+ "regressions": [
+  "Squat to a chair or box and stand up",
+  "Shorten the squat range and keep the reach and twist",
+  "Hold a support such as a wall or a sturdy rail for balance",
+  "Do the reach and twist without squatting"
+ ],
+ "alternatives": [
+  "Bodyweight squat",
+  "Goblet squat",
+  "Rotational lunge",
+  "Squat with a cable or band chop"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "bodyweight",
+  "mobility",
+  "rotation",
+  "legs",
+  "beginner",
+  "warm-up",
+  "home"
+ ],
+ "source": "exercise-library"
+}

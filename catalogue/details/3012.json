@@ -1,0 +1,180 @@
+{
+ "id": "3012",
+ "schema": "afitapp.movement/1",
+ "slug": "scapula_dips_3012",
+ "name": "Scapula dips",
+ "aliases": [
+  "Scapular dips",
+  "Scapular pull-ups",
+  "Shoulder blade dips"
+ ],
+ "summary": "A hanging or support drill where the shoulder blades move down and together while the arms stay straight, training the lower traps, mid back and shoulder stabilisers.",
+ "description": "Scapula dips are a small, controlled movement of the shoulder blades rather than the elbows. You hang from a bar or hold yourself up on dip bars with straight arms, then let the shoulder blades pull down and slightly back so the body lowers a few centimetres, before pulling them back up. They build control of the shoulder blades and strength in the muscles that stabilise them, which supports pull-ups, presses and overhead work. They suit anyone who needs better shoulder control, from beginners to advanced trainees, and the range should be kept small and pain free.",
+ "instructions": [
+  "Set up under a pull-up bar with an overhand grip, or place your hands on dip bars with your body held up.",
+  "Let your arms straighten fully so the elbows are locked but not forced, and let the shoulders rise up toward the ears.",
+  "Keep the elbows straight and depress the shoulder blades by pulling them down and slightly back, so the body lowers a few centimetres.",
+  "Pause briefly at the lowest point while keeping the chest up and the ribs down.",
+  "Raise the body by letting the shoulder blades move back up, without bending the elbows.",
+  "Complete the set with smooth, controlled reps and stop when form starts to break."
+ ],
+ "cues": [
+  "Move the shoulder blades, not the elbows",
+  "Keep the arms straight throughout",
+  "Pull the shoulder blades down and away from the ears",
+  "Keep the ribs down and the chest tall"
+ ],
+ "common_mistakes": [
+  "Bending the elbows, which turns the drill into a standard pull-up or dip",
+  "Shrugging the shoulders up toward the ears",
+  "Swinging or kicking the legs to create momentum",
+  "Going too deep and loading the shoulder joint beyond a comfortable range"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lower_traps",
+   "mid_traps",
+   "rhomboids"
+  ],
+  "secondary": [
+   "lats",
+   "pectoralis_minor"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "serratus",
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lower part of the upper back muscles",
+   "middle of the upper back muscles",
+   "muscles between the shoulder blades"
+  ],
+  "secondary": [
+   "side back muscles under the armpits",
+   "small chest muscle near the shoulder"
+  ],
+  "stabilizers": [
+   "deep shoulder cuff muscles",
+   "muscle along the side of the ribs that holds the shoulder blade to the chest wall",
+   "rear shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [
+   "dip_bars"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, slow controlled reps. Energy cost is small, so calorie estimates are rough.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Shoulder instability or history of dislocation",
+   "Wrist pain when bearing weight through the hands"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows straight throughout; the movement comes from the shoulder blades, not the elbows.",
+   "Do not shrug the shoulders up toward the ears or let the chest collapse between the shoulder blades.",
+   "Keep the movement small and controlled; stop if you feel sharp pain in the shoulder.",
+   "Set up on a secure bar or stable surface that will not move under your body weight."
+  ]
+ },
+ "progressions": [
+  "Scapular dips with a dip belt or weight vest",
+  "Scapular dips on parallel dip bars with feet off the floor",
+  "Slower tempo with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Scapular push-ups on the floor",
+  "Scapular pull-ups with feet on the floor",
+  "Smaller range of motion"
+ ],
+ "alternatives": [
+  "Scapular pull-up",
+  "Scapular push-up",
+  "Band pull-apart"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "scapula",
+  "shoulder stability",
+  "upper back",
+  "traps",
+  "bodyweight",
+  "beginner",
+  "calisthenics",
+  "rehab-friendly"
+ ],
+ "source": "exercise-library"
+}

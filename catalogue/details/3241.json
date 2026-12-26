@@ -1,0 +1,185 @@
+{
+ "id": "3241",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_on_the_wall_calf_raise_tennis_ball_between_ankles_3241",
+ "name": "Exercise ball on the wall calf raise (tennis ball between ankles)",
+ "aliases": [
+  "Wall ball calf raise",
+  "Standing calf raise against a wall with exercise ball"
+ ],
+ "summary": "A standing calf raise performed with an exercise ball against a wall, which trains the calf muscles.",
+ "description": "You lean your lower back against an exercise ball pressed to a wall, hold dumbbells at your sides, and raise your heels up onto your toes, then lower them slowly. The ball supports your back so you can focus on the calves, and a tennis ball squeezed between the ankles adds a light cue to keep the legs together. It suits people who want to build calf strength and endurance with light to moderate load.",
+ "instructions": [
+  "Stand facing a wall with your feet about shoulder-width apart.",
+  "Place an exercise ball between the wall and your lower back.",
+  "Hold a dumbbell in each hand with your arms straight down by your sides.",
+  "Place a tennis ball between your ankles and keep it there throughout the set.",
+  "Raise your heels off the floor until you are up on your toes.",
+  "Pause briefly at the top, then slowly lower your heels back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Press your heels up as high as you can.",
+  "Pause at the top for a moment.",
+  "Lower slowly until the calves are fully stretched.",
+  "Keep your knees straight without locking them."
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the lowering phase.",
+  "Rolling the ball up or down the back so the range of motion changes.",
+  "Letting the ankles drop inward or outward, which drops the tennis ball.",
+  "Using too much weight and cutting the range of motion short."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "quadriceps",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the big calf muscle",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "the front thigh muscles",
+   "the core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "calves"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": [
+   "tennis ball"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "wall"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Resistance training, free weight exercises, light to moderate effort",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell load and with slower reps. Calf work is a small muscle group, so the total burn per set is modest.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.048,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.238,
+   "per_minute": 3.86
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent Achilles tendon or calf injury, ask a professional first",
+   "Ankle instability or recent ankle sprain",
+   "Balance problems that make standing on the toes unsafe"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ball low on the lower back and do not let it slip; stop if it shifts.",
+   "Rise and lower slowly, without bouncing at the bottom.",
+   "Use light dumbbells until balance and control are solid.",
+   "Keep the knees soft and the weight over the balls of the feet.",
+   "The tennis ball between the ankles is optional and can be dropped if it hurts."
+  ]
+ },
+ "progressions": [
+  "Add dumbbell load while keeping the same tempo",
+  "Lengthen the pause at the top to 2 seconds",
+  "Move to single-leg calf raises",
+  "Slow the lowering phase to 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Do the raise holding the wall with one hand, using no weights",
+  "Use a wall or sturdy rail for balance without the ball",
+  "Seated calf raise with the weight on the knees"
+ ],
+ "alternatives": [
+  "Standing dumbbell calf raise",
+  "Standing calf raise on a calf raise machine",
+  "Seated calf raise on a seated machine",
+  "Single-leg calf raise on a step"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "lower legs",
+  "beginner",
+  "stability ball",
+  "dumbbell",
+  "wall",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

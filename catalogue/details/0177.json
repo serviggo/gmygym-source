@@ -1,0 +1,184 @@
+{
+ "id": "0177",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_lateral_pulldown_with_rope_attachment_0177",
+ "name": "Cable lateral pulldown (with rope attachment)",
+ "aliases": [
+  "Rope lat pulldown",
+  "Cable rope pulldown",
+  "Lateral cable pulldown"
+ ],
+ "summary": "A cable pulldown in which the hands sweep down toward the sides of the body, training the lats and the upper back.",
+ "description": "You sit or stand facing a high cable pulley and pull a rope attachment down toward your sides while keeping the torso fairly still. The movement loads the lats along with the muscles between the shoulder blades, and it suits lifters who want a back exercise with a controlled, vertical pull. Beginners should choose a light weight and focus on smooth reps.",
+ "instructions": [
+  "Attach a rope attachment to the high pulley of the cable machine.",
+  "Stand facing the machine with your feet shoulder-width apart and a slight bend in the knees.",
+  "Grasp the rope with an overhand grip, palms facing each other.",
+  "Lean your torso slightly back and keep your chest up and back flat.",
+  "Pull the rope down toward your sides, squeezing your shoulder blades together at the bottom.",
+  "Pause briefly at the bottom of the movement.",
+  "Slowly let the rope return up to the starting position under control.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Pull the elbows down toward your sides",
+  "Keep the chest up and the back flat",
+  "Squeeze the shoulder blades together at the bottom",
+  "Control the return, do not let the stack slam"
+ ],
+ "common_mistakes": [
+  "Leaning too far back and turning the movement into a body swing",
+  "Pulling with the biceps and forearms instead of the elbows and lats",
+  "Letting the shoulders shrug up toward the ears",
+  "Using a weight so heavy that the reps lose control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "rhomboids",
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back (lats)"
+  ],
+  "secondary": [
+   "the muscles between the shoulder blades",
+   "the front of the upper arm (biceps)",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the abs, which keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and slower tempo. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.584,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.457,
+   "per_minute": 8.06
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a current shoulder, rotator cuff or elbow injury should ask a qualified professional first",
+   "People with shoulder impingement should keep the range pain free and use a light load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pull the rope down with the lats, not by yanking the weight with the arms or shrugging the shoulders up",
+   "Keep the chest up and lean back only slightly, never swinging the torso to move the load",
+   "Control the return up so the cable does not snap the arms back",
+   "Choose a load that lets you keep the same form on every rep"
+  ]
+ },
+ "progressions": [
+  "Single-arm rope pulldown with a longer pause at the bottom",
+  "Heavier cable load with the same 8 to 12 rep range",
+  "Slower eccentric of 4 seconds on the return"
+ ],
+ "regressions": [
+  "Lighter cable load focusing on the squeeze at the bottom",
+  "Band assisted pulldown with a resistance band anchored overhead",
+  "Straight arm rope pulldown using a lighter weight"
+ ],
+ "alternatives": [
+  "Lat pulldown with a wide bar",
+  "Straight arm pulldown on a cable",
+  "Seated cable row",
+  "Pull up with assistance"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lats",
+  "back",
+  "cable",
+  "rope",
+  "pulldown",
+  "upper body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

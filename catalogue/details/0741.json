@@ -1,0 +1,189 @@
+{
+ "id": "0741",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_closer_hack_squat_0741",
+ "name": "Sled closer hack squat",
+ "aliases": [
+  "Narrow stance sled hack squat",
+  "Close stance hack squat machine squat"
+ ],
+ "summary": "A machine squat done on an angled sled with the feet close together, which mainly trains the front of the thighs.",
+ "description": "The sled hack squat is a machine squat where your back rests against a pad and the platform slides along an angled track. Standing with the feet close together shifts more of the work onto the quads, the large muscles on the front of the thigh. It suits lifters who want leg strength and size with a stable, guided path and less load on the lower back than a free barbell squat.",
+ "instructions": [
+  "Set the sled to a comfortable starting weight and sit with your back flat against the pad.",
+  "Place your feet on the platform close together, about hip width, with toes turned slightly out.",
+  "Grip the side handles to stay steady.",
+  "Brace your core and bend the knees and hips to lower the sled, keeping your back against the pad.",
+  "Lower until your thighs are parallel to the platform or a little deeper, without rounding the lower back.",
+  "Pause briefly, then press through your whole foot, mainly the heels, to straighten the legs and return to the start."
+ ],
+ "cues": [
+  "Keep your chest up and your back on the pad.",
+  "Drive through the heels and midfoot.",
+  "Keep the knees tracking in line with the toes.",
+  "Control the descent, do not drop into the bottom."
+ ],
+ "common_mistakes": [
+  "Letting the lower back lift off the pad at the bottom.",
+  "Locking the knees hard at the top with a jerk.",
+  "Rising onto the toes or letting the heels lift.",
+  "Letting the knees cave inward as you press up.",
+  "Using a load that forces a bouncing bottom position."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "back of thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "hack_squat"
+  ],
+  "optional": [],
+  "other": [
+   "angled sled machine"
+  ]
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, body building, vigorous effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load and with slower lowering. Rest between sets is not counted, so the estimate is for working time only.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "hack_squat",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.277,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.373,
+   "per_minute": 5.89
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee surgery, until cleared by a professional",
+   "Recent hip or lower back injury",
+   "Anyone who finds deep knee bend painful or cannot keep the heels down",
+   "Pregnancy or uncontrolled high blood pressure, without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the safety stops before loading the sled so you can exit the movement if needed.",
+   "Keep your heels flat and your back against the pad throughout the set.",
+   "Do not let the knees cave inward or the lower back round at the bottom.",
+   "Do not bounce out of the bottom position; pause, then press smoothly.",
+   "The catalogue mixes close and shoulder-width stances; choose the foot width that keeps the knees tracking over the toes."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the tempo",
+  "Lengthen the pause at the bottom to 2 seconds",
+  "Single leg hack squat on the same machine"
+ ],
+ "regressions": [
+  "Leg press with a shallower range",
+  "Reduce the load and work on depth control",
+  "Goblet squat to a box at a comfortable height"
+ ],
+ "alternatives": [
+  "Leg press",
+  "Goblet squat",
+  "Barbell back squat in a squat rack",
+  "Smith machine squat",
+  "Leg extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "quads",
+  "legs",
+  "hack squat",
+  "machine",
+  "lower body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

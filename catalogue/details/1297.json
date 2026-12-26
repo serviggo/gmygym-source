@@ -1,0 +1,166 @@
+{
+ "id": "1297",
+ "schema": "afitapp.movement/1",
+ "slug": "isometric_chest_squeeze_1297",
+ "name": "Isometric chest squeeze",
+ "aliases": [
+  "Palm press",
+  "Palms together press",
+  "Isometric chest press"
+ ],
+ "summary": "A standing isometric exercise where you press your palms or arms together in front of the chest and hold, training the chest muscles without moving the joints.",
+ "description": "You press your palms or forearms together in front of your chest and hold the tension for several seconds without letting the arms move. It builds awareness of the chest muscles and adds light training stimulus with no equipment, so it suits beginners, warm-ups, or anyone who needs a low-impact option. It is a supplement to heavier pressing rather than a replacement for it.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and your knees slightly bent.",
+  "Bring your arms out in front of you at chest height with your palms facing each other.",
+  "Press your palms or forearms together as hard as you can while keeping your elbows and shoulders steady.",
+  "Hold the squeeze for a few seconds while breathing steadily.",
+  "Release the pressure slowly and let your arms relax.",
+  "Repeat for the planned number of holds."
+ ],
+ "cues": [
+  "Squeeze your palms together as if you were trying to bring them into each other.",
+  "Keep your shoulder blades gently pulled back and down.",
+  "Hold steady breathing throughout the squeeze.",
+  "Make the tension even from one side to the other."
+ ],
+ "common_mistakes": [
+  "Holding the breath during the squeeze, which spikes blood pressure.",
+  "Shrugging the shoulders up toward the ears.",
+  "Letting the elbows drift forward or the chest collapse inward.",
+  "Squeezing so hard that the hold becomes painful."
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "isolation",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arm muscles",
+   "front shoulder muscles"
+  ],
+  "stabilizers": [
+   "abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3,
+  "met_low": 2.5,
+  "met_high": 4,
+  "compendium_activity": "Calisthenics (light or moderate effort, general)",
+  "rep_seconds": 4.3,
+  "basis": "per_minute",
+  "notes": "Counted by minutes of held squeeze. Effort depends on how hard the palms or arms press together. Rest between holds lowers the total.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 3.67,
+   "per_rep": 0.263
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 15,
+  "rest_seconds": 30,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent pectoral muscle or shoulder injury, until cleared by a clinician or physiotherapist",
+   "Uncontrolled high blood pressure; check with a doctor before strong isometric efforts",
+   "Shoulder pain when arms are held straight out in front"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep breathing steadily during the hold and do not hold your breath.",
+   "Squeeze firmly but not to the point of pain.",
+   "Stop if you feel chest pain, dizziness or unusual shortness of breath.",
+   "Keep the shoulders relaxed and the arms in front of the chest, not pulled backward."
+  ]
+ },
+ "progressions": [
+  "Hold the squeeze longer, up to 30 to 45 seconds per set",
+  "Press the palms together harder for the same hold time",
+  "Press the arms against a wall or doorframe as an isometric push",
+  "Add a resistance band pulled across the chest while holding the squeeze"
+ ],
+ "regressions": [
+  "Shorter holds of 5 to 10 seconds with a lighter squeeze",
+  "Squeeze with the arms bent at the elbows and closer to the body"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Dumbbell fly",
+  "Cable crossover",
+  "Chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "isometric",
+  "chest",
+  "no equipment",
+  "beginner",
+  "home",
+  "warm-up",
+  "pectorals"
+ ],
+ "source": "exercise-library"
+}

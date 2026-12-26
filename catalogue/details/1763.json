@@ -1,0 +1,180 @@
+{
+ "id": "1763",
+ "schema": "afitapp.movement/1",
+ "slug": "shoulder_grip_pull_up_1763",
+ "name": "Shoulder grip pull-up",
+ "aliases": [
+  "Overhand pull-up",
+  "Pronated pull-up",
+  "Shoulder-width pull-up"
+ ],
+ "summary": "A bodyweight pull-up with an overhand grip at shoulder width that pulls the body up to the bar, mainly training the lats.",
+ "description": "You hang from a bar with palms facing away and pull your body up until your chin clears the bar, then lower under control. It builds the lats, upper back and arms, and suits anyone who can hang and lift their own bodyweight, with scaling options such as band assistance or negatives for those still building strength.",
+ "instructions": [
+  "Grip the pull-up bar with hands about shoulder-width apart, palms facing away from you.",
+  "Hang with your arms fully extended and your body still.",
+  "Brace your core and draw your shoulder blades down and back.",
+  "Pull your body up until your chin is above the bar.",
+  "Pause briefly at the top.",
+  "Lower yourself slowly until your arms are fully extended again.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Pull your elbows down toward your ribs",
+  "Think chest to bar rather than chin to bar",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Kipping or swinging to gain momentum",
+  "Shrugging the shoulders up toward the ears at the bottom",
+  "Stopping short of full extension at the bottom",
+  "Letting the head jut forward instead of keeping the neck neutral"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rhomboids",
+   "lower_traps",
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Broad muscles of the back"
+  ],
+  "secondary": [
+   "Front of the upper arms",
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Muscles between the shoulder blades",
+   "Lower traps of the upper back",
+   "Rotator cuff around the shoulder",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load is body weight, so cost rises with bodyweight and with added load from a dip belt or weight vest. Slower lowering and rest between sets lower the average MET.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury",
+   "Rotator cuff problems or shoulder impingement",
+   "Anyone who cannot yet control their own body weight; start with assisted or negative reps"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start each rep from a controlled dead hang, not a swinging or kipping start.",
+   "Pull with the back, not by swinging or jerking the hips and legs.",
+   "Lower slowly under control rather than dropping back to the bottom.",
+   "Avoid shrugging the shoulders up towards the ears at the bottom of the rep.",
+   "Use a secure bar and check it is fixed before loading or hanging."
+  ]
+ },
+ "progressions": [
+  "Weighted pull-up with a dip belt or weight vest",
+  "Slower eccentric (4 to 5 seconds lowering)",
+  "Pause at the top for 2 to 3 seconds",
+  "One-arm assisted pull-up progressing to one-arm pull-up"
+ ],
+ "regressions": [
+  "Band-assisted pull-up using a resistance band under the feet or knee",
+  "Negative pull-up, jumping or stepping up to the top then lowering slowly",
+  "Lat pulldown with a shoulder-width pronated grip",
+  "Scapular pull-up (hang and draw shoulder blades down)"
+ ],
+ "alternatives": [
+  "Chin-up with a shoulder-width underhand grip",
+  "Lat pulldown with a shoulder-width overhand grip",
+  "Assisted pull-up machine",
+  "Straight-arm pulldown on a cable machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "pull-up",
+  "lats",
+  "back",
+  "bodyweight",
+  "upper body",
+  "calisthenics",
+  "pronated grip",
+  "shoulder-width"
+ ],
+ "source": "exercise-library"
+}

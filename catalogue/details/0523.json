@@ -1,0 +1,186 @@
+{
+ "id": "0523",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_arnold_press_0523",
+ "name": "Kettlebell Arnold press",
+ "aliases": [
+  "Arnold press with kettlebells",
+  "Kettlebell Arnold shoulder press"
+ ],
+ "summary": "A seated or standing overhead press with two kettlebells that rotates the palms through the movement to train all three heads of the shoulder.",
+ "description": "The kettlebell Arnold press starts with the kettlebells at shoulder height, palms facing you, and presses them overhead while turning the palms to face forward. The rotation works all three heads of the shoulder muscle and adds some work for the triceps. It suits lifters who want a shoulder builder with dumbbell-style freedom and can be done with light to moderate loads.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a kettlebell in each hand at shoulder height, palms facing you.",
+  "Brace your core and keep your ribs down.",
+  "Press both kettlebells overhead while rotating your palms to face forward as your arms straighten.",
+  "Pause briefly at the top with arms fully extended and the kettlebells over your shoulders.",
+  "Lower the kettlebells slowly, rotating your palms back to face you, until they return to shoulder height.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Turn the palms smoothly so they face forward as the arms straighten.",
+  "Keep the ribs down and avoid arching the lower back.",
+  "Lower under control, taking about as long as the press up."
+ ],
+ "common_mistakes": [
+  "Leaning back to push the weights up instead of pressing straight overhead.",
+  "Rotating the palms too early or too late, so the wrists twist awkwardly.",
+  "Using loads too heavy, which causes the back to arch and the shoulders to shrug."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front, side and rear muscles of the shoulder"
+  ],
+  "secondary": [
+   "the back of the upper arms",
+   "the upper back muscles that lift the shoulder blades"
+  ],
+  "stabilizers": [
+   "the deep muscles around the shoulder joint",
+   "the core muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting (free weight, freeweight, nautilus or universal-type), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with kettlebell weight and slower tempo. Two bells add more load than one, and the rotation adds a little effort at the top.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 12,
+   "travel_m": 0.72,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.468,
+   "per_minute": 7.8
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or elbow injury",
+   "Unstable or previously dislocated shoulder",
+   "Uncontrolled high blood pressure",
+   "Anyone with pain when pressing overhead should check with a physiotherapist or doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light kettlebell so the rotation can be controlled.",
+   "Keep the ribs down and the lower back from arching as the bells go overhead.",
+   "Keep the wrists straight and stacked over the elbows.",
+   "Rotate the palms smoothly and never let the bells knock together or fall onto the forearms.",
+   "Lower under control rather than letting the bells drop back to the shoulders."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebells",
+  "Single-arm kettlebell Arnold press",
+  "Seated kettlebell Arnold press",
+  "Slower lowering tempo with a longer top pause"
+ ],
+ "regressions": [
+  "Lighter kettlebells",
+  "Single-arm kettlebell Arnold press with the free hand resting on the hip",
+  "Seated dumbbell Arnold press with light weights",
+  "Partial range Arnold press to the shoulder height"
+ ],
+ "alternatives": [
+  "dumbbell arnold press",
+  "dumbbell shoulder press",
+  "barbell shoulder press",
+  "shoulder press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "overhead press",
+  "kettlebell",
+  "strength",
+  "upper body",
+  "rotation"
+ ],
+ "source": "exercise-library"
+}

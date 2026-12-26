@@ -1,0 +1,183 @@
+{
+ "id": "0080",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_reverse_curl_0080",
+ "name": "Barbell reverse curl",
+ "aliases": [
+  "Overhand barbell curl",
+  "Pronated barbell curl",
+  "Reverse grip barbell curl"
+ ],
+ "summary": "A standing elbow curl done with an overhand grip that trains the forearm-side arm muscles and the forearms.",
+ "description": "The barbell reverse curl bends the elbow while the palms face down, which shifts the work away from the biceps and toward the brachialis, brachioradialis and forearm muscles. It builds grip and forearm strength and adds variety to arm training. It suits lifters who already know the standard curl and want to strengthen the forearms and elbow flexors with light to moderate loads.",
+ "instructions": [
+  "Stand tall with feet about shoulder-width apart and hold a barbell with an overhand grip, palms facing down.",
+  "Let the arms hang straight with the barbell in front of the thighs.",
+  "Keep the upper arms still and curl the bar up toward the shoulders by bending only at the elbows.",
+  "Pause briefly when the bar is near shoulder height and the forearms are fully contracted.",
+  "Lower the bar slowly under control until the arms are straight again.",
+  "Repeat for the set, keeping the wrists firm throughout."
+ ],
+ "cues": [
+  "Keep elbows tucked to your sides",
+  "Squeeze the forearms and upper arms at the top",
+  "Lower the bar slowly for a full second"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the bar",
+  "Letting the elbows drift forward or away from the body",
+  "Bending the wrists back instead of keeping them straight",
+  "Using a weight too heavy to control on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_extensors"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscle that lies under the biceps and bends the elbow",
+   "the thick forearm muscle near the elbow that helps bend the arm"
+  ],
+  "secondary": [
+   "the front upper arm muscle",
+   "the muscles on the back of the forearm"
+  ],
+  "stabilizers": [
+   "the muscles on the front of the forearm that grip the bar",
+   "the shoulder muscles that keep the upper arms steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weights (barbell, dumbbell), light or moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load lifted and with slower tempo or longer rest-paused reps. Light loads with a brief pause keep it near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.413,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.459,
+   "per_minute": 6.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Existing wrist or elbow pain, or lateral epicondylitis (tennis elbow), should check with a professional first",
+   "Anyone recovering from a wrist or forearm injury should avoid heavy loading"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the wrists straight and do not let them bend back under load, since the forearm extensors take much of the strain.",
+   "Use a light weight, far lighter than a standard curl, because the reverse grip limits how much load the forearms can handle.",
+   "Do not swing the bar or lean back; keep the upper arms still and the torso upright.",
+   "Lower the bar under control rather than letting it drop."
+  ]
+ },
+ "progressions": [
+  "Add small increments of weight over several weeks while keeping strict form",
+  "Lengthen the lowering phase to three or four seconds",
+  "Add a one-second hold at the top with the bar at shoulder level",
+  "Use an EZ bar in place of the straight barbell to keep the wrists more comfortable under heavier loads"
+ ],
+ "regressions": [
+  "Perform the curl with a light EZ bar or a broomstick",
+  "Use a lighter barbell and shorten the range of motion slightly",
+  "Perform the reverse curl seated with the forearms supported on the thighs"
+ ],
+ "alternatives": [
+  "Reverse dumbbell curl",
+  "EZ bar reverse curl",
+  "Reverse cable curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "reverse grip",
+  "arm training",
+  "barbell",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

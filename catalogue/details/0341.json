@@ -1,0 +1,184 @@
+{
+ "id": "0341",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_one_arm_deltoid_rear_0341",
+ "name": "Dumbbell lying one arm deltoid rear",
+ "aliases": [
+  "Prone one arm rear delt raise",
+  "Single arm prone rear delt fly"
+ ],
+ "summary": "A face-down, single-arm dumbbell raise that trains the rear shoulder muscles and the upper back.",
+ "description": "You lie face down on a flat bench and raise one dumbbell out to the side and back, keeping the arm straight. It builds the rear deltoid, which helps with posture and balance in pressing movements. It suits anyone who wants to strengthen the back of the shoulder, and the light weight makes it a good choice for beginners.",
+ "instructions": [
+  "Lie face down on a flat bench with a dumbbell in one hand, palm facing inwards and the arm hanging straight down.",
+  "Keep the working arm close to your body and your chest on the bench.",
+  "Raise your arm up and back, squeezing your shoulder blade towards your spine.",
+  "Pause briefly at the top without arching your lower back.",
+  "Lower the arm slowly back to the starting position.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep the thumb pointing towards the ceiling",
+  "Squeeze the shoulder blade at the top",
+  "Lower slowly for a count of three"
+ ],
+ "common_mistakes": [
+  "Swinging the weight up with momentum",
+  "Arching the lower back or lifting the chest off the bench",
+  "Shrugging the shoulder up towards the ear",
+  "Using a weight too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "lower_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the shoulder"
+  ],
+  "secondary": [
+   "muscles between the shoulder blades",
+   "rhomboids of the upper back"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles around the shoulder joint",
+   "lower part of the upper back muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, etc.)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light load and a slow controlled pace keep the cost low. Heavier dumbbells or faster reps raise it somewhat.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.612,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.283,
+   "per_minute": 4.99
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder pain or impingement",
+   "Recent rotator cuff or shoulder injury (ask a physiotherapist or doctor first)",
+   "Lower back pain that makes lying prone uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight; this muscle is small and gets no benefit from heavy loads.",
+   "Do not swing the arm or heave the weight up with momentum.",
+   "Keep the head relaxed and in line with the spine, looking down at the bench to avoid neck strain.",
+   "Keep the palm facing inward and the movement slow and controlled.",
+   "Stop if you feel sharp pain in the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Use an incline bench set to about 30 degrees to reduce lower back involvement",
+  "Switch to a cable rear delt fly for constant tension"
+ ],
+ "regressions": [
+  "Lighter dumbbell",
+  "Bodyweight prone rear delt raise with arms out to the sides",
+  "Seated rear delt raise with the torso leaning forward"
+ ],
+ "alternatives": [
+  "Reverse pec deck fly",
+  "Cable rear delt fly",
+  "Face pull",
+  "Band pull apart"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rear delts",
+  "shoulders",
+  "dumbbell",
+  "isolation",
+  "prone",
+  "posterior deltoid",
+  "upper back",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

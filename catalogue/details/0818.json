@@ -1,0 +1,188 @@
+{
+ "id": "0818",
+ "schema": "afitapp.movement/1",
+ "slug": "twin_handle_parallel_grip_lat_pulldown_0818",
+ "name": "Twin handle parallel grip lat pulldown",
+ "aliases": [
+  "Neutral grip lat pulldown",
+  "Parallel handle lat pulldown",
+  "Cable lat pulldown"
+ ],
+ "summary": "A seated vertical pull on a cable machine with two parallel handles that trains the broad muscles of the back.",
+ "description": "You sit facing a cable stack and pull two parallel handles down toward your upper chest with a palms-facing grip. The movement builds the lats and supports the biceps and upper back, which makes it a common base exercise for building a wide back and preparing for pull-ups. It suits beginners and anyone who cannot yet do a full pull-up, and the load can be adjusted in small steps.",
+ "instructions": [
+  "Set the thigh pad so your thighs sit snugly under it and your feet rest flat on the floor.",
+  "Grip the parallel handles with palms facing each other, arms fully extended overhead.",
+  "Sit tall with your chest up and lean back slightly from the hips.",
+  "Pull the handles down toward your upper chest while driving your elbows down and back.",
+  "Pause briefly when the handles reach your upper chest, squeezing your shoulder blades together.",
+  "Let the handles rise slowly until your arms are fully extended and your lats are stretched.",
+  "Repeat for the set, keeping your torso still throughout."
+ ],
+ "cues": [
+  "Pull the elbows down toward your hips",
+  "Keep your chest up and your torso steady",
+  "Lead with the elbows, not the hands",
+  "Control the return and do not let the stack slam"
+ ],
+ "common_mistakes": [
+  "Leaning far back and turning the movement into a row",
+  "Using momentum or swinging the torso to move the weight",
+  "Pulling the handles behind the neck or too far below the chin",
+  "Letting the shoulders shrug up toward the ears at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles of the back under the armpits (latissimus dorsi)"
+  ],
+  "secondary": [
+   "The front upper arm muscles (biceps)",
+   "The muscles between the shoulder blades (rhomboids)",
+   "The muscles at the back of the shoulders (rear deltoids)"
+  ],
+  "stabilizers": [
+   "The deep abdominal muscles",
+   "The muscles along the spine (lower back)"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "lat_pulldown"
+  ],
+  "optional": [],
+  "other": [
+   "Twin parallel handle attachment on a cable stack"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal, Nautilus or Cybex)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier load and slower lowering. Calories depend mostly on how much weight is moved and how many reps are done, so log the load used.",
+  "met_base": 3,
+  "load": {
+   "equipment": "lat_pulldown",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.506,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.393,
+   "per_minute": 6.94
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff or shoulder injury: ask a professional first",
+   "Recent elbow or wrist injury: ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not lean back far or pull the bar behind the neck; pull to the upper chest.",
+   "Control the weight stack on the way up so it does not slam down.",
+   "Keep the chest up and the spine neutral throughout.",
+   "Choose a load you can control for the full range of motion."
+  ]
+ },
+ "progressions": [
+  "Increase the load in small steps while keeping good form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Single arm lat pulldown",
+  "Work toward strict pull-ups"
+ ],
+ "regressions": [
+  "Reduce the load and focus on a full range of motion",
+  "Use a band assisted pulldown or assisted pull-up machine",
+  "Use a lighter cable and pause at the bottom"
+ ],
+ "alternatives": [
+  "Wide grip lat pulldown",
+  "Close grip lat pulldown",
+  "Straight arm cable pulldown",
+  "Seated cable row",
+  "Pull-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lats",
+  "back",
+  "pulldown",
+  "cable",
+  "beginner",
+  "upper body",
+  "pull"
+ ],
+ "source": "exercise-library"
+}

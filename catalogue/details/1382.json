@@ -1,0 +1,186 @@
+{
+ "id": "1382",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_on_the_wall_calf_raise_1382",
+ "name": "Exercise ball on the wall calf raise",
+ "aliases": [
+  "Stability ball wall calf raise",
+  "Ball against wall calf raise"
+ ],
+ "summary": "A standing calf raise done with a stability ball pressed between your lower back and a wall, which trains the calves while the ball supports your balance.",
+ "description": "You stand with the ball between your lower back and a wall and rise onto the balls of your feet, then lower slowly. Holding dumbbells adds resistance. It suits people building calf strength and ankle control, and it gives a supported version of the standing calf raise.",
+ "instructions": [
+  "Stand with your back against a wall and place a stability ball between your lower back and the wall.",
+  "Set your feet about shoulder-width apart with your toes pointing forward.",
+  "Hold a dumbbell in each hand with your arms at your sides.",
+  "Raise your heels off the floor until you are up on the balls of your feet.",
+  "Pause briefly at the top.",
+  "Lower your heels slowly back to the starting position."
+ ],
+ "cues": [
+  "Rise straight up through the ankles",
+  "Keep the ball steady against the wall",
+  "Pause at the top, lower with control"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of pausing",
+  "Leaning the hips forward to drive the movement",
+  "Rolling the ball out of position against the wall"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quadriceps"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calf muscles",
+   "the large calf muscle",
+   "the deep calf muscle under it"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "front of the thigh muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "calves",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "wall"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general (e.g., push ups, sit ups, pull ups, jumping jacks, situps)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight plus the two held dumbbells raises the cost a little. Tempo is slow and controlled, so reps take about 3 seconds each.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.056,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.259,
+   "per_minute": 3.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury",
+   "Achilles tendon pain or tendinopathy",
+   "Ankle instability",
+   "Anyone with balance problems who cannot stand safely against a wall"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ball low on the lower back and stay against the wall so it cannot slip out.",
+   "Use light dumbbells until balance and control feel steady.",
+   "Rise and lower slowly; do not bounce at the bottom.",
+   "Stop if you feel sharp pain in the calf or heel."
+  ]
+ },
+ "progressions": [
+  "Single-leg calf raise",
+  "Heavier dumbbells",
+  "Slower tempo with a longer pause at the top",
+  "Calf raise on a step edge with a full stretch at the bottom"
+ ],
+ "regressions": [
+  "Double-leg calf raise without dumbbells",
+  "Calf raise holding the wall for balance",
+  "Seated calf raise"
+ ],
+ "alternatives": [
+  "Standing calf raise",
+  "Seated calf raise",
+  "Leg press calf raise",
+  "Single-leg calf raise on a step"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "stability ball",
+  "wall",
+  "beginner",
+  "bodyweight",
+  "dumbbell",
+  "lower legs"
+ ],
+ "source": "exercise-library"
+}

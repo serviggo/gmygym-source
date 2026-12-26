@@ -1,0 +1,186 @@
+{
+ "id": "0154",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_cross_over_revers_fly_0154",
+ "name": "Cable cross-over reverse fly",
+ "aliases": [
+  "Cable reverse fly",
+  "Cable rear delt fly",
+  "Crossover reverse fly"
+ ],
+ "summary": "A standing cable exercise that pulls the arms out and back to train the rear shoulders and upper back.",
+ "description": "This is a reverse fly done on a cable crossover machine, with the arms moving out to the sides and back against the cable resistance. It mainly builds the rear shoulders and helps balance the front-heavy pressing most people do. It suits anyone who wants better shoulder posture and control, and the load can be kept light.",
+ "instructions": [
+  "Set both pulleys of the cable crossover machine to the high position and attach a D-handle to each.",
+  "Stand in the middle of the machine, take one step forward, and keep your feet about shoulder-width apart.",
+  "Cross your arms so each hand grips the opposite handle, palms facing down or slightly toward each other.",
+  "Bend your knees slightly and lean forward from the hips with a flat back and braced abs.",
+  "With a slight bend in the elbows, pull the handles out and back in a wide arc until your hands are level with your shoulders.",
+  "Pause briefly while squeezing your shoulder blades together.",
+  "Slowly return to the start under control, keeping the tension on the cables."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep a slight bend in the elbows throughout",
+  "Squeeze the shoulder blades together at the end",
+  "Use a light weight and slow the return"
+ ],
+ "common_mistakes": [
+  "Pulling with the biceps and arms instead of the shoulders",
+  "Using too much weight and swinging the torso",
+  "Letting the back round or the hips rise",
+  "Shrugging the shoulders up toward the ears"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "transverse",
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts",
+   "posterior_deltoid"
+  ],
+  "secondary": [
+   "rhomboids",
+   "mid_traps"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the shoulders"
+  ],
+  "secondary": [
+   "muscles between the shoulder blades",
+   "middle of the upper back"
+  ],
+  "stabilizers": [
+   "lower back",
+   "abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_crossover"
+  ],
+  "optional": [],
+  "other": [
+   "D-handles"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and slower tempo. Light cable loads keep the energy cost low, and rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.844,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.517,
+   "per_minute": 9.12
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Current low back pain or disc problems, unless cleared by a professional first",
+   "Recent shoulder surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the load light enough to control the movement; do not swing or jerk the handles.",
+   "Keep the back flat and the hips hinged. Do not round the lower back to gain range.",
+   "Lead with the elbows and squeeze the shoulder blades together. Do not shrug the traps up toward the ears.",
+   "Stop if you feel sharp pain in the shoulder or lower back."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Single-arm cable reverse fly with a controlled pause at the peak",
+  "Chest-supported reverse fly on an incline bench to remove lower back work"
+ ],
+ "regressions": [
+  "Lighter cable load with a slower tempo",
+  "Seated pec deck reverse fly with light resistance",
+  "Band pull-apart with a resistance band"
+ ],
+ "alternatives": [
+  "Pec deck reverse fly",
+  "Dumbbell reverse fly",
+  "Face pull",
+  "Band pull-apart"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rear delts",
+  "upper back",
+  "posture",
+  "cable",
+  "shoulders",
+  "reverse fly",
+  "rhomboids"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "0293",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_bent_over_row_0293",
+ "name": "Dumbbell bent over row",
+ "aliases": [
+  "Two arm dumbbell row",
+  "Bent over dumbbell row",
+  "Dumbbell bent row"
+ ],
+ "summary": "A hinged-forward two-arm dumbbell row that pulls the weights toward the torso to train the upper back.",
+ "description": "You hinge forward at the hips with a flat back and pull two dumbbells up toward your chest or lower ribs, then lower them under control. It builds thickness across the upper and middle back and supports posture and pulling strength. It suits lifters who have learned a stable hip hinge and can hold a neutral spine.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and knees slightly bent, holding a dumbbell in each hand with palms facing your body.",
+  "Hinge forward at the hips until your torso is close to parallel with the floor, keeping your back flat and your core braced.",
+  "Let the arms hang straight down with a slight bend in the elbows.",
+  "Pull the dumbbells up toward your chest, driving the elbows back and squeezing the shoulder blades together.",
+  "Pause briefly at the top, then lower the dumbbells slowly until the arms are fully extended.",
+  "Repeat for the target number of repetitions while keeping the torso still."
+ ],
+ "cues": [
+  "Hinge at the hips, not the lower back",
+  "Lead with the elbows",
+  "Squeeze the shoulder blades at the top",
+  "Lower slowly for two to three seconds"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back under load",
+  "Using momentum and jerking the weights up",
+  "Standing too upright so the torso is not in position",
+  "Shrugging the shoulders toward the ears instead of pulling with the back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core",
+   "hamstrings"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Wide back muscles",
+   "Muscles between the shoulder blades",
+   "Middle upper back muscles",
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Front upper arm muscles",
+   "Forearm muscles"
+  ],
+  "stabilizers": [
+   "Lower back muscles",
+   "Deep core muscles",
+   "Back of the thighs"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell)",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Cost rises with dumbbell load and with the number of sets. Lighter loads at a slow tempo sit near the low end; heavy sets with short rest sit near the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.364,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.41,
+   "per_minute": 5.47
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute or ongoing low back pain",
+   "Recent lower back, disc or hip injury",
+   "Shoulder or elbow pain when pulling, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and do not let the back round as the load gets heavier.",
+   "Pull with the back, not by swinging the torso or jerking the weights up.",
+   "Choose a weight you can control on the way down; lower slowly.",
+   "Keep the neck in line with the spine and avoid looking up.",
+   "Reduce the load if the lower back fatigues before the upper back does."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled form",
+  "Single-arm dumbbell row",
+  "Pause for two seconds at the top of each rep"
+ ],
+ "regressions": [
+  "Chest-supported dumbbell row lying on an incline bench",
+  "Lighter dumbbells with a slower lowering phase",
+  "Hand supported on a bench with one knee down"
+ ],
+ "alternatives": [
+  "seated_row",
+  "cable machine seated row",
+  "chest-supported dumbbell row",
+  "single-arm dumbbell row",
+  "barbell bent over row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dumbbell bent over row",
+  "back",
+  "upper back",
+  "rowing",
+  "pull",
+  "strength",
+  "intermediate"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,171 @@
+{
+ "id": "0466",
+ "schema": "afitapp.movement/1",
+ "slug": "gironda_sternum_chin_0466",
+ "name": "Gironda sternum chin",
+ "aliases": [
+  "Sternum chin",
+  "Gironda sternum pull-up",
+  "Chest-to-bar chin-up"
+ ],
+ "summary": "A bodyweight pull-up done with an overhand grip, pulling the chest toward the bar, that mainly trains the lats and upper back.",
+ "description": "You hang from a high bar with an overhand grip and pull your body up so your sternum moves toward the bar, then lower under control. It builds back width and strength, with the biceps and upper back helping. It suits people who can already do pull-ups and want a harder pull through the top range.",
+ "instructions": [
+  "Stand facing a high bar with your feet shoulder-width apart.",
+  "Grip the bar overhand, slightly wider than shoulder-width.",
+  "Hang with your arms fully extended and your body straight.",
+  "Pull your chest up toward the bar, leading with your sternum, until you reach the top.",
+  "Pause briefly at the top.",
+  "Lower yourself slowly back to the full hang without swinging."
+ ],
+ "cues": [
+  "Pull your elbows down and back",
+  "Lead with the chest, not the chin",
+  "Keep the body tight and avoid kicking"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking the legs to gain height",
+  "Stopping short of the top position",
+  "Dropping quickly on the way down instead of controlling the lowering"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back"
+  ],
+  "secondary": [
+   "the front upper arm muscles",
+   "the muscles between the shoulder blades",
+   "the back of the shoulder"
+  ],
+  "stabilizers": [
+   "the deep abdominal and trunk muscles",
+   "the forearm muscles that grip the bar"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the energy cost rises with body weight. Adding a dip belt or weight vest raises the cost. Slow lowering and a pause at the top make each rep costlier. Lower effort with partial range or band assistance.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or current shoulder, rotator cuff or elbow injury, or tendon pain, until cleared by a professional",
+   "Shoulder instability or a history of dislocation",
+   "Anyone who cannot yet control a hanging body weight pull without swinging"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start from a dead hang with arms fully extended and control the lowering phase.",
+   "Do not swing or kip, since momentum hides weak form and strains the shoulders.",
+   "Pull the chest toward the bar without shrugging the shoulders up to the ears.",
+   "Use a grip that suits your shoulders and wrists, and stop if sharp pain appears in the shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Add a dip belt or weight vest and keep the same rep range",
+  "Slow negatives with a 4 to 5 second lowering phase",
+  "Add a pause of 2 to 3 seconds at the chest-to-bar position"
+ ],
+ "regressions": [
+  "Lat pulldown to the chest on a cable machine",
+  "Band-assisted sternum chin using a resistance band looped over the bar",
+  "Negative sternum chin, jumping or stepping up to the top and lowering slowly"
+ ],
+ "alternatives": [
+  "Chin-up",
+  "Pull-up",
+  "Lat pulldown to the chest",
+  "Straight-arm pulldown"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "bodyweight",
+  "pull",
+  "calisthenics",
+  "upper back",
+  "biceps",
+  "bar"
+ ],
+ "source": "exercise-library"
+}

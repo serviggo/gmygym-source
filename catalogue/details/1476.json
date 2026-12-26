@@ -1,0 +1,178 @@
+{
+ "id": "1476",
+ "schema": "afitapp.movement/1",
+ "slug": "one_leg_squat_1476",
+ "name": "One leg squat",
+ "aliases": [
+  "Pistol squat",
+  "Single leg squat",
+  "Single leg squat to box"
+ ],
+ "summary": "A squat performed on one leg with the other leg held off the floor, building single leg strength, balance and control.",
+ "description": "The one leg squat lowers the body on a single standing leg while the other leg extends forward and stays off the ground. It develops leg strength, balance and joint control, and it exposes side to side differences in strength. It suits people who already have solid bilateral squat strength and reasonable ankle and hip mobility; beginners should use a support or a reduced range first.",
+ "instructions": [
+  "Stand tall with feet about shoulder-width apart and weight even.",
+  "Shift weight onto one leg and extend the other leg forward, keeping it off the ground.",
+  "Bend the standing knee and hip, sitting the hips back and down as if lowering into a chair.",
+  "Keep the chest up and the back straight as you descend to a comfortable depth.",
+  "Push through the heel and mid foot to rise back to the standing start.",
+  "Complete the set on one leg, then repeat the sequence on the other leg."
+ ],
+ "cues": [
+  "Reach the free leg forward and keep it level",
+  "Sit the hips back and down",
+  "Keep the knee tracking over the middle of the foot",
+  "Drive up through the whole foot"
+ ],
+ "common_mistakes": [
+  "Letting the knee cave inward",
+  "Rounding the lower back at the bottom",
+  "Allowing the free leg to touch the floor and lose the balance",
+  "Going deeper than strength and mobility allow"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductor_magnus"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "calves",
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Main buttock muscle"
+  ],
+  "secondary": [
+   "Back thigh muscles",
+   "Inner thigh large muscle"
+  ],
+  "stabilizers": [
+   "Hip side muscles",
+   "Calf muscles",
+   "Deep trunk muscles",
+   "Lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Slow controlled reps on one leg are costly; adding a dumbbell or weight plate raises the cost. Counts are per leg, so double the reps for a full set across both sides.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 5,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle pain or recent injury; ask a physiotherapist or doctor first",
+   "Limited single-leg strength or balance; build up with easier versions first",
+   "Balance disorders or dizziness",
+   "Pregnancy or recent surgery on the lower limbs, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold a pull_up_bar, wall or rail for balance until control improves.",
+   "Keep the knee tracking over the middle of the foot and do not let it cave inward.",
+   "Keep the heel down and the standing foot fully flat throughout.",
+   "Stop before the lower back rounds or the hips drop out of control.",
+   "Work within a pain-free range; depth can be reduced to suit mobility."
+  ]
+ },
+ "progressions": [
+  "Weighted one leg squat holding a dumbbell or weight_plate",
+  "Pistol squat to a low box, then to full depth",
+  "Single leg squat with a slower lowering tempo, such as 4 to 5 seconds down"
+ ],
+ "regressions": [
+  "Assisted one leg squat holding a pull_up_bar or wall",
+  "Single leg box squat to a bench, lowering onto the box",
+  "Half range one leg squat with a shallow depth"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Single leg leg press",
+  "Step up onto a plyo_box",
+  "Goblet squat with a dumbbell"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "single leg",
+  "bodyweight",
+  "quads",
+  "glutes",
+  "balance",
+  "leg strength",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

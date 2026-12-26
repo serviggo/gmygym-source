@@ -1,0 +1,183 @@
+{
+ "id": "0107",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_front_raise_over_head_0107",
+ "name": "Barbell standing front raise overhead",
+ "aliases": [
+  "Standing barbell front raise",
+  "Barbell front raise"
+ ],
+ "summary": "A standing barbell raise where the bar is lifted in front of the body with straight arms, mainly training the front of the shoulders.",
+ "description": "You hold a barbell in front of your thighs and raise it forward and up with straight arms until it is around shoulder height or slightly above. The front shoulder muscles do most of the work, with the triceps and upper back helping. It suits lifters who want to build shoulder strength and control, but people with shoulder impingement or lower back problems should use light weight or check with a professional first.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold the barbell in front of your thighs with an overhand grip.",
+  "Brace your core and keep your back straight and chest up.",
+  "Keep your arms straight and palms facing down, then raise the bar forward in front of you.",
+  "Stop when the bar is about shoulder height or slightly above it.",
+  "Pause briefly at the top.",
+  "Lower the bar slowly back to the starting position under control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep the arms straight but not locked",
+  "Lift with the front of the shoulders, not the lower back",
+  "Lower the bar slower than you lift it"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Raising the bar higher than shoulder level, which shifts work to the upper back and traps",
+  "Using weight that is too heavy and losing control on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "anterior_deltoid",
+   "delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "upper back and top of the shoulders"
+  ],
+  "stabilizers": [
+   "core muscles around the midsection",
+   "deep muscles of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, etc.), light or moderate effort",
+  "rep_seconds": 4.6,
+  "basis": "per_rep",
+  "notes": "Light to moderate load at a controlled pace. Heavier loads or a fast swinging lift push the cost toward the high MET value.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.645,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.596,
+   "per_minute": 7.78
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Lower back pain or instability",
+   "Anyone with uncontrolled high blood pressure should check with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back upright and do not swing or lean back to lift the bar.",
+   "Stop at about shoulder height as the instructions say. Do not press the bar overhead.",
+   "Use a weight you can control on the way down.",
+   "Stop if you feel pinching or pain at the front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell load with strict form",
+  "Slower lowering tempo, such as 3 seconds down",
+  "Single-arm dumbbell front raise with a pause at the top"
+ ],
+ "regressions": [
+  "Light dumbbell front raise, one or both arms",
+  "Plate front raise holding a weight plate with straight arms",
+  "Front raise to eye level with a light load"
+ ],
+ "alternatives": [
+  "Dumbbell front raise",
+  "Cable front raise",
+  "Plate front raise",
+  "Landmine front raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "front delts",
+  "barbell",
+  "front raise",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

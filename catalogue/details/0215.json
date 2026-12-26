@@ -1,0 +1,180 @@
+{
+ "id": "0215",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_seated_rear_lateral_raise_0215",
+ "name": "Cable seated rear lateral raise",
+ "aliases": [
+  "Seated cable rear delt raise",
+  "Seated cable rear delt fly"
+ ],
+ "summary": "A seated cable exercise where the arms sweep out to the sides to shoulder height, training the rear shoulders and upper back.",
+ "description": "You sit facing a cable machine and raise straight arms out to the sides, working the back of the shoulders. The cable keeps steady tension through the whole movement, which suits lighter loads and controlled reps. It suits lifters who want to build rear delts and support posture, and it is generally easier on the shoulder joint than heavy free weight rear raises.",
+ "instructions": [
+  "Sit on a bench facing the cable machine with your feet flat on the floor.",
+  "Grasp both cable handles with an overhand grip and let your arms extend straight in front of you at about shoulder height.",
+  "Keeping your elbows nearly straight, raise your arms out to the sides until they are roughly parallel to the floor.",
+  "Pause briefly at the top while keeping your chest up and your shoulders down.",
+  "Lower your arms slowly back to the starting position under control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands.",
+  "Keep the arms in one plane, slightly in front of the body.",
+  "Let the shoulder blades move gently together without shrugging.",
+  "Control the lowering phase."
+ ],
+ "common_mistakes": [
+  "Using too much weight and swinging the body to lift the cable.",
+  "Shrugging the shoulders toward the ears.",
+  "Bending the elbows so much that the movement turns into a row.",
+  "Leaning the torso forward and back to generate momentum."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts",
+   "posterior_deltoid"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids",
+   "traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the shoulders"
+  ],
+  "secondary": [
+   "The muscles between the shoulder blades",
+   "The upper back and trapezius muscles"
+  ],
+  "stabilizers": [
+   "The deep muscles around the shoulder joint",
+   "The core muscles that keep the torso upright"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Light cable load keeps the energy cost low. A slow, controlled return adds a little cost. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.27,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.295,
+   "per_minute": 5.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury: ask a professional first",
+   "Acute shoulder pain of any kind"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light cable weight and focus on form.",
+   "Keep the arms straight with only a slight bend at the elbow.",
+   "Do not swing the torso or heave the weight up.",
+   "Keep the shoulders down and avoid shrugging toward the ears.",
+   "Stop if you feel pain at the front or top of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load while keeping strict form",
+  "Perform the movement one arm at a time",
+  "Lean the torso slightly forward to lengthen the range"
+ ],
+ "regressions": [
+  "Use a lighter cable load with a shorter range",
+  "Use a resistance band for a light version of the raise"
+ ],
+ "alternatives": [
+  "reverse pec deck fly",
+  "dumbbell rear delt fly",
+  "face pull"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rear delts",
+  "shoulders",
+  "cable",
+  "seated",
+  "upper back",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

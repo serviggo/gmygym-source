@@ -1,0 +1,179 @@
+{
+ "id": "3119",
+ "schema": "afitapp.movement/1",
+ "slug": "potty_squat_3119",
+ "name": "Potty squat",
+ "aliases": [
+  "Deep squat",
+  "Bodyweight deep squat",
+  "Squat hold"
+ ],
+ "summary": "A bodyweight squat taken to full depth and held low, which trains the legs, glutes and hip mobility.",
+ "description": "The potty squat is a bodyweight squat lowered as deep as is comfortable, with the heels down and the chest up, so the hips sit below the knees. It builds leg strength and hip and ankle mobility, and it suits anyone who can squat to depth without pain. Beginners can hold a support in front of them for balance.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and toes turned slightly outward.",
+  "Brace your core and keep your chest up.",
+  "Bend your knees and push your hips back as if sitting down onto a low chair.",
+  "Keep your heels flat on the floor and lower until your hips are at or below knee level, or as low as you can comfortably go.",
+  "Pause briefly at the bottom.",
+  "Push through your whole foot to stand back up to the start position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Sit down between your heels",
+  "Keep your heels flat",
+  "Chest up, back straight",
+  "Knees track over the toes"
+ ],
+ "common_mistakes": [
+  "Letting the heels lift off the floor",
+  "Rounding the lower back at the bottom",
+  "Forcing depth with pain in the knees or hips",
+  "Letting the knees cave inward as you stand"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "glutes"
+  ],
+  "secondary": [
+   "adductors",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Buttock muscles"
+  ],
+  "secondary": [
+   "Inner thigh muscles",
+   "Back thigh muscles"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so energy cost scales with reps and depth. A pause at the bottom adds time. Holding a weight at the chest raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Acute knee, hip or ankle pain or recent injury to these joints",
+   "Recent hip or knee surgery until cleared by a physiotherapist or doctor",
+   "Limited ankle mobility that forces the heels off the floor, unless heels are raised on a plate",
+   "Significant balance problems"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the heels flat and the knees tracking over the toes.",
+   "Keep the back neutral and the chest up. Do not round the lower back at the bottom.",
+   "Go only as deep as you can control without the pelvis tucking under or the heels lifting.",
+   "Stop if you feel sharp pain in the knees, hips or lower back.",
+   "Breathe out as you stand up and avoid bouncing out of the bottom."
+  ]
+ },
+ "progressions": [
+  "Goblet squat holding a dumbbell or kettlebell at the chest",
+  "Squat with a weight vest",
+  "Squat with a pause of 3 to 5 seconds at the bottom",
+  "Bulgarian split squat"
+ ],
+ "regressions": [
+  "Box squat to a chair or plyo box at a comfortable height",
+  "Squat holding a stable support such as a wall or rack",
+  "Shorter range squat to a comfortable depth"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Box squat",
+  "Leg press",
+  "Hack squat",
+  "Wall sit"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "bodyweight",
+  "legs",
+  "glutes",
+  "beginner",
+  "lower body",
+  "warm up"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "afitapp-home-3d",
+  "private": true,
+  "description": "The home page's three.js world, bundled into home/world3d.js by build.mjs",
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "watch": "node build.mjs --watch" },
+  "devDependencies": { "esbuild": "^0.25.0", "three": "^0.187.0" }
+}

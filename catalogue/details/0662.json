@@ -1,0 +1,183 @@
+{
+ "id": "0662",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_0662",
+ "name": "Push-up",
+ "aliases": [
+  "press-up",
+  "floor push-up"
+ ],
+ "summary": "A body-weight pressing exercise done from a high plank that trains the chest, front shoulders and triceps while the core keeps the body straight.",
+ "description": "The push-up lowers and raises the body by bending and straightening the elbows while the hands stay on the floor. It is a foundational upper-body pushing movement that builds chest, shoulder and triceps strength and also challenges the core. It suits beginners who can scale it by raising the hands on a bench, and it progresses well to harder variations as strength grows.",
+ "instructions": [
+  "Start in a high plank with hands slightly wider than shoulder-width apart, arms straight, and feet together.",
+  "Brace the core and squeeze the glutes so the body forms one straight line from head to heels.",
+  "Bend the elbows and lower the chest towards the floor, keeping the elbows at roughly 45 degrees to the torso.",
+  "Pause briefly when the chest is just above the floor.",
+  "Press the floor away and straighten the arms to return to the starting plank.",
+  "Repeat for the target number of repetitions while keeping the body rigid throughout."
+ ],
+ "cues": [
+  "Keep the body in one straight line from head to heels",
+  "Elbows tucked at about 45 degrees, not flared out wide",
+  "Push the floor away to finish each rep"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag towards the floor",
+  "Flaring the elbows out to the sides",
+  "Stopping the range of motion too high above the floor",
+  "Dropping the head forward instead of keeping the neck neutral"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "anterior_deltoid",
+   "triceps"
+  ],
+  "secondary": [
+   "upper_chest",
+   "serratus"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "front of the shoulders",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "upper chest",
+   "muscles along the side of the ribs"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side abdominal muscles",
+   "lower back muscles",
+   "shoulder rotator cuff"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so cost scales with body weight and reps. Slower lowering and pauses raise the cost per rep. Adding a vest or back load increases it.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current shoulder, elbow or wrist injury without clearance from a professional",
+   "Recent wrist or shoulder surgery",
+   "Significant back pain or a recent back injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels and do not let the hips sag or pike up.",
+   "Lower under control and keep elbows at about 45 degrees from the torso rather than flared out wide.",
+   "Stop if you feel sharp pain in the shoulders, elbows or wrists.",
+   "If wrists are sore, try push-ups on fists or handles to keep the wrist straighter."
+  ]
+ },
+ "progressions": [
+  "Decline push-up with feet raised on a bench",
+  "Weighted push-up with a plate or dip belt on the back",
+  "Archer push-up",
+  "Clap push-up",
+  "Single-arm push-up on a stable surface"
+ ],
+ "regressions": [
+  "Incline push-up with hands on a bench",
+  "Knee push-up",
+  "Wall push-up"
+ ],
+ "alternatives": [
+  "Chest press machine",
+  "Dumbbell bench press",
+  "Dip on dip bars",
+  "Cable crossover"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "push",
+  "bodyweight",
+  "calisthenics",
+  "upper body",
+  "beginner",
+  "triceps",
+  "core"
+ ],
+ "source": "exercise-library"
+}

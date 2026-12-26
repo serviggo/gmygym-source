@@ -1,0 +1,171 @@
+{
+ "id": "1753",
+ "schema": "afitapp.movement/1",
+ "slug": "three_bench_dip_1753",
+ "name": "Three bench dip",
+ "aliases": [
+  "Bench dip",
+  "Triceps bench dip",
+  "Parallel bench dip"
+ ],
+ "summary": "A bodyweight triceps exercise where you lower and raise your body with your hands on a bench edge.",
+ "description": "The three bench dip is a bodyweight pressing movement that loads the triceps with your own weight. Your hands grip the edge of a bench while your legs extend out in front, and you bend and straighten the elbows. It suits people building triceps strength before moving to harder dips, and it can be scaled by bending the knees or raising the feet. Keep the shoulders moving smoothly and stop short of pain in the shoulder joint.",
+ "instructions": [
+  "Sit on the edge of a sturdy bench with your hands gripping the edge beside your hips, fingers pointing forward.",
+  "Slide your hips off the bench so your weight rests on your hands, with your legs extended in front or bent for an easier version.",
+  "Bend your elbows and lower your body until your upper arms are about parallel to the floor.",
+  "Press through your palms to straighten your elbows and return to the starting position.",
+  "Repeat for the set number of repetitions, keeping the hips close to the bench."
+ ],
+ "cues": [
+  "Keep elbows pointing back, not flaring out",
+  "Keep your shoulders down away from your ears",
+  "Lower under control and press up smoothly"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide",
+  "Going too deep and stressing the shoulders",
+  "Shrugging the shoulders up toward the ears",
+  "Keeping the hips too far from the bench"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "Chest",
+   "Shoulders"
+  ],
+  "stabilizers": [
+   "Core"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Feet on the floor is lighter; feet raised or a weight on the lap raises the cost. A slow lowering tempo increases the energy spent per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.306
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Existing shoulder or elbow pain or injury",
+   "Recent shoulder or elbow surgery",
+   "Wrist pain that worsens with weight through the hands",
+   "Anyone with a history of shoulder instability should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a sturdy, fixed bench that cannot slide or tip. Never use a chair on wheels or a bench that wobbles.",
+   "Keep elbows pointing straight back, not flaring out wide, to protect the shoulders.",
+   "Lower only as far as your shoulders stay comfortable. Going much past parallel strains the front of the shoulder.",
+   "Keep your hips close to the bench so the load stays on the arms, not the lower back.",
+   "Stop if you feel sharp pain in the elbow or shoulder."
+  ]
+ },
+ "progressions": [
+  "Extend the feet further away so more body weight is lifted",
+  "Place a weight plate on the lap or wear a dip belt",
+  "Move to parallel bar dips on dip bars",
+  "Slow the lowering phase to 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Bend the knees and keep feet close to the bench",
+  "Lower only partway through the range",
+  "Do the movement with the feet on the floor and hands on a low bench"
+ ],
+ "alternatives": [
+  "Triceps pushdown on a cable machine",
+  "Close grip push up",
+  "Lying triceps extension with an ez bar",
+  "Dumbbell overhead triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bodyweight",
+  "beginner",
+  "bench",
+  "upper arms",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

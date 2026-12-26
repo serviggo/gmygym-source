@@ -1,0 +1,194 @@
+{
+ "id": "1700",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_push_press_1700",
+ "name": "Dumbbell push press",
+ "aliases": [
+  "Dumbbell push press with leg drive",
+  "Standing dumbbell push press"
+ ],
+ "summary": "A standing overhead press with dumbbells that uses a small leg dip and drive to help lift the weights overhead, training the shoulders, triceps and trunk.",
+ "description": "The push press adds a brief leg dip and drive to a standing overhead press, so the legs help start the weights moving. It lets you handle more load than a strict press and builds power through the shoulders and triceps. It suits lifters who already have solid overhead pressing technique and want to move heavier weights or train speed.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart, holding a dumbbell in each hand at shoulder height with palms facing forward or inward.",
+  "Brace your trunk and bend your knees slightly into a small dip, keeping your torso upright.",
+  "Drive up through your legs and press both dumbbells overhead in one smooth movement.",
+  "Lock out your arms at the top with the weights over your shoulders.",
+  "Lower the dumbbells under control back to shoulder height, then let your knees soften to absorb the next rep."
+ ],
+ "cues": [
+  "Dip only a few centimetres, not a deep squat",
+  "Drive with the legs first, then press",
+  "Keep the ribs down and trunk tight"
+ ],
+ "common_mistakes": [
+  "Dipping too deep, which turns the lift into a squat",
+  "Leaning back to finish the press instead of locking out overhead",
+  "Letting the elbows flare wide during the press"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "anterior_deltoid"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_chest",
+   "quads",
+   "glutes"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff",
+   "upper_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles at the front and side"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper chest",
+   "thighs and buttocks"
+  ],
+  "stabilizers": [
+   "deep trunk muscles",
+   "rotator cuff around the shoulder",
+   "upper back and neck muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 8,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and with the speed of the leg drive. Rest periods between sets are not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.737,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.408,
+   "per_minute": 7.66
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "knees",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury",
+   "Current knee or lower back pain",
+   "Uncontrolled high blood pressure",
+   "Beginners who have not yet mastered the standing dumbbell overhead press; ask a qualified coach or physiotherapist first if unsure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the dip shallow, only a few centimetres at the knees, and keep the torso upright.",
+   "Drive through the legs first, then press; do not let the momentum come from the lower back arching.",
+   "Lock the wrists in line with the forearms and keep the dumbbells over the shoulders.",
+   "Land softly with knees slightly bent to protect the knees and back.",
+   "Choose a weight you can lower under control; do not go heavier than you can press with clean form.",
+   "Stop if you feel sharp pain in the shoulder or lower back."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells while keeping clean form",
+  "Single-arm dumbbell push press",
+  "Barbell push press",
+  "Push press with a pause at the top"
+ ],
+ "regressions": [
+  "Seated dumbbell shoulder press",
+  "Standing strict dumbbell overhead press",
+  "Light dumbbell push press with a very small dip"
+ ],
+ "alternatives": [
+  "Dumbbell shoulder press",
+  "Barbell push press",
+  "Landmine press",
+  "Arnold press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "push press",
+  "shoulders",
+  "delts",
+  "triceps",
+  "overhead press",
+  "dumbbell",
+  "power",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

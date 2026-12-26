@@ -1,0 +1,188 @@
+{
+ "id": "3297",
+ "schema": "afitapp.movement/1",
+ "slug": "back_lever_3297",
+ "name": "Back lever",
+ "aliases": [
+  "Back lever hold",
+  "Straight body back lever"
+ ],
+ "summary": "A gymnastics hold where the straight body is held horizontal from a bar, trained mainly for upper back and core strength.",
+ "description": "The back lever is a static skill hold done on a bar with the body straight and horizontal, back toward the floor. It builds strength in the lats, upper back, shoulders and core, and it is a common progression toward advanced gymnastic skills. It suits people who already have strong pull-ups and good shoulder health, and it should be built up gradually with tuck and advanced tuck versions first.",
+ "instructions": [
+  "Grip a pull-up bar with hands turned so the palms face forward, slightly wider than shoulder width.",
+  "Hang with arms straight and pull the shoulder blades down and back to set the shoulders.",
+  "Tuck the knees toward the chest and lean the body back so the hips rise and the body rotates away from the bar.",
+  "Extend the hips and knees so the body becomes straight and horizontal, with the back facing the floor.",
+  "Hold the straight body position with arms locked and core braced for the set time.",
+  "Bend the knees and lower the body back to the hanging position with control."
+ ],
+ "cues": [
+  "Keep the arms straight and the shoulders pulled down away from the ears.",
+  "Squeeze the glutes and brace the core to keep the body rigid.",
+  "Lean back slowly and keep the body in one straight line.",
+  "Hold the position with steady breathing rather than breath holding."
+ ],
+ "common_mistakes": [
+  "Letting the shoulders shrug up toward the ears.",
+  "Bending the elbows, which shifts the load away from the back and shoulders.",
+  "Arching the lower back and letting the hips sag.",
+  "Trying to hold a straight body position before the tuck and advanced tuck versions are mastered, which risks shoulder or elbow strain."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "lower_traps",
+   "rhomboids"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors",
+   "abs",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "rectus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad back muscles under the arms",
+   "the lower trapezius between the shoulder blades",
+   "the muscles that pull the shoulder blades together"
+  ],
+  "secondary": [
+   "the front upper arm muscle",
+   "the forearm muscles that grip the bar",
+   "the front abdominal muscles",
+   "the back of the shoulder"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint",
+   "the straight abdominal muscle",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "core",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4.5,
+  "basis": "per_minute",
+  "notes": "Isometric hold, so cost comes from grip, shoulder and core tension rather than movement. Calories scale with time under tension, and a lower MET applies to brief, well-supported holds.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.735
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 10,
+  "rest_seconds": 120,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder, rotator cuff or labrum injury",
+   "Elbow or wrist tendon problems",
+   "Lower back pain or disc problems",
+   "Anyone without solid pull-up and hanging leg raise strength",
+   "Recent shoulder dislocation or instability"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Build strength through tuck and advanced tuck holds before attempting a straight body hold.",
+   "Keep shoulder blades depressed and retracted so the shoulders do not sag into the joint.",
+   "Do not swing or kick up; lift the legs with controlled core tension.",
+   "Stop immediately for sharp pain in the elbows, shoulders or wrists.",
+   "Warm up the shoulders and grip thoroughly before attempting holds."
+  ]
+ },
+ "progressions": [
+  "Straight-body back lever hold on a pull-up bar",
+  "Back lever hold on gymnastic rings",
+  "Back lever with a slow lowering from the hold",
+  "Back lever to back lever pull-up transition"
+ ],
+ "regressions": [
+  "Tuck back lever hold",
+  "Advanced tuck back lever hold",
+  "Skin the cat hang on a pull-up bar",
+  "Hanging knee raise"
+ ],
+ "alternatives": [
+  "Hanging leg raise",
+  "Front lever tuck hold",
+  "Hanging knee raise",
+  "Dead hang with scapular depression"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "gymnastics",
+  "isometric hold",
+  "back lever",
+  "upper back",
+  "core",
+  "bodyweight",
+  "pull-up bar",
+  "advanced skill"
+ ],
+ "source": "exercise-library"
+}

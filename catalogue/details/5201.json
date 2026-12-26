@@ -1,0 +1,181 @@
+{
+ "id": "5201",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_waiter_biceps_curl_5201",
+ "name": "Dumbbell waiter biceps curl",
+ "aliases": [
+  "Waiter curl",
+  "Dumbbell waiter curl"
+ ],
+ "summary": "A standing dumbbell curl performed with the weights held in front of the shoulders, which trains the biceps.",
+ "description": "The dumbbell waiter curl is an arm exercise where you stand holding a dumbbell in each hand and curl the weights up toward the shoulders with the upper arms kept close to the body. It is a good choice for building elbow flexor strength and size in the biceps with a simple, controlled movement. It suits anyone who already has basic curling experience and wants a focused biceps exercise.",
+ "instructions": [
+  "Stand tall with a dumbbell in each hand and your palms facing forward.",
+  "Tuck your elbows in and keep your upper arms close to your sides.",
+  "Curl both dumbbells up toward your shoulders while keeping your wrists straight.",
+  "Pause briefly at the top of the movement.",
+  "Lower the dumbbells slowly back to the starting position with control.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Keep elbows pinned to your sides",
+  "Move only at the elbows",
+  "Lower slowly for about three seconds",
+  "Keep wrists straight and neutral"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weights",
+  "Letting the elbows drift forward or away from the body",
+  "Bending the wrists during the curl",
+  "Dropping the weights on the way down instead of controlling them"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front upper arm muscle that bends the elbow",
+   "the muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "the forearm muscles that help hold the wrist and grip"
+  ],
+  "stabilizers": [
+   "the shoulder muscles that keep the upper arm steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, free weight, bicep curl",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with heavier dumbbells, more sets and faster lifting. Calories are low for a single curl and climb with volume.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.522,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.323,
+   "per_minute": 6.06
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinitis",
+   "Elbow or wrist pain",
+   "Shoulder impingement or pain when lifting the arms forward",
+   "Anyone recovering from elbow or wrist surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still and close to the body. Do not swing or use momentum.",
+   "Keep wrists straight and do not let them bend back under load.",
+   "Choose a weight you can control through the full range in both directions.",
+   "Stop if you feel sharp elbow or wrist pain."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to three or four seconds",
+  "Perform the curl one arm at a time",
+  "Add a pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform the curl with a resistance band held under the feet",
+  "Perform the curl seated to limit body movement"
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Standing barbell curl",
+  "Cable curl",
+  "Preacher curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "dumbbell",
+  "curl",
+  "strength",
+  "upper body",
+  "beginner",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

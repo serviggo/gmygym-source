@@ -1,0 +1,186 @@
+{
+ "id": "0044",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_good_morning_0044",
+ "name": "Barbell good morning",
+ "aliases": [
+  "good morning",
+  "barbell good morning exercise"
+ ],
+ "summary": "A hip hinge where a barbell rests on the upper back and the torso bends forward, training the back of the legs and glutes.",
+ "description": "The good morning is a hinge movement done with a barbell on the upper back. You push the hips back while keeping the spine long, lower the torso until it is near parallel to the floor, then drive the hips forward to stand up. It builds strength in the hamstrings and glutes and teaches the lower back to hold position under load. It suits lifters who already know a basic hip hinge and can keep a neutral spine.",
+ "instructions": [
+  "Set the barbell on a rack at upper chest height, step under it, and place the bar on the upper back across the traps, not the neck.",
+  "Unrack the bar, step back, and stand with feet about shoulder-width apart and knees slightly soft.",
+  "Brace the core and keep the chest up and the spine neutral.",
+  "Push the hips back, letting the torso hinge forward while the knees stay mostly unbent.",
+  "Lower the torso until it is roughly parallel to the floor or until the hamstrings are fully stretched without rounding the back.",
+  "Pause briefly, then drive the hips forward and squeeze the glutes to return to standing.",
+  "Rack the bar after the final rep set."
+ ],
+ "cues": [
+  "Push the hips back, not the knees forward",
+  "Keep the bar over mid-foot throughout",
+  "Keep a flat back from head to tailbone",
+  "Squeeze the glutes to finish each rep"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back at the bottom of the rep",
+  "Bending the knees into a squat instead of hinging at the hips",
+  "Letting the bar drift forward away from the body",
+  "Using too much load and losing control of the descent"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "erectors"
+  ],
+  "stabilizers": [
+   "core",
+   "upper_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "hamstrings (back of the thighs)",
+   "glutes (buttock muscles)"
+  ],
+  "secondary": [
+   "lower back muscles that keep the spine straight"
+  ],
+  "stabilizers": [
+   "core muscles around the trunk",
+   "upper back muscles that hold the bar in place"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with bar load and slower tempo. Light loads and long rests lower the total; heavy sets with short rests raise it toward the high MET.",
+  "met_base": 2.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.324,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.362,
+   "per_minute": 5.43
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Anyone with a current low back injury, disc problem or sciatica should ask a professional first.",
+   "Anyone unable to keep a neutral spine while hinging should not load the bar."
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use safety pins or bars in the squat rack set just below hip height so you can stop the bar safely.",
+   "Start with an empty or light bar to learn the hinge before adding load.",
+   "Keep the spine neutral and the bar on the upper back, not the neck; stop the set if the lower back rounds.",
+   "Hinge at the hips with a soft knee bend and a flat back; do not lock the knees or bounce at the bottom.",
+   "Do not let the torso drop below parallel or lift with the lower back to finish the rep."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell good morning with the same tempo",
+  "Paused good morning with a 2 to 3 second hold at the bottom",
+  "Single leg barbell good morning"
+ ],
+ "regressions": [
+  "Good morning with an empty barbell or a broomstick",
+  "Seated good morning with the bar on the back",
+  "Glute bridge on the floor"
+ ],
+ "alternatives": [
+  "Romanian deadlift",
+  "Glute ham raise",
+  "Back extension on a hyperextension bench",
+  "Dumbbell hip hinge"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "lower back",
+  "hinge",
+  "posterior chain",
+  "barbell",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

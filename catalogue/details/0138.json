@@ -1,0 +1,168 @@
+{
+ "id": "0138",
+ "schema": "afitapp.movement/1",
+ "slug": "bottoms_up_0138",
+ "name": "Bottoms-up",
+ "aliases": [
+  "Bottom ups",
+  "Lying hip raise",
+  "Reverse crunch with hip lift"
+ ],
+ "summary": "A lying bodyweight core exercise where you curl the hips off the floor toward the chest, training the lower abs and hip flexors.",
+ "description": "You lie on your back and draw your knees toward your chest, then lift your hips off the floor so your lower back rounds and your knees move toward your head. It builds control of the lower abdominals and teaches the spine to flex under load. It suits beginners who can keep the lower back controlled, and it can be progressed with slower lowering or a pause at the top.",
+ "instructions": [
+  "Lie flat on your back with your legs extended and your arms by your sides, palms down.",
+  "Bend your knees and bring them toward your chest, keeping your feet off the floor.",
+  "Brace your abs, then lift your hips off the floor by curling your pelvis up toward your ribs.",
+  "Pause briefly at the top while keeping your knees bent and your thighs moving toward your chest.",
+  "Lower your hips slowly back to the floor without letting your feet or legs drop.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Curl the pelvis up rather than swinging the legs.",
+  "Keep the movement slow and controlled on the way down.",
+  "Exhale as the hips lift and press the lower back toward the floor."
+ ],
+ "common_mistakes": [
+  "Swinging the legs or using momentum to lift the hips.",
+  "Lifting the hips too high and losing control of the lower back.",
+  "Letting the lower back arch and the hips drop when lowering.",
+  "Holding the breath during the rep."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall, mainly the lower abs"
+  ],
+  "secondary": [
+   "the side abdominal muscles and the hip flexors at the front of the hip"
+  ],
+  "stabilizers": [
+   "the deep core muscle that wraps around the trunk like a belt"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.1,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Effort rises with slower lowering and a pause at the top. Load can be added with ankle weights.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.241
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current lower back pain or a history of disc problems, unless cleared by a professional",
+   "Hip flexor or groin strain",
+   "Recent abdominal or spinal surgery",
+   "Later stages of pregnancy, or any core exercise that causes pain, bulging or doming of the abdomen"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift the hips with the abs, not with momentum or a swing of the legs.",
+   "Keep the lower back in contact with the floor or only lift it as far as control allows.",
+   "Lower slowly rather than dropping the hips back down.",
+   "Stop if you feel pain in the lower back or neck, and do not pull on the neck with your hands."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Hold the top position for longer",
+  "Perform from a raised position on a bench or a hanging version from a pull up bar"
+ ],
+ "regressions": [
+  "Reduce the range by lifting the hips only a few centimetres off the floor",
+  "Perform a bent-knee version with the knees held closer to the chest",
+  "Use the dead bug or a reverse crunch"
+ ],
+ "alternatives": [
+  "reverse crunch",
+  "dead bug",
+  "lying leg raise",
+  "hanging leg raise",
+  "tuck crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "bodyweight",
+  "lower abs",
+  "floor exercise",
+  "calisthenics",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

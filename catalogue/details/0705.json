@@ -1,0 +1,176 @@
+{
+ "id": "0705",
+ "schema": "afitapp.movement/1",
+ "slug": "side_bridge_v_2_0705",
+ "name": "Side bridge v. 2",
+ "aliases": [
+  "Side plank",
+  "Forearm side plank",
+  "Side bridge"
+ ],
+ "summary": "A bodyweight side-lying hold on one forearm that trains the muscles along the side of the trunk to resist sideways bending.",
+ "description": "You lie on your side and lift your hips off the floor, supported by your forearm and the side of your foot, so your body forms one straight line. It is an isometric hold that builds side core strength and stability, which supports posture and everyday lifting. It suits most people once a basic plank feels comfortable, and it can be made easier by bending the bottom knee.",
+ "instructions": [
+  "Lie on your side with your legs extended and stacked, and place your forearm on the floor directly under your shoulder with the elbow bent at 90 degrees.",
+  "Brace your core and lift your hips off the floor.",
+  "Keep your body in one straight line from head to heels, with your hips neither sagging nor rolling forward.",
+  "Hold the position for the planned time while breathing steadily.",
+  "Lower your hips back to the floor with control.",
+  "Repeat on the other side."
+ ],
+ "cues": [
+  "Stack your shoulder over your elbow",
+  "Lift your hips so your body forms a straight line",
+  "Squeeze your side as if pulling your ribs toward your hip",
+  "Breathe steadily and do not hold your breath"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag toward the floor",
+  "Rolling the hips forward or backward",
+  "Shrugging the top shoulder toward the ear",
+  "Holding the breath during the hold"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "side_lying"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "quadratus_lumborum"
+  ],
+  "secondary": [
+   "gluteus_medius",
+   "abs"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "adductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles (obliques)",
+   "the deep side muscle of the lower back (quadratus lumborum)"
+  ],
+  "secondary": [
+   "the hip muscle on the side of the hip (gluteus medius)",
+   "the front abdominal muscles"
+  ],
+  "stabilizers": [
+   "the muscles around the shoulder blade and shoulder joint (rotator cuff)",
+   "the inner thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, abdominal, back exercises",
+  "rep_seconds": 4.4,
+  "basis": "per_minute",
+  "notes": "Timed isometric hold, so calories are counted by minutes held. Body weight only. Effort rises with longer holds and with the top leg lifted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 45,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder injury or pain when bearing weight on the arm",
+   "Elbow or wrist injury that makes leaning on the forearm painful",
+   "Recent abdominal or hernia surgery, until cleared by a doctor or physiotherapist",
+   "Anyone with a history of back problems should start with the knees bent and ask a professional first if pain occurs"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to feet; do not let the hips sag or pike upward.",
+   "Stack the feet or the legs so the body does not rotate forward or back.",
+   "Stop if sharp pain appears in the shoulder, elbow or lower back.",
+   "Breathe steadily during the hold rather than holding your breath.",
+   "Switch sides evenly so both obliques get the same work."
+  ]
+ },
+ "progressions": [
+  "Lift the top leg off the bottom leg while holding the position",
+  "Side bridge with hip dips, lowering and raising the hips",
+  "Hold the position with the top arm reaching overhead",
+  "Side bridge with a weight plate or dumbbell resting on the top hip",
+  "Side bridge with feet on a stability ball or raised surface"
+ ],
+ "regressions": [
+  "Side bridge with the bottom knee bent and the foot on the floor",
+  "Side plank supported on the hand with the forearm off the floor",
+  "Shorter holds of 10 to 15 seconds with rest between sides",
+  "Side bridge with the top hand on the hip for balance"
+ ],
+ "alternatives": [
+  "Copenhagen plank",
+  "Suitcase carry",
+  "Pallof press",
+  "Side plank with hip abduction",
+  "Bird dog"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "obliques",
+  "side plank",
+  "isometric",
+  "bodyweight",
+  "abs",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

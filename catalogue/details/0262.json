@@ -1,0 +1,166 @@
+{
+ "id": "0262",
+ "schema": "afitapp.movement/1",
+ "slug": "cross_body_crunch_0262",
+ "name": "Cross body crunch",
+ "aliases": [
+  "Cross crunch",
+  "Bicycle crunch",
+  "Oblique crunch"
+ ],
+ "summary": "A supine crunch with a rotation that brings one elbow toward the opposite knee, training the abs and obliques.",
+ "description": "You lie on your back and lift your upper body while twisting so one elbow moves toward the opposite knee. It builds trunk flexion and rotational control in the abdominal wall. It suits people who want to add a rotational ab exercise to a basic routine, and the movement can be scaled by slowing the pace or shortening the range.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Place your hands lightly behind your head with elbows pointing outwards.",
+  "Brace your abs and lift your shoulder blades off the floor while twisting to bring one elbow toward the opposite knee.",
+  "Pause briefly at the top while keeping your lower back in contact with the floor.",
+  "Lower your upper body slowly back to the start.",
+  "Repeat on the other side and continue for the set number of repetitions."
+ ],
+ "cues": [
+  "Rotate from the ribcage, not the neck",
+  "Keep the lower back gently pressed toward the floor",
+  "Lower with control"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck with the hands",
+  "Rushing the reps and using momentum",
+  "Letting the lower back arch off the floor"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "obliques"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "abs",
+   "obliques"
+  ],
+  "secondary": [
+   "hip flexors"
+  ],
+  "stabilizers": [
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general (sit-ups, crunches)",
+  "rep_seconds": 4.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Count each side as one rep. Slower tempo and pauses at the top lower the total burn per minute, while faster sets raise it. No added load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.357
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Neck pain or recent neck injury",
+   "Lower back pain or disc problems",
+   "Recent abdominal surgery or a known abdominal hernia",
+   "Pregnancy, without advice from a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your hands light behind the head and do not pull on your neck to lift.",
+   "Lift with your abs, not your neck, and keep your chin slightly tucked.",
+   "Keep your lower back in contact with the floor if it tends to arch, and shorten the range if needed.",
+   "Breathe out as you rotate up and keep the movement slow and controlled."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate or medicine ball on the chest while you crunch",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Cross the arms over the chest instead of holding the head",
+  "Lift only the shoulders off the floor with a smaller range",
+  "Keep the feet on a bench or chair to reduce the work of the hip flexors"
+ ],
+ "alternatives": [
+  "bicycle crunch",
+  "reverse crunch",
+  "russian twist",
+  "side plank with hip dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "bodyweight",
+  "beginner",
+  "crunch",
+  "rotation"
+ ],
+ "source": "exercise-library"
+}

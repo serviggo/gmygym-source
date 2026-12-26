@@ -1,0 +1,182 @@
+{
+ "id": "0201",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_pushdown_0201",
+ "name": "Cable pushdown",
+ "aliases": [
+  "Triceps pushdown",
+  "Straight bar pushdown",
+  "High cable triceps pushdown"
+ ],
+ "summary": "A cable isolation exercise where you push a bar down from chest height to straighten the elbows, training the triceps.",
+ "description": "The cable pushdown is a classic triceps isolation movement done on a high pulley with a straight bar. You keep the upper arms still at your sides while the forearms press the bar down until the elbows lock out, then control its return. It suits lifters of any level who want direct triceps work with steady tension and low joint stress.",
+ "instructions": [
+  "Attach a straight bar to the high pulley of a cable machine and set a suitable weight.",
+  "Stand facing the machine with feet shoulder-width apart and a slight bend in your knees.",
+  "Grasp the bar with an overhand grip, hands about shoulder-width apart.",
+  "Tuck your elbows close to your sides and keep your upper arms still.",
+  "Exhale and push the bar down until your elbows are fully straightened.",
+  "Pause briefly, then inhale and slowly let the bar rise back to the starting position.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Pin your elbows to your ribs",
+  "Move only from the elbow",
+  "Squeeze the triceps at the bottom",
+  "Let the bar rise under control"
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift forward or flare out, which turns the press into a shoulder movement",
+  "Leaning the torso forward to swing the weight down",
+  "Stopping short of full elbow extension",
+  "Releasing the bar quickly on the way up instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights or resistance machines",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier load, slower lowering, and shorter rest. Light loads with quick reps sit near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.423,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.351,
+   "per_minute": 6.58
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow tendinopathy or pain at the elbow, ask a professional first",
+   "Shoulder impingement or pain when the arms are overhead, ask a professional first",
+   "Recent elbow or wrist injury until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows pinned to the sides and do not let them drift forward or flare out.",
+   "Do not lean your upper body into the push. Use the triceps, not momentum.",
+   "Keep wrists straight and avoid bending them back under load.",
+   "Stop before the elbows snap into a hard lockout, and control the return up to the start.",
+   "Choose a load you can control with good form, and reduce weight if the elbows ache."
+  ]
+ },
+ "progressions": [
+  "Single arm cable pushdown",
+  "Rope attachment cable pushdown with the hands apart at the bottom",
+  "Pushdown with a slower lowering tempo, such as 3 seconds down"
+ ],
+ "regressions": [
+  "Resistance band pushdown with the band anchored high",
+  "Cable pushdown with a lighter load and shorter range",
+  "Supported pushdown with the body leaning slightly forward for stability"
+ ],
+ "alternatives": [
+  "Rope cable pushdown",
+  "Resistance band pushdown",
+  "Close grip bench press",
+  "Dumbbell overhead triceps extension",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "pushdown",
+  "arms",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

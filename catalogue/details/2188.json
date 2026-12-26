@@ -1,0 +1,185 @@
+{
+ "id": "2188",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_triceps_extension_2188",
+ "name": "Dumbbell seated triceps extension",
+ "aliases": [
+  "Seated dumbbell overhead triceps extension",
+  "Dumbbell overhead triceps extension",
+  "Seated overhead dumbbell extension"
+ ],
+ "summary": "A seated overhead elbow extension with one dumbbell that works the triceps on the back of the upper arms.",
+ "description": "You hold one dumbbell with both hands overhead while seated, then bend the elbows to lower the weight behind the head and straighten the arms to lift it again. The movement loads the triceps in a stretched position, which builds the muscle at the back of the upper arm. It suits lifters at any level who want targeted triceps work, and the load should be kept moderate to protect the elbows and shoulders.",
+ "instructions": [
+  "Sit on a bench with your back straight and feet flat on the floor.",
+  "Hold one dumbbell with both hands, with the inner plate end cupped in your palms.",
+  "Press the dumbbell overhead and straighten your arms so the weight sits above your head.",
+  "Keep your upper arms close to your ears and bend your elbows to lower the dumbbell behind your head.",
+  "Pause briefly at the bottom, then straighten your elbows to return the dumbbell overhead.",
+  "Repeat for the desired number of repetitions, then rack or lower the dumbbell under control."
+ ],
+ "cues": [
+  "Keep your upper arms still and close to your head.",
+  "Move only at the elbows.",
+  "Lower slowly and feel a stretch in the triceps.",
+  "Brace your core and keep your back against the pad."
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide instead of keeping them pointed forward.",
+  "Swinging the torso or arching the lower back to move the weight.",
+  "Lowering the dumbbell too far and stressing the elbows or shoulders.",
+  "Using a load that is too heavy and losing control of the descent."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arms"
+  ],
+  "secondary": [
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the muscles of the midsection"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting (free weight, power lifting, body building), light or moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Counted per repetition. A heavier dumbbell or slower lowering raises the total cost somewhat. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.376,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.291,
+   "per_minute": 4.36
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder pain or injury, especially with overhead movement",
+   "Elbow pain, tendinitis or recent elbow surgery",
+   "Recent neck or back problems that make sitting upright with the arms overhead uncomfortable",
+   "Anyone with a history of shoulder impingement should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light to moderate dumbbell and build up slowly, since the elbows take a lot of load at the bottom of the movement",
+   "Keep the upper arms close to the head and the elbows pointing up, not flaring out to the sides",
+   "Lower only as far as you can control without elbow pain",
+   "Keep your back against the bench and avoid arching the lower back to finish the rep",
+   "Grip the dumbbell firmly with both hands and keep your wrists straight to avoid dropping it onto your head",
+   "Lower the weight slowly and do not bounce it at the bottom"
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same controlled tempo",
+  "Slower lowering phase, such as a 4 to 5 second descent",
+  "Single-arm seated overhead extension with a dumbbell",
+  "Pauses at the stretched position at the bottom of each rep"
+ ],
+ "regressions": [
+  "Lighter dumbbell",
+  "Shorter range of motion, lowering only until the elbows feel comfortable",
+  "Seated overhead extension with the back supported against an upright bench",
+  "Cable overhead triceps extension with a light load"
+ ],
+ "alternatives": [
+  "Cable overhead triceps extension",
+  "EZ bar overhead triceps extension",
+  "Lying triceps extension with a dumbbell or EZ bar",
+  "Close grip bench press",
+  "Triceps pushdown on a cable machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "upper arms",
+  "overhead extension",
+  "dumbbell",
+  "seated",
+  "isolation",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

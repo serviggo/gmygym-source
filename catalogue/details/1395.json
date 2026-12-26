@@ -1,0 +1,163 @@
+{
+ "id": "1395",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_seated_one_leg_calf_raise_1395",
+ "name": "Smith seated one leg calf raise",
+ "aliases": [
+  "Seated one leg smith calf raise",
+  "Single leg seated smith machine calf raise"
+ ],
+ "summary": "A seated single-leg calf raise performed on a Smith machine that targets the soleus.",
+ "description": "You sit on a Smith machine with the bar resting across the thigh of the working leg while the other leg stays off the footrest. You raise and lower the heel through the calf, with the knee bent to shift the load toward the soleus. It suits lifters who want to build lower leg strength and size, and it is easy to load in controlled steps.",
+ "instructions": [
+  "Sit on the machine with your back against the pad and the bar resting on the thigh of the working leg.",
+  "Place the ball of the working foot on the footrest and keep the other leg off the footrest.",
+  "Lift your heel as high as you can by contracting the calf muscles.",
+  "Pause briefly at the top.",
+  "Lower your heel slowly back to the starting position.",
+  "Complete the set, then switch legs and repeat."
+ ],
+ "cues": [
+  "Keep the knee bent throughout",
+  "Pause at the top",
+  "Lower the heel slowly under control"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of stretching under control",
+  "Rocking the torso or hips to lift the weight",
+  "Lifting with the toes rather than through the full ankle motion"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "soleus"
+  ],
+  "secondary": [
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "hamstrings"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the flat deep calf muscle under the larger calf"
+  ],
+  "secondary": [
+   "the main calf muscle at the back of the lower leg"
+  ],
+  "stabilizers": [
+   "the muscles at the back of the thigh"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort (general)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per rep on each leg. Cost rises with added load and slower tempo, and a one-leg version is lighter than a two-leg seated raise at the same weight.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.243
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury, until cleared by a physiotherapist or doctor",
+   "Knee pain when the knee is bent under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the knee bent at the pad throughout, so the soleus does the work.",
+   "Lower the heel slowly and avoid bouncing at the bottom.",
+   "Set the pad so the load sits on the ball of the foot, not the toes or the edge of the footrest.",
+   "Stop if you feel sharp pain in the calf or Achilles tendon.",
+   "Use a light load first and build up gradually."
+  ]
+ },
+ "progressions": [
+  "Add load on the pad in small steps",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a 2 second pause at the top with the heel fully raised",
+  "Use a partial range with the heel dropping below the footrest edge for a deeper stretch"
+ ],
+ "regressions": [
+  "Seated two-leg calf raise on the same machine",
+  "Standing one-leg calf raise holding a wall or rack for balance",
+  "Two-leg standing calf raise on a step"
+ ],
+ "alternatives": [
+  "Seated two-leg calf raise",
+  "Standing one-leg calf raise on a step",
+  "Standing calf raise on leg press",
+  "Donkey calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "soleus",
+  "seated",
+  "one leg",
+  "isolation",
+  "smith machine",
+  "calf raise",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

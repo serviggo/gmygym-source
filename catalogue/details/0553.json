@@ -1,0 +1,186 @@
+{
+ "id": "0553",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_two_arm_military_press_0553",
+ "name": "Kettlebell two arm military press",
+ "aliases": [
+  "Two kettlebell overhead press",
+  "Standing kettlebell shoulder press",
+  "Double kettlebell military press"
+ ],
+ "summary": "A standing overhead press done with a kettlebell in each hand, which trains the shoulders and triceps while the core keeps the body steady.",
+ "description": "You stand and press one kettlebell in each hand from shoulder height straight overhead, then lower them under control. It builds shoulder and triceps strength and teaches you to press with both arms working together. It suits lifters who already have some pressing experience and can keep a braced trunk, and it can be scaled by choosing lighter bells.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a kettlebell in each hand at shoulder height, palms facing forward.",
+  "Brace your core and squeeze your glutes so your ribs stay down and your trunk does not arch.",
+  "Press both kettlebells overhead together until your arms are fully extended.",
+  "Pause briefly at the top with the bells over your shoulders.",
+  "Lower the kettlebells slowly back to shoulder height under control.",
+  "Repeat for the planned number of repetitions, then set the bells down safely."
+ ],
+ "cues": [
+  "Brace the core before you press",
+  "Move the bells in a straight line over your shoulders",
+  "Keep the ribs down and avoid leaning back",
+  "Lower slowly and control the bells the whole way"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to push the bells up",
+  "Letting the bells drift forward or away from the shoulders",
+  "Using leg drive or a lean instead of shoulder strength",
+  "Lowering the bells quickly and losing control at the shoulder"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper back muscles"
+  ],
+  "stabilizers": [
+   "core",
+   "shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell)",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Two kettlebells add load and make the set harder to hold steady, so effort rises with bell weight. Pauses at the top and rest between sets lower the average cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 12,
+   "travel_m": 0.726,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.448,
+   "per_minute": 8.15
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff or shoulder injury: ask a physiotherapist or doctor first",
+   "Recent elbow or wrist injury",
+   "Uncontrolled high blood pressure: check with a doctor before lifting heavy overhead"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep wrists straight and stacked over the elbows so the bells do not tip the wrist back.",
+   "Brace the core and keep ribs down so the lower back does not arch as the bells go overhead.",
+   "Choose bells you can press with strict form for every rep; swinging or leaning means the weight is too heavy.",
+   "Lower the bells under control to shoulder height rather than letting them drop.",
+   "Keep the bells clear of the forehead and face on the way up."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebells",
+  "Single arm kettlebell press",
+  "Alternating kettlebell press",
+  "Half kneeling kettlebell press"
+ ],
+ "regressions": [
+  "Single kettlebell press with the other hand holding a rack position",
+  "Lighter kettlebells",
+  "Seated kettlebell press with back support"
+ ],
+ "alternatives": [
+  "Dumbbell shoulder press",
+  "Landmine press",
+  "Barbell overhead press",
+  "Arnold press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "overhead press",
+  "military press",
+  "shoulders",
+  "delts",
+  "triceps",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,184 @@
+{
+ "id": "0211",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_russian_twists_on_stability_ball_0211",
+ "name": "Cable russian twists (on stability ball)",
+ "aliases": [
+  "Seated cable russian twist",
+  "Cable twist on stability ball"
+ ],
+ "summary": "A seated rotation exercise where you turn a cable handle from hip to hip while balanced on a stability ball, training the obliques and trunk.",
+ "description": "You sit on a stability ball and hold a cable handle out in front of you, then rotate your torso side to side, bringing the handle toward each hip. The movement builds rotational strength in the obliques and trains the abs and lower back to resist unwanted motion. Because the ball is unstable, it also works balance, so it suits people who already have solid core control and can keep the spine steady under load.",
+ "instructions": [
+  "Sit on a stability ball with your feet flat on the floor and your knees bent to about 90 degrees.",
+  "Hold the cable handle with both hands and extend your arms straight out in front of your chest.",
+  "Lean back slightly, keeping your back straight and your core braced.",
+  "Rotate your torso to the right, bringing the handle toward your right hip.",
+  "Pause briefly, then rotate to the left, bringing the handle toward your left hip.",
+  "Keep alternating sides for the set's target number of repetitions, then return to the start and lower the weight under control."
+ ],
+ "cues": [
+  "Turn from the ribcage, not the arms.",
+  "Keep your hips still and your feet planted.",
+  "Brace your core before each twist.",
+  "Move slowly enough to stay balanced on the ball."
+ ],
+ "common_mistakes": [
+  "Swinging the weight and using momentum instead of the obliques.",
+  "Letting the hips or knees drift as you twist.",
+  "Arching the lower back when leaning back on the ball.",
+  "Using a weight too heavy to control while balancing."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side waist muscles (obliques)"
+  ],
+  "secondary": [
+   "Front abdominal muscles",
+   "Lower back muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscle that wraps around the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Counted per twist, alternating sides. Cost rises with a heavier cable load and with the extra effort of balancing on the ball. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.355,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.326,
+   "per_minute": 6.11
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or injury",
+   "Recent abdominal or spinal surgery",
+   "Balance or vestibular disorders",
+   "Pregnancy, unless cleared by a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the load light at first so the twist comes from the torso and not from pulling the cable.",
+   "Do not round or overextend the lower back while leaning back.",
+   "Keep both feet planted and the ball steady; stop if you feel unsteady.",
+   "Rotate through the torso and hips together, slowly, rather than snapping from side to side."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load gradually while keeping good form.",
+  "Lift both feet off the floor to add balance demand.",
+  "Pause for two seconds at each hip before twisting back.",
+  "Hold the handle with arms fully extended for a longer set."
+ ],
+ "regressions": [
+  "Sit on a bench or the floor instead of the stability ball.",
+  "Use a lighter cable load or no load, holding a light weight in both hands.",
+  "Reduce the lean back and keep a shorter range of rotation."
+ ],
+ "alternatives": [
+  "Seated cable woodchop",
+  "Standing cable woodchop",
+  "Medicine ball russian twist",
+  "Bench russian twist",
+  "Pallof press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "obliques",
+  "abs",
+  "core",
+  "rotation",
+  "stability ball",
+  "cable",
+  "balance",
+  "waist"
+ ],
+ "source": "exercise-library"
+}

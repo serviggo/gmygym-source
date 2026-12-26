@@ -1,0 +1,188 @@
+{
+ "id": "2470",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_on_floor_rear_delt_raise_2470",
+ "name": "Dumbbell lying on floor rear delt raise",
+ "aliases": [
+  "Prone rear delt raise",
+  "Lying rear delt fly",
+  "Face down rear delt raise"
+ ],
+ "summary": "A face-down raise with dumbbells that works the rear shoulders and upper back.",
+ "description": "You lie face down on the floor and lift light dumbbells out to the sides, moving your arms in a wide arc. It builds the rear deltoids and the muscles between the shoulder blades, which support posture and balance the pressing work of the chest and front shoulders. It suits anyone who wants to strengthen the back of the shoulders with little equipment, and the light loads make it a good choice for beginners.",
+ "instructions": [
+  "Lie face down on the floor with a dumbbell in each hand, palms facing each other.",
+  "Extend your arms straight out in front of you with a slight bend in the elbows.",
+  "Lift your arms up and out to the sides, squeezing your shoulder blades together.",
+  "Pause briefly at the top of the movement.",
+  "Lower your arms slowly back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead with the elbows and keep the bend fixed",
+  "Lift to shoulder height, no higher",
+  "Squeeze the shoulder blades together at the top",
+  "Lower slowly, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the weights up with momentum",
+  "Lifting the arms above shoulder height",
+  "Shrugging the shoulders toward the ears",
+  "Bending the elbows more as the set goes on",
+  "Lifting the head and neck instead of keeping them relaxed"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "lower_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the shoulders"
+  ],
+  "secondary": [
+   "middle of the upper back",
+   "muscles between the shoulder blades"
+  ],
+  "stabilizers": [
+   "deep shoulder rotator muscles",
+   "lower part of the shoulder blade muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light dumbbells and a slow controlled pace keep the cost low. Heavier load or faster reps raise it somewhat, but the movement stays light overall.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.232,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.265,
+   "per_minute": 4.67
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "neck"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or neck injury, until cleared by a professional",
+   "Lower back pain: keep the lift small and avoid arching the back",
+   "Anyone with a history of shoulder impingement should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells. Heavy weight here strains the shoulders and upper back more than it builds the rear delts.",
+   "Keep the movement slow and controlled. Do not swing the arms or use momentum.",
+   "Keep the elbows slightly bent and avoid shrugging the shoulders toward the ears.",
+   "Look down at the floor with the neck relaxed to avoid neck strain.",
+   "Stop if you feel sharp pain in the shoulder or joint pain rather than muscle burn."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Perform the raise on an incline bench set to a low angle",
+  "Switch to a cable reverse fly or seated rear delt fly",
+  "Add a short isometric hold at the top of each rep"
+ ],
+ "regressions": [
+  "Use very light dumbbells or no weight",
+  "Perform the raise with a resistance band instead of dumbbells",
+  "Shorten the range of motion and lift only to shoulder height"
+ ],
+ "alternatives": [
+  "reverse pec deck fly",
+  "face pull with cable or band",
+  "bent over dumbbell rear delt raise",
+  "band pull apart",
+  "seated rear delt fly"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rear delts",
+  "shoulders",
+  "upper back",
+  "prone",
+  "isolation",
+  "dumbbell",
+  "beginner",
+  "posture",
+  "low impact",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

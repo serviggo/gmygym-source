@@ -1,0 +1,176 @@
+{
+ "id": "0663",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_medicine_ball_0663",
+ "name": "Push-up medicine ball",
+ "aliases": [
+  "Medicine ball push-up",
+  "Push-up on medicine ball",
+  "Medicine ball hand push-up"
+ ],
+ "summary": "A push-up performed with the hands resting on a medicine ball, which trains the chest and arms while adding core and shoulder stability demands.",
+ "description": "You lower and press your body from a high plank with your hands on a medicine ball instead of the floor. The ball rolls and shifts slightly, so your core and shoulders must work harder to keep the body steady. It suits people who already perform standard push-ups well and want a greater stability challenge, but it is not a beginner exercise.",
+ "instructions": [
+  "Place a medicine ball on the floor and set your hands on top of it, shoulder-width apart.",
+  "Step your feet back into a high plank with your body in a straight line from head to heels.",
+  "Brace your core and bend your elbows to lower your chest towards the ball, keeping your back flat.",
+  "Press through your palms to straighten your arms and return to the starting plank.",
+  "Repeat for the set, keeping the ball controlled throughout."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Lower slowly and control the ball under your hands",
+  "Press the floor away from you as you push up",
+  "Keep your elbows at about 45 degrees from your torso"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up during the rep",
+  "Rolling the ball too far forward or back instead of keeping hands centred",
+  "Flaring the elbows out wide, which strains the shoulders",
+  "Rushing the reps so the ball moves unpredictably"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "serratus"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "muscles along the side of the ribs"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side waist muscles",
+   "deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "medicine_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Load is body weight. The unstable ball adds core and shoulder work, so effort runs higher than a floor push-up at the same pace. Calories rise with extra reps and slower lowering.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent wrist, elbow or shoulder injury without clearance from a professional",
+   "Shoulder pain when pressing the body up",
+   "Anyone with uncontrolled high blood pressure should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Place the ball on a non-slip floor and keep it from rolling before you start.",
+   "Keep the ball under the centre of your hands and do not let it shift sideways.",
+   "Keep your back straight and your hips in line with your body; do not sag or pike.",
+   "Stop if the ball slips or you feel sharp pain in the wrists or shoulders."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 3 or 4 seconds",
+  "Raise the feet on a bench to load the upper chest and shoulders",
+  "Wear a weight vest"
+ ],
+ "regressions": [
+  "Hands on a bench or sturdy box instead of the ball",
+  "Incline push-up with hands on a raised surface",
+  "Wall push-up"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Incline push-up",
+  "Dumbbell chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "push-up",
+  "medicine ball",
+  "core stability",
+  "bodyweight",
+  "calisthenics",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

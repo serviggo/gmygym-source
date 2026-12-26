@@ -1,0 +1,179 @@
+{
+ "id": "1636",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_overhead_curl_1636",
+ "name": "Cable overhead curl",
+ "aliases": [
+  "High pulley overhead curl",
+  "Overhead cable curl",
+  "Cable high curl"
+ ],
+ "summary": "A short-range curl done with a cable set high, with the arms held overhead, that trains the biceps.",
+ "description": "The cable overhead curl is a biceps isolation exercise. The cable is set high, so the arms start raised above the head and the bar is curled down toward the forehead. Because the range of motion is short and the upper arms stay still, the work stays on the elbow. It suits lifters who want steady tension on the biceps and a variation to standard curls.",
+ "instructions": [
+  "Attach a straight bar to a high pulley on a cable machine.",
+  "Stand facing the machine with your feet shoulder-width apart.",
+  "Grasp the bar with an underhand grip, hands shoulder-width apart.",
+  "Raise the bar so your arms are overhead with your upper arms close to your head.",
+  "Curl the bar down toward your forehead while your upper arms stay still.",
+  "Pause briefly at the bottom and squeeze your biceps.",
+  "Slowly return the bar to the start until your arms are fully extended."
+ ],
+ "cues": [
+  "Keep your upper arms still.",
+  "Curl with the biceps, not the shoulders.",
+  "Lower slowly under control."
+ ],
+ "common_mistakes": [
+  "Swinging the torso to move the weight.",
+  "Letting the elbows drift forward or flare out.",
+  "Returning the bar too fast and losing tension."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The biceps on the front of the upper arm, which bend the elbow"
+  ],
+  "secondary": [
+   "The brachialis under the biceps, and the forearm muscles that grip the bar"
+  ],
+  "stabilizers": [
+   "The front of the shoulder, which keeps the upper arms in place"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights or machines",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and slower tempo. Light loads and short sets give a low energy cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.217,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.288,
+   "per_minute": 5.08
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy, until cleared by a professional",
+   "Elbow or shoulder pain during overhead lifting, until assessed"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep upper arms still and pinned near the head; do not swing the body or push the shoulders forward to move the bar.",
+   "Use a weight that lets you control the lowering phase.",
+   "Stop the curl short of forceful lockout at the bottom to protect the elbows.",
+   "Keep wrists straight and avoid bending them back under load."
+  ]
+ },
+ "progressions": [
+  "Single-arm cable overhead curl",
+  "Slower tempo such as 3-second lowering with a 2-second pause",
+  "Heavier cable load with the same rep range",
+  "Add a pause at the top of each rep"
+ ],
+ "regressions": [
+  "Lighter cable load",
+  "Dumbbell overhead curl with both hands",
+  "Partial range of motion with a shorter bottom position"
+ ],
+ "alternatives": [
+  "Cable curl with a straight bar at the hips",
+  "Dumbbell hammer curl",
+  "Incline dumbbell curl",
+  "Preacher curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "cable",
+  "isolation",
+  "strength",
+  "upper arms",
+  "overhead"
+ ],
+ "source": "exercise-library"
+}

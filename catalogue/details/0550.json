@@ -1,0 +1,204 @@
+{
+ "id": "0550",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_thruster_0550",
+ "name": "Kettlebell thruster",
+ "aliases": [
+  "KB thruster",
+  "Kettlebell front squat to press",
+  "Squat and press"
+ ],
+ "summary": "A kettlebell held at the chest is squatted down and then driven up and pressed overhead in one smooth motion, training the legs, glutes and shoulders together.",
+ "description": "The kettlebell thruster links a front squat to an overhead press, so the legs drive the weight up and the shoulders finish it overhead. It builds full body strength and conditioning with a single weight and suits anyone who has learned a basic squat and overhead press with light weight. Beginners should start with a light kettlebell and focus on a steady, controlled rhythm before adding speed.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and hold a kettlebell at your chest with both hands, elbows tucked down and the bell resting against your upper chest.",
+  "Brace your core, keep your chest up and sit down into a squat by bending the knees and pushing the hips back until your thighs are at or near parallel.",
+  "Drive through your whole foot, especially your heels, to stand up quickly.",
+  "As you stand, press the kettlebell straight up overhead so it finishes over the middle of your shoulders.",
+  "Lock out your arms at the top with the bell stacked over your shoulders and your ribs down.",
+  "Lower the bell back to the chest and let the next squat start straight away, then repeat for the set."
+ ],
+ "cues": [
+  "Keep the bell close to your chest on the way down.",
+  "Drive up through the heels and let the press follow the legs.",
+  "Finish with the bell stacked over the shoulders and the ribs down.",
+  "Breathe in on the way down and brace before you stand."
+ ],
+ "common_mistakes": [
+  "Letting the elbows drop, which makes the bell hard to hold at the chest and strains the wrists.",
+  "Leaning the torso forward or arching the lower back during the squat.",
+  "Pressing before the legs have finished standing up, which turns the rep into a push press.",
+  "Letting the bell swing out in front or the arms bend at the top rather than locking out."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "squat",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes",
+   "delts"
+  ],
+  "secondary": [
+   "triceps",
+   "hamstrings",
+   "core"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "thigh muscles",
+   "buttock muscles",
+   "shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "back of the thigh",
+   "core muscles around the middle"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "lower back muscles",
+   "shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "shoulders",
+  "arms",
+  "core",
+  "full_body"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "Weight lifting, vigorous effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Cost rises with kettlebell weight and with faster reps. Heavier or double-bell versions cost more per rep. Rest between sets is not counted.",
+  "met_base": 5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 1.182,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.632,
+   "per_minute": 8.43
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "knees",
+   "lower_back",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Knee pain or recent knee surgery",
+   "Current or recent low back injury",
+   "Uncontrolled high blood pressure",
+   "Anyone new to overhead pressing or squatting should first learn each part separately"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a bell you can press overhead with strict form for the whole set; if the back arches or the bell crashes down, go lighter.",
+   "Keep the chest up and the back neutral through the squat, and keep the bell close to the body on the way up.",
+   "Keep wrists straight and stacked over the forearm at the top, and do not let the bell rest on the forearm or wrist.",
+   "Drive through the heels to stand, and do not bounce out of the bottom of the squat.",
+   "Lower the bell under control to the chest, and stop the set before form breaks down."
+  ]
+ },
+ "progressions": [
+  "Move to a heavier kettlebell once every rep is smooth and controlled",
+  "Use a double kettlebell thruster with one bell in each hand",
+  "Add a brief pause at the bottom of each squat",
+  "Add a pause at the top to build overhead stability"
+ ],
+ "regressions": [
+  "Goblet squat followed by a separate overhead press with a lighter bell",
+  "Thruster with a light bell or an empty-hand version for practice",
+  "Dumbbell thruster with lighter weights",
+  "Thruster to a box to control depth"
+ ],
+ "alternatives": [
+  "Dumbbell thruster",
+  "Barbell front squat to push press",
+  "Kettlebell goblet squat",
+  "Dumbbell overhead press",
+  "Barbell push press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "full body",
+  "legs",
+  "shoulders",
+  "kettlebell",
+  "squat",
+  "overhead press",
+  "conditioning",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

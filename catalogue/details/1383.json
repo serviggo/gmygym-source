@@ -1,0 +1,175 @@
+{
+ "id": "1383",
+ "schema": "afitapp.movement/1",
+ "slug": "hack_calf_raise_1383",
+ "name": "Hack calf raise",
+ "aliases": [
+  "Hack machine calf raise",
+  "Machine calf raise",
+  "Sled calf raise"
+ ],
+ "summary": "A standing calf raise on a hack machine that loads the calves by pushing the body up onto the balls of the feet.",
+ "description": "You stand on a angled platform with the shoulders braced under pads and raise your heels against a supported load. The machine keeps the body steady so the calves do the work. It suits anyone building calf size and strength, and it allows heavy, controlled loading.",
+ "instructions": [
+  "Set the machine to a comfortable starting load and place your shoulders under the pads.",
+  "Stand with the balls of your feet on the platform and your heels hanging off the edge.",
+  "Hold the handles for balance and keep your legs straight.",
+  "Push through the balls of your feet and raise your heels as high as you can.",
+  "Pause briefly at the top, then slowly lower your heels below the platform until you feel a stretch."
+ ],
+ "cues": [
+  "Pause at the top for a moment",
+  "Lower slowly until the calves stretch",
+  "Keep the knees straight but not locked",
+  "Push through the big toe and balls of the feet"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the stretch",
+  "Cutting the range short by not lowering the heels",
+  "Letting the knees bend and the load shift to the thighs",
+  "Rising onto the toes too quickly with momentum"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calf muscles"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "calf_raise"
+  ],
+  "optional": [],
+  "other": [
+   "hack machine"
+  ]
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the sled. Slow lowering and the top pause add time under tension but little extra calorie burn.",
+  "met_base": 3,
+  "load": {
+   "equipment": "hack_squat",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.034,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.239,
+   "per_minute": 3.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury, until cleared by a physiotherapist or doctor",
+   "Knee pain under load",
+   "Anyone with balance problems who cannot hold the handles steadily"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light load and build up gradually.",
+   "Keep the knees soft and the back flat against the pad throughout.",
+   "Lower the heels fully under control, below the platform edge, without bouncing at the bottom.",
+   "Push through the balls of the feet and do not let the toes roll inward or outward.",
+   "Check that the safety stops are set before loading the sled and step off the platform before releasing the stops."
+  ]
+ },
+ "progressions": [
+  "Single leg hack calf raise",
+  "Longer pause at the top and a slower lowering phase",
+  "Add load in small steps"
+ ],
+ "regressions": [
+  "Standing calf raise with body weight on a step",
+  "Seated calf raise with a light load",
+  "Hold a wall or rail for balance while doing the raise with less load"
+ ],
+ "alternatives": [
+  "Seated calf raise",
+  "Standing calf raise machine",
+  "Leg press calf raise",
+  "Single leg calf raise on a step"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "strength",
+  "machine",
+  "lower legs",
+  "isolation",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

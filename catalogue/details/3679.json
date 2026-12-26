@@ -1,0 +1,171 @@
+{
+ "id": "3679",
+ "schema": "afitapp.movement/1",
+ "slug": "sit_up_with_arms_on_chest_3679",
+ "name": "Sit-up with arms on chest",
+ "aliases": [
+  "Crunch sit-up",
+  "Arms-crossed sit-up",
+  "Bent-knee sit-up"
+ ],
+ "summary": "A bodyweight sit-up done with the arms crossed on the chest that trains the abs and hip flexors.",
+ "description": "Lie on your back with your knees bent and feet flat, then curl your upper body up toward your knees and lower it under control. Crossing the arms on the chest removes any pull from the hands, so the abs and hip flexors do the work. It suits anyone building trunk strength who can lie down and get up from the floor without strain.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Cross your arms over your chest, with your hands resting near your shoulders.",
+  "Brace your abs and lift your upper body off the floor toward your knees.",
+  "Pause briefly at the top with your torso fully upright.",
+  "Lower your upper body slowly back to the floor under control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead with the chest, not the head",
+  "Keep the feet anchored flat",
+  "Exhale as you rise"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head",
+  "Letting the feet lift off the floor",
+  "Using momentum to bounce up",
+  "Stopping only partway up without fully lowering"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "obliques",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front stomach muscles",
+   "Front stomach muscles"
+  ],
+  "secondary": [
+   "Hip front muscles",
+   "Deep hip flexor muscles"
+  ],
+  "stabilizers": [
+   "Side waist muscles",
+   "Deep belly wrap muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, moderate, light or no weight (e.g., push-ups, sit-ups)",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the figure is the load. Holding a weight plate or wearing a weight vest raises the cost. Faster, vigorous sets move the MET toward the high value.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Recent or current lower back or neck injury",
+   "Abdominal hernia",
+   "Hip flexor strain",
+   "Diastasis recti or pregnancy without clearance from a doctor or physiotherapist"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the chin slightly tucked and do not pull on the neck with the hands.",
+   "Lift with the abs, not by swinging or jerking the upper body.",
+   "Exhale as you lift and keep the lower back in control on the way down.",
+   "Stop if you feel sharp pain in the lower back or neck."
+  ]
+ },
+ "progressions": [
+  "Sit-up holding a weight plate or dumbbell on the chest",
+  "Decline sit-up on a decline bench",
+  "Weighted sit-up with a weight vest",
+  "Sit-up with a rotation at the top"
+ ],
+ "regressions": [
+  "Crunch with the shoulders lifted only partly off the floor",
+  "Heel slide with a partial curl",
+  "Sit-up with the feet anchored under a stable object"
+ ],
+ "alternatives": [
+  "Crunch",
+  "Bicycle crunch",
+  "Reverse crunch",
+  "Cable crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "bodyweight",
+  "floor",
+  "beginner",
+  "hip flexors",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

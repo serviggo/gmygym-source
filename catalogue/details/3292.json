@@ -1,0 +1,170 @@
+{
+ "id": "3292",
+ "schema": "afitapp.movement/1",
+ "slug": "elevator_3292",
+ "name": "Elevator",
+ "aliases": [
+  "Bodyweight good morning",
+  "Standing hip hinge"
+ ],
+ "summary": "A standing bodyweight hip hinge that folds forward and returns upright, training the back of the body and the muscles along the spine.",
+ "description": "The elevator is a bodyweight hinge done standing, with the hands on the hips or across the chest. You push the hips back and lower the upper body toward the floor while keeping the back long, then rise to standing. It is a simple way to build hip and spinal control and to learn the hinge pattern before loading it, and it suits beginners and anyone rehabbing back strength under guidance.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and knees slightly bent.",
+  "Place your hands on your hips or cross them over your chest.",
+  "Push your hips back and bend forward at the waist, keeping your spine long.",
+  "Lower your upper body until you feel a stretch in the back of the legs, without rounding the back.",
+  "Pause briefly at the bottom.",
+  "Drive your hips forward and squeeze your glutes to return to standing."
+ ],
+ "cues": [
+  "Push the hips back, not the chest down",
+  "Keep the spine long from head to tailbone",
+  "Move slowly on the way down and up"
+ ],
+ "common_mistakes": [
+  "Rounding the lower or upper back as you lower",
+  "Bending the knees into a squat instead of hinging at the hips",
+  "Leaning back at the top instead of standing tall"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "erectors",
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "traps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "muscles along the spine",
+   "back of the thighs",
+   "buttocks"
+  ],
+  "secondary": [
+   "upper back muscles between the shoulder blades",
+   "back of the shoulders"
+  ],
+  "stabilizers": [
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general (e.g., push ups, sit ups, pull ups, jumping jacks, situps, back extensions)",
+  "rep_seconds": 5,
+  "basis": "per_rep",
+  "notes": "Slow lowering and a short pause at the bottom raise the cost slightly. Holding a weight plate or weight vest adds load and raises the cost in proportion.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.388
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Known disc problems or sciatica",
+   "Recent spinal surgery or spinal injury",
+   "Anyone who has been told to avoid bending forward"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine long and neutral. Do not round the lower back as you bend.",
+   "Bend only as far as you can keep a flat back. Stop before the back starts to curve.",
+   "Move slowly and do not bounce at the bottom.",
+   "Stop and rest if you feel sharp pain, numbness or tingling down the legs."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate against the chest while hinging",
+  "Wear a weight vest",
+  "Perform with a slow three second lowering and a longer pause at the bottom",
+  "Hold a light dumbbell in both hands in front of the body"
+ ],
+ "regressions": [
+  "Hinge with a shorter range of motion",
+  "Place the hands on a wall or sturdy surface in front for support",
+  "Reduce the number of repetitions and rest longer between sets"
+ ],
+ "alternatives": [
+  "back extension on a hyperextension bench",
+  "good morning with a barbell",
+  "kettlebell deadlift"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "upper back",
+  "spinal erectors",
+  "hinge",
+  "beginner",
+  "low impact",
+  "calisthenics",
+  "posterior chain"
+ ],
+ "source": "exercise-library"
+}

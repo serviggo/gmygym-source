@@ -1,0 +1,181 @@
+{
+ "id": "0409",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_single_leg_calf_raise_0409",
+ "name": "Dumbbell single leg calf raise",
+ "aliases": [
+  "single leg dumbbell calf raise",
+  "one leg dumbbell calf raise",
+  "single leg standing calf raise with dumbbell"
+ ],
+ "summary": "A one-leg standing calf raise done with a dumbbell held in the opposite hand, which trains the calf muscles and balance through a full heel range.",
+ "description": "You stand on one leg at the edge of a step, rise onto the ball of the foot as high as you can, then lower the heel below the step for a full stretch. The movement is a single-joint ankle action that builds calf strength and size. It suits anyone who wants to strengthen the calves, improve ankle control, or add load to a standing calf raise, though a wall or rail is used for balance.",
+ "instructions": [
+  "Stand on the edge of a step or platform with the ball of one foot on the edge and the heel hanging off.",
+  "Hold a dumbbell in one hand and place the other hand lightly on a wall or railing for balance.",
+  "Raise your heel as high as you can, rising onto the toes of the working leg.",
+  "Pause briefly at the top while keeping your knee straight and your body tall.",
+  "Lower the heel slowly below the level of the step until you feel a stretch in the calf.",
+  "Complete the set, then switch the dumbbell and repeat on the other leg."
+ ],
+ "cues": [
+  "Keep the knee straight but not locked",
+  "Rise high and pause at the top",
+  "Lower slowly for a full stretch below the step",
+  "Keep the weight over the middle of the foot"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the lowering phase",
+  "Leaning the body or bending the knee to cheat the lift",
+  "Using the support hand to pull the body up",
+  "Rolling onto the outside or inside of the foot"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "tibialis_anterior",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the two big calf muscles at the back of the lower leg, one of which sits higher up and one lower down"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "the muscle at the front of the shin that keeps the ankle steady",
+   "the deep core muscles that keep the trunk upright"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": [
+   "step or platform"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training, free weight, light or moderate effort, general",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Single-leg work with a light dumbbell is lighter than bilateral loaded raises. Load, a deeper stretch and a slower tempo raise the cost. Counting per rep is approximate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.09,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.238,
+   "per_minute": 3.85
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf strain, Achilles tendon injury or tendinopathy",
+   "Ankle instability or recent ankle sprain",
+   "Balance problems or dizziness",
+   "Anyone who has not yet built up to bodyweight calf raises should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold a wall or railing for balance and keep the free hand on it throughout.",
+   "Stand only on the edge of a stable step and keep the heel drop controlled, not bouncing.",
+   "Use a light dumbbell and increase only when every rep is controlled.",
+   "Stop if you feel sharp pain in the calf or Achilles tendon."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually",
+  "Lengthen the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the bottom stretch and the top",
+  "Hold a heavier dumbbell at the side with the same free hand used for balance support"
+ ],
+ "regressions": [
+  "Perform the raise on both legs at once with both feet on the step",
+  "Hold a wall with both hands and skip the dumbbell",
+  "Reduce the range of motion and keep the heel above the step edge"
+ ],
+ "alternatives": [
+  "Standing calf raise on a calf raise machine",
+  "Seated calf raise",
+  "Bodyweight single leg calf raise",
+  "Donkey calf raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "single leg",
+  "calf raise",
+  "dumbbell",
+  "balance",
+  "lower legs",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "0472",
+ "schema": "afitapp.movement/1",
+ "slug": "hanging_leg_raise_0472",
+ "name": "Hanging leg raise",
+ "aliases": [
+  "Hanging leg lift",
+  "Straight leg hanging raise"
+ ],
+ "summary": "A bodyweight core exercise where you hang from a bar and raise straight legs in front of you, training the abs and hip flexors.",
+ "description": "You hang from a bar and lift your legs in front of you while keeping them as straight as is comfortable. The movement mainly works the lower abs to flex the trunk and pelvis, with the hip flexors assisting as the legs rise. It suits people who already have a solid grip and enough core control to resist swinging, and it can be made easier by bending the knees.",
+ "instructions": [
+  "Grip a pull-up bar with both hands, palms facing away from you, and let your arms fully extend.",
+  "Brace your core and squeeze your legs together to stop them swinging.",
+  "Lift your legs in front of you, keeping them straight or only slightly bent.",
+  "Raise them until they are parallel to the floor or as high as you can control.",
+  "Pause briefly at the top while keeping your pelvis tilting up and your core tight.",
+  "Lower your legs slowly back to the starting position without swinging.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Curl the pelvis up toward the ribs, not just the legs up.",
+  "Keep the legs together and the movement slow.",
+  "Let the shoulders stay relaxed and away from the ears.",
+  "Exhale as you lift and control the lowering."
+ ],
+ "common_mistakes": [
+  "Swinging the body to generate momentum.",
+  "Only lifting the legs while the lower back stays arched and the pelvis does not tilt.",
+  "Shrugging the shoulders up toward the ears.",
+  "Lowering the legs too fast and losing control."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "lats"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lower abdominal muscles"
+  ],
+  "secondary": [
+   "hip flexor muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "forearm grip muscles",
+   "back muscles that hold the shoulders steady"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), light or moderate effort for the low end and vigorous effort for the high end",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Slow, controlled lifts and lowers cost more energy than swinging. Ankle weights or a dip belt raise the load and the cost. Rest between sets lowers the calories per minute.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder instability or a recent shoulder injury",
+   "Lower back pain or a disc problem",
+   "Hip flexor or groin strain",
+   "Recent abdominal or hernia surgery",
+   "Weak grip that makes hanging unsafe"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing. Use slow, controlled movement so the abs do the work.",
+   "Keep the lower back from arching hard when the legs go up, and stop if you feel pinching in the back.",
+   "Lower the legs under control rather than dropping them.",
+   "Use a stable, secure pull-up bar and check it before you start.",
+   "Stop if you feel sharp pain in the shoulders, elbows or wrists."
+  ]
+ },
+ "progressions": [
+  "Straight leg raise to parallel with a pause at the top",
+  "Toes to bar",
+  "Ankle weights or a dip belt for added load",
+  "Slow lowering with a three to four second descent"
+ ],
+ "regressions": [
+  "Hanging knee raise",
+  "Captain's chair knee raise with back support",
+  "Lying leg raise on a mat"
+ ],
+ "alternatives": [
+  "Captain's chair leg raise",
+  "Lying leg raise",
+  "Ab wheel rollout",
+  "Hanging knee tuck"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "hip flexors",
+  "core",
+  "calisthenics",
+  "bodyweight",
+  "pull-up bar",
+  "lower abs"
+ ],
+ "source": "exercise-library"
+}

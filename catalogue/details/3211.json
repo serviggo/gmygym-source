@@ -1,0 +1,177 @@
+{
+ "id": "3211",
+ "schema": "afitapp.movement/1",
+ "slug": "kneeling_push_up_male_3211",
+ "name": "Kneeling push-up (male)",
+ "aliases": [
+  "Knee push-up",
+  "Modified push-up",
+  "Beginner push-up"
+ ],
+ "summary": "A reduced-load push-up performed with the knees on the floor, which trains the chest, front shoulders and triceps.",
+ "description": "The kneeling push-up is a beginner version of the standard push-up. Resting on the knees lowers the body weight you press, so it suits people still building upper body pushing strength or learning to keep a straight body line. It builds chest, shoulder and triceps strength and can be made harder over time by moving the knees further back or progressing to a full push-up.",
+ "instructions": [
+  "Kneel on the floor with your hands slightly wider than shoulder-width apart, fingers pointing forward.",
+  "Step your hips forward so your body forms a straight line from head to knees, with your hips level with your shoulders.",
+  "Brace your core and squeeze your glutes to keep the line straight.",
+  "Bend your elbows and lower your chest towards the floor, keeping your elbows at about 45 degrees from your body.",
+  "Stop when your chest is just above the floor, then press through your palms to straighten your arms and return to the start.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep a straight line from head to knees",
+  "Lower under control over about two to three seconds",
+  "Keep your elbows tucked, not flared out",
+  "Push the floor away as you rise"
+ ],
+ "common_mistakes": [
+  "Sagging or piking the hips, which loses the body line",
+  "Flaring the elbows out to the sides",
+  "Dropping the chest to the floor or bouncing off it",
+  "Looking up or dropping the head, which strains the neck",
+  "Locking the elbows hard at the top of each rep"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "kneeling"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Back of the upper arms (triceps)",
+   "Shoulders"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Muscles along the ribs that hold the shoulder blade against the chest wall",
+   "Small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Kneeling reduces the load compared with a standard push-up, so the cost per rep is lower. Slower tempo or more reps raises the total cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent wrist, elbow or shoulder injury until cleared by a professional",
+   "Shoulder impingement or pain when pressing overhead or to the side",
+   "Later stages of pregnancy, unless a doctor approves floor work"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a straight line from head to knees, with hips neither sagging nor piking up",
+   "Stop if wrist or shoulder pain appears; reduce range or use an incline",
+   "Lower under control and avoid bouncing off the floor",
+   "Keep elbows at roughly 45 degrees from the body rather than flaring them out"
+  ]
+ },
+ "progressions": [
+  "Incline push-up with hands on a bench",
+  "Standard push-up on the toes",
+  "Decline push-up with feet raised on a bench",
+  "Slow eccentric push-up with a 3-second lowering phase"
+ ],
+ "regressions": [
+  "Wall push-up with hands on a wall",
+  "Incline push-up with hands on a sturdy bench or table",
+  "Shorter range push-up with a partial lowering"
+ ],
+ "alternatives": [
+  "Incline push-up on a bench",
+  "Chest press machine",
+  "Dumbbell floor press",
+  "Wall push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "push-up",
+  "bodyweight",
+  "beginner",
+  "calisthenics",
+  "triceps",
+  "shoulders",
+  "floor"
+ ],
+ "source": "exercise-library"
+}

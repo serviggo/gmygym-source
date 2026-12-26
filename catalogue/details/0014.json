@@ -1,0 +1,179 @@
+{
+ "id": "0014",
+ "schema": "afitapp.movement/1",
+ "slug": "assisted_motion_russian_twist_0014",
+ "name": "Assisted motion Russian twist",
+ "aliases": [
+  "Seated medicine ball twist",
+  "Medicine ball Russian twist",
+  "Seated Russian twist"
+ ],
+ "summary": "A seated trunk rotation where you twist side to side while holding a medicine ball, training the obliques and abs.",
+ "description": "You sit on the floor with knees bent and lean back slightly, holding a medicine ball in front of your chest. You rotate your torso to one side, bring the ball toward that hip, then rotate to the other side. It builds rotational strength and control through the waist and suits people who can sit upright with a braced trunk.",
+ "instructions": [
+  "Sit on the floor with your knees bent and feet flat on the ground.",
+  "Hold the medicine ball with both hands in front of your chest.",
+  "Lean back slightly while keeping your back straight and bracing your abs.",
+  "Rotate your torso to the right and bring the ball toward your right hip.",
+  "Pause briefly, then rotate to the left and bring the ball toward your left hip.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Rotate from the ribcage, not just the arms.",
+  "Keep the lean small and the spine long.",
+  "Move slowly and control the ball on each side."
+ ],
+ "common_mistakes": [
+  "Swinging the ball so the momentum does the work.",
+  "Rounding the lower back or leaning too far back.",
+  "Letting the feet lift off the floor or drift apart."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse",
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "rectus_abdominis",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side muscles of the waist"
+  ],
+  "secondary": [
+   "the front stomach muscles",
+   "the lower back muscles"
+  ],
+  "stabilizers": [
+   "the deep belly muscle that wraps around the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "medicine_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general (sit-ups, twisting)",
+  "rep_seconds": 2.8,
+  "basis": "per_rep",
+  "notes": "Counted per twist to one side. A heavier medicine ball, a faster pace or a longer rest changes the cost. Holding the ball adds a small load.",
+  "met_base": 3,
+  "load": {
+   "equipment": "medicine_ball",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 5,
+   "travel_m": 0.064,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 5,
+   "per_rep": 0.175,
+   "per_minute": 3.76
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with current lower back pain or a disc problem should ask a professional first.",
+   "Anyone recovering from recent abdominal, hernia or spinal surgery should avoid it until cleared.",
+   "People with uncontrolled high blood pressure should check with a doctor before loaded trunk work."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back straight and turn from the torso, not by swinging the arms.",
+   "Use a light ball and move slowly; do not throw or slam it.",
+   "Stop if you feel sharp pain in the lower back or the ball pulls you off balance.",
+   "Keep the lean back modest so the lower back does not arch."
+  ]
+ },
+ "progressions": [
+  "Use a heavier medicine ball.",
+  "Lift the feet off the floor while twisting.",
+  "Slow the tempo and add a longer pause at each side."
+ ],
+ "regressions": [
+  "Do the twist without a ball, with the hands clasped.",
+  "Keep the feet flat and lean back less.",
+  "Use a lighter ball or fewer reps per set."
+ ],
+ "alternatives": [
+  "cable woodchop",
+  "landmine rotation",
+  "bicycle crunch",
+  "pallof press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "core",
+  "rotation",
+  "seated",
+  "medicine ball",
+  "abs",
+  "trunk twist"
+ ],
+ "source": "exercise-library"
+}

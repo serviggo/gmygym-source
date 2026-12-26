@@ -1,0 +1,188 @@
+{
+ "id": "0203",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_rear_delt_row_with_rope_0203",
+ "name": "Cable rear delt row (with rope)",
+ "aliases": [
+  "Rope rear delt row",
+  "Bent-over rope cable row",
+  "Cable rope face row"
+ ],
+ "summary": "A bent-over cable row with a rope that pulls toward the face and chest to train the rear delts and upper back.",
+ "description": "This is a horizontal pull done on a low cable with a rope handle, with the torso leaned forward. It targets the rear deltoids and the muscles that pull the shoulder blades together, which helps balance pressing work and supports posture. It suits lifters at any level who want to strengthen the upper back and shoulders.",
+ "instructions": [
+  "Attach a rope handle to a low pulley on a cable machine.",
+  "Stand facing the machine with feet about shoulder-width apart and a slight bend in the knees.",
+  "Hinge forward at the hips with a flat back and grip the rope with palms facing each other.",
+  "Pull the rope toward your face and chest, keeping elbows slightly bent and spreading the rope ends apart.",
+  "Squeeze the shoulder blades together at the end of the pull and pause briefly.",
+  "Slowly return the rope to the start under control until the arms are straight."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Pull the rope ends apart at the finish",
+  "Keep the chest up and back flat",
+  "Control the return for the full stretch"
+ ],
+ "common_mistakes": [
+  "Using momentum by rocking the torso back and forth",
+  "Rounding the lower back during the pull",
+  "Turning the pull into a biceps curl with the elbows tucked in",
+  "Letting the weight stack slam at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids",
+   "biceps"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Middle of the upper back",
+   "Muscles between the shoulder blades",
+   "Front of the upper arms"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Rope handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machines, body building, multiple exercises",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Cost rises with stack weight and slower lowering. Rest between sets is not counted in the per-rep estimate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.301,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.367,
+   "per_minute": 5.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Acute or recent low back pain",
+   "Recent elbow injury affecting pulling"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and hinge from the hips, not the lower back.",
+   "Pull with the shoulder blades, not by jerking the body backward.",
+   "Let the rope return slowly to full reach without letting the weight stack slam.",
+   "Use a light load first to learn the pattern before increasing weight."
+  ]
+ },
+ "progressions": [
+  "Single-arm cable rear delt row",
+  "Increase stack weight while keeping strict form",
+  "Slower eccentric with a longer pause at the top"
+ ],
+ "regressions": [
+  "Chest-supported rear delt row on an incline bench",
+  "Lighter stack with a shorter range of motion",
+  "Seated cable rear delt row with chest support"
+ ],
+ "alternatives": [
+  "Reverse pec deck",
+  "Dumbbell rear delt fly",
+  "Face pull",
+  "Band pull apart"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "rear delts",
+  "upper back",
+  "cable",
+  "pull",
+  "posture",
+  "rope",
+  "hinge"
+ ],
+ "source": "exercise-library"
+}

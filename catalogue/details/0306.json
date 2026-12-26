@@ -1,0 +1,181 @@
+{
+ "id": "0306",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_decline_triceps_extension_0306",
+ "name": "Dumbbell decline triceps extension",
+ "aliases": [
+  "Decline dumbbell overhead triceps extension",
+  "Decline dumbbell skull crusher"
+ ],
+ "summary": "A lying elbow extension on a decline bench, lowering dumbbells behind the head to train the triceps.",
+ "description": "You lie on a decline bench with your head lower than your hips and hold a dumbbell in each hand. Keeping the upper arms close to the head, you lower the weights behind the head by bending the elbows, then straighten the arms to return. It is an isolation exercise for the triceps, and the decline angle stretches the triceps more at the bottom. It suits lifters who have the shoulder mobility and elbow comfort for overhead positions, and it is best done with moderate loads.",
+ "instructions": [
+  "Set a bench to a decline angle and lie on it with your head lower than your feet.",
+  "Hold a dumbbell in each hand with palms facing each other and arms extended above your chest.",
+  "Keep your upper arms close to your head and vertical, with the elbows pointing toward the ceiling.",
+  "Bend your elbows to lower the dumbbells slowly behind your head.",
+  "Pause briefly when the triceps are fully stretched.",
+  "Straighten your elbows to raise the dumbbells back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep the upper arms still and let only the forearms move.",
+  "Lower slowly, about three seconds, and control the stretch.",
+  "Squeeze the triceps hard at the top without locking the elbows harshly."
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide instead of staying close to the head.",
+  "Moving the upper arms backward and forward so the shoulders do the work.",
+  "Dropping the weights quickly into the stretch, which strains the elbows.",
+  "Using a load too heavy to control, which forces the back to arch off the bench."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the deep shoulder rotator muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight exercises",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.485,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.333,
+   "per_minute": 5.7
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder or elbow pain, or a history of rotator cuff or elbow injury, unless cleared by a professional",
+   "High blood pressure, heart conditions, or a tendency to dizziness, since the head is held lower than the feet",
+   "Pregnancy, due to the head-down position",
+   "Anyone new to lifting heavy dumbbell over the head should start with a flat bench or a seated version"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a decline bench with a secure, locked angle and keep your feet hooked under the pad.",
+   "Lower the dumbbells slowly and keep elbows pointing up, not flaring wide, to protect the shoulders.",
+   "Start with light weights. A dropped dumbbell near the head is a real risk.",
+   "Stop the set and come up if you feel dizzy, lightheaded, or any sharp pain at the elbow.",
+   "Do not lock out with a jerk or snap the elbows straight at the top."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight in small steps while keeping strict form",
+  "Use a steeper decline bench to increase the stretch on the triceps",
+  "Perform one arm at a time to increase the load on each side"
+ ],
+ "regressions": [
+  "Use a flat bench instead of a decline bench",
+  "Perform the exercise seated upright on a bench with one dumbbell held overhead",
+  "Use lighter dumbbells and shorter range of motion"
+ ],
+ "alternatives": [
+  "Lying dumbbell triceps extension on a flat bench",
+  "Cable overhead triceps extension",
+  "Cable triceps pushdown",
+  "Close grip bench press",
+  "Bench dips"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "arms",
+  "dumbbell",
+  "decline bench",
+  "isolation",
+  "skull crusher",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

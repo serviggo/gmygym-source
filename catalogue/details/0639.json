@@ -1,0 +1,174 @@
+{
+ "id": "0639",
+ "schema": "afitapp.movement/1",
+ "slug": "one_arm_dip_0639",
+ "name": "One arm dip",
+ "aliases": [
+  "Single arm bench dip",
+  "Single arm chair dip"
+ ],
+ "summary": "A bodyweight dip performed with one hand on a bench or chair, which trains the triceps and shoulders one side at a time.",
+ "description": "You lower and raise your body using one arm while your hand rests on a bench or chair behind you and your legs stay out in front. It builds elbow strength and control, mainly in the triceps, with help from the chest and shoulders. It suits people who already do bench dips comfortably and want to work each arm separately, but it puts a lot of load on the shoulders and elbows, so it is best done with care and a modest range of motion.",
+ "instructions": [
+  "Sit on the edge of a sturdy bench or chair, then slide forward so your hands grip the edge beside your hips.",
+  "Shift your body off the seat so only your hands and heels are supporting you, with your legs extended in front and your heels on the floor.",
+  "Keep one hand on the bench or chair and move the other hand off it, or keep both hands on the bench and work one arm at a time, as preferred.",
+  "Bend your elbow and lower your body towards the floor, keeping your back close to the bench or chair.",
+  "Pause briefly at the bottom, then push through the palm to straighten your arm and return to the top.",
+  "Complete the set, then switch sides and repeat with the other arm."
+ ],
+ "cues": [
+  "Keep your shoulders down and away from your ears.",
+  "Keep your elbow pointing back, not flaring out wide.",
+  "Lower only as far as your shoulders feel comfortable.",
+  "Press through the palm and finish with a locked but not hyperextended elbow."
+ ],
+ "common_mistakes": [
+  "Letting the shoulders shrug up towards the ears.",
+  "Dropping too deep and stressing the front of the shoulder.",
+  "Letting the hips drift away from the bench, which shifts load onto the wrist and shoulder.",
+  "Rushing the reps instead of controlling the lowering phase."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator cuff muscles of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per rep on each arm. Effort rises sharply with straighter legs, elevated feet or added load. Rest between sets adds little to the total.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injury or pain",
+   "Rotator cuff problems",
+   "Recent surgery on the arm or shoulder",
+   "Anyone who cannot yet do a controlled two arm bench dip"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a sturdy bench or chair that cannot slide or tip, and check it before each set.",
+   "Keep elbows pointing back rather than flaring out to the sides.",
+   "Lower only as far as you can control with shoulders comfortable; stop above any sharp pain.",
+   "Keep the working hand close to the body and the back near the bench to limit shoulder strain.",
+   "Warm up the shoulders and elbows before working one arm."
+  ]
+ },
+ "progressions": [
+  "One arm dip with feet raised on a second bench",
+  "One arm dip with a weight plate or dumbbell on the hip using a dip belt",
+  "Slower negatives with a three second lowering phase"
+ ],
+ "regressions": [
+  "Two arm bench dip with bent knees",
+  "Bench dip with feet flat on the floor and a shorter range",
+  "Assisted one arm dip using the free hand or foot on the floor to take some load"
+ ],
+ "alternatives": [
+  "Bench dip",
+  "Triceps dip on dip bars",
+  "Close grip push-up",
+  "Assisted dip on an assisted machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "unilateral",
+  "bodyweight",
+  "calisthenics",
+  "dip",
+  "upper arms",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

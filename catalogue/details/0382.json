@@ -1,0 +1,184 @@
+{
+ "id": "0382",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_revers_grip_biceps_curl_0382",
+ "name": "Dumbbell reverse grip biceps curl",
+ "aliases": [
+  "Overhand grip dumbbell curl",
+  "Reverse curl",
+  "Pronated dumbbell curl"
+ ],
+ "summary": "A standing dumbbell curl with palms facing down that trains the front of the upper arm and the forearm muscles that help bend the elbow.",
+ "description": "You hold a dumbbell in each hand with an overhand grip and curl the weights up by bending the elbows while the upper arms stay still. The palm-down grip shifts more work onto the forearm and the brachialis, the muscle under the biceps, than a palms-up curl does. It suits anyone building arm size and grip strength, and it is a useful variation once standard curls feel familiar.",
+ "instructions": [
+  "Stand tall holding a dumbbell in each hand with palms facing down and arms fully extended by your sides.",
+  "Keep your upper arms still against your sides as you exhale and curl both weights upward.",
+  "Continue lifting until the dumbbells reach about shoulder height and your biceps are fully contracted.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and lower the dumbbells slowly until your arms are fully extended again.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep elbows pinned to your sides",
+  "Lift with the arm, not by swinging the torso",
+  "Lower slowly for about three seconds",
+  "Keep wrists straight and firm"
+ ],
+ "common_mistakes": [
+  "Swinging the body or leaning back to lift the weight",
+  "Letting the elbows drift forward or away from the sides",
+  "Dropping the weights quickly instead of controlling the descent",
+  "Using weights too heavy to keep a full range of motion"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "front_delts",
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps at the front of the upper arm",
+   "the brachialis, a muscle under the biceps"
+  ],
+  "secondary": [
+   "the brachioradialis, a forearm muscle near the thumb side",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the front of the shoulders",
+   "the muscles that bend the wrist and fingers"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), light or moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the cost near the low end. Heavier weights, slow lowering and short rest raise it toward the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.419,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.331,
+   "per_minute": 6.2
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with elbow or wrist tendon pain, such as tennis elbow or forearm tendinitis, should ask a professional first",
+   "Anyone recovering from a recent elbow, wrist or forearm injury should get clearance before loading the grip"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use noticeably lighter weight than a standard curl, since the palm-down grip shifts load onto the forearms and elbows.",
+   "Keep the wrists straight and do not let them bend back during the curl.",
+   "Keep the upper arms still and avoid swinging the torso to lift the weight.",
+   "Lower the dumbbells slowly and under control rather than letting them drop."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Add a short pause at the top of each rep",
+  "Perform the reverse curl with an EZ bar for a more stable grip"
+ ],
+ "regressions": [
+  "Use lighter dumbbells or start with no weight to learn the path",
+  "Perform the movement seated to limit body swing",
+  "Alternate arms so each side works with less total load"
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Barbell reverse curl",
+  "Dumbbell curl with a neutral grip",
+  "Cable reverse curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "reverse curl",
+  "overhand curl",
+  "biceps",
+  "forearms",
+  "dumbbell",
+  "arms",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

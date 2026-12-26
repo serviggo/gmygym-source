@@ -1,0 +1,172 @@
+{
+ "id": "2312",
+ "schema": "afitapp.movement/1",
+ "slug": "lying_elbow_to_knee_2312",
+ "name": "Lying elbow to knee",
+ "aliases": [
+  "Bicycle crunch",
+  "Alternating elbow to knee crunch",
+  "Floor bicycle crunch"
+ ],
+ "summary": "A floor crunch that twists the torso to bring one elbow toward the opposite knee while the other leg extends, training the abs and obliques.",
+ "description": "You lie on your back, lift your upper body off the floor, and alternate bringing each elbow toward the opposite knee while the other leg straightens. It builds trunk flexion and rotation strength and suits people who want an accessible, floor-based core exercise. Move slowly and keep the lower back calm so the abs, not the neck or hip flexors, do most of the work.",
+ "instructions": [
+  "Lie flat on your back on a mat with your knees bent and feet flat on the floor.",
+  "Place your fingertips lightly behind your head with your elbows pointing out to the sides.",
+  "Brace your abs and lift your shoulder blades off the floor.",
+  "Bring your right elbow toward your left knee while straightening your right leg out and hovering it near the floor.",
+  "Pause briefly, then return to the start with control.",
+  "Repeat on the other side, bringing your left elbow toward your right knee while straightening your left leg.",
+  "Keep alternating sides for the set."
+ ],
+ "cues": [
+  "Pull the ribs down toward the hips",
+  "Rotate from the ribcage, not the neck",
+  "Keep the lower back gently pressed toward the floor",
+  "Move slowly and keep the leg low"
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands",
+  "Rushing the reps and using momentum",
+  "Letting the lower back arch off the floor",
+  "Lifting the extended leg too high and losing core control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "obliques",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front stomach muscles",
+   "Side stomach muscles",
+   "Long stomach muscle down the front of the belly"
+  ],
+  "secondary": [
+   "Hip front muscles that lift the thigh"
+  ],
+  "stabilizers": [
+   "Deep belly wrap muscle that steadies the trunk"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4.3,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Each alternating crunch counts as one rep. Calories rise with faster pace or a weight held on the chest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.334
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Neck or lower back pain, or a history of disc problems, without clearance from a professional",
+   "Recent abdominal or hernia surgery, or an abdominal hernia, until cleared by a doctor",
+   "Late pregnancy or diastasis recti, where a professional should advise on abdominal work"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not pull on the head or neck with the hands; keep fingers loose behind the head or across the chest.",
+   "Lift with the abs and let the shoulders come off the floor only as far as the trunk allows.",
+   "Keep the lower back gently pressed toward the floor and avoid swinging the legs.",
+   "Move slowly; speed turns the crunch into a momentum exercise and strains the neck and hip flexors."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate or medicine ball on the chest",
+  "Slow the tempo to 3-2-2-0",
+  "Perform on a decline bench or with feet raised",
+  "Add a short pause with the elbow touching the knee each rep"
+ ],
+ "regressions": [
+  "Keep the extended leg on the floor and only lift the shoulder toward the opposite knee",
+  "Cross the arms over the chest instead of behind the head",
+  "Do a heel tap with the leg instead of lifting the upper body"
+ ],
+ "alternatives": [
+  "Bicycle crunch",
+  "Dead bug",
+  "Cable crunch",
+  "Side plank with hip dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "crunch",
+  "bodyweight",
+  "beginner",
+  "floor exercise",
+  "alternating"
+ ],
+ "source": "exercise-library"
+}

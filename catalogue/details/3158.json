@@ -1,0 +1,178 @@
+{
+ "id": "3158",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_standing_close_grip_row_3158",
+ "name": "Bodyweight standing close-grip row",
+ "aliases": [
+  "Standing close grip row",
+  "Bent over close grip row",
+  "Standing bent over row"
+ ],
+ "summary": "A bent-over standing row using a close grip that pulls the hands to the body to train the upper back.",
+ "description": "You hinge forward at the hips and pull a bar or handles at about hip height toward your torso, using a close grip. It builds the muscles between the shoulder blades and across the upper back, and suits people who want a pulling exercise that uses their own body weight as the base of the movement.",
+ "instructions": [
+  "Set a fixed bar or handles at about hip height and stand facing it with feet shoulder-width apart and knees slightly bent.",
+  "Hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat and your core braced.",
+  "Hold the bar or handles with a close grip, arms straight and hanging toward the floor.",
+  "Pull the handles toward your lower ribs, keeping your elbows close to your body.",
+  "Squeeze your shoulder blades together at the top and pause briefly.",
+  "Lower slowly until your arms are straight again, then repeat."
+ ],
+ "cues": [
+  "Keep your back flat from neck to hips",
+  "Lead with your elbows, not your hands",
+  "Pull to your ribs and squeeze the shoulder blades",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back during the pull",
+  "Standing too upright so the movement becomes a shrug",
+  "Jerking the body to swing the weight up",
+  "Letting the shoulders roll forward at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "lats"
+  ],
+  "secondary": [
+   "rear_delts",
+   "biceps"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the broad muscles of the back"
+  ],
+  "secondary": [
+   "the back of the shoulders",
+   "the front of the upper arms"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the deep muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "fixed bar or handles at about hip height"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort (e.g., push ups, sit ups)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so energy cost depends on body weight and pace. Moving the feet further back or pausing at the top raises the effort somewhat.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recent lower back pain or disc problems, unless cleared by a professional",
+   "Recent shoulder or elbow injury",
+   "Anyone who cannot hold a flat back in a bent-over position",
+   "Anyone with uncontrolled high blood pressure should check with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips hinged, not rounded, throughout the set.",
+   "Set the bar or handles at a height where you can grip them with your body in a straight line.",
+   "Pull with the elbows and shoulder blades, not by jerking the body upright.",
+   "Stop the set if you feel sharp pain in the lower back or shoulders."
+  ]
+ },
+ "progressions": [
+  "Move the feet further back so the body is more horizontal",
+  "Use a slower lowering phase and a longer pause at the top",
+  "Switch to a single-arm version with a towel or one handle",
+  "Lower the grip height to increase the load"
+ ],
+ "regressions": [
+  "Raise the bar or handles so the body is more upright",
+  "Bend the knees more and keep the torso angle shallow",
+  "Hold a table or sturdy rail with one hand for balance"
+ ],
+ "alternatives": [
+  "Inverted row",
+  "Bent-over dumbbell row",
+  "Seated cable row",
+  "Towel row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "bodyweight",
+  "close grip",
+  "pull",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,182 @@
+{
+ "id": "1638",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_pulldown_bicep_curl_1638",
+ "name": "Cable pulldown bicep curl",
+ "aliases": [
+  "High pulley bicep curl",
+  "Cable high pulley curl"
+ ],
+ "summary": "A cable curl started from a high pulley that trains the biceps, with the lats taking part in the pulldown.",
+ "description": "You start with the bar at the top of a high cable, then curl it down toward your thighs while keeping your upper arms still. The movement mainly builds the biceps and gives a steady load through the full range. It suits people who want controlled arm work with cable tension and who can keep their elbows fixed in place.",
+ "instructions": [
+  "Attach a straight bar to the cable machine at the highest setting.",
+  "Stand facing the machine with your feet shoulder-width apart.",
+  "Grasp the bar with an underhand grip, hands shoulder-width apart.",
+  "Keep your elbows close to your sides so your upper arms stay still.",
+  "Exhale and curl the bar slowly down toward your thighs, keeping your wrists straight.",
+  "Pause briefly at the bottom, then inhale and return the bar slowly to the start with your arms fully extended."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Lower the bar slowly and under control",
+  "Keep your wrists straight throughout",
+  "Squeeze the biceps at the bottom"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to move the weight",
+  "Letting the elbows drift forward or away from the body",
+  "Bending the wrists instead of keeping them straight",
+  "Using too much load and cutting the range short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm, which bends the elbow"
+  ],
+  "secondary": [
+   "the muscles of the forearm that help grip and flex the wrist"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscles that keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell, universal machine, Nautilus)",
+  "rep_seconds": 5.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the cable stack weight and with a slower lowering phase. The pulldown start adds a little lat work and slightly more total load per rep.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.812,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.634,
+   "per_minute": 6.92
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with a current biceps tendon injury or elbow tendinopathy should ask a professional first",
+   "Anyone with shoulder impingement or a recent shoulder injury should check with a professional before pulling the bar down from overhead"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your elbows pinned to your sides and do not swing your torso to move the weight",
+   "Keep your wrists straight throughout the curl so the load goes through the forearms and biceps, not the wrist joint",
+   "Choose a load you can control on the way down; do not let the weight stack drop back quickly",
+   "Stand with a slight bend in the knees and a neutral back to avoid arching the lower back during the pulldown start",
+   "Return the bar to full arm extension each rep to keep tension on the biceps"
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack weight in small steps while keeping the same form",
+  "Slow the lowering phase to 3 or 4 seconds",
+  "Lengthen the pause at the bottom of the curl to 2 seconds",
+  "Switch to a single-arm version with a D-handle for more range and balance demand"
+ ],
+ "regressions": [
+  "Reduce the cable stack weight until the reps are controlled",
+  "Shorten the range by stopping before the arms are fully extended",
+  "Perform the curl with a rope attachment that lets the hands rest more naturally"
+ ],
+ "alternatives": [
+  "cable bicep curl",
+  "lat pulldown",
+  "straight bar curl",
+  "dumbbell hammer curl",
+  "seated dumbbell curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "lats",
+  "cable",
+  "pulldown",
+  "curl",
+  "upper arms",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

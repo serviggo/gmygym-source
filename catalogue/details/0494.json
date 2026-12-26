@@ -1,0 +1,187 @@
+{
+ "id": "0494",
+ "schema": "afitapp.movement/1",
+ "slug": "incline_reverse_grip_push_up_0494",
+ "name": "Incline reverse grip push-up",
+ "aliases": [
+  "Reverse grip incline push-up",
+  "Palms-back incline push-up",
+  "Reverse grip bench push-up"
+ ],
+ "summary": "A push-up with the hands on a raised bench and palms facing back, which trains the chest, triceps and front shoulders.",
+ "description": "This is a bodyweight push-up performed with your hands on the edge of a bench and your palms turned to face back toward your legs. The incline lowers the load compared with a floor push-up, and the reverse grip shifts more work onto the triceps and changes the feel at the chest and shoulders. It suits people building pressing strength who are not yet ready for full floor push-ups, and it is a useful variation for training around comfortable wrist and shoulder positions.",
+ "instructions": [
+  "Place your hands on the edge of a sturdy bench, slightly wider than shoulder-width, with palms facing back toward your legs.",
+  "Step your feet back so your body forms a straight line from head to heels, resting on the balls of your feet.",
+  "Brace your core and squeeze your glutes to keep your hips from sagging.",
+  "Bend your elbows and lower your chest toward the bench, keeping your elbows close to your sides.",
+  "Pause briefly when your chest is near the bench.",
+  "Press through your palms to extend your arms and return to the starting position.",
+  "Repeat for the set of reps, keeping the same straight line throughout."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Elbows about 45 degrees from your sides",
+  "Push the floor away with your palms as you rise",
+  "Keep your neck neutral and eyes slightly ahead"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Flaring the elbows out wide",
+  "Dropping the chest too low and straining the shoulders",
+  "Shrugging the shoulders toward the ears at the top"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "chest",
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "delts"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arm muscles"
+  ],
+  "secondary": [
+   "front of the shoulder muscles",
+   "shoulder muscles"
+  ],
+  "stabilizers": [
+   "core muscles",
+   "deep abdominal muscles",
+   "muscles along the side of the ribcage"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. The bench takes part of the body weight off the arms, so energy cost is lower than a floor push-up. Slower lowering or a lower bench raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist pain or wrist injury, since the palms-back grip extends the wrist under load",
+   "Current shoulder injury or impingement",
+   "Recent elbow injury",
+   "Anyone with uncontrolled high blood pressure should check with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a sturdy bench that cannot tip or slide, and place it on a non-slip floor.",
+   "Keep the body in one straight line from head to heels and do not let the hips sag or pike.",
+   "Keep the elbows close to the sides rather than flared out.",
+   "Stop if wrist or elbow pain appears; reduce the range or switch to a higher bench or standard grip.",
+   "Warm up the wrists with a few gentle circles and extensions before starting."
+  ]
+ },
+ "progressions": [
+  "Lower the bench height to make the angle steeper and the work harder",
+  "Slow the lowering phase to a 3 to 4 second descent",
+  "Move to a decline reverse grip push-up with feet raised on a second bench",
+  "Add a weight vest or a backpack load once bodyweight reps reach the top of the range"
+ ],
+ "regressions": [
+  "Raise the bench height to reduce the load on the arms",
+  "Use a wall or a higher surface with the same reverse grip",
+  "Switch to a standard incline push-up with palms forward if the reverse grip is uncomfortable for the wrists"
+ ],
+ "alternatives": [
+  "incline push-up",
+  "decline push-up",
+  "dumbbell incline bench press",
+  "push-up",
+  "bench press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "calisthenics",
+  "chest",
+  "triceps",
+  "shoulders",
+  "upper body",
+  "push",
+  "incline",
+  "reverse grip",
+  "home workout",
+  "beginner friendly"
+ ],
+ "source": "exercise-library"
+}

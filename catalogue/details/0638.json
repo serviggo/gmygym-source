@@ -1,0 +1,179 @@
+{
+ "id": "0638",
+ "schema": "afitapp.movement/1",
+ "slug": "one_arm_chin_up_0638",
+ "name": "One arm chin-up",
+ "aliases": [
+  "One-arm pull-up",
+  "Single arm chin-up",
+  "Single arm pull-up"
+ ],
+ "summary": "A chin-up done with one arm, using an underhand grip, that builds very high pulling strength in the lats and biceps.",
+ "description": "This is an advanced vertical pulling movement where you lift your whole body with one arm from a dead hang until your chin clears the bar. It mainly develops lat and biceps strength and is a demanding test of upper body pulling strength. It suits experienced lifters who can already do several strict pull-ups or chin-ups with both arms and have good shoulder and elbow health.",
+ "instructions": [
+  "Stand facing a pull-up bar with your feet about shoulder-width apart.",
+  "Grip the bar with one hand palm facing you, and optionally hold your other hand on your wrist for support.",
+  "Hang with your working arm fully extended, keeping your body straight and your core braced.",
+  "Pull your body up by bending your elbow and drawing your shoulder down and back.",
+  "Continue until your chin is above the bar, then lower slowly under control to a full hang.",
+  "Complete the set, then rest and switch arms."
+ ],
+ "cues": [
+  "Start from a dead hang with the shoulder pulled down, not shrugged up.",
+  "Drive the elbow down toward your side.",
+  "Keep your ribs down and body still, without swinging or kicking.",
+  "Lower slowly for a full stretch at the bottom."
+ ],
+ "common_mistakes": [
+  "Swinging or kicking the legs to gain momentum.",
+  "Shrugging the shoulder up at the start of the pull.",
+  "Dropping quickly on the way down instead of lowering under control.",
+  "Stopping short of chin over the bar.",
+  "Rushing progression before both-arm chin-ups are strong."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rhomboids"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles of the back that pull the arm down and back"
+  ],
+  "secondary": [
+   "The front upper arm muscles that bend the elbow",
+   "The muscles of the forearm that grip the bar"
+  ],
+  "stabilizers": [
+   "The abdominal muscles that keep the body straight",
+   "The side waist muscles that resist twisting",
+   "The muscles between the shoulder blades that hold them steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort",
+  "rep_seconds": 4.3,
+  "basis": "per_rep",
+  "notes": "Body weight only. Count each rep per arm, and expect a slow, controlled pace to cost more energy than fast reps.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.702
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 1,
+  "reps_high": 5,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a current shoulder, elbow or wrist injury or tendon pain",
+   "Anyone who cannot do strict pull-ups or two arm chin-ups with good control",
+   "People with recent rotator cuff or biceps tendon problems should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing or kip; each rep should be a strict pull from a dead hang.",
+   "Build strength with strict two arm chin-ups and negatives before attempting this.",
+   "Keep the support hand light on the wrist and do not use it to pull yourself up.",
+   "Stop and rest if the elbow or shoulder feels sharp or painful.",
+   "Warm up the shoulders and elbows thoroughly and grip the bar firmly with a secure hand position."
+  ]
+ },
+ "progressions": [
+  "One arm chin-up with a dip belt added load",
+  "Slow negative one arm chin-up with a five second lowering",
+  "One arm pull-up with an overhand grip"
+ ],
+ "regressions": [
+  "Two arm chin-up",
+  "Negative chin-up with a slow lowering",
+  "Assisted one arm chin-up using a resistance band or a towel",
+  "One arm chin-up using a stronger support hand on the wrist"
+ ],
+ "alternatives": [
+  "Chin-up",
+  "Pull-up",
+  "Assisted chin-up",
+  "Single arm lat pulldown",
+  "Single arm dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "one arm chin-up",
+  "lats",
+  "biceps",
+  "forearms",
+  "advanced",
+  "calisthenics",
+  "bodyweight",
+  "back",
+  "upper body pull"
+ ],
+ "source": "exercise-library"
+}

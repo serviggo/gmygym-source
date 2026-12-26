@@ -1,0 +1,172 @@
+{
+ "id": "3533",
+ "schema": "afitapp.movement/1",
+ "slug": "quads_3533",
+ "name": "Quads",
+ "aliases": [
+  "Bodyweight squat",
+  "Air squat"
+ ],
+ "summary": "A bodyweight squat that trains the front of the thighs, with the glutes and hamstrings helping.",
+ "description": "This is a bodyweight squat: you sit the hips down and back, then stand up again without any added load. It builds strength and control in the quadriceps and glutes and is a good base movement for learning to squat. It suits beginners, and anyone who needs to build leg strength before adding weight.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and your toes turned slightly out.",
+  "Brace your core and keep your chest up.",
+  "Push your hips back and bend your knees to lower your body as if sitting on a chair.",
+  "Lower until your thighs are about parallel to the floor, or as low as you can keep your back neutral.",
+  "Push through your whole foot, especially your heels, to stand back up to the start.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Sit down and back, not straight down",
+  "Keep your chest tall",
+  "Drive the floor away through your heels",
+  "Knees track in line with your toes"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward",
+  "Rounding the lower back at the bottom",
+  "Rising onto the toes",
+  "Stopping too shallow to work the legs fully"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "back thigh muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Slower lowering, pauses at the bottom or a faster pace all change the energy cost. Use the high MET for vigorous, fast sets.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.347
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Acute knee, hip or ankle pain or recent surgery on these joints; check with a physiotherapist or doctor first",
+   "Serious balance problems; use a chair or wall for support",
+   "Severe back pain or recent back injury; ask a professional before loading the spine"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your heels flat and your weight through the whole foot.",
+   "Let the knees travel in line with the toes and do not let them cave inward.",
+   "Keep the back neutral and do not round the lower back at the bottom.",
+   "Stop and rest if you feel sharp pain in a joint."
+  ]
+ },
+ "progressions": [
+  "Goblet squat holding a dumbbell or kettlebell at the chest",
+  "Pause squat holding the bottom position for 2 to 3 seconds",
+  "Squat wearing a weight vest",
+  "Barbell back squat in a squat rack"
+ ],
+ "regressions": [
+  "Squat to a bench or chair, touching it lightly and standing back up",
+  "Partial range squat to a comfortable depth",
+  "Squat holding a wall or sturdy support for balance"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Leg press",
+  "Hack squat",
+  "Leg extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "bodyweight",
+  "quads",
+  "legs",
+  "glutes",
+  "beginner",
+  "lower body",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

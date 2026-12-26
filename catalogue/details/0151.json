@@ -1,0 +1,189 @@
+{
+ "id": "0151",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_bench_press_0151",
+ "name": "Cable bench press",
+ "aliases": [
+  "Cable chest press",
+  "Lying cable press",
+  "Bench cable press"
+ ],
+ "summary": "A lying press that pushes two cable handles up from the chest, training the chest with the triceps and front shoulders.",
+ "description": "Lie on a bench between the cable stacks and press the handles up from the chest until the arms are straight above the shoulders, then lower them under control. The cables keep tension on the chest through the whole range, which can feel steadier than free weights. It suits lifters who want a chest press with constant resistance and smooth control.",
+ "instructions": [
+  "Set the cable pulleys at about chest height or slightly lower and attach a handle to each side.",
+  "Lie on the bench with your head, upper back and hips in contact, and feet flat on the floor.",
+  "Take a handle in each hand, palms facing forward, and bring your hands to chest level with your elbows bent.",
+  "Press the handles up and slightly inward until your arms are straight above your chest.",
+  "Pause briefly with control, then lower the handles back to chest level without letting the weights drop.",
+  "Repeat for the set, then return the handles to the pulleys and sit up."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down on the bench",
+  "Press in a smooth arc over the chest",
+  "Keep your wrists straight and stacked over your elbows",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Lifting the hips or arching the lower back off the bench",
+  "Letting the elbows flare wide and strain the shoulders",
+  "Bouncing the handles off the chest at the bottom",
+  "Setting the pulleys too high, which turns the press into an awkward angle"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "core muscles",
+   "shoulder cuff muscles",
+   "muscles along the side of the ribs"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, body building, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load depends on the cable stack. Slower tempo and pauses raise the energy cost. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.224,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.325,
+   "per_minute": 5.73
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury without clearance from a professional",
+   "Shoulder impingement or rotator cuff problems, unless cleared by a professional",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the cable height and step forward until the cable has tension before you start.",
+   "Keep the wrists straight and the elbows under control. Do not let the stack drop or slam.",
+   "Do not lock the elbows hard at the end of the press.",
+   "Keep the torso steady. Do not swing or lean to move the load.",
+   "Start light to learn the path before adding weight."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load gradually",
+  "Use a slower lowering phase or a pause at the end of each rep",
+  "Single-arm cable press for more core and stability demand",
+  "Lie on a bench for a more stable, heavier press"
+ ],
+ "regressions": [
+  "Lower the cable load and reduce reps",
+  "Use a resistance band press at the same stance",
+  "Do push-ups against a wall or bench"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Chest press machine",
+  "Push-up",
+  "Pec deck fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "press",
+  "cable",
+  "triceps",
+  "shoulders",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

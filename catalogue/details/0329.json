@@ -1,0 +1,166 @@
+{
+ "id": "0329",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_shrug_0329",
+ "name": "dumbbell incline shrug",
+ "aliases": [
+  "incline dumbbell shrug"
+ ],
+ "summary": "A seated shrug with dumbbells on a 45-degree incline bench that lifts the shoulders toward the ears to train the upper traps.",
+ "description": "You sit on an incline bench set at about 45 degrees and let dumbbells hang at your sides, then raise your shoulders straight up without bending the elbows. The bench supports the upper body, which keeps the movement isolated to the shoulder blades and reduces help from the arms and back. It suits anyone building upper trap size and shoulder strength, and it is a good way to train the traps with controlled load.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and sit on it.",
+  "Hold a dumbbell in each hand with your arms straight and palms facing your body.",
+  "Place your feet flat on the floor and let your shoulders relax down.",
+  "Shrug your shoulders straight up toward your ears as high as comfortable, keeping your arms straight.",
+  "Pause briefly at the top while keeping the shoulders still.",
+  "Lower the shoulders slowly back to the starting position."
+ ],
+ "cues": [
+  "Move only the shoulders, not the arms",
+  "Lift straight up, not forward or back",
+  "Pause at the top for a moment",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Rolling the shoulders in circles instead of moving straight up",
+  "Bending the elbows and turning the lift into a curl",
+  "Using momentum or jerking the weights up",
+  "Using a weight too heavy to control through the full range"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shrug",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "upper_traps",
+   "traps"
+  ],
+  "secondary": [
+   "levator_scapulae"
+  ],
+  "stabilizers": [
+   "rhomboids"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the upper part of the trapezius muscles across the top of the back and shoulders"
+  ],
+  "secondary": [
+   "the muscle running from the neck to the top of the shoulder blade"
+  ],
+  "stabilizers": [
+   "the muscles between the shoulder blades that keep them steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal weight machine)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the cost near the low end. Heavier loads and longer holds at the top raise it toward the high end.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "neck"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Neck pain or recent neck injury",
+   "Anyone with a history of shoulder or upper back surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift straight up and down. Do not roll the shoulders or jut the head forward.",
+   "Keep the neck long and relaxed rather than pushing the head into the shoulders.",
+   "Choose a weight you can control on the way down. Swinging or jerking the load adds neck and shoulder strain.",
+   "Sit with your back supported on the incline bench so the work stays in the traps."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Add a one to two second pause at the top of each rep",
+  "Perform single-arm incline shrugs to add load to one side at a time"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform bodyweight shrugs with arms hanging at the sides",
+  "Do the exercise standing with dumbbells held at the sides"
+ ],
+ "alternatives": [
+  "Standing dumbbell shrug",
+  "Barbell shrug",
+  "Trap bar shrug",
+  "Cable shrug"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shrug",
+  "traps",
+  "upper back",
+  "dumbbell",
+  "incline bench",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,182 @@
+{
+ "id": "1740",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_bent_over_one_arm_triceps_extension_1740",
+ "name": "Dumbbell standing bent over one arm triceps extension",
+ "aliases": [
+  "One arm bent over triceps kickback",
+  "Standing one arm dumbbell triceps kickback"
+ ],
+ "summary": "A single-arm elbow extension done bent forward at the hips that works the triceps at the back of the upper arm.",
+ "description": "You hinge forward with a flat back and hold one dumbbell, keeping the upper arm still against your side while you straighten the elbow to push the weight back. It builds triceps strength and control and suits lifters who want to isolate the arm without heavy loading of the shoulders. Keep the weight moderate so the upper arm stays fixed and the movement comes from the elbow.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a dumbbell in one hand.",
+  "Hinge forward at the hips until your torso is close to parallel with the floor, keeping your back flat.",
+  "Tuck your upper arm against your side so the elbow sits near your ribs and the forearm hangs down.",
+  "Straighten the elbow to extend the dumbbell back behind you until the arm is straight.",
+  "Pause briefly with the triceps fully contracted.",
+  "Lower the dumbbell slowly back to the starting position.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep the upper arm still against the side",
+  "Move only from the elbow",
+  "Keep the back flat and the chest up",
+  "Squeeze the triceps at the top"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arm or the torso to lift the weight",
+  "Letting the elbow drift away from the body",
+  "Rounding the back to get more range",
+  "Using a load too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the triceps at the back of the upper arm"
+  ],
+  "secondary": [
+   "the rear shoulder muscles"
+  ],
+  "stabilizers": [
+   "the lower back muscles",
+   "the abdominals"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Single light dumbbell, so energy cost is low. Heavier load or faster reps raise the MET toward the high end. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.279,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.279,
+   "per_minute": 4.19
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Anyone with elbow, shoulder or lower back pain or injury should check with a physiotherapist or doctor first.",
+   "People with recent elbow or wrist surgery should avoid heavy loading."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips still; do not rotate the torso to swing the weight.",
+   "Keep the upper arm close to the body and move only at the elbow.",
+   "Use a light weight and control the lowering phase.",
+   "Do not lock the elbow with force at the top of the movement.",
+   "Support the non-working hand on a bench or the thigh if balance is poor."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight in small steps while keeping good form.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Add a one-second pause with the arm fully extended.",
+  "Progress to the overhead dumbbell triceps extension or the two-arm version once strong."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or no weight at all to learn the pattern.",
+  "Brace the chest on a bench set at an incline to support the torso.",
+  "Perform the movement with a resistance band or cable instead of a dumbbell."
+ ],
+ "alternatives": [
+  "dumbbell overhead triceps extension",
+  "cable triceps pushdown",
+  "lying triceps extension with ez bar",
+  "bench dips",
+  "close grip push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "single arm",
+  "dumbbell",
+  "upper arms",
+  "beginner",
+  "strength",
+  "bent over"
+ ],
+ "source": "exercise-library"
+}

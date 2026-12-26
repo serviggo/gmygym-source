@@ -1,0 +1,186 @@
+{
+ "id": "0355",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_lateral_raise_0355",
+ "name": "Dumbbell one arm lateral raise",
+ "aliases": [
+  "One arm dumbbell side raise",
+  "Single arm lateral raise"
+ ],
+ "summary": "A one-arm standing raise that lifts a dumbbell out to the side to shoulder height, mainly training the side of the shoulder.",
+ "description": "You hold a dumbbell in one hand and raise the arm out to the side until it reaches about shoulder height, then lower it under control. It isolates the side deltoid, which gives the shoulder its width. Working one arm at a time lets you check for imbalances and keeps the load light enough to control, so it suits lifters of most levels who want better shoulder shape.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold a dumbbell in one hand beside your thigh, palm facing your body.",
+  "Brace your core and keep your chest up and back straight.",
+  "Keeping the elbow slightly bent, raise the dumbbell out to the side with the palm facing down or slightly forward.",
+  "Stop when the upper arm is about level with the floor, roughly shoulder height.",
+  "Pause briefly at the top without shrugging the shoulder.",
+  "Lower the dumbbell slowly back to the starting position.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep the movement smooth and controlled",
+  "Think about pushing the weight out to the side"
+ ],
+ "common_mistakes": [
+  "Swinging the body or using momentum to lift the weight",
+  "Shrugging the shoulder up toward the ear",
+  "Raising the arm above shoulder height",
+  "Using a weight too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The side of the shoulder, which lifts the arm out to the side"
+  ],
+  "secondary": [
+   "The upper back and top of the shoulders, which help lift and steady the shoulder blade",
+   "The back of the upper arm, which helps keep the elbow straight"
+  ],
+  "stabilizers": [
+   "The deep muscles around the shoulder joint that keep the ball of the joint in its socket",
+   "The core muscles of the trunk that keep the body upright"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light dumbbell, one arm at a time, so count each arm's reps. Heavier load or faster lifting raises the cost slightly.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.633,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.285,
+   "per_minute": 5.04
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Recent shoulder surgery",
+   "Uncontrolled high blood pressure, since heavy overhead effort can spike it"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell. Load builds slowly, and momentum makes the lift less effective and riskier.",
+   "Do not swing the weight or lean the torso to get it up.",
+   "Raise only to shoulder height, and stop there. Going higher pinches the shoulder.",
+   "Keep a slight bend in the elbow and let the pinky side lead if the wrist feels strained.",
+   "Lower slowly. The lowering phase does much of the work."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same controlled tempo",
+  "Add a pause of 1 to 2 seconds at the top",
+  "Cable lateral raise for constant tension",
+  "Seated or leaning-away lateral raise to reduce body momentum",
+  "Partial reps in the mid range to extend time under tension"
+ ],
+ "regressions": [
+  "Lighter dumbbell",
+  "Two-arm lateral raise with a light weight",
+  "Hold the weight near the body and practise the path without lifting high",
+  "Lateral raise against a wall or with a resistance band"
+ ],
+ "alternatives": [
+  "Cable lateral raise",
+  "Machine lateral raise",
+  "Resistance band lateral raise",
+  "Bent-over rear delt raise",
+  "Upright row with a light load and a wide grip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "side delts",
+  "lateral raise",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "shoulder width",
+  "hypertrophy"
+ ],
+ "source": "exercise-library"
+}

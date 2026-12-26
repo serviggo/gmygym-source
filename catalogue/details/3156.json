@@ -1,0 +1,181 @@
+{
+ "id": "3156",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_standing_close_grip_one_arm_row_3156",
+ "name": "Bodyweight standing close-grip one arm row",
+ "aliases": [
+  "Standing one arm dumbbell row",
+  "Bent-over one arm close-grip row"
+ ],
+ "summary": "A standing, bent-over single-arm row with a close, neutral grip that pulls a light dumbbell toward the ribs to train the upper back.",
+ "description": "You bend forward at the hips and pull a dumbbell up with one arm while keeping the elbow close to the body. The movement builds strength in the muscles between and around the shoulder blades and supports good posture. It suits people who can hold a neutral spine and want a simple, light back exercise without a machine.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and knees slightly bent, holding a dumbbell in one hand with a neutral grip.",
+  "Hinge forward at the hips until your torso is close to parallel with the floor, keeping your back flat and your core braced.",
+  "Pull the dumbbell up toward your ribs, keeping your elbow close to your body and squeezing your shoulder blade back.",
+  "Pause briefly at the top without rotating your torso.",
+  "Lower the dumbbell slowly until your arm is fully extended.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep your back flat and your chest steady.",
+  "Pull with the elbow, not the shoulder.",
+  "Squeeze the shoulder blade back at the top.",
+  "Lower slowly for a full stretch."
+ ],
+ "common_mistakes": [
+  "Rotating the torso to lift the weight.",
+  "Shrugging the shoulder up toward the ear.",
+  "Rounding the lower back.",
+  "Using momentum instead of a slow, controlled pull."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad back muscles under the armpit",
+   "the muscles between the shoulder blades",
+   "the middle of the upper back"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the back of the shoulder",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the deep abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light dumbbell, so energy cost is modest. Cost rises with heavier load, slower tempo, or shorter rest between sets.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.243
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain or disc problems, unless cleared by a professional",
+   "Shoulder injury or pain when pulling overhead or across the body",
+   "Anyone who cannot hold a flat back while bent over"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and do not round the lower back while pulling.",
+   "Do not swing the weight or jerk it up with the torso; the back and arm should do the work.",
+   "Keep the elbow close to the body and pull toward the hip or ribs, not across the body.",
+   "Choose a weight you can control on the way down.",
+   "Stop if you feel sharp pain in the lower back or shoulder."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping the same clean form.",
+  "Add a one second pause at the top of each rep.",
+  "Perform the row with the non-working hand and knee supported on a bench to remove lower back load.",
+  "Move to a single arm row on a cable machine for constant tension."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a water bottle.",
+  "Support the free hand and knee on a bench or sturdy chair to reduce the bend and back demand.",
+  "Perform the row seated on a bench with the torso supported."
+ ],
+ "alternatives": [
+  "Bench supported one arm dumbbell row",
+  "Seated cable row",
+  "Single arm cable row",
+  "Landmine row",
+  "Inverted row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "one arm",
+  "dumbbell",
+  "bodyweight standing",
+  "close grip",
+  "beginner",
+  "pulling",
+  "lats"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,187 @@
+{
+ "id": "1286",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_chest_fly_on_exercise_ball_1286",
+ "name": "Dumbbell one arm chest fly on exercise ball",
+ "aliases": [
+  "One arm dumbbell fly on stability ball",
+  "Single arm dumbbell fly on exercise ball",
+  "Stability ball one arm chest fly"
+ ],
+ "summary": "A single-arm dumbbell fly performed with the upper back supported on a stability ball, which trains the chest while the core works to keep the body steady.",
+ "description": "You lie back over an exercise ball with one dumbbell held over the chest and open the arm out to the side in a wide arc, then bring it back up. The movement isolates the chest muscles and works the shoulders and triceps as helpers. Training one arm at a time shows strength differences between sides and lets you use a lighter load with good control. It suits people who already know the basic dumbbell fly and have some balance and shoulder comfort.",
+ "instructions": [
+  "Sit on the exercise ball with one dumbbell in one hand and both feet flat on the floor.",
+  "Walk your feet forward so the ball supports your upper back, with your head, neck and shoulders off the ball.",
+  "Extend the working arm straight up over the chest with the palm facing in.",
+  "Lower the dumbbell out to the side with a slight, fixed bend in the elbow until the upper arm is about level with the chest.",
+  "Pause briefly, then bring the dumbbell back up over the chest by squeezing the chest muscles.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep the hips level and the core tight.",
+  "Move the arm in a wide arc, keeping the elbow soft but fixed.",
+  "Lower slowly and control the weight on the way down.",
+  "Squeeze the chest to bring the dumbbell back up."
+ ],
+ "common_mistakes": [
+  "Using too much weight, which turns the fly into a press and strains the shoulder.",
+  "Letting the hips sag or the ball roll, which loses control.",
+  "Bending and straightening the elbow repeatedly instead of keeping a steady bend.",
+  "Lowering the arm too far below the shoulder line, which stresses the front of the shoulder."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "other",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "front shoulder muscles",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light single dumbbell and slow lowering keep the cost modest. Balancing on the ball adds some effort for the core. Count each arm's reps separately.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.495,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.281,
+   "per_minute": 4.68
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder or chest injury, including a pec or rotator cuff tear",
+   "Shoulder instability or pain with overhead or arm-across-body movements",
+   "Neck or lower back problems that make it hard to rest the upper back on a ball",
+   "Poor balance or any risk of falling off the ball"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and build up slowly, since the ball adds instability and the load is off to one side.",
+   "Keep the hips lifted and the neck relaxed. Do not let the head drop toward the ball.",
+   "Lower only as far as you can control, stopping before the shoulder feels stretched or strained.",
+   "Keep a slight bend in the elbow throughout to protect the elbow and shoulder.",
+   "Stop if you feel sharp pain, numbness or dizziness, and get back to the floor safely before moving."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict control",
+  "Perform the same one-arm fly on a flat bench",
+  "Perform a one-arm cable crossover fly for constant tension"
+ ],
+ "regressions": [
+  "Do the fly with both arms together on the ball using a light weight",
+  "Shorten the range of motion by lowering only to shoulder height",
+  "Perform the fly lying on a flat bench with the feet planted on the floor"
+ ],
+ "alternatives": [
+  "Dumbbell chest fly on a bench",
+  "Cable crossover",
+  "Pec deck fly",
+  "Dumbbell chest press on a stability ball"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest fly",
+  "chest",
+  "pectorals",
+  "stability ball",
+  "one arm",
+  "dumbbell",
+  "core stability",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

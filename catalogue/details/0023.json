@@ -1,0 +1,183 @@
+{
+ "id": "0023",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_alternate_biceps_curl_0023",
+ "name": "Barbell alternate biceps curl",
+ "aliases": [
+  "Alternating biceps curl",
+  "Alternate dumbbell curl"
+ ],
+ "summary": "A standing curl where you lift one weight at a time, alternating arms, to train the front of the upper arm.",
+ "description": "You stand tall and curl a weight up toward your shoulder with one arm while the other hangs at your side, then lower it and switch. The instructions describe holding a weight in each hand, so this is usually done with dumbbells even though the name says barbell. Alternating arms lets each biceps work hard with a clean pause at the top, and it suits anyone building arm size or strength in the elbow bend.",
+ "instructions": [
+  "Stand tall with feet shoulder-width apart and hold a weight in each hand, palms facing forward.",
+  "Keep your upper arms still against your sides and your torso upright.",
+  "Curl one weight up toward your shoulder by bending the elbow, exhaling as you lift.",
+  "Pause briefly at the top while squeezing the biceps.",
+  "Lower that weight slowly back to the start while inhaling.",
+  "Repeat on the other arm, alternating until the set is complete."
+ ],
+ "cues": [
+  "Keep elbows pinned to your sides.",
+  "Lift smoothly and lower slower than you lift.",
+  "Squeeze the biceps at the top without swinging the torso."
+ ],
+ "common_mistakes": [
+  "Swinging the body or leaning back to lift the weight.",
+  "Letting the elbows drift forward or away from the sides.",
+  "Dropping the weight quickly on the way down."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "front_delts",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front upper-arm muscle that bends the elbow"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow",
+   "the muscle along the outer forearm that helps bend the elbow",
+   "the muscles on the front of the forearm that grip"
+  ],
+  "stabilizers": [
+   "the front of the shoulder",
+   "the abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbells, dumbbells)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Each rep works one arm, so count alternating reps as single arm lifts. A barbell is heavier to control than a dumbbell, so energy cost rises quickly with load. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.522,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.463,
+   "per_minute": 8.17
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with elbow, biceps tendon or wrist pain or a recent injury should ask a professional first.",
+   "People with a history of biceps tendon rupture should avoid heavy loading.",
+   "Anyone with a lower back problem should keep the torso still and ask a professional before loading."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still at your sides and do not swing the torso to lift the bar.",
+   "Use a load you can control through the full lowering phase.",
+   "Keep the wrists straight and do not let the bar drift forward.",
+   "Stop if you feel sharp elbow or wrist pain."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Use a heavier load while keeping strict form.",
+  "Add a one second pause at the top of each rep.",
+  "Move to a seated version to remove momentum."
+ ],
+ "regressions": [
+  "Use a lighter load or a short bar.",
+  "Do the curl with a resistance band or light cable.",
+  "Reduce the range of motion while keeping control.",
+  "Lift both arms together with a lighter load."
+ ],
+ "alternatives": [
+  "dumbbell alternate biceps curl",
+  "seated dumbbell curl",
+  "hammer curl",
+  "cable curl",
+  "preacher curl",
+  "resistance band curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "curl",
+  "arms",
+  "barbell",
+  "strength",
+  "beginner",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

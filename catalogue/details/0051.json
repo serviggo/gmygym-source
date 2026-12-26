@@ -1,0 +1,198 @@
+{
+ "id": "0051",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_jefferson_squat_0051",
+ "name": "Barbell Jefferson squat",
+ "aliases": [
+  "Jefferson squat",
+  "Straddle squat",
+  "Split stance Jefferson squat"
+ ],
+ "summary": "A squat done with one leg forward and one back, lifting a barbell from between the feet, that trains the quads, glutes and adductors.",
+ "description": "The Jefferson squat is a squat done in a straddle stance with the bar held between the legs, one foot slightly ahead of the other, so the load is shared unevenly across both sides. It builds leg and hip strength and suits lifters who want a squat variation that is easier on the lower back than a loaded bar on the shoulders. Beginners should use light loads and learn the stance before adding weight.",
+ "instructions": [
+  "Stand with the barbell on the floor between your feet, one foot slightly ahead of the other, with toes turned out a little.",
+  "Bend at the hips and knees and grip the bar with both hands, arms straight, with your chest up and back flat.",
+  "Drive through your feet to stand up slowly, keeping the bar close to your legs.",
+  "At the top, stand tall with hips and knees fully straight without leaning back.",
+  "Lower the bar back to the floor by pushing the hips back and bending the knees, keeping the bar close to your shins.",
+  "Switch the front foot on the next rep or finish the set on one side before changing stance."
+ ],
+ "cues": [
+  "Keep your chest up and back flat",
+  "Push the floor away with your feet",
+  "Keep the bar close to your legs",
+  "Stay balanced over the middle of your feet"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back as the bar leaves the floor",
+  "Letting the bar drift away from the legs",
+  "Shifting too much weight onto the front foot",
+  "Leaning back at the top of the lift"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus",
+   "adductors"
+  ],
+  "secondary": [
+   "hamstrings",
+   "erectors",
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "soleus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "big buttock muscles",
+   "inner thigh muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "lower back muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "abdominal muscles",
+   "lower calf muscle"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 4.5,
+  "met_high": 8,
+  "compendium_activity": "Weight lifting, free weight, vigorous effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Load and rest change the cost. Heavier sets and short rest push the MET toward the high end. Counted per repetition, both legs together on each rep.",
+  "met_base": 4.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.617,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.714,
+   "per_minute": 9.52
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Acute lower back pain or a recent back injury",
+   "Knee pain or instability under load",
+   "Limited hip mobility that prevents a deep, upright squat",
+   "Anyone new to barbell squatting should ask a qualified coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with an empty bar or light load to learn the straddle stance and balance.",
+   "Keep the bar close to your body and your chest up throughout.",
+   "Keep the spine neutral. Do not round the lower back to reach the bottom.",
+   "Keep the front foot flat and drive through the whole foot, pushing through the heel.",
+   "Keep the bar balanced on the body or floor. Do not let it roll or drift forward.",
+   "Use safety pins or a rack set low if you lift from a rack, and stop a set before form breaks down."
+  ]
+ },
+ "progressions": [
+  "Load the bar progressively over weeks",
+  "Add a pause of 2 to 3 seconds at the bottom",
+  "Lift the bar from the floor between the feet to add range and difficulty"
+ ],
+ "regressions": [
+  "Goblet squat with a dumbbell or kettlebell",
+  "Bodyweight split squat",
+  "Box-supported split squat with light load"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Front squat",
+  "Bulgarian split squat",
+  "Barbell back squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "legs",
+  "quads",
+  "glutes",
+  "barbell",
+  "split stance",
+  "squat",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

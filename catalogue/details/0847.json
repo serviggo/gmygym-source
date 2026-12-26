@@ -1,0 +1,185 @@
+{
+ "id": "0847",
+ "schema": "afitapp.movement/1",
+ "slug": "weighted_seated_bicep_curl_on_stability_ball_0847",
+ "name": "Weighted seated bicep curl (on stability ball)",
+ "aliases": [
+  "Seated medicine ball curl",
+  "Stability ball bicep curl",
+  "Seated biceps curl on exercise ball"
+ ],
+ "summary": "A seated elbow curl done on a stability ball while holding a medicine ball, which trains the biceps and challenges balance.",
+ "description": "You sit on a stability ball and curl a medicine ball from arms-down to shoulder height using the elbows. The unstable seat makes the trunk work to keep you upright while the biceps do the lifting. It suits people who want a simple arm exercise with some added balance challenge, but the unstable seat means it is best used with light weight.",
+ "instructions": [
+  "Sit tall on the stability ball with feet flat on the floor and your back straight.",
+  "Hold the medicine ball in both hands with palms facing up and let your arms hang by your sides.",
+  "Keep your upper arms still and exhale as you curl the ball up toward your shoulders.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Inhale and lower the ball slowly back to the starting position.",
+  "Repeat for the set, then rest before the next set."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Lift with the biceps, not by swinging your back",
+  "Lower over about three seconds",
+  "Keep your chest up and your core braced"
+ ],
+ "common_mistakes": [
+  "Rocking the torso to swing the ball up",
+  "Letting the elbows drift forward or away from the body",
+  "Using a ball that is too heavy for controlled balance",
+  "Dropping the ball on the way down instead of lowering it slowly"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Biceps (front of the upper arm)"
+  ],
+  "secondary": [
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Core and abdominal muscles that keep you balanced on the ball"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "medicine_ball",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, light or moderate effort, free weights",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Load is a medicine ball, usually light, so energy cost is modest. Balancing on the stability ball adds a little effort. Heavier balls and slower tempo raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "medicine_ball",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 5,
+   "travel_m": 0.449,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 5,
+   "per_rep": 0.266,
+   "per_minute": 4.1
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear, ask a professional first",
+   "Current elbow or shoulder pain",
+   "Poor balance or dizziness, use a chair or bench instead",
+   "Pregnancy or recent abdominal surgery, check with a doctor before loaded sitting work on a ball"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a light medicine ball you can curl with control, and increase weight slowly.",
+   "Keep feet flat and back upright. Do not sway or swing the torso to lift the ball.",
+   "Keep upper arms still and move only at the elbow.",
+   "Stop if you feel sharp pain in the elbow, wrist or shoulder.",
+   "Sit on the stability ball in a stable spot, away from walls or objects you could hit if you lose balance."
+  ]
+ },
+ "progressions": [
+  "Use a heavier medicine ball",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Curl with a dumbbell while seated on the stability ball",
+  "Perform single arm curls with a pause at the top"
+ ],
+ "regressions": [
+  "Seated dumbbell curl on a bench with a light dumbbell",
+  "Use a lighter medicine ball or a water bottle",
+  "Seated curl with the back supported against a wall"
+ ],
+ "alternatives": [
+  "Seated dumbbell curl",
+  "Standing dumbbell curl",
+  "Cable biceps curl",
+  "Resistance band biceps curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "seated",
+  "stability ball",
+  "medicine ball",
+  "beginner",
+  "isolation",
+  "balance"
+ ],
+ "source": "exercise-library"
+}

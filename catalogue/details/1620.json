@@ -1,0 +1,200 @@
+{
+ "id": "1620",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_one_arm_hammer_press_on_exercise_ball_1620",
+ "name": "Dumbbell incline one arm hammer press on exercise ball",
+ "aliases": [
+  "One arm hammer press on stability ball",
+  "Single arm neutral grip dumbbell press on ball"
+ ],
+ "summary": "A one-arm neutral grip dumbbell press done with your upper back resting on an exercise ball, training the chest and triceps while the core works to keep you balanced.",
+ "description": "You lie with your head, neck and upper back supported on an exercise ball, holding one dumbbell with a palm-in hammer grip and pressing it straight up over your chest. The ball raises the chest into an incline and adds a balance challenge that demands core control. It suits lifters who already have basic pressing strength and want an unstable variation to build shoulder and chest stability.",
+ "instructions": [
+  "Sit on the exercise ball holding one dumbbell in your working hand.",
+  "Walk your feet forward and roll down until your head, neck and upper back rest on the ball.",
+  "Hold the dumbbell with your palm facing in and your elbow bent at about 90 degrees beside your chest.",
+  "Press the dumbbell up toward the ceiling until your arm is straight.",
+  "Lower the dumbbell under control back to the starting position.",
+  "Finish all reps on this side, then switch arms."
+ ],
+ "cues": [
+  "Keep your hips level and your body steady on the ball.",
+  "Keep your wrist stacked over your elbow.",
+  "Lower the weight slowly, about two to three seconds.",
+  "Brace your core as if someone were about to press on your stomach."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or rotate toward the working arm.",
+  "Flaring the elbow out wide instead of keeping the arm at a steady angle under the dumbbell.",
+  "Using too heavy a dumbbell, which breaks control on the unstable ball.",
+  "Rolling too far off the ball and losing the shoulder support."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "chest",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "front of the shoulder",
+   "shoulder muscles"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side belly muscles",
+   "shoulder rotator cuff"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Single dumbbell, so load per rep is modest. Balance on the ball raises effort somewhat. Heavier loads or faster reps push the MET toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.431,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.273,
+   "per_minute": 4.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "neck"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury",
+   "Neck or upper back problems, since the head and neck rest on the ball",
+   "Poor balance or a history of falls",
+   "Recent elbow or wrist injury",
+   "Anyone who has not yet done basic pressing on a stable bench"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until balance and control feel secure.",
+   "Keep the head supported on the ball and do not let it sink or roll.",
+   "Use a stable exercise ball rated for your body weight and check it is fully inflated.",
+   "Keep your hips up and body in a straight line so the ball does not shift under you.",
+   "Lower the dumbbell under control and stop if you feel pain in the shoulder or neck.",
+   "Work in a clear space away from walls and furniture."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight gradually while keeping control.",
+  "Move to a two-arm incline hammer press on the ball.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Perform the press on a stable incline bench instead of the ball."
+ ],
+ "regressions": [
+  "Perform the one-arm press on a flat bench with the non-working arm supported.",
+  "Use a lighter dumbbell or do the press with no weight to learn the pattern.",
+  "Do the press lying on the floor with the back supported on a mat.",
+  "Keep one foot on the floor for extra stability on the ball."
+ ],
+ "alternatives": [
+  "Dumbbell incline press on bench",
+  "Dumbbell floor press",
+  "Dumbbell hammer press on bench",
+  "Cable chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "triceps",
+  "dumbbell",
+  "stability ball",
+  "one arm",
+  "incline",
+  "balance",
+  "upper body",
+  "hammer grip"
+ ],
+ "source": "exercise-library"
+}

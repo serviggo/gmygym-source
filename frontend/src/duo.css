@@ -1,0 +1,210 @@
+/* iPhone Duo, the foldable iPhone (lib/duo.js sets :root.duo, data-duo="closed|open|book|tall|stand" and the fold's
+   rectangle as --fold-x/-y/-w/-h, in CSS pixels). Nothing here applies anywhere else.
+
+   Apple's rules for the Duo, as the app follows them: the status bar is a strip down the right edge (--sar, 84 px) on
+   both displays and nothing may sit under it; while half open the fold is reserved (nothing to press on it, scrolling
+   content may cross it); open like a book, the two halves are pages, not one stretched screen. */
+
+/* ---- every pose: clear of the side strip (camera, clock, Wi-Fi) ---- */
+:root.duo #app{ padding-inline-end: calc(var(--pad) + var(--sar)); padding-inline-start: calc(var(--pad) + var(--sal)) }
+:root.duo.glass #tabbar{ inset-inline-end: calc(12px + var(--sar)); inset-inline-start: calc(12px + var(--sal)) }
+:root.duo #timer{ inset-inline-end: calc(12px + var(--sar)) }
+
+/* ---- open like a book (open flat, or half open in the hand): two pages with the fold as their spine ----
+   The two pages are the same width (owner, 2026-12-03: "equally split columns"), mirrored around the fold: the side
+   strip takes 84 px from the right page, so the left page leaves the same room at the screen's left edge. The spine is
+   the fold plus a gutter each side, so a page never puts a button on it. --page is the narrower of the two sides. */
+:root.duo[data-duo="open"] #app,:root.duo[data-duo="book"] #app{ max-width: none }
+:root.duo[data-duo="open"] .narrow,:root.duo[data-duo="book"] .narrow{ max-width: none }
+:root.duo{
+  --spine: calc(var(--fold-w) + 40px);
+  --page: max(0px, min(calc(var(--fold-x) - 20px - var(--pad) - var(--sal)),
+                       calc(100vw - var(--pad) - var(--sar) - var(--fold-x) - var(--fold-w) - 20px)));
+}
+:root.duo .duo-pages{
+  display: grid; align-items: start; justify-content: start;
+  grid-template-columns: calc(var(--fold-x) - 20px - var(--pad) - var(--sal) - var(--page)) var(--page) var(--spine) var(--page);
+}
+:root.duo .duo-page{ min-width: 0 }
+:root.duo .duo-l{ grid-column: 2 }
+:root.duo .duo-r{ grid-column: 4 }
+
+/* The workout's exercise: the movement stays on the left page while the sets scroll on the right one. */
+:root.duo .duo-pages .duo-l:has(.exmedia){ position: sticky; top: calc(var(--sat) + var(--conn) + 8px) }
+:root.duo .duo-pages .duo-l .ex3d{ height: clamp(240px, calc(100dvh - 330px), 520px) }
+:root.duo .duo-pages .duo-l .exmedia img,:root.duo .duo-pages .duo-l .exmedia video{ max-height: clamp(240px, calc(100dvh - 330px), 520px); object-fit: contain }
+:root.duo .duo-pages .duo-r > .card:first-child{ margin-top: 0!important }
+
+/* Home: the hero card and the numbers on the left page, the day's cards on the right one, each scrolling with the
+   page; the header's buttons stay with the left page's title. */
+/* Home: the cards sorted by meaning onto the two pages (views/Home.jsx statusRank). */
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-home > .duo-r{ padding-top: 8px }
+
+/* ---- every other screen, open like a book (owner, 2026-12-04: "make sure the unfolded layout applies to all pages",
+   then "still columns are not well distributed") ----
+   lib/duo-flow.js measures the screen's cards and places them in this grid of 1 px rows: the first ones on the left
+   page, the rest on the right, split where both pages end closest; a long list ([data-duo-wide], 12 entries or more)
+   spans both pages, two entries a row, so entries loading at the end never move across the fold. */
+:root.duo:is([data-duo="open"],[data-duo="book"]) [data-duo-flow]{
+  display: grid; grid-template-columns: calc(var(--fold-x) - 20px - var(--pad) - var(--sal) - var(--page)) var(--page) var(--spine) var(--page);
+  grid-auto-rows: 1px; row-gap: 0; column-gap: 0; align-items: start; max-width: none;
+}
+:root.duo:is([data-duo="open"],[data-duo="book"]) [data-duo-flow] [data-duo-flat]{ display: contents }
+:root.duo:is([data-duo="open"],[data-duo="book"]) [data-duo-flow] [data-duo-leaf]{ min-width: 0; margin-block: 0 !important }
+:root.duo:is([data-duo="open"],[data-duo="book"]) [data-duo-flow] > [data-duo-wide]{ display: grid; grid-template-columns: var(--page) var(--page); column-gap: var(--spine); row-gap: 8px }
+/* while lib/duo-flow.js measures: one page's column, laid out as on a phone */
+:root.duo:is([data-duo="open"],[data-duo="book"]) [data-duo-measure]{
+  display: block; width: var(--page); max-width: none;
+  margin-inline-start: calc(var(--fold-x) - 20px - var(--pad) - var(--sal) - var(--page));
+}
+
+/* Folded or open like a book the status bar is in the side strip, so nothing tops the page but the edge's blur: the
+   page starts below it (owner: "move content a little down, the top goes under the shadow"), and with the menu in the
+   strip the fade at the foot only needs the home bar's height. */
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #app{ padding-top: calc(var(--sat) + var(--conn) + 34px) }
+:root.duo.glass:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) body::after{ height: calc(var(--sab) + 36px) }
+
+/* ---- the menu in the side strip, folded and open like a book (owner, 2026-12-03/04: "move these buttons for menus
+   to the duo side bar ... where we have plenty space", then "make them like extending from both sides, not like a
+   tongue anymore ... side buttons also there even when the phone is folded") ----
+   As the Duo's own apps do it: the clock and Wi-Fi stay at the top of the strip on the right, the tabs stand below them
+   as a rail. Start is the rail's top end and Messages its bottom end: full width, in their own colours, one piece with
+   the rail. Held upright (tall, stand) the bar stays at the foot, as Apple keeps it there. #tabbar is named twice to
+   outrank glass.css and messages.css (the same trick messages.css uses); the lens follows the rail (TabLens.jsx). */
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar{
+  --rail: 72px;
+  position: fixed; top: auto; transform: none; width: var(--rail);
+  inset-inline-start: auto; inset-inline-end: max(4px, calc((var(--sar) - var(--rail)) / 2)); bottom: calc(var(--sab) + 8px);
+  flex-direction: column; justify-content: flex-start; align-items: stretch; gap: 2px;
+  padding: 6px 0; border-radius: 36px; border-top: 0; overflow: hidden;
+}
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar:has(> button.start){ padding-top: 0 }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar:has(> button.msgc){ padding-bottom: 0 }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar > button:not(.start):not(.msgc){
+  flex: none; height: 54px; margin: 0 4px; padding: 4px 0 0; font-size: 10px; justify-content: center;
+}
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar > button > span:last-child{ max-width: 100%; overflow: hidden; text-overflow: ellipsis }
+/* the two ends: Start on top, Messages at the foot, as wide as the rail */
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.start,
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.msgc{
+  position: relative; inset: auto; z-index: 2; width: auto; min-width: 0; max-width: none;
+  flex: none; height: 62px; margin: 0; padding: 8px 2px 6px; flex-direction: column; justify-content: center; align-items: center; gap: 3px;
+  border-radius: 0; box-shadow: none; font-size: 10.5px; font-weight: 600; white-space: nowrap; transform: none;
+  background: var(--tongue); color: var(--tongue-ink); transition: filter .15s;
+}
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.start{ order: -1; margin-bottom: 4px }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.msgc{ order: 99; margin-top: 4px }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.start:active,
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.msgc:active{ transform: none; filter: brightness(1.15) }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.start::before,:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.start::after,
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.msgc::before,:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.msgc::after{ content: none; display: none }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.start .cir{ width: 20px; height: 20px }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.start span:not(.cir),
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar button.msgc span{ max-width: 100%; overflow: hidden; text-overflow: ellipsis }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) #tabbar#tabbar .msgc-n{ top: 5px; inset-inline-end: 8px }
+/* nothing sits under a bar at the foot any more: the page and the rest timer use that room */
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]):not([data-native-kb]) body:not(.no-tabbar) #app{ padding-bottom: calc(var(--sab) + 24px) }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]):not([data-native-kb]) body.resting:not(.no-tabbar) #app{ padding-bottom: calc(var(--sab) + 110px) }
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) body:not(.no-tabbar) #timer{ bottom: calc(var(--sab) + 12px) }
+
+/* ---- stand mode: half open on the bench (or held upright open), during a workout (components/DuoStand.jsx) ----
+   Above the fold the movement, big; the fold empty; below it the set to log. */
+.duo-stand{
+  position: fixed; inset: 0; z-index: 55; background: var(--bg);
+  display: grid; grid-template-rows: max(var(--fold-y), 50dvh) var(--fold-h) minmax(0, 1fr);
+  padding-inline-end: var(--sar); padding-inline-start: var(--sal);
+}
+.duo-stand-top{ display: flex; flex-direction: column; min-height: 0; padding: calc(var(--sat) + 8px) var(--pad) 10px }
+.duo-stand-bar{ display: flex; align-items: center; gap: 10px; min-width: 0 }
+.duo-stand-title{ flex: 1; min-width: 0 }
+.duo-stand-name{ font-size: var(--fs-title3); font-weight: 600; letter-spacing: -.02em; line-height: 1.15; text-transform: capitalize;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.duo-stand-title .sub{ color: var(--label-2); font-size: var(--fs-footnote) }
+.duo-stand-finish{ width: auto; min-height: 40px; padding-inline: 18px }
+.duo-stand-media{ flex: 1; min-height: 0; margin-top: 10px; display: flex }
+.duo-stand-media > .exmedia{ flex: 1; min-height: 0; margin: 0 }
+.duo-stand-media .ex3d{ height: 100% }
+.duo-stand-media img,.duo-stand-media video{ width: 100%; height: 100%; object-fit: contain }
+.duo-stand-fold{ pointer-events: none }
+.duo-stand-bottom{ overflow-y: auto; overscroll-behavior: contain; padding: 12px var(--pad) calc(var(--sab) + 12px) }
+/* Below the fold only what you log, large: the name is above, so is the context. */
+.duo-stand-bottom .focus-card-header,.duo-stand-bottom .focus-context{ display: none }
+.duo-stand-bottom .focus-card{ padding: 12px 14px }
+.duo-stand-bottom .focus-prescription{ margin: 0 0 8px }
+.duo-stand-bottom .stp .num{ font-size: 30px }
+.duo-stand-bottom .focus-card > .btn.primary{ min-height: 60px; font-size: var(--fs-title3) }
+/* The rest countdown reads from the bench: docked at the foot of the top half, over the movement. */
+body.duo-standing #timer{ bottom: auto; top: calc(max(var(--fold-y), 50dvh) - 86px) }
+
+/* ---- sheets: open like a book, a sheet is the right page, sliding up over it; the left page stays readable (the
+   movement, the week) beside it. Folded and in rows, sheets are as on any phone, clear of the side strip. ---- */
+:root.duo .sheet{ inset-inline-end: calc(6px + var(--sar)) }
+:root.duo[data-duo="open"] .sheet,:root.duo[data-duo="book"] .sheet{
+  inset-inline-start: calc(var(--fold-x) + var(--fold-w) + 12px); inset-inline-end: calc(var(--sar) + 8px);
+}
+:root.duo[data-duo="open"] .mback,:root.duo[data-duo="book"] .mback{ inset-inline-start: calc(var(--fold-x) + var(--fold-w)) }
+
+/* ---- the gym designer's Save bar (views/GymDesign.jsx, glass.css) ---- open like a book it is at the foot of the right
+   page, never under the menu in the side strip; folded it runs up to the strip. With the menu in the strip there is no
+   tab bar below it to clear. */
+:root.duo .gd-bar{ inset-inline-start: calc(12px + var(--sal)); inset-inline-end: calc(12px + var(--sar)) }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .gd-bar{
+  inset-inline-start: calc(var(--fold-x) + var(--fold-w) + 12px); inset-inline-end: calc(var(--sar) + 8px);
+}
+:root.duo:is([data-duo="closed"],[data-duo="open"],[data-duo="book"]) body:not(.no-tabbar) .gd-bar{ bottom: calc(var(--sab) + 8px) }
+:root.duo:is([data-duo="open"],[data-duo="book"]):not([data-native-kb]) body:not(.no-tabbar):has(.gd-bar) #app{ padding-bottom: calc(var(--sab) + 92px) }
+
+/* ---- the Message Center (views/MessageCenter.jsx, messages.css) (owner, 2026-12-04: "at the chat window put the
+   agents list at the right side, so we can use that notch better") ----
+   Open like a book: the chat is the left page, the list of coaches and people the right page, its background running
+   under the side strip (camera, clock) while its rows stay clear of it. Folded: the collapsed list of avatars stands
+   in the side strip below the clock, where the menu rail is on the other screens, and opens to the left over the chat. */
+:root.duo:is([data-duo="open"],[data-duo="book"]) body.in-mc .mc-main{
+  inset-inline-start: 0; inset-inline-end: calc(100vw - var(--fold-x)); padding-inline: calc(12px + var(--sal)) 16px;
+}
+:root.duo:is([data-duo="open"],[data-duo="book"]) body.in-mc .mc-pane,
+:root.duo:is([data-duo="open"],[data-duo="book"]) body.in-mc .mc-pane.open{
+  inset-inline-start: auto; inset-inline-end: 0; width: calc(100vw - var(--fold-x) - var(--fold-w));
+  padding-inline: 10px calc(var(--sar) + 8px); box-shadow: none;
+  border-inline-end: 0; border-inline-start: var(--hair) solid var(--sep-op);
+}
+:root.duo[data-duo="closed"] body.in-mc{ --mc-rail: max(62px, var(--sar)) }
+:root.duo[data-duo="closed"] body.in-mc .mc-main{ inset-inline-start: var(--sal); inset-inline-end: var(--mc-rail) }
+:root.duo[data-duo="closed"] body.in-mc .mc-pane{
+  inset-inline-start: auto; inset-inline-end: 0; padding-top: calc(var(--sat) + 104px);
+  border-inline-end: 0; border-inline-start: var(--hair) solid var(--sep-op);
+}
+:root.duo[data-duo="closed"] body.in-mc .mc-pane.open{ padding-inline-end: calc(var(--sar) + 6px); box-shadow: -8px 0 32px rgba(0, 0, 0, .42) }
+
+/* ---- Stats, open like a book (views/Stats.jsx DuoStatsIndex; owner, 2026-12-04) ----
+   Each part (Overview, Body, Lifts, Effort) is a page-wide column with its own heading and icon; two are seen at a
+   time. The header and the index run across both pages; the index's lens stands over the two parts in view. */
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-stats{ --duo-m: calc(var(--fold-x) - 20px - var(--pad) - var(--sal) - var(--page)) }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-stats > .hdr,:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-stats > .duo-index{ margin-inline-start: var(--duo-m); width: calc(2 * var(--page) + var(--spine)); max-width: none }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-index{
+  position: sticky; top: calc(var(--sat) + var(--conn) + 30px); z-index: 30; display: flex; margin-bottom: 16px;
+  padding: 4px; border-radius: 22px; background: var(--surface-2); touch-action: pan-y; user-select: none; -webkit-user-select: none;
+}
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-index > button{
+  position: relative; z-index: 1; flex: 1; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 7px;
+  height: 40px; border-radius: 18px; color: var(--label-2); font-size: var(--fs-subhead); font-weight: 600; white-space: nowrap;
+}
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-index > button .icn{ font-size: 18px }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-index > button.on{ color: var(--label) }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-index-lens{
+  position: absolute; z-index: 0; inset-block: 4px; inset-inline-start: 4px;
+  border-radius: 18px; background: var(--surface-3); will-change: transform;
+}
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-stats-strip{
+  display: grid; grid-auto-flow: column; grid-auto-columns: var(--page); column-gap: var(--spine); align-items: start;
+  width: calc(var(--duo-m) + 2 * var(--page) + var(--spine)); padding-inline-start: var(--duo-m); box-sizing: border-box;
+  overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none;
+  scroll-snap-type: x mandatory; scroll-padding-inline-start: var(--duo-m);
+  clip-path: inset(-40px 0 -40px var(--duo-m));   /* a part slid away does not peek in at the screen's edge */
+}
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-stats-strip[data-dragging]{ scroll-snap-type: none }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-stats-strip::-webkit-scrollbar{ display: none }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-stats-strip > .stats-sect{ scroll-snap-align: start; margin: 0; min-width: 0 }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-stats-strip > .stats-sect > .stats-sect-h{ display: none }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-sect-h{ display: flex; align-items: center; gap: 10px; margin: 2px 0 12px; font-size: var(--fs-title2); font-weight: 700; letter-spacing: -.02em }
+:root.duo:is([data-duo="open"],[data-duo="book"]) .duo-sect-ic{ display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 9px; color: #fff; font-size: 18px; flex: none }

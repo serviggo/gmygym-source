@@ -1,0 +1,170 @@
+{
+ "id": "2297",
+ "schema": "afitapp.movement/1",
+ "slug": "stability_ball_crunch_full_range_hands_behind_head_2297",
+ "name": "Stability ball crunch (full range hands behind head)",
+ "aliases": [
+  "Full range stability ball crunch",
+  "Swiss ball crunch",
+  "Exercise ball crunch"
+ ],
+ "summary": "A bodyweight abdominal crunch performed over a stability ball to train the abs through a longer range of spinal flexion.",
+ "description": "You lie back over a stability ball with your lower back supported, hands behind your head, and curl your upper body up and forward. Because the ball lets your torso start from a lower position, the movement covers a greater range than a floor crunch. It suits people who already do basic crunches with good control and want more challenge for the abs. Beginners should start with a shorter range.",
+ "instructions": [
+  "Sit on the stability ball, then walk your feet forward and roll back until the ball supports your lower back and your hips are level with your knees.",
+  "Keep your feet flat on the floor, shoulder-width apart, with your knees bent at about 90 degrees.",
+  "Place your fingertips lightly behind your head with your elbows pointing out to the sides, without pulling on your neck.",
+  "Brace your abs, then slowly curl your upper back off the ball, moving your ribcage toward your hips.",
+  "Pause briefly at the top while keeping your hips and feet in place.",
+  "Slowly lower your upper back back over the ball to the starting stretch, keeping control throughout.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Lead the movement with your ribcage, not your head",
+  "Keep your neck long and your chin slightly tucked",
+  "Exhale as you curl up and lower with control",
+  "Keep your feet planted and your knees at about 90 degrees"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands",
+  "Rolling too far off the ball and losing balance",
+  "Lifting the hips or letting the feet leave the floor",
+  "Using quick momentum instead of slow control on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front abdominal muscles (the six-pack muscle)"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "Deep abdominal wall muscle that braces the trunk"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "calisthenics, moderate effort, abdominal crunches",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Balancing on the ball adds a little effort. Longer range and a pause at the top raise the cost slightly. Adding a weight plate or dumbbell to the chest raises it further.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Neck pain or recent neck injury, ask a professional first",
+   "Recent or current lower back pain, ask a physiotherapist or doctor first",
+   "Balance problems or a history of falls",
+   "Later pregnancy, ask a doctor about abdominal exercise"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the neck relaxed and do not pull on the head with the hands. Let the abs do the work.",
+   "Keep feet flat and wide enough to stay steady on the ball.",
+   "Choose a ball sized to your height so the hips stay level with or slightly above the knees.",
+   "Move slowly to avoid rolling off the ball.",
+   "Stop if you feel sharp pain in the back or neck."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or dumbbell against the chest while crunching",
+  "Decline crunch on the ball with the back supported",
+  "Cable crunch with a rope attachment"
+ ],
+ "regressions": [
+  "Standing crunch against a wall with the hands crossed on the chest",
+  "Floor crunch with hands crossed on the chest",
+  "Crunch with the hands lightly touching the sides of the head"
+ ],
+ "alternatives": [
+  "Floor crunch with hands behind head",
+  "Cable crunch kneeling",
+  "Ab wheel rollout from the knees",
+  "Hanging knee raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "crunch",
+  "stability ball",
+  "bodyweight",
+  "abdominals",
+  "full range",
+  "intermediate"
+ ],
+ "source": "exercise-library"
+}

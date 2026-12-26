@@ -1,0 +1,194 @@
+{
+ "id": "1359",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_bent_over_row_1359",
+ "name": "Smith bent over row",
+ "aliases": [
+  "Smith machine bent over row",
+  "Smith machine barbell row",
+  "Smith bent over barbell row"
+ ],
+ "summary": "A bent over row performed on a Smith machine that pulls a bar toward the lower chest to train the upper back and lats.",
+ "description": "The bar travels on a fixed vertical track, so you can focus on pulling with the back rather than balancing the weight. You hinge forward at the hips with a flat back and pull the bar up to the lower chest, then lower it under control. It suits lifters who want a stable, repeatable back exercise, though the fixed path limits natural movement of the wrists and elbows.",
+ "instructions": [
+  "Set the bar on the Smith machine at about hip height.",
+  "Stand facing the bar with feet about shoulder-width apart and knees slightly bent.",
+  "Hinge forward at the hips until the torso is near parallel to the floor, keeping the back flat.",
+  "Grip the bar with an overhand grip, hands slightly wider than shoulder-width.",
+  "Pull the bar toward the lower chest, squeezing the shoulder blades together.",
+  "Pause briefly at the top, then lower the bar slowly until the arms are straight.",
+  "Repeat for the planned number of repetitions, then unrack or re-rack the bar safely."
+ ],
+ "cues": [
+  "Lead the movement with the elbows, not the hands.",
+  "Keep the chest up and the back flat throughout.",
+  "Squeeze the shoulder blades together at the top.",
+  "Lower the bar slowly, taking about three seconds."
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to lift heavier weight.",
+  "Standing too upright, which shifts work toward the shoulders and arms.",
+  "Jerking the bar up with momentum instead of pulling with the back.",
+  "Letting the bar drop quickly on the way down."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "rear_delts",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the wide back muscles under the arms",
+   "the muscles between the shoulder blades",
+   "the middle of the upper back"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the muscles of the forearm that bend the wrist and grip"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the back of the shoulder",
+   "the buttocks"
+  ]
+ },
+ "body_parts": [
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting (free weight, bench, nautilus or universal-type), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and shorter rest between sets. Heavier loads with longer rests sit nearer the low end of the range per minute.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.2,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.316,
+   "per_minute": 5.58
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute or recent lower back pain",
+   "Herniated disc or sciatica unless cleared by a professional",
+   "Recent shoulder or rotator cuff injury",
+   "Anyone who cannot hold a hip hinge with a flat back"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up throughout; stop the set if the back starts to round.",
+   "Set the bar so it starts from a dead hang with no jerk off the hooks, and set the safety stops just below the lowest point of the rep.",
+   "The fixed path can force a wrist or hip angle that feels unnatural; adjust foot position or stance width to suit your body.",
+   "Pull to the lower chest, not the neck, and do not swing the torso to move the load.",
+   "Use a load you can control on the lowering phase."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping the same rep range and form",
+  "Add a one-second pause with the bar against the lower chest",
+  "Move to a barbell bent over row with a free bar for more stabilisation demand",
+  "Use a slower tempo such as 3-1-1-0"
+ ],
+ "regressions": [
+  "Reduce the load and focus on full range and squeeze",
+  "Use a chest supported row on an incline bench to remove low back demand",
+  "Use a seated row machine for a fixed, supported path"
+ ],
+ "alternatives": [
+  "Barbell bent over row",
+  "Dumbbell bent over row",
+  "Chest supported row",
+  "Seated row",
+  "Cable row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "row",
+  "smith machine",
+  "pulling",
+  "hinge",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "1676",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_alternate_hammer_curl_on_exercise_ball_1676",
+ "name": "Dumbbell seated alternate hammer curl on exercise ball",
+ "aliases": [
+  "Seated alternating hammer curl on exercise ball",
+  "Seated alternate hammer curl on stability ball"
+ ],
+ "summary": "A seated, alternating dumbbell curl with a neutral grip that bends the elbow and trains the upper arm, with the core working to keep you balanced on the ball.",
+ "description": "You sit on an exercise ball and curl one dumbbell at a time with palms facing your body, alternating arms. The neutral grip emphasises the brachialis and forearm muscles as well as the biceps. It suits people building arm strength and control, and the unstable seat adds some demand on the core. Use a weight you can control through the full range without swinging.",
+ "instructions": [
+  "Sit tall on the exercise ball with your feet flat on the floor and your back straight.",
+  "Hold a dumbbell in each hand with your palms facing your body and your arms straight down by your sides.",
+  "Keep your upper arms still and curl one dumbbell up towards your shoulder while keeping your palm facing your body.",
+  "Raise the dumbbell until your biceps are fully contracted and the weight is at shoulder level.",
+  "Pause briefly and squeeze the biceps.",
+  "Lower the dumbbell slowly back to the start position.",
+  "Repeat the curl with the opposite arm.",
+  "Keep alternating arms for the set."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Palms face your body throughout",
+  "Lower slowly, taking about three seconds",
+  "Keep your torso still on the ball"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or rocking on the ball to lift the weight",
+  "Letting the elbow drift forward or out from the body",
+  "Using a weight too heavy to control, which cuts the range short",
+  "Lowering the dumbbell too fast and losing tension"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "brachialis",
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscle along the front of the upper arm that bends the elbow",
+   "The main muscle on the front of the upper arm that bends the elbow and turns the palm up"
+  ],
+  "secondary": [
+   "The muscle on the outer forearm that helps bend the elbow",
+   "The forearm muscles that grip the dumbbell"
+  ],
+  "stabilizers": [
+   "The muscles of the stomach that keep the torso steady",
+   "The muscles along the spine that keep you upright on the ball"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, bench, or weight machine)",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with dumbbell weight and with the balance demand of sitting on an unstable ball. Count each arm's reps toward the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.358,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.357,
+   "per_minute": 4.87
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow tendinopathy or recent elbow injury without clearance from a professional",
+   "Balance problems or dizziness when seated on an unstable surface",
+   "Recent shoulder or biceps tendon injury, where a seated bench may be safer"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until the balance on the ball feels controlled.",
+   "Keep both feet flat on the floor and your back upright; do not rock or swing the weight.",
+   "Keep the upper arm still and move only at the elbow.",
+   "Lower the weight slowly rather than letting it drop."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form.",
+  "Lengthen the lowering phase to 4 seconds.",
+  "Perform the same movement standing with dumbbells.",
+  "Hold the top position for 2 seconds on each rep."
+ ],
+ "regressions": [
+  "Sit on a flat bench instead of the exercise ball.",
+  "Use a lighter dumbbell or perform the curl with both arms together.",
+  "Curl with the forearm supported on your thigh to reduce balance demand."
+ ],
+ "alternatives": [
+  "Seated dumbbell hammer curl on a bench",
+  "Standing dumbbell hammer curl",
+  "Cable rope hammer curl",
+  "Seated dumbbell biceps curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "hammer curl",
+  "dumbbell",
+  "stability ball",
+  "seated",
+  "arm strength",
+  "core stability",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

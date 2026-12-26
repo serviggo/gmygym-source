@@ -1,0 +1,175 @@
+{
+ "id": "0507",
+ "schema": "afitapp.movement/1",
+ "slug": "jackknife_sit_up_0507",
+ "name": "Jackknife sit-up",
+ "aliases": [
+  "V-up",
+  "V sit-up",
+  "jackknife crunch"
+ ],
+ "summary": "A lying exercise where the legs and upper body rise together to meet in a V shape, training the abs and hip flexors.",
+ "description": "You lie on your back and lift your legs and torso at the same time until your hands reach toward your feet, then lower under control. It is a bodyweight move that builds strong abdominal flexion and hip flexor strength, and it suits people who already have a solid base of core control. Beginners can bend the knees or reduce the range to make it easier.",
+ "instructions": [
+  "Lie flat on your back on a mat with your legs straight and your arms extended overhead.",
+  "Brace your core and draw your navel toward your spine.",
+  "Lift your legs and upper body together, reaching your hands toward your toes.",
+  "Pause briefly when your body forms a V shape at the top.",
+  "Lower your legs and upper body slowly back to the starting position without letting your back slam the floor.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Lift and lower together as one unit",
+  "Reach hands toward the toes, not the feet toward the hands",
+  "Keep the lower back in contact with the floor on the way down",
+  "Exhale as you rise"
+ ],
+ "common_mistakes": [
+  "Swinging the arms and legs up using momentum",
+  "Letting the lower back arch hard off the floor at the start",
+  "Lifting only the legs or only the torso instead of both together",
+  "Holding the breath through the whole set"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas",
+   "rectus_femoris"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall (six-pack muscles)"
+  ],
+  "secondary": [
+   "the hip flexors at the front of the hips",
+   "the front thigh muscle that crosses the hip"
+  ],
+  "stabilizers": [
+   "the deep abdominal corset muscle",
+   "the side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Effort rises with faster reps and a longer range of motion. Adding a held plate raises the cost somewhat. Rest between sets adds little to the total.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems",
+   "Hip flexor or groin strain",
+   "Recent abdominal or spinal surgery",
+   "Neck problems",
+   "Pregnancy or late pregnancy without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift with the abs and avoid throwing the legs up with momentum.",
+   "Keep the neck relaxed and do not pull on the head.",
+   "Lower slowly under control to protect the lower back.",
+   "Stop if you feel sharp pain in the back or hips.",
+   "Start with fewer reps and build up gradually."
+  ]
+ },
+ "progressions": [
+  "Hold a light plate or dumbbell on the chest or overhead while doing the movement",
+  "Slow the lowering phase to three or four seconds",
+  "Add a pause at the top with arms fully reaching forward",
+  "Use an ab wheel or stability ball for a deeper range"
+ ],
+ "regressions": [
+  "Bend the knees during the movement to reduce the lever",
+  "Do a crunch with knees bent and hands behind the head",
+  "Do a partial jackknife, lifting only until the shoulder blades leave the floor",
+  "Hold the legs on a low bench to limit the range"
+ ],
+ "alternatives": [
+  "V-up",
+  "Hanging knee raise",
+  "Ab wheel rollout",
+  "Reverse crunch",
+  "Dead bug"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "calisthenics",
+  "body weight",
+  "floor",
+  "sit-up",
+  "home"
+ ],
+ "source": "exercise-library"
+}

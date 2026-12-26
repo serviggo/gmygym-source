@@ -1,0 +1,192 @@
+{
+ "id": "0234",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_row_v_bar_0234",
+ "name": "Cable standing row (v-bar)",
+ "aliases": [
+  "Standing cable row",
+  "V-bar cable row",
+  "Standing v-bar row"
+ ],
+ "summary": "A standing cable row using a v-bar attachment that pulls toward the torso to train the upper back.",
+ "description": "You stand facing a cable machine and pull a v-bar attachment toward your ribs while keeping your torso steady. It builds the muscles between the shoulder blades and the lats, and it suits anyone learning rowing patterns or building back strength with adjustable resistance.",
+ "instructions": [
+  "Stand facing the cable machine with feet about shoulder-width apart and a slight bend in the knees.",
+  "Grasp the v-bar with an overhand grip, arms straight and palms facing down.",
+  "Brace your core and hinge slightly forward at the hips so your spine stays neutral.",
+  "Pull the v-bar toward your lower ribs, driving your elbows back and squeezing the shoulder blades together.",
+  "Pause briefly when the bar reaches your torso.",
+  "Slowly extend your arms back to the starting position, keeping tension on the cable."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands.",
+  "Squeeze the shoulder blades together at the end of each pull.",
+  "Keep your chest tall and your torso still.",
+  "Control the return slowly."
+ ],
+ "common_mistakes": [
+  "Swinging the torso backward to move the weight.",
+  "Shrugging the shoulders up toward the ears.",
+  "Rounding the lower back during the pull.",
+  "Letting the weight stack crash at the bottom of each rep."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "muscles between the shoulder blades",
+   "middle upper back",
+   "broad back muscles"
+  ],
+  "secondary": [
+   "front of the upper arm",
+   "back of the shoulders"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "v-bar attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and with the length of the pause at the peak. Two to three sets of 8 to 12 reps at a moderate load is typical.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.258,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.337,
+   "per_minute": 5.95
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder or rotator cuff injury, ask a professional first",
+   "Existing low back problems, ask a professional before loading the row heavily",
+   "Recent elbow or wrist injury where gripping and pulling causes pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back straight and the chest up. Do not round the lower back to pull the weight.",
+   "Do not swing the torso or jerk the handle. Use a load you can control in both directions.",
+   "Pull with the shoulder blades and elbows, not by shrugging the shoulders toward the ears.",
+   "Return the handle slowly to a full stretch without letting the weight stack crash.",
+   "Stop if you feel sharp pain in the lower back, shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping strict form",
+  "Single-arm cable row with a handle",
+  "Slow the lowering phase to three or four seconds",
+  "Chest-supported row to remove lower back effort"
+ ],
+ "regressions": [
+  "Reduce the load and focus on a smooth, full range",
+  "Seated cable row with a lighter weight",
+  "Resistance band row anchored at chest height"
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "Single arm dumbbell row",
+  "Lat pulldown",
+  "Chest-supported dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "cable",
+  "v-bar",
+  "pulling",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

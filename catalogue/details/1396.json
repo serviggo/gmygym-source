@@ -1,0 +1,172 @@
+{
+ "id": "1396",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_toe_raise_1396",
+ "name": "Smith toe raise",
+ "aliases": [
+  "Smith machine calf raise",
+  "Smith standing calf raise",
+  "Smith heel raise"
+ ],
+ "summary": "A standing calf raise done under a Smith machine bar that trains the calf muscles by raising the heels.",
+ "description": "You stand under a fixed Smith machine bar, rest your hands on it for balance, and raise your heels onto the balls of your feet, then lower them under control. The bar guides the movement, so you can focus on the calves. It suits anyone building calf size and strength or improving ankle control, and it works well when you want a steady, supported calf raise.",
+ "instructions": [
+  "Set the Smith machine bar so you can stand upright under it with your hands resting on it comfortably.",
+  "Stand with the balls of your feet on a raised platform or weight plates, with your heels hanging off the edge and your feet about hip-width apart.",
+  "Grip the bar lightly with your hands, slightly wider than shoulder-width, and keep your torso upright.",
+  "Brace your core and keep your knees straight without locking them.",
+  "Raise your heels as high as you can, rising onto the balls of your feet.",
+  "Pause briefly at the top, then lower your heels slowly until you feel a stretch in your calves."
+ ],
+ "cues": [
+  "Push through the balls of your feet",
+  "Pause at the top for a moment",
+  "Lower slowly and feel the stretch",
+  "Keep the movement in the ankles, not the hips"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the lowering phase",
+  "Leaning on the bar and using the arms to push the body up",
+  "Bending the knees or rocking the hips forward",
+  "Cutting the range short instead of using a full heel raise"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "The two main calf muscles, which raise the heels"
+  ],
+  "secondary": [],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "legs",
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "weight_plate"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or universal machine",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Bodyweight plus light bar load. Each rep is a slow rise and lower with a short pause, so the energy cost rises with added load and slower tempo.",
+  "met_base": 3,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.11,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.267,
+   "per_minute": 4.33
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury, or pain in these areas",
+   "Ankle instability or a history of ankle sprains, until cleared by a professional",
+   "Anyone with balance problems who cannot hold a stable standing position"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the bar at a height where you can stand under it without leaning on it heavily; use the smith safety stops.",
+   "Raise and lower slowly; do not bounce at the bottom of the rep.",
+   "Keep the platform or plates stable and the ball of the foot fully on it, with heels free to drop.",
+   "Keep your back straight and core braced; do not lock the knees hard at the top.",
+   "Add load gradually, as the bar can be heavy on the ankles."
+  ]
+ },
+ "progressions": [
+  "Single-leg smith toe raise",
+  "Add load in small steps",
+  "Slower lowering phase with a longer pause at the bottom stretch",
+  "Deeper heel drop on a taller platform"
+ ],
+ "regressions": [
+  "Bodyweight standing calf raise on a step, holding a wall for balance",
+  "Seated calf raise with light load"
+ ],
+ "alternatives": [
+  "Standing calf raise on a machine",
+  "Seated calf raise",
+  "Leg press calf raise",
+  "Donkey calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "ankles",
+  "shins",
+  "lower legs",
+  "smith machine",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

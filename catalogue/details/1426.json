@@ -1,0 +1,163 @@
+{
+ "id": "1426",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_seated_wrist_curl_1426",
+ "name": "Smith seated wrist curl",
+ "aliases": [
+  "Seated smith wrist curl",
+  "Smith machine wrist curl",
+  "Seated barbell wrist curl"
+ ],
+ "summary": "A seated wrist curl done on a Smith machine that trains the forearm flexors and grip.",
+ "description": "You sit on a bench in front of a Smith machine, rest your forearms on your thighs, and curl the bar upward using only your wrists. The movement isolates the muscles on the palm side of the forearm and builds grip strength and wrist control. It suits lifters who want direct forearm work and a fixed, guided bar path.",
+ "instructions": [
+  "Set the bar on the Smith machine at a height where you can grip it with your arms relaxed.",
+  "Sit on the bench in front of the machine with your feet flat on the floor.",
+  "Grasp the bar with an underhand grip, hands about shoulder-width apart, and let the bar roll down to your fingertips.",
+  "Rest your forearms on your thighs with your wrists hanging just past your knees.",
+  "Curl the bar up by bending your wrists, lowering the bar back to the starting point under control.",
+  "Repeat for the set, then rack the bar."
+ ],
+ "cues": [
+  "Keep your forearms still on your thighs.",
+  "Move only the wrists.",
+  "Lower slowly and let the fingers open at the bottom."
+ ],
+ "common_mistakes": [
+  "Swinging the arms or lifting the elbows off the thighs.",
+  "Using a load so heavy that the range of motion shrinks.",
+  "Dropping the bar at the bottom instead of lowering it with control."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors",
+   "forearms"
+  ],
+  "secondary": [
+   "biceps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "forearm_extensors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles on the palm side of the forearm that bend the wrist"
+  ],
+  "secondary": [
+   "the front upper-arm muscles that help hold the forearm"
+  ],
+  "stabilizers": [
+   "the muscles on the back of the forearm that keep the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 4.5,
+  "compendium_activity": "resistance training, light or moderate effort, free weights",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light load on the wrists only, so energy cost is small. Cost rises slightly with a heavier bar and longer pauses.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.257
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Existing wrist pain or tendinopathy, ask a professional first",
+   "Recent wrist or forearm fracture, ask a professional first",
+   "Carpal tunnel symptoms, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight, since the wrist muscles fatigue and strain faster than larger muscles",
+   "Keep the forearms supported on the thighs and move only the wrists",
+   "Lower under control, do not let the bar drop",
+   "Stop if you feel sharp pain in the wrist or elbow"
+  ]
+ },
+ "progressions": [
+  "Add weight plates to the bar in small steps",
+  "Slow the lowering phase to 4 seconds",
+  "Switch to a single-arm dumbbell wrist curl with a heavier load"
+ ],
+ "regressions": [
+  "Use the empty bar or a lighter bar",
+  "Do the movement with a light dumbbell instead of the Smith bar"
+ ],
+ "alternatives": [
+  "dumbbell wrist curl",
+  "reverse wrist curl",
+  "wrist roller"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "wrist curl",
+  "smith machine",
+  "seated",
+  "beginner",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

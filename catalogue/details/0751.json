@@ -1,0 +1,190 @@
+{
+ "id": "0751",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_close_grip_bench_press_0751",
+ "name": "Smith close-grip bench press",
+ "aliases": [
+  "Close-grip smith bench press",
+  "Smith machine close-grip press",
+  "Smith machine triceps press"
+ ],
+ "summary": "A lying press on a smith machine with a narrow grip that loads the triceps most, with the chest and front shoulders assisting.",
+ "description": "You lie on a flat bench under a smith machine bar and press it up from the chest with your hands placed slightly narrower than shoulder-width. The fixed bar path makes it a stable way to build pressing strength and triceps size. It suits lifters who want a controlled press with less balance demand than a free barbell, but it is not ideal for those with shoulder pain, as the narrow grip can strain the elbows and shoulders.",
+ "instructions": [
+  "Set the bench under the smith machine bar so the bar sits just above your chest when you lie down, and load the plates equally on both ends.",
+  "Lie on the bench with your eyes under the bar, feet flat on the floor, and lower back in a slight natural arch.",
+  "Unrack the bar with a grip slightly narrower than shoulder-width, and hold it over your chest with arms straight.",
+  "Lower the bar slowly to the lower chest while keeping your elbows tucked close to your sides.",
+  "Pause briefly on your chest without bouncing, then press the bar back up until your arms are straight.",
+  "Rack the bar on the safety catches after your final rep."
+ ],
+ "cues": [
+  "Keep elbows tucked, about 45 degrees from your torso",
+  "Lower the bar to the lower chest with control",
+  "Press the bar up and slightly back over your shoulders",
+  "Keep wrists stacked over your elbows"
+ ],
+ "common_mistakes": [
+  "Gripping too narrow, which strains the wrists and elbows",
+  "Flaring the elbows out wide, which stresses the shoulders",
+  "Bouncing the bar off the chest",
+  "Lifting hips off the bench or letting the feet slide"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the upper arm (triceps)",
+   "Chest (pecs)"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Shoulder cuff muscles",
+   "Forearms"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the cost. Heavier sets with longer rests cost more per rep but fewer reps are done in a session. Counted per rep at a controlled pace.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.28,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.317,
+   "per_minute": 6.34
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent elbow or wrist injury, especially to the triceps tendon",
+   "Uncontrolled high blood pressure",
+   "Anyone new to pressing who has not learned a safe bench setup; get coaching first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety catches just below chest height so the bar can be stopped if you fail.",
+   "Keep feet flat and the back in a stable arch on the bench; do not lift the hips.",
+   "Keep the wrists stacked over the elbows and the grip no narrower than shoulder-width minus a few centimetres, to protect the elbows.",
+   "Lower the bar under control to the lower chest and do not bounce it off the chest.",
+   "Do not lock out hard at the top; keep a small bend in the elbows.",
+   "Start with light weight to learn the Smith bar path, which is fixed and can feel different from a free bar."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same reps and tempo",
+  "Add a 2-second pause on the chest before pressing",
+  "Use a slower lowering tempo such as 3-1-1-0",
+  "Move to a close-grip barbell bench press with a free bar once the movement is stable"
+ ],
+ "regressions": [
+  "Use a slightly wider grip that stays comfortable for the elbows",
+  "Do the same pattern on a decline or incline close-grip press with lighter load",
+  "Use a close-grip push-up on the floor with feet elevated only as far as comfortable"
+ ],
+ "alternatives": [
+  "Close-grip barbell bench press",
+  "Close-grip dumbbell floor press",
+  "Close-grip push-up",
+  "Triceps dip on dip bars",
+  "Cable triceps pushdown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "chest",
+  "pressing",
+  "smith machine",
+  "strength",
+  "upper body",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

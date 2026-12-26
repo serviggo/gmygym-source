@@ -1,0 +1,187 @@
+{
+ "id": "0328",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_shoulder_raise_0328",
+ "name": "Dumbbell incline shoulder raise",
+ "aliases": [
+  "Incline dumbbell shoulder raise",
+  "Incline dumbbell raise overhead"
+ ],
+ "summary": "A seated-incline raise that lifts two dumbbells from shoulder height to overhead, training the front of the shoulders and the muscles that move the shoulder blade.",
+ "description": "You lie back on a bench set to about 45 degrees and raise two dumbbells from shoulder height to above your head with a slight bend in the elbows. It builds the front of the shoulders and supports healthy overhead movement of the shoulder blades. It suits lifters who want controlled shoulder strength and can keep a stable back on an incline.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and sit on it holding a dumbbell in each hand, palms facing your thighs.",
+  "Lean back so your upper back rests on the bench and bring the dumbbells to shoulder height, palms facing each other.",
+  "Turn your palms to face forward while keeping your elbows slightly bent.",
+  "Exhale and raise the dumbbells overhead in a smooth arc without swinging.",
+  "Pause briefly at the top, keeping your shoulders down and away from your ears.",
+  "Inhale and lower the dumbbells slowly back to shoulder height.",
+  "Repeat for the set, then return the dumbbells to your thighs before standing."
+ ],
+ "cues": [
+  "Keep elbows soft, not locked",
+  "Move slowly on the way down",
+  "Keep your back on the bench",
+  "Lift from the shoulders, not the hips"
+ ],
+ "common_mistakes": [
+  "Using momentum or thigh push to swing the weights up",
+  "Arching the lower back off the bench",
+  "Shrugging the shoulders toward the ears at the top",
+  "Letting the elbows lock out hard at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "serratus"
+  ],
+  "secondary": [
+   "upper_traps",
+   "side_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "rhomboids"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the shoulders",
+   "the serratus muscles along the side of the ribs"
+  ],
+  "secondary": [
+   "upper part of the trapezius",
+   "side of the shoulders"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles",
+   "muscles between the shoulder blades"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell)",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the cost low. Heavier load or a slower lowering raises the cost a little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.944,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.487,
+   "per_minute": 6.96
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Lower back pain that worsens when lying back on a bench",
+   "Anyone with a history of shoulder instability should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells and build up slowly.",
+   "Do not swing the weights up with the thighs or momentum; keep the lift controlled.",
+   "Keep the bench at about 45 degrees and keep the lower back supported against the bench.",
+   "Keep a slight bend in the elbows and do not lock them out at the top.",
+   "Stop if you feel a pinch in the front or top of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Add a longer pause at the top",
+  "Slow the lowering phase to 4 or 5 seconds"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Lower the incline bench angle",
+  "Perform the raise seated upright on a flat bench with a lighter load"
+ ],
+ "alternatives": [
+  "Seated dumbbell overhead press",
+  "Dumbbell front raise",
+  "Dumbbell lateral raise",
+  "Scaption raise with dumbbells"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dumbbell",
+  "incline bench",
+  "shoulders",
+  "serratus anterior",
+  "overhead raise",
+  "upper body",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

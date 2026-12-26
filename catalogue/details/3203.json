@@ -1,0 +1,168 @@
+{
+ "id": "3203",
+ "schema": "afitapp.movement/1",
+ "slug": "prisoner_half_sit_up_male_3203",
+ "name": "Prisoner half sit-up (male)",
+ "aliases": [
+  "Prisoner sit-up",
+  "Half sit-up with hands behind head",
+  "Hands-behind-head half sit-up"
+ ],
+ "summary": "A short-range sit-up with the hands behind the head that trains the abdominal muscles through trunk flexion.",
+ "description": "Lie on your back with knees bent and feet flat, hands behind the head with elbows out wide. Lift the upper body only part way, to about 45 degrees, using the abs, then lower under control. It is a simple core exercise that suits beginners and people who want a controlled range that spares the lower back more than a full sit-up.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Place your hands behind your head with your elbows pointing out to the sides, fingers resting lightly on the skull.",
+  "Brace your abs and lift your shoulder blades off the floor, curling the upper body forward until the torso reaches about 45 degrees.",
+  "Pause briefly at the top while keeping your abs tight.",
+  "Lower your upper body slowly back to the start without letting your shoulders drop flat in one rush.",
+  "Repeat for the set's target number of repetitions."
+ ],
+ "cues": [
+  "Lead the movement with your ribs, not your head.",
+  "Keep your elbows wide and let your hands only support the head.",
+  "Exhale as you curl up and lower slowly.",
+  "Stop at about 45 degrees; the range is short on purpose."
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands, which strains the neck.",
+  "Lifting too high and letting the lower back arch hard off the floor.",
+  "Using momentum and dropping back down fast.",
+  "Lifting the feet or pushing through the heels instead of keeping them planted."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front stomach muscles (the six-pack muscle)"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "Deep core muscles wrapping the waist",
+   "Side stomach muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, etc.), moderate effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Body weight only, so no added load. Slow, controlled reps with a pause at the top cost less than fast reps. Rest between sets adds time but not per-rep energy.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.272
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Neck pain or cervical problems",
+   "Lower back pain or disc problems",
+   "Recent abdominal or hernia surgery, or an abdominal hernia",
+   "Pregnancy, or a late-pregnancy or postnatal stage, without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hands light behind the head and do not pull on the neck to lift the upper body.",
+   "Keep the lift short, stopping around 45 degrees, and do not swing up.",
+   "Exhale as you lift and keep the lower back in gentle contact with the floor.",
+   "Stop if you feel neck or lower back pain, or pinching in the abdomen."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate on the chest or behind the head",
+  "Perform on a decline bench",
+  "Add a pause of 2 to 3 seconds at the top with the elbows wide"
+ ],
+ "regressions": [
+  "Cross the arms over the chest instead of placing hands behind the head",
+  "Keep the feet on a raised surface to reduce the lever",
+  "Perform a smaller range, lifting only the shoulder blades off the floor"
+ ],
+ "alternatives": [
+  "Crunch",
+  "Cable crunch",
+  "Dead bug",
+  "Reverse crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "bodyweight",
+  "calisthenics",
+  "beginner",
+  "floor exercise",
+  "sit-up variation"
+ ],
+ "source": "exercise-library"
+}

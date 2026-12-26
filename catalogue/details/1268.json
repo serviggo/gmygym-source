@@ -1,0 +1,190 @@
+{
+ "id": "1268",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_press_on_exercise_ball_1268",
+ "name": "Cable press on exercise ball",
+ "aliases": [
+  "Seated cable chest press on stability ball",
+  "Cable chest press on swiss ball"
+ ],
+ "summary": "A seated cable chest press done on an exercise ball that trains the chest while the core and balance muscles work to keep you steady.",
+ "description": "You sit on an exercise ball and press cable handles forward from chest height, which works the chest, with the front of the shoulders and triceps helping. The unstable ball adds a balance challenge and asks the core to hold you upright through each rep. It suits people who already know the basic chest press and want a harder, more stable-core version, but it is not a substitute for heavy pressing.",
+ "instructions": [
+  "Sit on the exercise ball with your feet flat on the floor and your knees at about 90 degrees.",
+  "Set the cable pulley at about chest height and take a handle in each hand, palms facing down.",
+  "Hold the handles at chest height with your elbows bent and your core braced.",
+  "Press both handles forward until your arms are fully extended in front of your chest.",
+  "Pause briefly, then slowly return the handles to chest height under control.",
+  "Repeat for the set, then step off the ball and put the handles back on the machine."
+ ],
+ "cues": [
+  "Brace your core and keep your torso still on the ball",
+  "Press forward and slightly out, keeping elbows under control",
+  "Lower the handles slowly and feel the stretch across the chest",
+  "Keep your feet planted and your knees over your ankles"
+ ],
+ "common_mistakes": [
+  "Rocking or bouncing on the ball instead of holding still",
+  "Letting the elbows flare too wide or drop below the chest line",
+  "Using momentum to swing the handles instead of pressing smoothly",
+  "Setting the cable too heavy and losing balance"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Back of the upper arms"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Abdominals",
+   "Side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Balance demands on the ball raise effort somewhat above a seated machine press. Heavier cable loads raise the cost, and longer rest between sets lowers the calories per minute.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.231,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.305,
+   "per_minute": 5.08
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with a recent shoulder, elbow or chest injury should ask a professional first",
+   "People with balance problems or dizziness should avoid sitting on an unstable ball",
+   "Anyone with a history of back pain that worsens with sitting or pressing should check with a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep both feet flat and firm on the floor throughout the set",
+   "Start with a light cable weight until your balance on the ball feels secure",
+   "Do not lock out the elbows hard at full extension; keep a slight bend",
+   "Keep the ball still and stop the set if it rolls or you feel unsteady",
+   "Let the cable return slowly rather than letting the stack drop"
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight in small steps while keeping strict form",
+  "Use a single-arm version to add anti-rotation core demand",
+  "Hold the extended position for a longer pause to raise time under tension"
+ ],
+ "regressions": [
+  "Perform the press seated on a flat bench instead of the ball",
+  "Reduce the cable weight and shorten the range of motion",
+  "Use a lower cable setting at chest height with a lighter stack"
+ ],
+ "alternatives": [
+  "cable crossover",
+  "chest press",
+  "dumbbell bench press",
+  "push-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "cable",
+  "stability ball",
+  "balance",
+  "strength",
+  "upper body",
+  "press"
+ ],
+ "source": "exercise-library"
+}

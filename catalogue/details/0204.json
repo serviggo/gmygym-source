@@ -1,0 +1,177 @@
+{
+ "id": "0204",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_rear_drive_0204",
+ "name": "Cable rear drive",
+ "aliases": [],
+ "summary": "A standing single-arm cable movement that extends the elbow to drive the handle back behind the body, training the triceps with help from the rear shoulders.",
+ "description": "You stand facing a low pulley and drive the handle down and back by straightening the elbow while the upper arm stays still. It builds triceps strength and lockout and adds work for the rear shoulders. It suits lifters who want controlled elbow extension work with cable tension.",
+ "instructions": [
+  "Set a single handle on a low pulley cable and stand facing the machine with the handle at about chest height.",
+  "Grip the handle with an overhand grip and bend the elbow so the forearm points forward, keeping the upper arm close to the side.",
+  "Keep the elbow in place and extend the arm to drive the handle down and back behind your hip.",
+  "Pause briefly when the arm is fully straight and squeeze the triceps.",
+  "Slowly bend the elbow to return the handle to the starting position without letting the weight stack drop.",
+  "Repeat for the set, then switch arms if training one side at a time."
+ ],
+ "cues": [
+  "Keep the upper arm still",
+  "Drive the elbow straight back",
+  "Squeeze the triceps at the end",
+  "Control the return"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arm or body to move the weight",
+  "Letting the elbow drift away from the side",
+  "Stopping the rep early without full extension",
+  "Releasing the weight stack on the return"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "rear_delts",
+   "lats"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the back of the shoulder (rear delts)",
+   "the broad muscles of the back (lats)"
+  ],
+  "stabilizers": [
+   "the core muscles around the trunk",
+   "the small muscles around the shoulder joint (rotator cuff)"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "single cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, general, moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light cable load keeps the cost near the low end. Heavier stack and faster reps raise the cost slightly. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.209,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.297,
+   "per_minute": 4.95
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain or tendinopathy: ask a professional first",
+   "Shoulder impingement or recent rotator cuff injury: ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the elbows fixed beside the head and do not let them flare or drift.",
+   "Use a weight you can control; do not swing the torso to move the handle.",
+   "Stand far enough from the stack that the cable stays under tension at the start.",
+   "Keep the back neutral and the chest up throughout the set."
+  ]
+ },
+ "progressions": [
+  "Increase the stack weight in small steps while keeping strict form",
+  "Use a rope attachment for a greater range at the end of the movement",
+  "Perform single-arm reps to add anti-rotation demand"
+ ],
+ "regressions": [
+  "Reduce the stack weight and slow the return",
+  "Perform the movement with a resistance band anchored at shoulder height"
+ ],
+ "alternatives": [
+  "cable triceps pushdown",
+  "lying triceps extension",
+  "overhead dumbbell triceps extension",
+  "bench dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "cable",
+  "isolation",
+  "rear shoulders",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

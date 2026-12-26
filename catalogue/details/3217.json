@@ -1,0 +1,180 @@
+{
+ "id": "3217",
+ "schema": "afitapp.movement/1",
+ "slug": "modified_hindu_push_up_male_3217",
+ "name": "Modified hindu push-up (male)",
+ "aliases": [
+  "Hindu push-up",
+  "Dive bomber push-up",
+  "Pike push-up flow"
+ ],
+ "summary": "A bodyweight push-up flow that moves from a pike position through a low dive to a lifted chest, training the chest, shoulders and triceps while opening up the spine.",
+ "description": "This is a dynamic bodyweight pressing movement that links a pike, a low dive and an upward chest lift into one smooth wave. It builds pressing strength through the chest, shoulders and triceps and adds mobility through the upper back and spine. It suits people who already manage standard push-ups with good control and want a more varied, mobility-focused pressing option.",
+ "instructions": [
+  "Start in a push-up position with hands slightly wider than shoulder-width and feet hip-width apart.",
+  "Push the hips up and back into an inverted V shape, keeping the arms straight.",
+  "Bend the elbows and lower the chest forward and down between the hands towards the floor.",
+  "Stop when the chest is just above the floor, keeping the hips high and the elbows pointing back.",
+  "Press through the hands, straighten the arms and lift the chest up while the hips stay low.",
+  "Pull the hips back down into the inverted V and then return to the starting push-up position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep the movement smooth, like one continuous wave",
+  "Keep the elbows tucked back, not flared out",
+  "Press the floor away to open the upper back",
+  "Keep the core tight so the lower back does not sag"
+ ],
+ "common_mistakes": [
+  "Dropping the chest too low and straining the shoulders",
+  "Letting the hips sag during the lift phase",
+  "Flaring the elbows out wide",
+  "Rushing the movement and losing control of the lowering"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "core"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus",
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Core"
+  ],
+  "stabilizers": [
+   "Abdominals",
+   "Serratus muscles along the ribs",
+   "Rotator cuff muscles of the shoulder",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so load is fixed. A slower lowering tempo or a higher rep count raises the total cost. Vigorous pace is closer to the high MET.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.349
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Anyone with an active shoulder, wrist or elbow injury",
+   "Anyone with lower back pain or a recent spinal injury",
+   "Anyone who cannot yet do a controlled push-up from the floor or a bench"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Move through the dive and lift smoothly. Do not force the spinal stretch or bounce at the bottom.",
+   "Keep the lowering controlled so the shoulders do not sink forward into the hands.",
+   "Stop if you feel sharp pain in the shoulders, wrists or lower back, and drop to an easier version.",
+   "Keep the hips low and the chest lift gentle to protect the lower back."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Raise the feet on a bench or stability ball to load the shoulders more",
+  "Perform the movement on push-up handles or gymnastic rings for a deeper stretch and extra wrist freedom"
+ ],
+ "regressions": [
+  "Perform the movement with the hands on a bench or box",
+  "Reduce the range by stopping the dive higher above the floor",
+  "Use a standard incline push-up with the hips kept in line with the body"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Pike push-up",
+  "Cobra stretch",
+  "Incline push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "push-up variation",
+  "calisthenics",
+  "bodyweight",
+  "spinal mobility",
+  "shoulders",
+  "triceps"
+ ],
+ "source": "exercise-library"
+}

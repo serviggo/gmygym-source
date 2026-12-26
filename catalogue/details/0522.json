@@ -1,0 +1,198 @@
+{
+ "id": "0522",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_alternating_row_0522",
+ "name": "Kettlebell alternating row",
+ "aliases": [
+  "Alternating kettlebell row",
+  "Single arm kettlebell row",
+  "Bent over kettlebell row"
+ ],
+ "summary": "A hinged rowing movement where you pull one kettlebell at a time toward your ribs to train the upper back, arms and grip.",
+ "description": "You stand with a kettlebell in each hand, hinge forward at the hips with a flat back, and row one weight up toward your chest while the other hangs. Lower it under control, then row with the other arm. It builds the upper back and lats, adds work for the biceps and grip, and suits anyone who can hold a hip hinge and wants a simple pulling exercise with light to moderate weight.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and knees slightly bent, holding a kettlebell in each hand with palms facing your body.",
+  "Hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat and your core braced.",
+  "Pull one kettlebell up toward your lower chest, keeping the elbow close to your body and squeezing the shoulder blade back.",
+  "Lower that kettlebell under control to the start position.",
+  "Repeat with the other arm and keep alternating for the set."
+ ],
+ "cues": [
+  "Keep your back flat and your chest proud",
+  "Pull the elbow back, not out to the side",
+  "Pause briefly with the shoulder blade squeezed",
+  "Let the weight hang fully at the bottom"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to lift the weight",
+  "Swinging the torso to get the kettlebell up",
+  "Pulling the kettlebell too high toward the shoulder",
+  "Standing too upright so the back does less work"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "glutes",
+   "hamstrings"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back",
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the back of the shoulder"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the abdominal wall",
+   "the buttocks",
+   "the back of the thighs"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Counted per arm pull. Energy cost rises with kettlebell weight and with faster, jerkier pulls. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 12,
+   "travel_m": 0.407,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.405,
+   "per_minute": 6.07
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Disc problems or sciatica without medical clearance",
+   "Shoulder impingement or recent rotator cuff injury",
+   "Anyone who cannot hold a hip hinge with a flat back"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and hinge from the hips; stop if the lower back starts to round.",
+   "Pull the kettlebell toward the hip or lower ribs without swinging or jerking the torso.",
+   "Choose a weight you can control through the full lowering phase.",
+   "Support the free hand on a bench or knee if balance or back position is a concern."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell",
+  "Add a one-second pause at the top of each pull",
+  "Staggered or split stance for more stability demand",
+  "Kettlebell row with a slower lowering tempo"
+ ],
+ "regressions": [
+  "Lighter kettlebell",
+  "Support the free hand on a bench and reduce the hinge angle",
+  "Chest-supported dumbbell row on an incline bench",
+  "Single-arm kettlebell row with the knee and hand on a bench"
+ ],
+ "alternatives": [
+  "Dumbbell alternating row",
+  "Chest-supported dumbbell row",
+  "Seated cable row",
+  "Single-arm dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "row",
+  "back",
+  "upper back",
+  "biceps",
+  "grip",
+  "strength",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

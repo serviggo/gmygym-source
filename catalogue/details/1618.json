@@ -1,0 +1,190 @@
+{
+ "id": "1618",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_hammer_press_on_exercise_ball_1618",
+ "name": "Dumbbell incline hammer press on exercise ball",
+ "aliases": [
+  "Dumbbell hammer press on stability ball",
+  "Neutral grip dumbbell press on ball",
+  "Ball incline hammer press"
+ ],
+ "summary": "A neutral-grip dumbbell press performed lying back on an exercise ball, training the chest with strong help from the triceps and shoulders.",
+ "description": "You sit on an exercise ball with your head, neck and upper back supported, holding two dumbbells with palms facing each other. You press the weights up from shoulder height until the arms are straight, then lower them under control. The ball adds instability, so the trunk works hard to stay steady. It suits lifters who want a chest and triceps variation with a neutral grip that is easier on the shoulders, but it is best done with light to moderate loads.",
+ "instructions": [
+  "Sit on an exercise ball with a dumbbell in each hand, palms facing each other.",
+  "Walk your feet forward and roll back until your head, neck and upper back rest on the ball.",
+  "Bring the dumbbells to shoulder height with elbows bent and pointing out to the sides.",
+  "Press the dumbbells up and slightly inward, keeping palms facing each other.",
+  "Straighten your arms fully at the top and squeeze your triceps.",
+  "Lower the dumbbells slowly back to shoulder height and repeat."
+ ],
+ "cues": [
+  "Keep palms facing each other throughout",
+  "Keep hips level and body stable on the ball",
+  "Press up and slightly in, not straight up from the chest",
+  "Lower slowly for control"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or the body rock on the ball",
+  "Flaring the elbows wide out to the sides",
+  "Dropping the dumbbells quickly instead of lowering under control",
+  "Using loads too heavy to control on an unstable surface"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Back of the upper arms",
+   "Shoulder muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscles",
+   "Small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbells, dumbbells), light to vigorous effort",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Balancing on the ball raises effort above a bench press at the same load. Heavier dumbbells raise the cost per rep, and longer rest lowers the cost per minute.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.48,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.353,
+   "per_minute": 6.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain, impingement or recent rotator cuff injury",
+   "Neck or upper back problems that make lying on a ball uncomfortable",
+   "Beginners who cannot balance on a stability ball without support",
+   "Anyone with uncontrolled high blood pressure should ask a doctor first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with light dumbbells until balance and control feel steady.",
+   "Keep feet planted firmly and hips level, and do not let the ball roll away.",
+   "Keep the neck relaxed and the head supported, and do not arch the back.",
+   "Lower the dumbbells slowly and under control, keeping them over the chest and shoulders.",
+   "Stop if you feel sharp shoulder, elbow or wrist pain.",
+   "Use a flat or incline bench instead if the ball feels unsafe."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping control",
+  "Slow the lowering phase to a 3 or 4 second tempo",
+  "Use a pause at the bottom before pressing",
+  "Move from the ball to a fixed incline bench for heavier loads"
+ ],
+ "regressions": [
+  "Press on an incline bench with the back fully supported",
+  "Use a flat dumbbell floor press with lighter weights",
+  "Perform the press with a partner or spotter helping the dumbbells"
+ ],
+ "alternatives": [
+  "Dumbbell incline press on an incline bench",
+  "Neutral grip dumbbell bench press",
+  "Dumbbell floor press",
+  "Close grip barbell bench press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "triceps",
+  "dumbbell",
+  "stability ball",
+  "incline",
+  "hammer grip",
+  "upper body",
+  "press"
+ ],
+ "source": "exercise-library"
+}

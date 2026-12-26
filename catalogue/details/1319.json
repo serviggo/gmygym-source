@@ -1,0 +1,196 @@
+{
+ "id": "1319",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_palm_rotational_row_1319",
+ "name": "Cable palm rotational row",
+ "aliases": [
+  "Cable rotational row",
+  "Rotating cable row",
+  "Cable row with palm rotation"
+ ],
+ "summary": "A seated or standing cable row where the palm turns from facing down to facing up as you pull, training the upper back and lats through a twisting path.",
+ "description": "You pull a single cable handle toward your body while rotating your palm from facing down to facing up. The rotation adds a twist to the usual row and brings the biceps into the pull. It suits lifters who want a horizontal pulling movement that works the upper back with one arm at a time, and it can be done with light to moderate loads.",
+ "instructions": [
+  "Attach a single handle to a cable machine set at about waist height.",
+  "Stand facing the machine with feet shoulder-width apart and step back until the cable has tension.",
+  "Grasp the handle with an overhand grip, palm facing down, keeping your back straight and knees slightly bent.",
+  "Pull the handle toward your hip while turning your palm to face up at the end of the pull.",
+  "Squeeze your shoulder blades together at the finish without leaning back.",
+  "Slowly return the handle to the start while turning the palm back down and keeping control of the weight."
+ ],
+ "cues": [
+  "Pull the elbow back, not just the hand",
+  "Turn the palm up as you finish the pull",
+  "Keep the torso still and tall",
+  "Let the shoulder blade move forward on the return"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to move the weight",
+  "Rotating the palm too early so the pull loses its back focus",
+  "Shrugging the shoulder up toward the ear",
+  "Letting the weight stack drop fast on the return instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "mid_traps",
+   "rhomboids"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the wide back muscles under the armpits",
+   "the muscles between the shoulder blades",
+   "the muscles between the shoulder blades that pull them together"
+  ],
+  "secondary": [
+   "the front upper arm muscles",
+   "the back of the shoulders",
+   "the forearm muscles"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "single cable handle"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and slower tempo. Rest periods between sets do not add much energy.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.16,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.267,
+   "per_minute": 4.71
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current or recent low back pain or injury, check with a professional first",
+   "Shoulder or rotator cuff injury, check with a professional first",
+   "Elbow or wrist pain made worse by gripping and rotating"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back straight and avoid rounding or leaning back to pull the weight.",
+   "Do not jerk the handle or use momentum; the pull should come from your back.",
+   "Choose a load that lets you control the rotation of your palms through the whole pull.",
+   "Let the handle return slowly so the cable does not snap your arm forward.",
+   "Stop if you feel sharp pain in the lower back, shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping clean form",
+  "Add a one-second pause with shoulder blades squeezed at the end of each pull",
+  "Perform the row one arm at a time with a single handle"
+ ],
+ "regressions": [
+  "Reduce the cable load and focus on the palm rotation",
+  "Perform the row seated with a neutral grip and a steady back",
+  "Use a lighter single-arm version to learn the pattern first"
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "Single arm cable row",
+  "Dumbbell row",
+  "Chest supported row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "biceps",
+  "cable",
+  "row",
+  "rotation",
+  "pulling",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

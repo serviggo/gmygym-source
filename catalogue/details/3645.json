@@ -1,0 +1,177 @@
+{
+ "id": "3645",
+ "schema": "afitapp.movement/1",
+ "slug": "single_leg_bridge_with_outstretched_leg_3645",
+ "name": "Single leg bridge with outstretched leg",
+ "aliases": [
+  "Single leg glute bridge",
+  "One leg bridge with extended leg",
+  "Single leg hip thrust"
+ ],
+ "summary": "A supine hip extension performed on one leg while the other leg is held straight out, training the glutes and hamstrings while challenging the core.",
+ "description": "Lie on your back with one knee bent and foot flat, and the other leg extended straight out. Drive through the planted heel to lift the hips until the body forms a straight line from knee to shoulder, then lower under control. It suits people building glute and hamstring strength who want a bodyweight progression toward single leg hip work, and it also tests trunk stability because the hips must stay level.",
+ "instructions": [
+  "Lie on your back with your knees bent and feet flat on the floor.",
+  "Extend one leg straight out in front of you, keeping it in line with the hip.",
+  "Squeeze the glutes and drive through the bent leg's heel to lift the hips.",
+  "Raise the hips until your body forms a straight line from knee to shoulders.",
+  "Pause briefly at the top while keeping the hips level.",
+  "Lower the hips slowly back to the floor.",
+  "Complete the set, then switch legs."
+ ],
+ "cues": [
+  "Drive through the heel of the bent leg",
+  "Squeeze the glutes at the top",
+  "Keep the hips level, not rotated",
+  "Keep the ribs down and avoid arching the lower back"
+ ],
+ "common_mistakes": [
+  "Lifting the hips by arching the lower back instead of using the glutes",
+  "Letting the hips drop or rotate toward the extended leg's side",
+  "Pushing through the toes rather than the heel",
+  "Rushing the lowering phase"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "quadriceps",
+   "erectors"
+  ],
+  "stabilizers": [
+   "core",
+   "gluteus_medius",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscle",
+   "Back of the thigh muscles"
+  ],
+  "secondary": [
+   "Front of the thigh muscles",
+   "Lower back muscles"
+  ],
+  "stabilizers": [
+   "Deep abdominal and trunk muscles",
+   "Hip side muscle"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, abdominal crunches), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only, one leg at a time. Energy cost rises with a slower tempo, a pause at the top, or a weight plate on the hips.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent hip, hamstring or lower back injury",
+   "Pain in the hip, knee or lower back during bridges",
+   "Pregnancy after the first trimester, unless cleared by a clinician, since lying flat on the back may not suit everyone"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the extended leg level with the hips and do not let the hip on that side drop.",
+   "Press through the heel of the bent leg and stop lifting when the body forms a straight line from knee to shoulder.",
+   "Do not arch the lower back at the top. Squeeze the glutes instead.",
+   "Lower under control and keep the core braced to protect the lower back."
+  ]
+ },
+ "progressions": [
+  "Single leg bridge with the foot of the bent leg on a bench",
+  "Single leg hip thrust with the upper back on a bench",
+  "Single leg bridge with a weight plate on the hips",
+  "Single leg bridge with a pause of 2 to 3 seconds at the top"
+ ],
+ "regressions": [
+  "Double leg glute bridge",
+  "Single leg bridge with the extended leg lowered to the floor between reps",
+  "Glute bridge with a resistance band above the knees"
+ ],
+ "alternatives": [
+  "Glute bridge",
+  "Hip thrust with a barbell",
+  "Single leg hip thrust",
+  "Hamstring curl on a stability ball"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "bridge",
+  "hamstrings",
+  "core",
+  "bodyweight",
+  "hip extension",
+  "single leg",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

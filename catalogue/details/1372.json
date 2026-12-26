@@ -1,0 +1,189 @@
+{
+ "id": "1372",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_calf_raise_1372",
+ "name": "Barbell standing calf raise",
+ "aliases": [
+  "Standing barbell calf raise",
+  "Barbell calf raise",
+  "Standing calf raise with barbell"
+ ],
+ "summary": "A standing calf raise performed with a barbell resting across the upper back, which trains the calf muscles through plantar flexion of the ankle.",
+ "description": "You stand tall with a barbell across your upper back and rise onto the balls of your feet, then lower slowly. It is a simple way to load the calves with more resistance than body weight alone. It suits anyone who wants to build calf size and strength or improve ankle stability, and it can be progressed by adding weight or slowing the lowering phase.",
+ "instructions": [
+  "Set the barbell on a rack at about upper chest height, step under it and rest it across your upper back.",
+  "Stand with your feet about shoulder-width apart, toes pointing forward, and brace your core.",
+  "Raise your heels as high as possible, pushing up through the balls of your feet.",
+  "Pause briefly at the top with your calves fully contracted.",
+  "Lower your heels slowly until your calves are fully stretched below the starting position.",
+  "Repeat for the planned number of repetitions, then rack the bar."
+ ],
+ "cues": [
+  "Rise up onto the balls of your feet as high as you can",
+  "Pause at the top for a moment",
+  "Lower slowly and feel the stretch in the calves",
+  "Keep your knees straight without locking them"
+ ],
+ "common_mistakes": [
+  "Bouncing through the bottom instead of controlling the stretch",
+  "Shortening the range by not lowering the heels fully",
+  "Leaning forward or letting the hips shift out of line",
+  "Rolling onto the outer edges of the feet"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "glutes",
+   "core",
+   "tibialis_anterior"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calf muscles",
+   "the main calf muscle",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [
+   "back of the thigh muscles"
+  ],
+  "stabilizers": [
+   "buttock muscles",
+   "deep core muscles",
+   "the muscle on the front of the shin"
+  ]
+ },
+ "body_parts": [
+  "calves",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Load and pause time change the cost. Heavier loads and longer pauses at the top raise the effort. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.053,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.252,
+   "per_minute": 4.09
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent Achilles tendon or calf injury, ask a physiotherapist before loading",
+   "Ankle instability or recent ankle sprain",
+   "Neck or upper back pain that makes holding a bar uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bar at shoulder-width height in a rack so you can unrack it cleanly.",
+   "Use a pad or towel on the upper back and keep the bar on the traps, not the neck.",
+   "Rise and lower slowly with no bouncing at the bottom.",
+   "Hold a rack or wall lightly for balance if the load is heavy.",
+   "Start with a light weight to learn the balance before adding load."
+  ]
+ },
+ "progressions": [
+  "Single leg barbell calf raise",
+  "Deficit barbell calf raise with the balls of the feet on a low step",
+  "Slower tempo with longer pauses at the top and bottom"
+ ],
+ "regressions": [
+  "Bodyweight standing calf raise on a step",
+  "Dumbbell standing calf raise holding a pair at the sides",
+  "Smith machine calf raise with light load"
+ ],
+ "alternatives": [
+  "Seated calf raise",
+  "Leg press calf raise",
+  "Single leg standing calf raise with dumbbell",
+  "Donkey calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "lower legs",
+  "standing calf raise",
+  "barbell",
+  "strength",
+  "ankle strength",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,189 @@
+{
+ "id": "1747",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_bar_french_press_on_exercise_ball_1747",
+ "name": "Ez bar french press on exercise ball",
+ "aliases": [
+  "Seated EZ bar triceps extension on stability ball",
+  "Seated EZ bar overhead triceps extension",
+  "Stability ball skull crusher"
+ ],
+ "summary": "A seated overhead triceps extension done with an EZ bar while balancing on a stability ball, training the triceps elbow extension with core stability.",
+ "description": "You hold an EZ bar overhead and lower it behind your head by bending at the elbows, then straighten the arms to return. The seated position on the ball adds a demand for core control, but the load is driven mainly by the triceps. It suits lifters who want to build triceps size and strength and can control a loaded overhead movement safely.",
+ "instructions": [
+  "Sit upright on a stability ball with feet flat on the floor and your back straight.",
+  "Hold the EZ bar with an overhand grip and press it up so your arms are straight overhead.",
+  "Keep your upper arms close to your head and pointing up throughout the movement.",
+  "Bend your elbows to slowly lower the bar behind your head until you feel a stretch in the triceps.",
+  "Pause briefly, then straighten your elbows to raise the bar back to the starting position.",
+  "Repeat for the set, keeping your torso still and your breathing steady."
+ ],
+ "cues": [
+  "Keep your elbows pointed up and tucked near your ears",
+  "Move only at the elbows, shoulders stay still",
+  "Lower slowly under control",
+  "Brace your core to stay balanced on the ball"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide instead of staying close to the head",
+  "Swinging the torso or arching the lower back to move the weight",
+  "Lowering the bar too far and stressing the shoulders",
+  "Using a weight too heavy to control on an unstable ball"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The shoulders"
+  ],
+  "stabilizers": [
+   "The core and abdominal muscles that keep you balanced on the ball"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Stability ball (exercise ball)"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight, light to moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and pace. The seated ball position adds a little effort for balance and core work, so use the upper end of the range for heavy or fast sets.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.373,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.383,
+   "per_minute": 5.23
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder or elbow pain or injury",
+   "Limited overhead shoulder mobility",
+   "Neck or lower back problems that make a seated overhead position uncomfortable",
+   "Anyone who has not yet been cleared after elbow surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows pointing up and close to the head, not flaring out to the sides.",
+   "Lower the bar slowly and only as far as your shoulders allow without pain.",
+   "Choose a light EZ bar and build up gradually, since the ball is unstable.",
+   "Sit with feet flat and hips level, and use a ball size that keeps your knees near 90 degrees.",
+   "Use a rack or a set of collars and clear the area so the bar can be safely put down if the ball shifts.",
+   "Stop if you feel sharp pain or numbness in the elbow."
+  ]
+ },
+ "progressions": [
+  "Heavier EZ bar with the same tempo",
+  "Single-arm dumbbell overhead extension while seated on the ball",
+  "Lying version on a bench with an EZ bar",
+  "Slower lowering phase of 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Seated on a bench with back support instead of the ball",
+  "Light EZ bar or dumbbell held with both hands",
+  "Cable overhead rope extension with a light load",
+  "Shorter range of motion, lowering only to the point of comfort"
+ ],
+ "alternatives": [
+  "Seated dumbbell overhead triceps extension",
+  "Seated cable overhead triceps extension",
+  "Lying triceps extension on a bench",
+  "Close grip bench press",
+  "Cable rope triceps pushdown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "french press",
+  "overhead extension",
+  "EZ bar",
+  "stability ball",
+  "core stability",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

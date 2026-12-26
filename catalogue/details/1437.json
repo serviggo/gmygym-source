@@ -1,0 +1,174 @@
+{
+ "id": "1437",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_finger_curls_1437",
+ "name": "Dumbbell finger curls",
+ "aliases": [
+  "finger curls",
+  "dumbbell finger roll"
+ ],
+ "summary": "A small seated grip exercise where a dumbbell rolls down the fingers and is curled back up by flexing the fingers, training finger and forearm grip strength.",
+ "description": "The dumbbell rests across the fingers with the forearm supported on the thigh and the palm facing up. You let the weight roll down toward the fingertips, then curl it back into the palm by closing the fingers. It is a simple way to build grip and forearm strength for people who want stronger hands for lifting, climbing or sport. Use a light weight and keep the movement slow and controlled.",
+ "instructions": [
+  "Sit on a bench or chair with both feet flat on the floor and your back straight.",
+  "Rest one forearm on your thigh with your palm facing up and your wrist just past the knee.",
+  "Hold a light dumbbell in the fingers of that hand with an underhand grip.",
+  "Open the fingers slowly so the dumbbell rolls down toward the fingertips.",
+  "Close the fingers to roll the dumbbell back into the palm.",
+  "Complete the set, then switch to the other hand."
+ ],
+ "cues": [
+  "Move slowly and keep the weight under control",
+  "Let the fingers do the work, not the forearm or elbow",
+  "Keep the forearm still on the thigh",
+  "Use a light weight"
+ ],
+ "common_mistakes": [
+  "Using a weight that is too heavy and losing control",
+  "Lifting the forearm or moving the elbow to swing the dumbbell",
+  "Dropping the dumbbell instead of rolling it slowly",
+  "Rushing the reps and skipping the controlled lowering"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "forearm_extensors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles on the underside of the forearm that close the fingers and bend the wrist"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "the muscles on the top of the forearm that hold the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3,
+  "met_low": 2.5,
+  "met_high": 3.5,
+  "compendium_activity": "resistance training, light or moderate effort, free weights",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Light dumbbell and small range of motion mean a low energy cost per rep. Cost rises only slightly with heavier weight or longer rest periods.",
+  "met_base": 2.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.071,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.172,
+   "per_minute": 3.22
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent wrist, hand or finger injury or surgery",
+   "Carpal tunnel syndrome or tendinopathy in the wrist or elbow, until cleared by a doctor or physiotherapist",
+   "Pain in the wrist or elbow during grip work"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and increase the weight slowly.",
+   "Keep the forearm resting on the thigh so the wrist moves freely without swinging the arm.",
+   "Stop if you feel sharp pain in the wrist, elbow or fingers.",
+   "Roll the dumbbell down slowly to control the stretch rather than letting it drop."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping the same slow tempo",
+  "Add a 2 second pause with the bar at the fingertips",
+  "Increase sets to 4 with the same rep range",
+  "Move to a thicker or heavier grip tool such as a fat grip attachment"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a small weight plate",
+  "Rest the forearm on a table with the hand hanging over the edge"
+ ],
+ "alternatives": [
+  "Wrist curl",
+  "Reverse wrist curl",
+  "Farmer's carry",
+  "Plate pinch hold"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "finger strength",
+  "wrist",
+  "dumbbell",
+  "beginner",
+  "isolation",
+  "seated"
+ ],
+ "source": "exercise-library"
+}

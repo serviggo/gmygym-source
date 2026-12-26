@@ -1,0 +1,185 @@
+{
+ "id": "2317",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_bent_arm_lateral_raise_2317",
+ "name": "Dumbbell seated bent arm lateral raise",
+ "aliases": [
+  "Seated bent-arm lateral raise",
+  "Seated bent arm side raise",
+  "Seated bent-elbow dumbbell side raise"
+ ],
+ "summary": "A seated shoulder raise where the elbows stay bent while the arms lift out to the sides, mainly training the side of the shoulder.",
+ "description": "You sit on a bench holding a dumbbell in each hand with elbows bent, then raise the arms out to the sides until they reach about shoulder height. The bent elbow shortens the lever, which makes the movement lighter than a straight-arm side raise and keeps the load on the side delts. It suits lifters who want to build shoulder width and who need a seated, controlled option.",
+ "instructions": [
+  "Sit on the end of a flat bench with your back tall and both feet flat on the floor.",
+  "Hold a dumbbell in each hand at your sides with palms facing in and elbows bent to about 90 degrees.",
+  "Brace your core and keep your elbows bent as you raise both arms out to the sides.",
+  "Stop when your upper arms are about level with the floor, without shrugging your shoulders.",
+  "Pause briefly at the top.",
+  "Lower the arms slowly back to the starting position under control."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the bend in the elbows fixed",
+  "Let the shoulders stay down, away from the ears",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the weights up with body momentum",
+  "Shrugging the shoulders toward the ears",
+  "Letting the elbows straighten as the arms rise",
+  "Raising the arms above shoulder height, which shifts load to the traps"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts",
+   "lateral_deltoid"
+  ],
+  "secondary": [
+   "upper_traps",
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side of the shoulders"
+  ],
+  "secondary": [
+   "the upper back and shoulder blade muscles"
+  ],
+  "stabilizers": [
+   "the deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell or barbell)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the cost near the low end. Heavier loads and slow lowering raise it somewhat. Rest between sets is not counted in the per-rep figure.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.28,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.277,
+   "per_minute": 4.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Recent shoulder or elbow surgery, until cleared by a professional",
+   "Acute shoulder pain of any kind"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells and build up slowly; the side delts respond well to modest loads.",
+   "Raise only to shoulder height. Going higher adds pinching stress to the shoulder.",
+   "Do not swing or use momentum. Lift with the side delts, not by shrugging the traps.",
+   "Keep the shoulders down and relaxed, and keep the elbows bent at about 90 degrees throughout.",
+   "Stop if you feel sharp pain in the shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Straight arm dumbbell lateral raise",
+  "Cable lateral raise, which keeps constant tension through the range",
+  "Add a 1 to 2 second pause at the top of each rep"
+ ],
+ "regressions": [
+  "Lighter dumbbells or water bottles",
+  "Shorter range, raising the arms to about 45 degrees",
+  "Seated lateral raise with a resistance band"
+ ],
+ "alternatives": [
+  "Dumbbell lateral raise",
+  "Cable lateral raise",
+  "Machine lateral raise on a leverage machine",
+  "Resistance band lateral raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "side delts",
+  "lateral raise",
+  "dumbbell",
+  "seated",
+  "isolation",
+  "beginner",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

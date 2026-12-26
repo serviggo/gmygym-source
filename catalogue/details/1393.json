@@ -1,0 +1,184 @@
+{
+ "id": "1393",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_one_leg_floor_calf_raise_1393",
+ "name": "Smith one leg floor calf raise",
+ "aliases": [
+  "Seated one leg smith calf raise",
+  "Smith machine single leg calf raise on floor"
+ ],
+ "summary": "A single-leg calf raise done on the floor under a Smith machine bar that trains one calf at a time through ankle extension.",
+ "description": "You press one foot up against a loaded Smith machine bar resting across the lower leg, lifting the heel to work the calf. Working one leg at a time shows up imbalances and adds load to each calf. It suits people who want a guided bar path for calf strength and can control the load safely.",
+ "instructions": [
+  "Set up on the floor beside or under the Smith machine bar with the bar resting across the lower leg just above the ankle.",
+  "Place the ball of the working foot on a raised surface such as a weight plate, keeping the other leg out of the way.",
+  "Hold the Smith bar steadily with both hands for balance and keep the torso upright.",
+  "Raise the heel by extending the ankle as high as you can control.",
+  "Pause briefly at the top with the calf fully contracted.",
+  "Lower the heel slowly until the calf is fully stretched, then repeat for the set and switch legs."
+ ],
+ "cues": [
+  "Drive up through the ball of the foot",
+  "Pause at the top",
+  "Lower slowly for a full stretch",
+  "Keep the knee soft, not locked"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the stretch",
+  "Letting the knee bend and hips shift to cheat the lift",
+  "Rolling onto the outside or inside of the foot",
+  "Using a load that is too heavy for clean reps"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "stabilizers": [
+   "tibialis_anterior"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the big calf muscle",
+   "the lower calf muscle under it"
+  ],
+  "secondary": [
+   "the back of the thigh",
+   "the buttock muscles"
+  ],
+  "stabilizers": [
+   "the muscle along the front of the shin"
+  ]
+ },
+ "body_parts": [
+  "calves",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the bar load and slower tempo. Balancing on one leg adds a little effort. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "weight_plate",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.054,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.233,
+   "per_minute": 3.78
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury",
+   "Ankle or foot pain",
+   "Knee problems that make a raise on one leg painful",
+   "Anyone who has not yet built up to standing calf work, should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the smith machine safety stops just below the bar so it cannot drop onto the shins.",
+   "Start with a light bar and add load slowly.",
+   "Use a pad or sock over the shin if the bar sits on bone.",
+   "Keep the raise and lowering controlled, and do not bounce at the bottom.",
+   "Hold the bar only for balance, not to pull your body up.",
+   "Stop if you feel a sharp pain in the calf or heel."
+  ]
+ },
+ "progressions": [
+  "Add load to the bar in small steps",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Raise from a lower step so the heel drops further below the ball of the foot",
+  "Add a pause of 2 seconds at the top"
+ ],
+ "regressions": [
+  "Two-leg smith floor calf raise",
+  "Two-leg standing calf raise on a step with light load",
+  "Seated calf raise with light weight"
+ ],
+ "alternatives": [
+  "Standing calf raise machine",
+  "Seated calf raise",
+  "Single leg calf raise on a step holding a dumbbell",
+  "Donkey calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "calves",
+  "single leg",
+  "smith machine",
+  "calf raise",
+  "lower leg",
+  "strength",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

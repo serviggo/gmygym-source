@@ -1,0 +1,165 @@
+{
+ "id": "1769",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_side_lying_biceps_curl_1769",
+ "name": "Bodyweight side lying biceps curl",
+ "aliases": [
+  "Side lying bicep curl",
+  "Side-lying arm curl",
+  "Side lying elbow curl"
+ ],
+ "summary": "A floor exercise where you curl your forearm up while lying on your side, using only body weight to train the biceps.",
+ "description": "You lie on one side and curl the forearm toward the shoulder while the upper arm stays pinned to the side. Gravity and the weight of the arm provide the resistance, so it suits beginners, people rehabbing the elbow, or anyone without equipment. Because the load is light, it works best as a warm-up, a finisher, or a high-rep accessory after heavier curls.",
+ "instructions": [
+  "Lie on one side on a mat or the floor with your legs straight and your head supported by your bottom arm.",
+  "Pin your working upper arm against your side with the elbow bent at about 90 degrees and the palm facing up.",
+  "Curl your forearm up toward your shoulder by bending the elbow, keeping the upper arm still.",
+  "Pause briefly at the top while the biceps is fully contracted.",
+  "Lower your forearm slowly back to the starting position with control.",
+  "Complete the set on this side, then roll over and repeat on the other arm."
+ ],
+ "cues": [
+  "Keep the upper arm glued to your side",
+  "Curl up slowly and lower even more slowly",
+  "Squeeze the biceps at the top"
+ ],
+ "common_mistakes": [
+  "Rocking the torso or shoulder to swing the forearm up",
+  "Letting the upper arm drift forward or away from the body",
+  "Rushing the lowering phase and losing tension",
+  "Dropping the elbow to the floor at the bottom of each rep"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "side_lying"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The front muscle of the upper arm, which bends the elbow"
+  ],
+  "secondary": [
+   "The muscle under the biceps that also bends the elbow",
+   "The muscles of the forearm that help grip and flex the wrist"
+  ],
+  "stabilizers": [
+   "The side muscles of the waist that keep your body steady on the floor"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "calisthenics, light or moderate effort, general (e.g., push ups, sit ups, pull ups, jumping jacks)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the load is the arm's own weight and effort rises with slower tempo and pauses. Adding a light dumbbell or water bottle raises the cost somewhat.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with biceps tendon pain or a recent biceps or elbow injury should ask a professional first",
+   "Anyone with shoulder pain when lying on that side should avoid it or use a pillow under the head and arm to reduce pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm pinned to your side and do not swing the forearm up with momentum",
+   "Lower slowly under control instead of letting the arm drop",
+   "Stop if you feel sharp pain in the elbow or front of the shoulder"
+  ]
+ },
+ "progressions": [
+  "Hold a light dumbbell or water bottle while doing the same movement",
+  "Add a pause of 2 seconds at the top of each rep",
+  "Use a slower lowering phase of 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Reduce the range of motion and curl only partway up",
+  "Support the head on a folded towel or pillow for comfort",
+  "Do the movement with the non-working arm resting on the hip for balance"
+ ],
+ "alternatives": [
+  "standing dumbbell biceps curl",
+  "seated dumbbell incline curl",
+  "hammer curl with dumbbells",
+  "resistance band biceps curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "bodyweight",
+  "beginner",
+  "home",
+  "isolation",
+  "calisthenics",
+  "side lying"
+ ],
+ "source": "exercise-library"
+}

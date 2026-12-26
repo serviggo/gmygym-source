@@ -1,0 +1,186 @@
+{
+ "id": "0344",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_one_arm_pronated_triceps_extension_0344",
+ "name": "Dumbbell lying one arm pronated triceps extension",
+ "aliases": [
+  "One arm lying dumbbell triceps extension",
+  "Lying dumbbell triceps extension",
+  "One arm overhead triceps extension",
+  "Dumbbell skull crusher, one arm"
+ ],
+ "summary": "A lying single-arm elbow extension with an overhand grip that isolates the triceps, one side at a time.",
+ "description": "You lie on a bench and hold one dumbbell overhead with an overhand grip, then lower it behind your head by bending only the elbow. Straightening the arm back up works the triceps, the muscle on the back of the upper arm. It suits anyone building arm size or elbow strength who wants to train each side separately, and it is best kept at a moderate weight so the upper arm stays still.",
+ "instructions": [
+  "Lie flat on a bench with your back and head supported and your feet flat on the floor.",
+  "Hold one dumbbell in one hand with your palm facing down and press it straight up above your shoulder.",
+  "Keep your upper arm still and pointing toward the ceiling.",
+  "Slowly bend your elbow to lower the dumbbell behind your head.",
+  "Pause briefly at the bottom, then straighten your elbow to return to the start.",
+  "Complete your reps, then switch arms."
+ ],
+ "cues": [
+  "Keep the upper arm still",
+  "Move only at the elbow",
+  "Lower slowly, about three seconds",
+  "Keep the wrist firm"
+ ],
+ "common_mistakes": [
+  "Letting the elbow flare out wide",
+  "Moving the upper arm and turning it into a shoulder exercise",
+  "Using momentum to swing the weight up",
+  "Lowering too far and losing control at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "triceps, the muscle on the back of the upper arm"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator cuff, the muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per arm. Energy cost rises with a heavier dumbbell and a slower tempo. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.379,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.267,
+   "per_minute": 4.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain or tendon problems, such as tennis or golfer's elbow",
+   "Shoulder injury or pain when the arm is raised overhead",
+   "Neck or upper back problems that make lying with the head back uncomfortable",
+   "Anyone recovering from elbow or shoulder surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until the movement feels controlled, because the weight sits behind the head at the bottom.",
+   "Keep the upper arm still and bend only at the elbow. Let the elbow point up, not flare out wide.",
+   "Lower slowly and stop before the elbow feels stretched or painful.",
+   "Hold the dumbbell with a firm grip so it cannot slip onto your face or head.",
+   "Keep your back and head supported on the bench and do not arch your lower back to lift the weight.",
+   "Choose a bench that is stable and set on a flat floor."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Add a longer pause at the bottom of each rep",
+  "Switch to a lying two-arm dumbbell triceps extension"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Shorten the range by lowering the dumbbell only to forehead height",
+  "Perform the same movement seated on a bench with back support",
+  "Use a cable overhead triceps extension with a light load"
+ ],
+ "alternatives": [
+  "Dumbbell overhead triceps extension, seated or standing",
+  "Lying triceps extension with an ez bar",
+  "Cable overhead triceps extension",
+  "Close grip bench press",
+  "Triceps pushdown on a cable machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "one arm",
+  "dumbbell",
+  "lying",
+  "upper arm",
+  "bench",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

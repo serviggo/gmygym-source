@@ -1,0 +1,172 @@
+{
+ "id": "0365",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_over_bench_neutral_wrist_curl_0365",
+ "name": "Dumbbell over bench neutral wrist curl",
+ "aliases": [
+  "Neutral grip wrist curl",
+  "Dumbbell hammer wrist curl",
+  "Seated neutral wrist curl"
+ ],
+ "summary": "A seated wrist movement done with a dumbbell in each hand, with the palms facing in, that trains the forearm muscles that bend and straighten the wrist.",
+ "description": "Sit on a bench with your forearms resting on the bench and your wrists hanging just over the edge, palms facing each other. Move only the wrists, lifting the weights up and then lowering them with control, while the forearms stay still. It builds forearm strength and grip, and suits anyone who wants stronger wrists for other lifts, though lighter loads are wise at first.",
+ "instructions": [
+  "Sit on a bench with your feet flat on the floor and hold a dumbbell in each hand with your palms facing in.",
+  "Rest your forearms on the bench with your wrists hanging just over the edge.",
+  "Keep your forearms and elbows still and raise the dumbbells by bending your wrists upward as far as is comfortable.",
+  "Pause briefly at the top of the movement.",
+  "Slowly lower the dumbbells by straightening your wrists back to the starting position.",
+  "Repeat for the set, then rest before the next set."
+ ],
+ "cues": [
+  "Move only the wrists, not the elbows or shoulders",
+  "Keep the forearms pinned to the bench",
+  "Lower slowly, resisting the weight on the way down",
+  "Use a weight you can control through the full range"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows or using the upper arms to swing the weight",
+  "Using too much load and cutting the range of motion short",
+  "Letting the wrists drop too fast on the way down",
+  "Gripping the bench edge or dumbbells with excess tension"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors",
+   "forearm_extensors"
+  ],
+  "secondary": [
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "biceps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles on the underside and top of the forearm that bend and straighten the wrist"
+  ],
+  "secondary": [
+   "the thick muscle on the thumb side of the forearm that helps bend the elbow and hold the wrist steady"
+  ],
+  "stabilizers": [
+   "the front upper arm muscle that keeps the arm steady while the wrists move"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal weight bench, etc.), general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light dumbbell load and small muscles mean low energy cost per rep. Heavier loads or longer rest between sets raise the total only slightly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.257
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist pain or tendinitis",
+   "Carpal tunnel syndrome or other nerve symptoms in the wrist or hand",
+   "Recent wrist or forearm injury",
+   "Anyone with a wrist or elbow condition should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and move only the wrists, with the forearms kept still on the bench.",
+   "Let the wrist lower slowly and fully without bouncing or jerking.",
+   "Keep the forearms supported on the bench edge so the elbows do not take the load.",
+   "Stop if you feel sharp pain, numbness or tingling in the wrist or hand."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight in small steps while keeping slow control",
+  "Add a longer pause at the top and bottom of each rep",
+  "Perform one arm at a time to improve control",
+  "Use a thicker-handled dumbbell or a towel wrapped around the handle to challenge grip"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a bar with no weight",
+  "Perform fewer reps per set and build up gradually",
+  "Do the movement with the wrist only, without a dumbbell, to learn the range"
+ ],
+ "alternatives": [
+  "Reverse dumbbell wrist curl",
+  "Dumbbell hammer curl",
+  "Farmer's carry",
+  "Plate pinch hold",
+  "Wrist roller"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "wrist",
+  "isolation",
+  "dumbbell",
+  "bench",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

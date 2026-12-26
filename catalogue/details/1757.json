@@ -1,0 +1,193 @@
+{
+ "id": "1757",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_single_leg_deadlift_1757",
+ "name": "Dumbbell single leg deadlift",
+ "aliases": [
+  "Single leg Romanian deadlift",
+  "One leg dumbbell deadlift",
+  "Single leg RDL"
+ ],
+ "summary": "A one-leg hip hinge holding a dumbbell that trains the hamstrings and glutes while challenging balance.",
+ "description": "The single leg deadlift is a unilateral hip hinge done while holding a dumbbell in one hand. You stand on one leg, push the hips back and lower the weight while the free leg extends behind you, then drive the hips forward to stand tall again. It builds hamstring and glute strength and balance on each leg, and it suits people who already know the basic hip hinge and can hold steady on one leg.",
+ "instructions": [
+  "Stand with your feet hip-width apart and hold a dumbbell in your right hand beside your thigh.",
+  "Shift your weight onto your left leg and lift your right foot slightly off the floor.",
+  "Keeping your back flat, hinge forward at the hips and lower the dumbbell towards the floor while your right leg extends behind you.",
+  "Lower until your torso and right leg are roughly parallel to the floor, keeping a soft bend in the left knee.",
+  "Pause briefly, then drive through the left heel and squeeze the glutes to return to the start.",
+  "Complete the set, then switch the dumbbell to the other hand and repeat on the other leg."
+ ],
+ "cues": [
+  "Hinge at the hips, not the waist",
+  "Keep the back flat and the chest proud",
+  "Reach the weight towards the floor and the back leg towards the wall behind you",
+  "Squeeze the glute to stand up"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to reach lower",
+  "Letting the hips rotate open instead of staying square",
+  "Locking the standing knee rigidly and losing balance",
+  "Using a weight too heavy to control, so the body twists"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "biceps_femoris",
+   "spinal_erectors"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "adductors",
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the thigh (hamstrings)",
+   "buttock muscle (gluteus maximus)"
+  ],
+  "secondary": [
+   "outer back of the thigh (biceps femoris)",
+   "lower back muscles along the spine"
+  ],
+  "stabilizers": [
+   "hip side muscle (gluteus medius)",
+   "inner thigh muscles",
+   "deep core muscles",
+   "back muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), light or moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Counted per leg, so each rep on one side is one rep. Calories rise with a heavier dumbbell and a slower lowering tempo. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.333,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.298,
+   "per_minute": 4.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain",
+   "Recent hamstring or glute strain",
+   "Balance problems or dizziness",
+   "Recent hip, knee or ankle injury until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the back flat throughout. Stop if the lower back rounds.",
+   "Start with a light dumbbell to learn the balance and hinge before adding load.",
+   "Keep the standing knee soft, not locked, and push the hips back rather than bending the spine.",
+   "Hold a wall or sturdy support with the free hand if balance is poor.",
+   "Stop the set when form breaks down, not when the muscles fail."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell",
+  "Add a two-second pause at the bottom of each rep",
+  "Hold the dumbbell in the opposite hand from the working leg",
+  "Perform with a kettlebell held at the hip"
+ ],
+ "regressions": [
+  "Bodyweight single leg hip hinge with a hand on a wall",
+  "Single leg hip hinge holding a chair back for balance",
+  "Standing single leg glute bridge"
+ ],
+ "alternatives": [
+  "Romanian deadlift",
+  "Kettlebell single leg deadlift",
+  "Glute bridge",
+  "Dumbbell Romanian deadlift"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "hip hinge",
+  "single leg",
+  "balance",
+  "dumbbell",
+  "posterior chain",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

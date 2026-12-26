@@ -1,0 +1,189 @@
+{
+ "id": "0303",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_decline_hammer_press_0303",
+ "name": "Dumbbell decline hammer press",
+ "aliases": [
+  "Decline neutral grip dumbbell press",
+  "Decline dumbbell hammer grip press"
+ ],
+ "summary": "A decline press done with dumbbells held palms facing each other, which trains the lower chest, triceps and front shoulders.",
+ "description": "You lie on a decline bench with your head lower than your hips and press a dumbbell in each hand from the sides of the chest to full arm extension. The neutral, palms-facing grip tends to feel gentler on the shoulders than a standard overhand grip. It suits lifters who want to build the lower chest and press strength with some variety in angle and grip.",
+ "instructions": [
+  "Set a bench to a decline angle and sit on the end with a dumbbell on each thigh.",
+  "Lie back, secure your feet under the pads, and bring each dumbbell up to arm's length above your chest with palms facing each other.",
+  "Lower the dumbbells slowly to the sides of your chest while keeping your elbows slightly bent.",
+  "Press the dumbbells back up until your arms are fully extended over your chest.",
+  "Repeat for the set, then rack the dumbbells safely before sitting up."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down on the bench",
+  "Lower under control, feeling a stretch across the chest",
+  "Press the dumbbells up and slightly toward each other",
+  "Keep your wrists stacked over your elbows"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide out to the sides",
+  "Bouncing the dumbbells off the chest",
+  "Losing the shoulder blade position and letting the shoulders roll forward",
+  "Lowering the dumbbells too far, which strains the shoulders",
+  "Not securing the feet, which makes the set less stable"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles, especially the lower part"
+  ],
+  "secondary": [
+   "Back of the upper arms",
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell load and slower lowering. Lighter loads at a brisk pace sit nearer the low MET. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.328,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.33,
+   "per_minute": 5.66
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current or recent shoulder injury, rotator cuff problems or shoulder impingement",
+   "Uncontrolled high blood pressure",
+   "Anyone who cannot safely lie back on a decline bench or get off it unaided",
+   "Recent chest or pectoral muscle tear"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Lock your feet under the pads before you lie back, and keep your head lower than your hips only as far as the bench allows.",
+   "Ask a partner to hand you the dumbbells, so you do not have to lift them from the floor while lying on the decline.",
+   "Lower the dumbbells slowly to the sides of the chest and stop short of letting them drop, to protect the shoulders.",
+   "Do not bounce the weights off your chest or lock the elbows hard at the top.",
+   "Use a load you can control through the full range, and reduce it if the shoulders pinch.",
+   "Get off the decline bench slowly with the dumbbells held safely to the side, to avoid dizziness from head-low posture."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells across the same rep range",
+  "Slower lowering phase, such as a 3 to 4 second descent",
+  "Single-arm decline dumbbell press",
+  "Pause at the bottom of each rep before pressing"
+ ],
+ "regressions": [
+  "Flat dumbbell hammer press with a lighter load",
+  "Neutral-grip dumbbell press on a low incline bench",
+  "Dumbbell floor hammer press, which limits range and protects the shoulders"
+ ],
+ "alternatives": [
+  "Decline barbell bench press",
+  "Neutral-grip dumbbell incline press",
+  "Dumbbell floor press",
+  "Decline push-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "decline",
+  "dumbbell",
+  "hammer grip",
+  "neutral grip",
+  "press",
+  "triceps",
+  "shoulders",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

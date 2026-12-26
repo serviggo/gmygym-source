@@ -1,0 +1,179 @@
+{
+ "id": "0333",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_kickback_0333",
+ "name": "Dumbbell kickback",
+ "aliases": [
+  "Triceps kickback",
+  "Dumbbell triceps extension"
+ ],
+ "summary": "A hinged-over elbow extension where both arms straighten backward against a dumbbell to train the triceps in isolation.",
+ "description": "The dumbbell kickback starts with the torso hinged forward and the upper arms held still beside the body while the forearms straighten backward. Because the shoulder stays fixed, nearly all the work falls on the triceps, which makes it useful for building arm size and elbow strength. It suits lifters at any level who want controlled triceps volume with light to moderate weight.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a dumbbell in each hand.",
+  "Bend your knees slightly and hinge forward at the hips until your torso is near parallel with the floor, keeping your back straight.",
+  "Bring your upper arms close to your sides and bend your elbows to about 90 degrees, with the dumbbells near your ribs.",
+  "Extend your forearms straight back until your arms are fully straight, squeezing your triceps at the top.",
+  "Pause briefly at the top without moving your upper arms.",
+  "Slowly bend your elbows to return the dumbbells to the starting position."
+ ],
+ "cues": [
+  "Keep your upper arms still and move only the forearms.",
+  "Keep your back flat and your chest up.",
+  "Squeeze the triceps at lockout.",
+  "Lower slowly for a count of about three."
+ ],
+ "common_mistakes": [
+  "Swinging the torso up to throw the weight back.",
+  "Letting the upper arms drift forward or up, which shifts work to the shoulders.",
+  "Using a weight too heavy to control, which cuts the range of motion.",
+  "Rounding the lower back during the hinge."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "core"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load is the main driver. Light dumbbells keep the cost near the low end. Slow tempo and short rest between sets raise the total cost a little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.225,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.275,
+   "per_minute": 4.59
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Existing elbow or shoulder injury without clearance from a professional",
+   "Lower back pain or disc problems, since the hinged position loads the lower back",
+   "Recent surgery or injury to the triceps tendon"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips hinged. Do not round the lower back to lift the weight.",
+   "Keep the upper arms still and close to the sides. Move only the forearms.",
+   "Use a light weight and control the movement. Do not swing the dumbbells.",
+   "Do not lock the elbows hard at the top. Stop short of full lockout if the joints feel strained.",
+   "Stop if you feel sharp pain in the elbow or shoulder."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled form",
+  "Single-arm dumbbell kickback",
+  "Slower lowering tempo, such as a 3-second lower",
+  "Cable kickback with a steady load through the full range"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Supported kickback with one hand and knee on a bench, keeping the back flat",
+  "Seated or standing triceps extension with light weight"
+ ],
+ "alternatives": [
+  "Cable triceps pushdown",
+  "Overhead dumbbell triceps extension",
+  "Close grip bench press",
+  "Bench dips"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "dumbbell",
+  "arms",
+  "beginner",
+  "hinged"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,179 @@
+{
+ "id": "1665",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_prone_curl_1665",
+ "name": "Dumbbell one arm prone curl",
+ "aliases": [
+  "Prone one arm dumbbell curl",
+  "Chest supported one arm curl",
+  "Incline prone curl"
+ ],
+ "summary": "A one-arm dumbbell curl done lying chest down on a bench, which isolates the biceps of one arm at a time.",
+ "description": "You lie face down on a bench set to a low incline with one arm hanging towards the floor and curl a dumbbell up towards the shoulder. Lying on the bench removes body swing and takes the lower back out of the work, so the biceps does most of the job. It suits anyone who wants a strict, isolated arm exercise and is useful for building elbow flexion strength and balancing one arm against the other.",
+ "instructions": [
+  "Set a bench to a low incline, lie face down on it with your chest supported, and hold a dumbbell in one hand with your palm facing down.",
+  "Let the working arm hang straight down towards the floor with the elbow fully extended.",
+  "Keeping your upper arm still against the bench, curl the dumbbell up towards your shoulder.",
+  "Pause briefly at the top with the biceps fully tightened.",
+  "Lower the dumbbell slowly back to the starting position with control.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep your upper arm pinned to the bench.",
+  "Let the arm fully straighten at the bottom.",
+  "Lower the weight slower than you lift it."
+ ],
+ "common_mistakes": [
+  "Lifting the upper arm off the bench to swing the weight up.",
+  "Stopping short of full extension at the bottom of each rep.",
+  "Using a weight so heavy that the shoulder rolls or the chest comes off the bench."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "upper arm front muscle (biceps)"
+  ],
+  "secondary": [
+   "forearm muscles"
+  ],
+  "stabilizers": [
+   "muscles around the shoulder joint (rotator cuff)"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per arm. Heavier loads, slower lowering and short rests raise the cost; light loads with a fast pace lower it.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.143,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.238,
+   "per_minute": 3.97
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or current distal biceps tendon injury or tear",
+   "Elbow or wrist pain during curling",
+   "Shoulder injury that makes lying face down uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still against the bench; do not swing the weight up with the body.",
+   "Use a weight you can control on the way down, especially at the bottom of the stretch.",
+   "Do not lock out hard at the bottom; keep a slight bend in the elbow.",
+   "Rest your head and neck comfortably on the bench and keep the free arm out of the way.",
+   "Stop if you feel sharp pain at the elbow or front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of the curl",
+  "Use single-arm reps with a heavier load on a steeper incline"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Perform the curl seated on a bench with the arm supported on the thigh",
+  "Use a shorter range of motion while building control"
+ ],
+ "alternatives": [
+  "Incline dumbbell curl",
+  "Seated dumbbell curl",
+  "Preacher curl",
+  "Cable curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "isolation",
+  "single arm",
+  "dumbbell",
+  "bench",
+  "upper arm",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,182 @@
+{
+ "id": "0100",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_skier_0100",
+ "name": "Barbell skier",
+ "aliases": [
+  "Barbell skiing"
+ ],
+ "summary": "A jumping barbell swing that moves the bar up toward the shoulders in a skiing-like pattern, training the shoulders and core.",
+ "description": "The barbell skier is a dynamic shoulder exercise in which you hold a barbell in front of the thighs, hinge slightly, and jump while driving the bar up toward the shoulders, then reverse the motion. It builds shoulder power, coordination and trunk stiffness, and it suits lifters who already have solid technique with light to moderate loads. Because it involves jumping and fast reversals, it is better suited to people with healthy knees, hips and lower back.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a barbell in front of your thighs with an overhand grip.",
+  "Bend your knees slightly and hinge forward at the hips, keeping your back flat and your chest up.",
+  "Drive through your legs and jump slightly off the ground while lifting the barbell up toward your shoulders.",
+  "At the top of the movement, reverse the motion quickly and lower the barbell back to the starting position.",
+  "Land softly with your knees bent, then reset your hinge before the next repetition.",
+  "Repeat for the set, keeping the pace controlled."
+ ],
+ "cues": [
+  "Stay tall through the trunk",
+  "Use the legs to start the lift",
+  "Land softly with bent knees",
+  "Keep the bar close to the body"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back during the hinge",
+  "Using a load too heavy to control the landing",
+  "Lifting with the arms instead of driving from the legs",
+  "Landing with locked knees"
+ ],
+ "type": {
+  "category": "power",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "jump",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Shoulder muscles"
+  ],
+  "secondary": [
+   "Back of the upper arm"
+  ],
+  "stabilizers": [
+   "Deep trunk muscles",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "high",
+ "calories": {
+  "met": 6,
+  "met_low": 4,
+  "met_high": 8,
+  "compendium_activity": "weight lifting, free weight, vigorous effort",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Counted per rep. The small jump and the fast swing raise the cost above a standard barbell lift. Lighter bar or no jump lowers it toward the low end.",
+  "met_base": 4,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.784,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.627,
+   "per_minute": 12.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "knees",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Current lower back pain or disc problems",
+   "Knee or ankle injuries that make jumping painful",
+   "Anyone new to jumping or explosive lifts should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light barbell and master the swing before adding load",
+   "Keep the lower back neutral and the chest up throughout the hinge",
+   "Land softly on the balls of the feet with knees slightly bent",
+   "Keep the bar close to the body so it does not swing out and hit you",
+   "Stop if the jump or the catch causes sharp joint pain"
+  ]
+ },
+ "progressions": [
+  "Heavier barbell with the same controlled swing",
+  "Higher jump with the same bar path",
+  "Add a pause at the top before lowering"
+ ],
+ "regressions": [
+  "Use a light dumbbell or empty bar with no jump",
+  "Do the swing with feet planted and no jump",
+  "Perform a slower dumbbell upright row"
+ ],
+ "alternatives": [
+  "Dumbbell upright row",
+  "Barbell upright row",
+  "Cable face pull",
+  "Dumbbell lateral raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "barbell",
+  "power",
+  "skiing",
+  "jump",
+  "core"
+ ],
+ "source": "exercise-library"
+}

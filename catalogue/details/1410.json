@@ -1,0 +1,198 @@
+{
+ "id": "1410",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_lateral_lunge_1410",
+ "name": "Barbell lateral lunge",
+ "aliases": [
+  "Barbell side lunge",
+  "Side lunge with barbell",
+  "Barbell lateral squat lunge"
+ ],
+ "summary": "A single-leg side lunge with a barbell on the upper back that trains the hips, inner thighs and quads through a wide lateral step.",
+ "description": "You step wide to one side and sit the hips back and down over the bent leg while the other leg stays straight. The barbell adds load across the upper back, which builds strength and control through the hips and thighs. It suits lifters who already handle basic squats and want side-to-side strength for sport or everyday movement.",
+ "instructions": [
+  "Set the barbell on a rack at about upper-chest height, step under it and rest it across your upper back.",
+  "Stand with your feet shoulder-width apart and unrack the bar, keeping your chest up.",
+  "Step wide to the right with your right foot, keeping both toes pointing forward.",
+  "Sit your hips back and down over your right leg while your left leg stays straight with the foot flat.",
+  "Push through your right foot to return to the starting position.",
+  "Repeat on the left side and alternate sides for the set."
+ ],
+ "cues": [
+  "Keep your chest up and the bar steady on your upper back",
+  "Push your hips back as you sit into the lunge",
+  "Keep the straight leg long with the foot flat and toes forward",
+  "Drive through the heel of the working foot to stand"
+ ],
+ "common_mistakes": [
+  "Letting the bent knee cave inward toward the midline",
+  "Leaning the torso forward instead of keeping it upright",
+  "Lifting the heel or rising onto the toes of the straight leg",
+  "Stepping too narrow so the movement becomes a regular lunge"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "adductors",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the thighs",
+   "inner thighs",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of the thighs",
+   "calves"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "lower back muscles",
+   "outer hip muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 6.4,
+  "basis": "per_rep",
+  "notes": "Counted per repetition, with each side of the body working once per rep pair. Heavier barbell loads and a slower lowering phase raise the cost. Bar weight adds to the load, so estimates should use total load on the back.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.239,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.574,
+   "per_minute": 5.38
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle injuries until cleared by a professional",
+   "Lower back pain or spinal problems that make loaded bending unsafe",
+   "Poor balance or limited hip mobility",
+   "Recent surgery on the legs or hips"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bar in a squat rack at upper chest height so you can unrack and rack it without stepping back under load.",
+   "Start with the bar only or a light load until the movement feels controlled.",
+   "Keep your chest up and back neutral throughout, and avoid rounding the lower back.",
+   "Keep the knee of the bent leg tracking over the toes and do not let it cave inward.",
+   "Keep the straight leg long and the foot flat, and push back through the working foot to stand.",
+   "Step only as wide as you can control, and move slowly on each side."
+  ]
+ },
+ "progressions": [
+  "Increase the barbell load gradually while keeping form strict",
+  "Slow the lowering phase to three or four seconds",
+  "Add a pause at the bottom of each lunge",
+  "Combine with a lateral step-up onto a box"
+ ],
+ "regressions": [
+  "Bodyweight lateral lunge with hands held at the chest",
+  "Lateral lunge holding a single light dumbbell at the chest",
+  "Lateral lunge to a bench or chair for support",
+  "Shorter step width with a smaller range of motion"
+ ],
+ "alternatives": [
+  "dumbbell lateral lunge",
+  "cossack squat",
+  "sumo squat",
+  "lateral step-up",
+  "goblet squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "legs",
+  "glutes",
+  "adductors",
+  "quads",
+  "lateral lunge",
+  "barbell",
+  "strength",
+  "unilateral",
+  "hip mobility"
+ ],
+ "source": "exercise-library"
+}

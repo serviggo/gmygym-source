@@ -1,0 +1,173 @@
+{
+ "id": "1427",
+ "schema": "afitapp.movement/1",
+ "slug": "straight_leg_outer_hip_abductor_1427",
+ "name": "Straight leg outer hip abductor",
+ "aliases": [
+  "side lying straight leg hip abduction",
+  "side lying leg raise",
+  "standing hip abduction lying variant"
+ ],
+ "summary": "A side-lying bodyweight exercise where the top leg is lifted straight to the side to train the hip abductors.",
+ "description": "Lie on one side with both legs straight and lift the top leg up and away from the body while keeping the hips stacked. It targets the outer hip and glute muscles that help keep the pelvis steady when walking and standing on one leg. It suits beginners and anyone rehabilitating hip strength, and it needs no equipment.",
+ "instructions": [
+  "Lie on your side with both legs straight and stacked on top of each other.",
+  "Rest your head on your bottom arm, and place your top hand on the floor in front of you for balance.",
+  "Engage your core and lift your top leg as high as is comfortable without rotating your hips or leaning backward.",
+  "Pause briefly at the top.",
+  "Slowly lower the leg back to the starting position.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Keep the toes pointing forward, not up at the ceiling",
+  "Keep the hips stacked and still",
+  "Lift from the hip, not by swinging the leg"
+ ],
+ "common_mistakes": [
+  "Rolling the torso backward to get more height",
+  "Rotating the hips or lifting the leg with momentum",
+  "Letting the top leg drop quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "hip_abduction",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "side_lying"
+ },
+ "muscles": {
+  "primary": [
+   "abductors",
+   "gluteus_medius",
+   "gluteus_minimus"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "tensor_fasciae_latae"
+  ],
+  "stabilizers": [
+   "core",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "outer hip muscles",
+   "upper outer glute muscles",
+   "small outer hip muscle"
+  ],
+  "secondary": [
+   "main buttock muscle",
+   "muscle at the front outer hip"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4,
+  "compendium_activity": "calisthenics, light or moderate effort, general",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Body weight only, slow controlled pace. Energy cost rises a little with an ankle weight or loop band, and drops with long rest between sets.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.214
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips"
+  ],
+  "contraindications": [
+   "Recent hip, groin or pelvic injury or surgery until cleared by a professional",
+   "Hip replacement or hip arthritis, ask a physiotherapist or doctor first",
+   "Lower back pain that worsens when lying on the side"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips stacked and do not roll the torso backward to gain height.",
+   "Lift from the hip with a controlled movement and avoid swinging the leg.",
+   "Stop if you feel sharp pain in the hip, groin or lower back.",
+   "Switch sides evenly so both hips get the same work."
+  ]
+ },
+ "progressions": [
+  "Add a light ankle weight",
+  "Perform with a loop band placed just above the knees",
+  "Move to standing hip abduction with a resistance band",
+  "Add a slow 3 second lowering phase"
+ ],
+ "regressions": [
+  "Reduce the range of motion and lift only as high as you can keep the hips still",
+  "Perform with the bottom knee bent for more stability",
+  "Use a smaller number of reps with a short pause at the top"
+ ],
+ "alternatives": [
+  "Side-lying clam with loop band",
+  "Standing hip abduction with resistance band",
+  "Standing cable hip abduction",
+  "Side plank with hip abduction",
+  "Hip abduction machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hip abductor",
+  "glutes",
+  "outer hip",
+  "side lying",
+  "body weight",
+  "beginner",
+  "hip stability",
+  "rehab friendly"
+ ],
+ "source": "exercise-library"
+}

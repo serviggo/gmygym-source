@@ -1,0 +1,177 @@
+{
+ "id": "3165",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_standing_row_with_towel_3165",
+ "name": "Bodyweight standing row (with towel)",
+ "aliases": [
+  "Towel row",
+  "Standing towel row",
+  "Towel standing row"
+ ],
+ "summary": "A standing horizontal pull where you draw a towel held in both hands toward your chest, training the upper back and shoulder blades with no equipment beyond the towel.",
+ "description": "This is a bodyweight row done standing, pulling a towel held in both hands toward the chest. It builds upper back strength and the ability to squeeze the shoulder blades together, which supports posture and pulling strength. It suits beginners and anyone training at home or without machines, and it can be made harder by slowing the lowering phase or by changing the angle of the torso.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and hold a towel in front of you with both hands, arms straight.",
+  "Bend the knees slightly and hinge forward at the hips until the torso is at a comfortable angle, keeping the back flat.",
+  "Pull the towel toward your chest, leading with the elbows and squeezing the shoulder blades together.",
+  "Pause briefly when the towel reaches your chest.",
+  "Slowly extend the arms and return to the starting position with control.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Squeeze the shoulder blades together at the top",
+  "Keep the spine long and neutral",
+  "Lower slowly for about two to three seconds"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back during the hinge",
+  "Jerking the towel with momentum instead of pulling with the back",
+  "Shrugging the shoulders up toward the ears",
+  "Standing too upright so the pull becomes mainly arm work"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "delts"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Muscles between the shoulder blades",
+   "Middle upper back muscles",
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Front of the upper arms",
+   "Shoulder muscles"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "towel"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight is the only load, so effort depends on how hard you pull the towel and how slowly you move. Slower tempo and a longer pause at the top raise the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or injury, as the hinged position loads the spine",
+   "Shoulder injury or pain when pulling with the arms bent",
+   "Anyone who cannot hold a neutral back while hinging forward, should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back flat and chest up, do not round the spine.",
+   "Pull with the back and shoulder blades, not by jerking with the arms or swinging the body.",
+   "Keep the towel taut throughout so the muscles work under tension.",
+   "Stop if you feel sharp pain in the lower back or shoulders."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase and add a longer pause at the top",
+  "Single arm towel row",
+  "Resistance band row with the same pattern",
+  "Narrow the stance or add a short isometric hold at full pull"
+ ],
+ "regressions": [
+  "Stand more upright with a smaller hinge",
+  "Use a shorter range of motion while keeping the shoulder blades squeezed",
+  "Seated towel row with the towel anchored at a fixed point"
+ ],
+ "alternatives": [
+  "resistance band row",
+  "inverted row",
+  "seated cable row",
+  "dumbbell bent over row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "rowing",
+  "bodyweight",
+  "no equipment",
+  "beginner",
+  "towel",
+  "posture"
+ ],
+ "source": "exercise-library"
+}

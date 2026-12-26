@@ -1,0 +1,198 @@
+{
+ "id": "0033",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_decline_bench_press_0033",
+ "name": "Barbell decline bench press",
+ "aliases": [
+  "Decline bench press",
+  "Decline barbell press",
+  "Decline press"
+ ],
+ "summary": "A pressing movement done lying on a decline bench with a barbell, which mainly trains the chest with emphasis on the lower chest.",
+ "description": "You lie on a bench tilted with the head lower than the hips and press a barbell up from the chest. The decline angle shifts more of the work onto the lower part of the chest compared with a flat bench press. It suits lifters who want to build chest strength and volume from a different angle, and it is a useful variation once a flat press is comfortable. Use safety pins or a spotter when lifting heavier loads.",
+ "instructions": [
+  "Set the decline bench so your feet can be secured under the pads, then lie back with your head lower than your hips.",
+  "Grip the barbell with an overhand grip slightly wider than shoulder width.",
+  "Unrack the barbell and hold it above your chest with your arms straight.",
+  "Lower the bar slowly to the lower part of your chest while keeping your elbows tucked in.",
+  "Pause briefly at the bottom without bouncing the bar off your chest.",
+  "Press the bar back up to the starting position until your arms are straight.",
+  "Re-rack the barbell once the set is finished."
+ ],
+ "cues": [
+  "Drive your feet into the pads to stay stable",
+  "Lower the bar to the lower chest",
+  "Keep your shoulder blades pulled back and down",
+  "Press in a smooth, controlled path"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide out to the sides",
+  "Bouncing the bar off the chest",
+  "Lifting the hips or losing contact with the bench",
+  "Letting the head slide down and the back arch excessively",
+  "Lowering the bar too quickly without control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "lower part of the chest"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "shoulder rotator muscles",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight, vigorous effort (nearest Compendium value for bench pressing)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest between sets change the energy cost. Heavier loads with longer rests cost more per set than light, fast sets, though the per-rep figure stays close to the same.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.33,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.411,
+   "per_minute": 7.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current or recent shoulder, elbow or chest injury, including a pectoral tear",
+   "Uncontrolled high blood pressure",
+   "Anyone who cannot safely unrack and control a loaded barbell",
+   "Anyone with a history of shoulder impingement should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Secure your feet firmly and use the bench's leg or foot anchors so you do not slide down the incline.",
+   "Because your head is lower than your hips, a dropped bar can land on your face or neck. Use safety pins or bars set just below chest height, or have a spotter.",
+   "Lower the bar to the lower chest under control. Do not bounce it off your chest.",
+   "Keep wrists stacked over the forearms and elbows at roughly 45 degrees to the torso to protect the shoulders.",
+   "Unrack and re-rack with help when the load is heavy, and sit up carefully to get off the bench.",
+   "Start with a light load to learn the bar path on the decline before adding weight."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping control of the tempo",
+  "Add a 1 to 2 second pause on the chest before pressing",
+  "Use a slower lowering phase of 3 to 4 seconds",
+  "Move to fewer reps at a heavier load in the 3 to 5 rep range with a spotter"
+ ],
+ "regressions": [
+  "Flat barbell bench press",
+  "Decline dumbbell press, which lets each arm move freely",
+  "Lighter barbell load with a shorter range of motion",
+  "Machine chest press"
+ ],
+ "alternatives": [
+  "Decline dumbbell press",
+  "Incline barbell bench press",
+  "Decline push-up",
+  "Cable crossover from a high position"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "large",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "lower chest",
+  "pectorals",
+  "barbell",
+  "bench",
+  "decline",
+  "strength",
+  "compound press",
+  "upper body push"
+ ],
+ "source": "exercise-library"
+}

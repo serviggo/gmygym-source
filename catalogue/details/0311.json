@@ -1,0 +1,181 @@
+{
+ "id": "0311",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_full_can_lateral_raise_0311",
+ "name": "Dumbbell full can lateral raise",
+ "aliases": [
+  "Full can lateral raise",
+  "Thumbs up lateral raise",
+  "Full can raise"
+ ],
+ "summary": "A standing dumbbell raise out to the side with the thumbs turned up, which trains the side of the shoulders.",
+ "description": "You raise two dumbbells out to the sides from the hips to about shoulder height, keeping the elbows slightly bent and the thumbs pointing up as if holding full cans. The movement isolates the side delts and asks the rotator cuff to keep the shoulder stable. It suits anyone building shoulder width and control, and light loads with strict form are best.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and hold a dumbbell in each hand at your sides.",
+  "Turn your hands so your thumbs point up and your palms face slightly forward, as if holding full cans.",
+  "Brace your core and keep your chest up and back neutral.",
+  "Raise both arms out to the sides with a slight bend in the elbows until they reach about shoulder height.",
+  "Pause briefly at the top without shrugging.",
+  "Lower the dumbbells slowly back to the starting position."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands.",
+  "Keep thumbs pointing up throughout.",
+  "Stop at shoulder height.",
+  "Lower slower than you lift."
+ ],
+ "common_mistakes": [
+  "Shrugging the shoulders up toward the ears.",
+  "Swinging the body or using momentum to lift the weights.",
+  "Raising the arms above shoulder height.",
+  "Letting the palms turn down, which changes the stress on the shoulder."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts"
+  ],
+  "secondary": [
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side of the shoulders"
+  ],
+  "secondary": [
+   "Upper part of the trapezius, across the top of the back and shoulders"
+  ],
+  "stabilizers": [
+   "Rotator cuff muscles deep in the shoulder"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training, light or moderate effort, free weights",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises little with load because the arms are light work. Heavier dumbbells, slower lowering, or longer rest between sets raise the total. Counting by reps is a rough estimate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.523,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.336,
+   "per_minute": 5.93
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Recent shoulder surgery",
+   "Uncontrolled high blood pressure, where any heavy overhead or lateral lifting should be checked first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight. Form matters more than load for this lift.",
+   "Raise the arms only to shoulder height, not higher, to avoid pinching the rotator cuff.",
+   "Keep a slight bend in the elbows and do not swing or use momentum.",
+   "Do not shrug the shoulders up toward the ears; keep the traps relaxed.",
+   "Lower slowly. Stop if you feel sharp pain in the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a pause at the top of each rep",
+  "Perform single-arm lateral raises for more stability demand"
+ ],
+ "regressions": [
+  "Use lighter dumbbells or no weight to master the range",
+  "Perform the raise seated on a bench to reduce balance demand",
+  "Raise to a lower height, such as 45 degrees, instead of full shoulder height"
+ ],
+ "alternatives": [
+  "Cable lateral raise",
+  "Machine lateral raise",
+  "Lean-away cable lateral raise",
+  "Dumbbell lateral raise with thumbs down",
+  "Bent-over rear delt raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "side delts",
+  "lateral raise",
+  "isolation",
+  "dumbbell",
+  "beginner",
+  "upper body",
+  "hypertrophy"
+ ],
+ "source": "exercise-library"
+}

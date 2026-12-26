@@ -1,0 +1,182 @@
+{
+ "id": "0396",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_lateral_raise_0396",
+ "name": "Dumbbell seated lateral raise",
+ "aliases": [
+  "Seated dumbbell lateral raise",
+  "Seated side raise",
+  "Seated dumbbell side raise"
+ ],
+ "summary": "A seated isolation raise where you lift dumbbells out to the sides to shoulder height, training the side shoulders.",
+ "description": "You sit on a bench and raise a dumbbell in each hand out to the sides until your arms are level with the floor. The movement builds the side deltoids, which give the shoulders their width. Sitting removes leg drive and body swing, so the load stays on the shoulders. It suits lifters at any level who want controlled shoulder width work.",
+ "instructions": [
+  "Sit on a bench with your feet flat on the floor and a dumbbell in each hand resting on your thighs.",
+  "Sit tall with your back straight and your core braced.",
+  "Raise both dumbbells out to your sides with a slight bend in your elbows until your upper arms are parallel to the floor.",
+  "Pause briefly at the top without shrugging.",
+  "Lower the dumbbells slowly back to your thighs to finish the rep."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the movement slow and controlled",
+  "Stop at shoulder height",
+  "Keep the shoulders down away from the ears"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or using momentum to lift the weights",
+  "Raising the weights above shoulder height, which shifts load to the traps",
+  "Shrugging the shoulders up toward the ears",
+  "Using weights too heavy to control the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts"
+  ],
+  "secondary": [
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The side of the shoulders"
+  ],
+  "secondary": [
+   "The upper part of the trapezius muscles at the top of the back"
+  ],
+  "stabilizers": [
+   "The deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, bars, bands, pulleys)",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the energy cost low. Sitting removes leg drive, so the cost depends mostly on the load and the number of reps. Slower lowering and a pause at the top raise the cost slightly.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.576,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.379,
+   "per_minute": 5.84
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Recent shoulder surgery or dislocation",
+   "Acute shoulder or elbow pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control for every rep. Swinging or heaving the dumbbells turns the set into momentum work and strains the shoulder.",
+   "Raise only to shoulder height. Going higher adds stress to the shoulder joint and can pinch the rotator cuff tendons.",
+   "Keep a slight bend in the elbows and do not lock them out.",
+   "Do not shrug the shoulders up toward the ears. Keep the traps relaxed and let the delts do the work.",
+   "Keep the back upright and do not lean back to lift the weight."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled tempo",
+  "Standing dumbbell lateral raise",
+  "Single-arm cable lateral raise",
+  "Cable lateral raise with a lean-away stance"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Shorter range of motion, raising to around 60 degrees",
+  "Lateral raise with no weight, focusing on form"
+ ],
+ "alternatives": [
+  "Standing dumbbell lateral raise",
+  "Cable lateral raise",
+  "Machine lateral raise",
+  "Leaning cable lateral raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "side delts",
+  "lateral raise",
+  "dumbbell",
+  "seated",
+  "isolation",
+  "beginner",
+  "hypertrophy",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

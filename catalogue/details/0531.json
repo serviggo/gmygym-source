@@ -1,0 +1,192 @@
+{
+ "id": "0531",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_extended_range_one_arm_press_on_floor_0531",
+ "name": "Kettlebell extended range one arm press on floor",
+ "aliases": [
+  "Lying one arm kettlebell press",
+  "Floor kettlebell press with extended range",
+  "One arm kettlebell floor press"
+ ],
+ "summary": "A lying one arm press that uses a kettlebell to train the chest, triceps and shoulders one side at a time.",
+ "description": "You lie on your back on the floor and press a kettlebell straight up with one arm, then lower it under control. The floor limits how far you can lower the arm, which makes the movement a safe, simple way to build chest and triceps strength. Working one side at a time helps you spot and correct differences between your arms. It suits beginners and anyone who wants to press without a bench.",
+ "instructions": [
+  "Lie on your back on the floor with your knees bent and feet flat.",
+  "Hold a kettlebell in one hand with your palm facing your feet and rest it on your chest.",
+  "Press the kettlebell straight up until your arm is fully extended above your shoulder.",
+  "Keep your wrist straight and your core braced as you press.",
+  "Lower the kettlebell slowly back to the starting position, keeping control throughout.",
+  "Complete your reps, then switch and repeat with the other arm."
+ ],
+ "cues": [
+  "Press the bell straight up over the shoulder",
+  "Keep the wrist stacked over the elbow",
+  "Lower slowly for about three seconds",
+  "Keep the ribs down and the core tight"
+ ],
+ "common_mistakes": [
+  "Arching the lower back off the floor to get the weight up",
+  "Letting the elbow flare out to the side",
+  "Rushing the lowering phase and bouncing the bell off the chest",
+  "Letting the wrist bend back under the load"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "shoulder muscles"
+  ],
+  "stabilizers": [
+   "shoulder cuff muscles",
+   "abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort, 3.5",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Counted per rep, each arm separately. Load and speed change the cost: a heavier bell or a faster pace moves it toward the high end. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.219,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.234,
+   "per_minute": 4.26
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury",
+   "Shoulder impingement or rotator cuff pain",
+   "Uncontrolled high blood pressure",
+   "Anyone who has not yet been cleared after a recent chest or shoulder surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the wrist straight and stacked over the elbow so the bell does not tilt.",
+   "Lower the bell under control and do not let it drop onto the chest.",
+   "Choose a weight you can press slowly for every rep before going heavier.",
+   "Do not force a locked elbow at the top; stop short if the shoulder feels pinched.",
+   "Keep the feet flat and the lower back relaxed against the floor throughout."
+  ]
+ },
+ "progressions": [
+  "Use a heavier kettlebell",
+  "Add a 2-second pause on the floor between reps",
+  "Move to a one arm dumbbell floor press",
+  "Perform the same press on a bench with the kettlebell held in a higher, controlled position"
+ ],
+ "regressions": [
+  "Use a lighter kettlebell or a dumbbell",
+  "Press with both arms together on the floor",
+  "Do a floor press with the arm only partly extended"
+ ],
+ "alternatives": [
+  "Dumbbell floor press",
+  "Two arm kettlebell floor press",
+  "Dumbbell bench press",
+  "Push-up",
+  "Single arm dumbbell bench press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "floor press",
+  "one arm",
+  "chest",
+  "triceps",
+  "shoulders",
+  "unilateral",
+  "beginner",
+  "home",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

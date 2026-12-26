@@ -1,0 +1,184 @@
+{
+ "id": "1742",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_tricep_kickback_with_stork_stance_1742",
+ "name": "Dumbbell tricep kickback with stork stance",
+ "aliases": [
+  "Single leg tricep kickback",
+  "Stork stance tricep kickback",
+  "Balance tricep kickback"
+ ],
+ "summary": "A single-arm triceps kickback performed while balancing on one leg, which isolates the triceps and adds a balance challenge.",
+ "description": "You hinge forward and extend one arm straight back against a dumbbell while standing on one leg in a stork stance. The elbow stays fixed beside the torso, so the triceps do most of the work, and the standing leg and core keep you steady. It suits lifters who already control basic kickbacks and want extra balance and stability work with their arm training.",
+ "instructions": [
+  "Hold a dumbbell in your right hand and stand on your left leg, with your right foot lifted slightly off the floor.",
+  "Hinge forward at the hips with a flat back until your torso is roughly parallel to the floor.",
+  "Bend your right elbow to about 90 degrees, keeping the upper arm close to your side and still.",
+  "Straighten your right arm back until the elbow is fully extended, squeezing the triceps.",
+  "Pause briefly, then slowly bend the elbow to return the dumbbell to the starting position.",
+  "Complete the set, lower your foot, then repeat on the other side."
+ ],
+ "cues": [
+  "Keep your upper arm still and pinned beside your torso",
+  "Lock the elbow out and squeeze the back of the arm at the top",
+  "Keep your back flat and your hips square",
+  "Move slowly so your balance stays under control"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arm or shoulder to lift the weight",
+  "Letting the back round or the hips rotate",
+  "Using a weight too heavy to hold balance on one leg",
+  "Rushing the lowering phase instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "shoulder muscles"
+  ],
+  "stabilizers": [
+   "core muscles",
+   "side of the hip"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders",
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, free weight, light or moderate effort, general",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Counted per rep on each side. Light dumbbell load keeps the cost low. The one-leg balance adds effort, so the figure may run slightly higher than the same lift done standing on two legs.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.134,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.231,
+   "per_minute": 3.96
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "lower_back",
+   "knees"
+  ],
+  "contraindications": [
+   "Anyone with a current shoulder or elbow injury should avoid it or ask a professional first",
+   "Anyone with lower back pain should ask a professional first, since the hinged position loads the back",
+   "People with balance problems or a recent ankle or knee injury should use a support or skip the single-leg stance"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hinge at the hips, not the lower back",
+   "Use a light dumbbell so the balance and form stay controlled",
+   "Keep the standing knee soft, not locked",
+   "Hold a wall, rack or bench for balance if needed",
+   "Lift the elbow only to the side and keep the upper arm still during the kickback"
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same controlled tempo",
+  "Cable triceps kickback in stork stance",
+  "Longer pause at full extension"
+ ],
+ "regressions": [
+  "Stand on both feet instead of one leg",
+  "Support the free hand on a bench while kicking back",
+  "Lighter dumbbell with slower tempo"
+ ],
+ "alternatives": [
+  "Lying dumbbell triceps extension",
+  "Cable triceps pushdown",
+  "Bench dip",
+  "Dumbbell kickback standing on two feet"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "balance",
+  "dumbbell",
+  "stork stance",
+  "upper arms",
+  "home"
+ ],
+ "source": "exercise-library"
+}

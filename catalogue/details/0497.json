@@ -1,0 +1,187 @@
+{
+ "id": "0497",
+ "schema": "afitapp.movement/1",
+ "slug": "inverted_row_v_2_0497",
+ "name": "Inverted row v. 2",
+ "aliases": [
+  "bodyweight row",
+  "Australian pull-up",
+  "horizontal row"
+ ],
+ "summary": "A bodyweight pulling exercise where you hang under a bar or handles with a straight body and pull your chest toward them, training the upper back and biceps.",
+ "description": "You lie back under a bar set at waist height and pull your chest up to it while keeping your body in a straight line from head to heels. The lower your body angle and the further forward your feet, the harder the row. It builds the muscles between the shoulder blades and the upper back, and it suits beginners who cannot yet do pull-ups as well as anyone wanting a horizontal pulling exercise.",
+ "instructions": [
+  "Set a bar at waist height in a Smith machine, or hang a suspension trainer from a fixed point at that height.",
+  "Stand facing the bar and grab it with an overhand grip, hands shoulder-width apart.",
+  "Walk your feet forward and lean back until your body is at a slight angle, with arms straight and heels on the floor.",
+  "Keep your body straight from head to heels, then pull your chest up toward the bar while squeezing your shoulder blades together.",
+  "Pause briefly at the top, then slowly lower yourself back to the starting position with control.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Pull your chest to the bar, not your chin",
+  "Squeeze your shoulder blades together at the top",
+  "Lower slowly, taking about two to three seconds"
+ ],
+ "common_mistakes": [
+  "Sagging or bending at the hips, which turns the row into a hip-driven movement",
+  "Shrugging the shoulders up toward the ears instead of pulling the shoulder blades back",
+  "Pulling only the head or chin to the bar rather than the chest",
+  "Dropping straight down at the end of each rep without control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms",
+   "lats"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the front of the upper arms",
+   "the forearms",
+   "the broad muscles of the back"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": [
+   "suspension trainer hung from a fixed point at waist height, as an alternative to a Smith machine"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load depends on body angle and foot position. A more horizontal body and feet placed further forward make the row harder. A short pause at the top adds time but little energy cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injury or pain, unless cleared by a physiotherapist or doctor",
+   "Lower back pain that worsens when holding a straight body",
+   "Anyone who cannot hold a rigid plank-like body position for the full set",
+   "Anyone with a recent rotator cuff tear, who should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check that the Smith machine bar or suspension trainer anchor is secure and rated for your bodyweight before every set.",
+   "Keep the body straight from head to heels. Do not let the hips sag or pike.",
+   "Pull with the back, not by jerking or swinging the body.",
+   "Lower under control and do not drop into the bottom position.",
+   "Stop if you feel sharp pain in the shoulders, elbows or wrists."
+  ]
+ },
+ "progressions": [
+  "Walk the feet further forward to make the body more horizontal",
+  "Pause for two to three seconds at the top of each rep",
+  "Elevate the feet on a bench or box",
+  "Add a weight vest or dip belt",
+  "Move to single-arm inverted rows"
+ ],
+ "regressions": [
+  "Raise the bar or handles so the body is more upright",
+  "Bend the knees and keep the feet closer to the bar",
+  "Use a higher, stable bar and pull with less of your weight",
+  "Use a seated cable row or lat pulldown instead"
+ ],
+ "alternatives": [
+  "seated_row",
+  "lat_pulldown",
+  "cable_machine",
+  "dumbbell",
+  "towel"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "biceps",
+  "inverted row",
+  "bodyweight",
+  "pulling",
+  "suspension trainer",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

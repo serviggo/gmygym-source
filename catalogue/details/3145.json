@@ -1,0 +1,174 @@
+{
+ "id": "3145",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_plus_3145",
+ "name": "Push-up plus",
+ "aliases": [
+  "Push-up with scapular protraction",
+  "Serratus push-up",
+  "Plus push-up"
+ ],
+ "summary": "A push-up with an extra push at the top that spreads the shoulder blades, training the chest, triceps and the serratus muscles that stabilise the shoulder blades.",
+ "description": "The push-up plus is a standard push-up with an added shoulder blade movement at the top, where you push your upper back toward the ceiling so the shoulder blades spread apart. It builds pressing strength in the chest and triceps and trains the serratus, which keeps the shoulder blade steady against the ribcage. It suits people building push-up strength or working on shoulder control, and it is a useful step toward longer pressing work.",
+ "instructions": [
+  "Start in a high plank with hands slightly wider than shoulder-width apart and your body in a straight line from head to heels.",
+  "Lower your chest toward the floor by bending your elbows, keeping them close to your sides.",
+  "Stop when your chest is just above the floor.",
+  "Push through your hands to straighten your arms and lift your upper body away from the floor.",
+  "At the top, push your upper back toward the ceiling so your shoulder blades spread apart.",
+  "Pause briefly, then pull your shoulder blades back together and lower your body to the start position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Push the floor away at the top, then spread your shoulder blades",
+  "Keep your elbows at roughly 45 degrees from your torso",
+  "Move slowly on the way down"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up during the set",
+  "Flaring the elbows out wide, which strains the shoulders",
+  "Shrugging the shoulders toward the ears at the top instead of spreading the shoulder blades",
+  "Rushing the extra push so the movement becomes a bounce"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "serratus",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Muscles along the side of the ribcage that hold the shoulder blade flat",
+   "Deep abdominal and trunk muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort; vigorous effort for fast sets",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Each rep is a push-up with a short extra shove at the top, so it costs slightly more than a standard push-up. Fast or high-rep sets move toward the vigorous value.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or elbow injury until cleared by a professional",
+   "Wrist pain when bearing weight on the hands",
+   "Shoulder instability or recent shoulder surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line and do not let the hips sag or pike.",
+   "The extra push at the top should move only the shoulder blades; do not force the elbows to lock or strain the lower back.",
+   "Stop if the shoulder or wrist pinches or aches sharply rather than feeling like muscular effort.",
+   "Use a controlled tempo and do not bounce out of the bottom position."
+  ]
+ },
+ "progressions": [
+  "Push-up plus with hands on a raised surface set lower, or with feet elevated",
+  "Push-up plus with a slower tempo, such as a 3-second lowering phase",
+  "Push-up plus with a pause of several seconds at the top"
+ ],
+ "regressions": [
+  "Incline push-up plus with hands on a bench or sturdy table",
+  "Wall push-up plus with hands on a wall",
+  "Serratus wall slide or scapular push-up on the knees to learn the shoulder blade movement first"
+ ],
+ "alternatives": [
+  "Standard push-up",
+  "Incline push-up",
+  "Scapular push-up",
+  "Dumbbell bench press",
+  "Serratus wall slide"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "push-up",
+  "chest",
+  "serratus",
+  "scapular control",
+  "calisthenics",
+  "bodyweight",
+  "upper body",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

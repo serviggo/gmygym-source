@@ -1,0 +1,186 @@
+{
+ "id": "1263",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_fly_on_exercise_ball_1263",
+ "name": "Cable one arm fly on exercise ball",
+ "aliases": [
+  "Single arm cable fly on stability ball",
+  "One arm cable chest fly on ball",
+  "Seated one arm cable fly"
+ ],
+ "summary": "A seated one arm cable fly done on an exercise ball that brings the arm across the body to train the chest while the core works to stay steady.",
+ "description": "Sit on an exercise ball and hold a cable handle in one hand with the arm out to the side at chest height. Keep a slight bend in the elbow and bring the arm across the front of the body in a wide arc, then return slowly. The movement isolates the chest, and the unstable ball makes the trunk work to keep you upright, which suits people who already train the chest with a fixed base and want more control.",
+ "instructions": [
+  "Set the cable pulley at about chest height and attach a single handle.",
+  "Sit on the exercise ball with feet flat on the floor and your back straight.",
+  "Hold the handle in one hand and extend that arm out to the side, parallel to the floor, with the palm facing forward.",
+  "Keep a slight bend in the elbow and hold it there for the whole set.",
+  "Bring the arm across the front of your body in a smooth arc, squeezing the chest.",
+  "Pause briefly at the point of peak squeeze, then return slowly to the starting position.",
+  "Complete the reps on one side, then switch arms."
+ ],
+ "cues": [
+  "Keep the elbow soft and fixed, so the movement comes from the shoulder.",
+  "Squeeze the chest at the end of each rep, not the shoulder.",
+  "Keep the hips level and the ball still under you."
+ ],
+ "common_mistakes": [
+  "Letting the elbow bend or straighten during the rep, which turns it into a press.",
+  "Using too much load and swinging the torso to finish the arc.",
+  "Rushing the return, which removes the stretch in the chest."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "front of the shoulder",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (general)",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Energy cost depends mainly on the cable load and tempo. Balancing on the ball adds a little effort. Count each arm's reps separately.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.797,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.549,
+   "per_minute": 7.84
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff or pectoral injury, unless cleared by a professional",
+   "Recent pectoral tear or surgery",
+   "Anyone who cannot sit stably on a ball without support, who should use a bench instead"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light cable first and keep the elbow softly bent throughout.",
+   "Stop the outward stretch before the shoulder feels strained or pinched.",
+   "Keep the ball still and your feet planted; sit close to the cable so the pull stays in line with the chest.",
+   "Control the return; do not let the weight yank the arm back."
+  ]
+ },
+ "progressions": [
+  "Increase cable load while keeping strict form",
+  "Perform the fly standing with a split stance for more balance demand",
+  "Perform the fly on an incline bench",
+  "Add a one-second pause at the squeezed position"
+ ],
+ "regressions": [
+  "Use a two-arm seated cable fly on a bench",
+  "Use a lighter cable setting and shorter range of motion",
+  "Use a supported seated position on a flat bench"
+ ],
+ "alternatives": [
+  "Dumbbell fly on a flat bench",
+  "Two-arm cable crossover",
+  "Pec deck fly",
+  "Seated chest press machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "cable",
+  "one arm",
+  "fly",
+  "isolation",
+  "stability ball",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

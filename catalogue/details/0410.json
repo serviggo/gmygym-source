@@ -1,0 +1,194 @@
+{
+ "id": "0410",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_single_leg_split_squat_0410",
+ "name": "Dumbbell single leg split squat",
+ "aliases": [
+  "Dumbbell split squat",
+  "Dumbbell split lunge",
+  "Dumbbell rear foot elevated split squat"
+ ],
+ "summary": "A single-leg squat done in a split stance with a dumbbell in each hand, training the front leg's thigh and glutes and challenging balance.",
+ "description": "You hold a dumbbell in each hand and stand in a split stance, with the front foot flat and the rear foot raised on a bench or step. You lower the body by bending the front knee and hip, then drive through the front heel to stand back up. It builds strength and size in the thighs and glutes, and it suits people who want leg strength with less load on the spine than a barbell squat. Because each side works alone, it also shows and corrects imbalances between legs.",
+ "instructions": [
+  "Stand upright with your feet about shoulder-width apart, holding a dumbbell in each hand at your sides.",
+  "Step one foot forward into a long stance, then place the back foot on a bench or step behind you with the top of the foot resting on it.",
+  "Keep your chest up and your weight mostly over the front foot, with the back heel off the support.",
+  "Bend the front knee and hip to lower straight down until the front thigh is about parallel to the floor.",
+  "Push through the front heel to return to the start, keeping the front knee tracking over the middle of the foot.",
+  "Complete the set on one leg, then step down, switch sides, and repeat."
+ ],
+ "cues": [
+  "Keep your front foot flat and your weight through the heel",
+  "Lower straight down rather than forward",
+  "Keep your torso tall and your chest up",
+  "Drive up through the front leg"
+ ],
+ "common_mistakes": [
+  "Standing too close to the bench, which pushes the knee too far forward and loads it unevenly",
+  "Letting the front knee cave inward during the drive up",
+  "Leaning the torso far forward and losing balance",
+  "Pushing off the back foot instead of the front heel"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Main buttock muscle"
+  ],
+  "secondary": [
+   "Back of the thigh",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Side hip muscle that keeps the pelvis level",
+   "Abdominal muscles that keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "step or raised surface for the rear foot"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weight, moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Each leg counts as one rep. Heavier dumbbells, a higher rear-foot elevation, slower lowering or shorter rest raise the cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.207,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.293,
+   "per_minute": 5.18
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee or hip surgery, until cleared by a physiotherapist",
+   "Balance problems or dizziness, use a support or skip the rear-foot elevation",
+   "Recent ankle injury affecting the rear foot"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Take a step long enough that the front shin stays close to vertical and the front knee does not drift far past the toes.",
+   "Keep the back heel off the ground and the back knee soft, not locked or slamming into the floor.",
+   "Start with light dumbbells or no weight until balance feels steady.",
+   "Keep the torso upright and the front foot flat through the whole rep.",
+   "Use a stable bench or step with a non-slip surface, and stand clear of the bench when returning."
+  ]
+ },
+ "progressions": [
+  "Hold heavier dumbbells",
+  "Raise the rear foot higher on the bench",
+  "Use a barbell on the back of the shoulders",
+  "Lower more slowly with a 3 to 4 second descent",
+  "Bulgarian split squat with an unstable surface"
+ ],
+ "regressions": [
+  "Bodyweight split squat with the rear foot on the floor",
+  "Split squat holding a wall or rack for balance",
+  "Split squat with a shorter stride and lighter dumbbells"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Dumbbell reverse lunge",
+  "Walking lunge",
+  "Step-up",
+  "Leg press single leg"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "split squat",
+  "dumbbell",
+  "unilateral",
+  "quads",
+  "glutes",
+  "legs",
+  "balance",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

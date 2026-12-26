@@ -1,0 +1,183 @@
+{
+ "id": "2298",
+ "schema": "afitapp.movement/1",
+ "slug": "inverted_row_on_bench_2298",
+ "name": "Inverted row on bench",
+ "aliases": [
+  "Bench inverted row",
+  "Bodyweight row under bench",
+  "Supine row"
+ ],
+ "summary": "A bodyweight pulling exercise where you hang under a bench and pull your chest up to it, training the upper back and arms.",
+ "description": "You lie under a sturdy bench, grip its edge, and pull your body up until your chest nears the bench, then lower under control. It builds the lats, mid back and biceps using only your own bodyweight, so it suits beginners and anyone building toward heavier rowing or pull-up work. Make the body straighter or the heels closer to the floor to make it harder.",
+ "instructions": [
+  "Set up a sturdy bench so your body can hang freely underneath it.",
+  "Lie face up on the floor under the bench with your head toward the bench edge.",
+  "Grip the bench edge with an overhand grip, slightly wider than shoulder width.",
+  "Keep your body straight from head to heels with arms fully extended and heels on the floor.",
+  "Brace your core and squeeze your shoulder blades together as you pull your chest up to the bench.",
+  "Pause briefly at the top, then lower slowly until your arms are fully extended again."
+ ],
+ "cues": [
+  "Pull your chest to the bench, not your chin",
+  "Keep your body in a straight line",
+  "Lead with your elbows and squeeze the shoulder blades",
+  "Lower slowly for a full stretch at the bottom"
+ ],
+ "common_mistakes": [
+  "Sagging or bending at the hips, which turns the rep into a hip lift",
+  "Shrugging the shoulders up toward the ears",
+  "Pulling with only the arms instead of driving the elbows back",
+  "Stopping short of the top or dropping quickly on the way down"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back that pull the arms down and in",
+   "the muscles between the shoulder blades",
+   "the middle upper back muscles"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the back of the shoulder",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the load is the user's body weight. Calories rise with slower lowering, a pause at the top, or elevated feet, which make the pull harder.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury, or tendon pain in those joints; check with a professional first.",
+   "Lower back pain or a history of back injury; keep the body rigid and check with a professional first.",
+   "Anyone who cannot hold a straight body line for the full set."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a bench or table that is stable and cannot slide or tip; a fixed bar or squat rack is safer.",
+   "Set the height so the heels rest on the floor with the arms fully extended, and keep the body in one straight line from head to heels.",
+   "Do not sag or arch the hips; a sagging body turns the row into a lower back strain.",
+   "Pull the chest to the bench without jerking or swinging the body.",
+   "Keep wrists straight and grip in line with the forearms."
+  ]
+ },
+ "progressions": [
+  "Raise the feet onto a second bench or box to make the body more horizontal.",
+  "Slow the lowering phase and add a pause at the top.",
+  "Use a towel or narrower grip for more forearm work.",
+  "Wear a weight vest or add a dip belt with weight.",
+  "Single-arm inverted row."
+ ],
+ "regressions": [
+  "Bend the knees and keep the heels under the body to lighten the load.",
+  "Raise the bench or bar so the body hangs more upright.",
+  "Use a shorter range and stop the pull before the chest reaches the bench."
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "Lat pulldown",
+  "Dumbbell row",
+  "Chest-supported row",
+  "Suspension trainer row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "back",
+  "upper back",
+  "biceps",
+  "pulling",
+  "row",
+  "calisthenics",
+  "beginner-friendly"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,185 @@
+{
+ "id": "0574",
+ "schema": "afitapp.movement/1",
+ "slug": "lever_bent_over_row_0574",
+ "name": "Lever bent over row",
+ "aliases": [
+  "Lever bent-over row",
+  "Machine bent over row",
+  "Lever row"
+ ],
+ "summary": "A machine version of the bent over row where you pull handles toward your torso to train the upper back and lats.",
+ "description": "This exercise copies the bent over row on a lever machine, which supports the movement and keeps the load on a fixed path. You hinge forward at the hips and pull the handles toward your lower ribs, squeezing the shoulder blades together. It suits people who want a back-focused pulling exercise with less demand on the lower back than a free barbell row.",
+ "instructions": [
+  "Set the seat or chest pad so your torso sits at a stable forward angle with your back straight.",
+  "Choose a weight you can control, then grip the handles with a firm hold.",
+  "Hinge forward at the hips with your chest up and your back flat.",
+  "Pull the handles toward your lower ribs, squeezing your shoulder blades together.",
+  "Pause briefly at the top of the movement.",
+  "Slowly lower the handles back to the start until your arms are fully extended."
+ ],
+ "cues": [
+  "Lead with the elbows",
+  "Keep the chest up and the back flat",
+  "Squeeze the shoulder blades at the top",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to pull harder",
+  "Using momentum or jerking the weight",
+  "Shrugging the shoulders up toward the ears",
+  "Letting the weight drop back without control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Wide back muscles",
+   "Muscles between the shoulder blades",
+   "Middle upper back muscles",
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Front of the upper arms",
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "lever row machine"
+  ]
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal weight machine)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load and with heavier, faster sets. Rest periods between sets are not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.274,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.342,
+   "per_minute": 6.03
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain, ask a professional first",
+   "Recent shoulder, elbow or biceps injury, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the seat and chest pad so the handles start at arm's length with a stable torso.",
+   "Keep the back flat and do not round the lower back when pulling.",
+   "Pull with the back muscles, not by swinging the body or jerking the weight.",
+   "Lower the handles under control and do not let the weight stack drop."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping strict form",
+  "Slow the lowering phase and add a longer pause at the top",
+  "Switch to single-arm lever rows"
+ ],
+ "regressions": [
+  "Reduce the load and focus on a full range of motion",
+  "Use a seated cable row with a lighter weight"
+ ],
+ "alternatives": [
+  "seated_row",
+  "lat_pulldown",
+  "cable_machine",
+  "chest_press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "rowing",
+  "machine",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

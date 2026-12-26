@@ -1,0 +1,167 @@
+{
+ "id": "0260",
+ "schema": "afitapp.movement/1",
+ "slug": "cocoons_0260",
+ "name": "Cocoons",
+ "aliases": [
+  "Floor cocoons",
+  "Supine cocoon crunch"
+ ],
+ "summary": "A floor ab exercise where you curl the upper body up from lying on your back to train the abdominal muscles.",
+ "description": "Cocoons is a bodyweight crunch done lying on your back with your knees bent and feet flat. You lift your upper body into a partial curl and lower it under control, which builds the abs through repeated spinal flexion. It suits beginners and anyone building core strength, as long as the neck and lower back stay comfortable.",
+ "instructions": [
+  "Lie flat on your back on a mat with your knees bent and feet flat on the floor.",
+  "Place your hands behind your head with your elbows pointing out to the sides, without pulling on your neck.",
+  "Brace your abs and slowly lift your shoulder blades off the floor, curling forward until your torso is about 45 degrees up.",
+  "Pause briefly at the top while keeping your abs tight.",
+  "Slowly lower your upper body back to the starting position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Lead the movement with your ribcage, not your head",
+  "Exhale as you curl up",
+  "Keep your lower back gently pressed toward the floor",
+  "Lower under control rather than dropping back down"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands",
+  "Using momentum to swing the torso up",
+  "Lifting the feet or pushing through the heels",
+  "Arching the lower back instead of keeping the abs working"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Abs",
+   "Front stomach muscle (rectus abdominis)"
+  ],
+  "secondary": [
+   "Hip flexors at the front of the hip"
+  ],
+  "stabilizers": [
+   "Deep core muscle that wraps the waist (transversus abdominis)"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "conditioning exercise, abdominal crunches",
+  "rep_seconds": 5,
+  "basis": "per_rep",
+  "notes": "Body weight only, so cost scales with reps and tempo. Slower lowering and a pause at the top raise the cost a little. Holding a weight plate on the chest would add load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.388
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Neck pain or neck injury",
+   "Lower back pain or disc problems",
+   "Recent abdominal or hernia surgery",
+   "Pregnancy, unless a doctor or physiotherapist has cleared it"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift with the abs, not by pulling on the head or neck with the hands.",
+   "Keep the elbows wide and the chin slightly tucked so the neck stays neutral.",
+   "Stop at about 45 degrees; going higher mostly works the hip flexors and strains the lower back.",
+   "Keep the lower back gently pressed toward the floor and do not let it arch.",
+   "Breathe out as you curl up and in as you lower."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or medicine ball on the chest",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of each rep",
+  "Use an ab wheel from the knees once the floor version feels easy"
+ ],
+ "regressions": [
+  "Cross the arms over the chest instead of behind the head",
+  "Lift only the shoulder blades off the floor",
+  "Reduce the range and lift only a few centimetres"
+ ],
+ "alternatives": [
+  "crunch",
+  "reverse crunch",
+  "dead bug",
+  "bicycle crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "floor",
+  "bodyweight",
+  "beginner",
+  "crunch"
+ ],
+ "source": "exercise-library"
+}

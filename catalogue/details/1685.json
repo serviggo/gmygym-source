@@ -1,0 +1,171 @@
+{
+ "id": "1685",
+ "schema": "afitapp.movement/1",
+ "slug": "squat_to_overhead_reach_1685",
+ "name": "Squat to overhead reach",
+ "aliases": [
+  "Squat with overhead reach",
+  "Squat and reach"
+ ],
+ "summary": "A bodyweight squat that finishes with the arms reaching overhead, training the quads and glutes while opening up the shoulders.",
+ "description": "You squat down and stand back up, then raise your arms straight overhead as you rise. It builds leg and glute strength with no equipment and gives the shoulders a mobility stretch. It suits beginners learning to squat and anyone warming up before lower body or overhead work.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and your toes turned slightly out.",
+  "Bend your knees and push your hips back to lower into a squat.",
+  "Drive through your feet to stand up, raising your arms overhead as you rise.",
+  "Reach your arms up toward the ceiling with your palms facing each other, keeping your chest up.",
+  "Lower your arms and return to the squat to start the next rep.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Sit the hips back and down, keeping the weight over the mid-foot.",
+  "Keep the chest up and the heels flat.",
+  "Reach the arms up without arching the lower back."
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward as you stand up.",
+  "Arching the lower back when the arms go overhead.",
+  "Rising before reaching full depth in the squat."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of the thigh",
+   "front shoulder muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so no added load. Slower tempo or a longer hold at the top raises the cost somewhat.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.327
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "shoulders",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee or hip pain when squatting, until cleared by a physiotherapist or doctor",
+   "Shoulder pain or impingement when reaching overhead",
+   "Limited ankle mobility, which can make heels lift during the squat"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your heels down and your chest up through the squat.",
+   "Reach overhead gently and stop short of any pinching or pain in the shoulders.",
+   "Do not arch the lower back when the arms go overhead; keep the ribs down.",
+   "Move slowly and under control, especially when standing up from the bottom of the squat."
+  ]
+ },
+ "progressions": [
+  "Squat to overhead reach holding a light dumbbell or kettlebell",
+  "Squat to overhead reach with a slower lowering tempo",
+  "Squat to overhead reach with a pause at the bottom"
+ ],
+ "regressions": [
+  "Squat to overhead reach with a partial squat range",
+  "Squat to overhead reach while holding a sturdy chair or wall for balance",
+  "Sit-to-stand to overhead reach from a chair"
+ ],
+ "alternatives": [
+  "Bodyweight squat",
+  "Goblet squat",
+  "Box squat",
+  "Overhead reach with arm raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "bodyweight",
+  "quads",
+  "glutes",
+  "shoulders",
+  "mobility",
+  "beginner",
+  "home"
+ ],
+ "source": "exercise-library"
+}

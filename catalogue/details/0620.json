@@ -1,0 +1,168 @@
+{
+ "id": "0620",
+ "schema": "afitapp.movement/1",
+ "slug": "lying_leg_raise_flat_bench_0620",
+ "name": "Lying leg raise flat bench",
+ "aliases": [
+  "Flat bench lying leg raise",
+  "Lying leg lift on bench"
+ ],
+ "summary": "A bodyweight core exercise where you lift straight legs from a lying position on a flat bench, training the lower abs and hip flexors.",
+ "description": "You lie on your back on a flat bench and raise straight legs toward the ceiling, then lower them under control without letting the lower back arch away from the bench. The movement mainly works the lower abdominals and the hip flexors at the front of the hip. It suits people who want to build core strength and control, though those with lower back pain should keep the range small or skip it.",
+ "instructions": [
+  "Lie flat on a flat bench with your back pressed against the pad and your head resting on it.",
+  "Place your hands under your glutes or beside your hips for support.",
+  "Keep your legs straight and together, then lift them toward the ceiling by curling your pelvis up.",
+  "Pause briefly at the top while keeping your lower back in contact with the bench.",
+  "Lower your legs slowly until they are just above the floor, without letting your back arch.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Press your lower back into the bench",
+  "Lift with your lower abs, not your momentum",
+  "Lower slowly, about three seconds",
+  "Keep the legs straight and together"
+ ],
+ "common_mistakes": [
+  "Swinging the legs up with momentum",
+  "Arching the lower back off the bench",
+  "Lowering the legs too far and losing control",
+  "Bending the knees to make the movement easier without stopping the set when the form breaks down"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the lower belly muscles"
+  ],
+  "secondary": [
+   "the hip flexors, at the front of the hip"
+  ],
+  "stabilizers": [
+   "the deep core muscle wrapping the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, abdominal crunches",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Slow, controlled lowering raises the cost. Swinging the legs or rushing reduces it.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Existing lower back pain or disc problems, unless cleared by a professional",
+   "Hip flexor or groin strain",
+   "Recent abdominal or hernia surgery, until cleared by a doctor",
+   "Late pregnancy or diastasis recti, without advice from a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your lower back pressed into the bench throughout. If it arches off the bench, bend your knees or shorten the range.",
+   "Lower the legs slowly and stop above the point where your back starts to lift.",
+   "Do not swing or use momentum to lift the legs.",
+   "Keep the hands under the glutes or beside the bench for support, not pulling on the bench edge.",
+   "Stop if you feel sharp pain in the lower back or hips."
+  ]
+ },
+ "progressions": [
+  "Hanging leg raise from a pull up bar",
+  "Lying leg raise with ankle weights",
+  "Lying leg raise with a slower lowering phase of 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Lying bent knee leg raise",
+  "Reverse crunch",
+  "Partial range leg raise with legs lowered only to a comfortable point"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Reverse crunch",
+  "Dead bug",
+  "Captain's chair knee raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "hip flexors",
+  "core",
+  "bodyweight",
+  "bench",
+  "leg raise",
+  "abdominal"
+ ],
+ "source": "exercise-library"
+}

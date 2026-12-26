@@ -1,0 +1,189 @@
+{
+ "id": "0432",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_stiff_leg_deadlift_0432",
+ "name": "Dumbbell stiff leg deadlift",
+ "aliases": [
+  "Dumbbell straight leg deadlift",
+  "Dumbbell SLDL"
+ ],
+ "summary": "A hip hinge done with dumbbells held in front of the legs with only a slight knee bend, training the hamstrings and glutes most.",
+ "description": "You lower a pair of dumbbells down the front of your legs by pushing the hips back, keeping the knees soft and the back flat, then drive the hips forward to stand tall again. It builds strength in the hamstrings, glutes and lower back and suits anyone learning to hinge safely or building posterior chain strength. Go light at first, since the stretch at the hamstrings is where most people lose form.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand with an overhand grip, arms straight at your sides.",
+  "Brace your core and keep your chest up with a neutral spine.",
+  "Push your hips back and lower the dumbbells down the front of your legs, keeping a slight bend in the knees.",
+  "Stop when you feel a stretch in your hamstrings or when your back wants to round.",
+  "Squeeze your glutes and drive your hips forward to return to standing.",
+  "Repeat for the set, keeping the weights close to your legs throughout."
+ ],
+ "cues": [
+  "Push the hips back, not the knees forward",
+  "Keep the dumbbells close to your legs",
+  "Feel the stretch in the hamstrings",
+  "Squeeze the glutes at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back as the weights go down",
+  "Bending the knees so much that it becomes a squat",
+  "Letting the dumbbells drift away from the legs",
+  "Going lower than the hamstring flexibility allows, causing the back to round"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "spinal_erectors"
+  ],
+  "stabilizers": [
+   "core",
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Outer and inner back-of-thigh hamstring muscles"
+  ],
+  "secondary": [
+   "Buttock muscles",
+   "Muscles running along the spine in the lower back"
+  ],
+  "stabilizers": [
+   "Deep core muscles",
+   "Forearm muscles gripping the dumbbells"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell load and shorter rest. Light loads and long rests sit nearer the low end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.048,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.29,
+   "per_minute": 4.47
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Disc problems or recent back surgery, until cleared by a professional",
+   "Recent hamstring strain or tear",
+   "Anyone who cannot keep a flat back while hinging"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and chest proud. Do not round the lower back as the weights descend.",
+   "Hinge at the hips with only a slight knee bend. Do not turn it into a squat.",
+   "Stop lowering where you feel a hamstring stretch, not where your back starts to change shape.",
+   "Do not lock out or hyperextend at the top. Stand tall and squeeze the glutes.",
+   "Start light to learn the hip hinge before adding load."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells while keeping a flat back",
+  "Single leg dumbbell stiff leg deadlift",
+  "Barbell stiff leg deadlift",
+  "Stiff leg deadlift standing on a low platform for a deeper stretch"
+ ],
+ "regressions": [
+  "Lighter dumbbells or no weight, practising the hip hinge",
+  "Hip hinge with a dowel or broomstick touching the back of the head, neck and tailbone",
+  "Glute bridge to build hip extension before hinging"
+ ],
+ "alternatives": [
+  "Romanian deadlift",
+  "Lying leg curl",
+  "Glute ham raise",
+  "Cable pull-through",
+  "Good morning"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "lower back",
+  "posterior chain",
+  "hip hinge",
+  "dumbbell",
+  "strength",
+  "deadlift"
+ ],
+ "source": "exercise-library"
+}

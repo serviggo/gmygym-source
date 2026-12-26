@@ -1,0 +1,189 @@
+{
+ "id": "0775",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_upright_row_0775",
+ "name": "Smith upright row",
+ "aliases": [
+  "Smith machine upright row",
+  "Smith bar upright row"
+ ],
+ "summary": "A bar pulled straight up the front of the body on a smith machine, training the side of the shoulders and the upper traps.",
+ "description": "The smith upright row is a vertical pulling movement in which you lift a barbell fixed to a smith machine up toward the chest, leading with the elbows. The fixed bar path makes it easier to control than a free barbell version. It suits lifters who want to build shoulder width and upper back strength, and it should be done with a grip no wider than shoulder-width to limit stress on the shoulder joint.",
+ "instructions": [
+  "Set the bar at about mid-thigh height on the smith machine, step up to it, and stand with feet hip to shoulder-width apart.",
+  "Grip the bar overhand with hands about shoulder-width apart or slightly narrower.",
+  "Unhook the bar, take a step back to clear the rack, and keep your back tall with your core braced.",
+  "Pull the bar straight up along your body, leading with the elbows, until the bar reaches about chest or upper chest height.",
+  "Pause briefly at the top with the elbows no higher than shoulder level.",
+  "Lower the bar slowly under control back to the starting position.",
+  "Re-hook the bar on the safety catches when the set is finished."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the bar close to your body",
+  "Stop the lift at about shoulder height if the elbows rise higher",
+  "Brace the core and keep the back neutral"
+ ],
+ "common_mistakes": [
+  "Pulling the elbows above shoulder height, which pinches the shoulder joint",
+  "Using a grip that is too narrow or too wide for comfort",
+  "Swinging the hips or leaning back to lift the bar",
+  "Letting the bar drift away from the body on the way up"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "frontal",
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts",
+   "upper_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side of the shoulders",
+   "the upper back and top of the shoulders"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the muscle under the biceps that bends the elbow"
+  ],
+  "stabilizers": [
+   "the trunk muscles around the belly",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting (free weight, bar bell, dumbbell, universal or pulley weights)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and with rest kept short. Light loads with long rests sit near the low end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.3,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.367,
+   "per_minute": 6.12
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury: ask a physiotherapist or coach first, or choose a different exercise.",
+   "Recent shoulder or elbow surgery.",
+   "Pain in the front or top of the shoulder when lifting the arms above the waist."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pull the bar no higher than about chest or upper-chest level; a high pull to the chin loads the shoulder joint.",
+   "Keep the bar close to the body and let the elbows lead, not the wrists.",
+   "Use a grip wider than shoulder width to reduce pinching at the shoulder.",
+   "Set the bar at a height that lets you start with straight arms without shrugging the bar off the hooks.",
+   "Keep the back upright and avoid swinging the hips to move the load.",
+   "Stop the set if you feel sharp pain or pinching in the shoulder."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same form.",
+  "Add a one-second pause at the top of each rep.",
+  "Move to a single-arm cable or dumbbell upright row."
+ ],
+ "regressions": [
+  "Use a lighter load or an empty Smith bar.",
+  "Use a cable upright row with a rope attachment.",
+  "Reduce the range so the bar stops below chest height."
+ ],
+ "alternatives": [
+  "dumbbell upright row",
+  "cable upright row",
+  "barbell upright row",
+  "dumbbell lateral raise",
+  "face pull"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "side delts",
+  "traps",
+  "upright row",
+  "smith machine",
+  "strength",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

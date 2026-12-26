@@ -1,0 +1,168 @@
+{
+ "id": "0635",
+ "schema": "afitapp.movement/1",
+ "slug": "oblique_crunches_floor_0635",
+ "name": "Oblique crunches floor",
+ "aliases": [
+  "Floor oblique crunch",
+  "Lying oblique crunch",
+  "Bicycle-style oblique crunch"
+ ],
+ "summary": "A floor crunch with a rotation toward each knee in turn that trains the side abdominal muscles and the abs.",
+ "description": "Lie on your back with knees bent and feet flat, then crunch up and rotate your torso toward one knee before switching to the other side. The movement mainly works the obliques, with the rectus abdominis helping the crunch. It suits people building core control and rotational strength, and it can be scaled by slowing the pace or keeping the hands lightly on the head.",
+ "instructions": [
+  "Lie on your back with your knees bent and feet flat on the floor.",
+  "Place your hands lightly behind your head or cross them over your chest.",
+  "Engage your abs and lift your shoulder blades off the floor while rotating your torso toward one knee.",
+  "Pause briefly at the top of the crunch.",
+  "Lower your shoulder blades back to the floor under control.",
+  "Repeat on the other side, alternating sides with each repetition."
+ ],
+ "cues": [
+  "Lead the rotation with the ribs, not the elbows.",
+  "Keep the lower back gently pressed toward the floor.",
+  "Exhale as you crunch up."
+ ],
+ "common_mistakes": [
+  "Pulling on the neck with the hands.",
+  "Rotating so fast that the movement becomes momentum.",
+  "Letting the lower back arch off the floor."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side abdominal muscles"
+  ],
+  "secondary": [
+   "Front abdominal wall muscles"
+  ],
+  "stabilizers": [
+   "Deep abdominal muscle that wraps the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Calisthenics (e.g., push-ups, sit-ups, pull-ups, jumping jacks, situps, moderate effort)",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Counted per crunch, with each side alternating. Adding a weight plate on the chest raises the cost somewhat. Slower tempo raises it a little.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Recent abdominal or spinal surgery",
+   "Current disc herniation or back pain that worsens with flexion or rotation",
+   "Neck injury or pain when lifting the head",
+   "Pregnancy after the first trimester without a professional's advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only the shoulder blades, not the whole back, and keep the lower back in contact with the floor where comfortable.",
+   "Do not pull on the head or neck with the hands; keep the fingers light or the arms crossed on the chest.",
+   "Rotate from the ribs, not by yanking the elbow toward the knee.",
+   "Exhale as you crunch up and move slowly; avoid fast, jerky reps.",
+   "Stop if you feel sharp pain in the back or neck."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or medicine ball on the chest",
+  "Slow the tempo to 3 to 4 seconds on the way down with a longer pause at the top",
+  "Perform on a decline bench",
+  "Add a cable or landmine rotation with resistance"
+ ],
+ "regressions": [
+  "Keep the hands on the thighs or lightly touch the head",
+  "Reduce the range so the shoulder blades only just leave the floor",
+  "Perform the movement with a smaller rotation and hold the top briefly"
+ ],
+ "alternatives": [
+  "Cable oblique crunch",
+  "Dead bug",
+  "Bicycle crunch",
+  "Russian twist with a medicine ball",
+  "Side plank"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "floor",
+  "crunch",
+  "bodyweight",
+  "beginner",
+  "rotation"
+ ],
+ "source": "exercise-library"
+}

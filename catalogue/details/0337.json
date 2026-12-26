@@ -1,0 +1,185 @@
+{
+ "id": "0337",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_extension_across_face_0337",
+ "name": "Dumbbell lying extension (across face)",
+ "aliases": [
+  "Dumbbell skull crusher across face",
+  "Lying dumbbell triceps extension",
+  "Dumbbell overhead triceps extension lying"
+ ],
+ "summary": "A lying triceps exercise where a dumbbell is lowered in an arc past the forehead and then pressed back up, mainly training the triceps.",
+ "description": "You lie on a flat bench and hold one dumbbell with both hands above your chest. You keep your upper arms still and bend only at the elbows to lower the weight in an arc toward the top of your head, then straighten the arms to return. It is an isolation exercise for the triceps and suits lifters who want direct elbow extension work, though the lower position should be trained with care if the shoulders or elbows are sensitive.",
+ "instructions": [
+  "Lie flat on a bench with your feet flat on the floor and your head near the end of the bench.",
+  "Hold one dumbbell with both hands and press it straight up above your chest, palms facing each other.",
+  "Keep your upper arms still and bend only at the elbows to lower the dumbbell in an arc behind your head.",
+  "Stop when your forearms are roughly parallel to the floor, or earlier if your elbows feel uncomfortable.",
+  "Pause briefly, then straighten your elbows to bring the dumbbell back to the start position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your upper arms fixed and move only the forearms",
+  "Lower slowly under control",
+  "Squeeze the triceps to finish each rep",
+  "Keep your elbows pointing toward the ceiling"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide or drift backward",
+  "Lowering the weight too far and stressing the elbows or shoulders",
+  "Swinging the weight or using momentum to lift it",
+  "Losing control on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the forearms"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, free weights, light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell load and slower lowering. Rest between sets adds little, so count the working sets only.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.355,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.264,
+   "per_minute": 4.4
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow pain or tendinitis",
+   "Shoulder impingement or shoulder instability",
+   "Recent elbow or shoulder surgery",
+   "History of dropping dumbbells onto the face or head"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with a light dumbbell to learn the path before adding load.",
+   "Keep the upper arms still and move only at the elbows.",
+   "Lower only as far as the elbows allow without pain, stopping above the forehead or behind the head.",
+   "Keep wrists straight and grip the dumbbell firmly so it cannot slip onto your face.",
+   "Use a spotter or safety setup when the load is heavy, and return the dumbbell to the chest or lower it to the floor safely if you need to stop.",
+   "Do not bounce the weight at the bottom of the movement."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform with an EZ bar or barbell for heavier loading",
+  "Use a single-arm variation to add stability demand"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Perform a cable triceps pushdown instead",
+  "Perform the movement with the forearms only partly lowered",
+  "Use a bench-supported triceps kickback"
+ ],
+ "alternatives": [
+  "Lying EZ bar triceps extension",
+  "Cable triceps pushdown",
+  "Close grip bench press",
+  "Bench dips",
+  "Overhead dumbbell triceps extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "dumbbell",
+  "lying extension",
+  "skull crusher",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

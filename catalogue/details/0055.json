@@ -1,0 +1,194 @@
+{
+ "id": "0055",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_lying_close_grip_press_0055",
+ "name": "Barbell lying close-grip press",
+ "aliases": [
+  "Close-grip bench press",
+  "Narrow-grip bench press",
+  "Close-grip barbell bench press"
+ ],
+ "summary": "A lying barbell press with hands placed close together that mainly works the triceps, with the chest and front shoulders assisting.",
+ "description": "You lie on a flat bench and press a barbell from your chest to arm's length with your hands about shoulder-width apart. The narrower grip shifts more of the work onto the triceps than a standard bench press. It suits lifters who want to build pressing strength and triceps size, but it places more strain on the wrists and elbows, so lighter loads and careful form matter.",
+ "instructions": [
+  "Set the bench under a squat rack with the safety pins at chest height, then lie back with your eyes under the bar.",
+  "Grip the barbell with your hands about shoulder-width apart, palms facing up.",
+  "Unrack the bar and hold it straight above your chest with your arms fully extended.",
+  "Lower the bar slowly to the lower chest while keeping your elbows tucked close to your sides.",
+  "Pause briefly when the bar touches your chest.",
+  "Press the bar back up to full arm extension, then rack it once the set is done."
+ ],
+ "cues": [
+  "Keep your elbows tucked, not flared out to the sides.",
+  "Lower the bar under control to the lower chest.",
+  "Keep your wrists stacked straight over your forearms.",
+  "Drive the bar up by pushing through your triceps."
+ ],
+ "common_mistakes": [
+  "Gripping so narrow that the wrists bend back and strain.",
+  "Flaring the elbows wide, which shifts load onto the shoulders.",
+  "Bouncing the bar off the chest instead of pausing with control.",
+  "Letting the hips lift off the bench to help the press."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the chest muscles",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench",
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with barbell load and with rest kept short. Calories per rep are small, so count sets and reps rather than relying on the estimate.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.39,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.44,
+   "per_minute": 7.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Elbow tendinopathy or triceps tendon problems",
+   "Recent pectoral muscle or tendon injury",
+   "Unstable or recently dislocated shoulder",
+   "Uncontrolled high blood pressure",
+   "Anyone without a reliable spotter when working near maximal loads"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety bars in the rack just below chest height so a missed rep can be caught.",
+   "Keep the bar path over the lower chest and do not let it drift onto the neck or face.",
+   "Use a grip about shoulder width with wrists straight and stacked over the forearms.",
+   "Lower under control and do not bounce the bar off the chest.",
+   "Keep elbows tucked toward the body rather than flared wide.",
+   "Lift the bar from the rack with a spotter or with the bar set at a comfortable height, and re-rack it with care."
+  ]
+ },
+ "progressions": [
+  "Close-grip bench press with a 1 to 2 second pause on the chest",
+  "Heavier close-grip bench press with chains or bands added",
+  "Board press or floor press with a close grip to build lockout strength",
+  "Weighted bench dip"
+ ],
+ "regressions": [
+  "Lying close-grip press with an EZ bar",
+  "Close-grip push-up on the floor",
+  "Lying triceps extension with light dumbbells",
+  "Bench press with a narrower grip and lighter weight"
+ ],
+ "alternatives": [
+  "Dumbbell lying triceps extension",
+  "Cable triceps pushdown",
+  "Bench dip",
+  "Close-grip push-up",
+  "Diamond push-up",
+  "Smith machine close-grip press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "close grip",
+  "bench press",
+  "barbell",
+  "strength",
+  "upper arms",
+  "chest",
+  "compound press"
+ ],
+ "source": "exercise-library"
+}

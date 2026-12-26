@@ -1,0 +1,184 @@
+{
+ "id": "3360",
+ "schema": "afitapp.movement/1",
+ "slug": "bear_crawl_3360",
+ "name": "Bear crawl",
+ "aliases": [
+  "Animal crawl",
+  "Quadruped crawl"
+ ],
+ "summary": "A bodyweight crawl on hands and feet with the knees hovering off the floor, training shoulder stability, trunk control and total-body coordination.",
+ "description": "The bear crawl moves forward on hands and feet with the hips high and the knees just off the floor. It builds shoulder stability, trunk control and endurance while the legs and arms work together in an alternating pattern. It suits people who want a demanding, low-equipment conditioning or core exercise, and it can be scaled by crawling shorter distances or lowering the knees.",
+ "instructions": [
+  "Start on all fours with your hands directly under your shoulders and your knees directly under your hips.",
+  "Lift your knees a few centimetres off the floor and keep your back flat and your hips level with your back.",
+  "Move your right hand and left foot forward together while keeping your core braced.",
+  "Move your left hand and right foot forward together to complete the next step.",
+  "Keep alternating sides in a steady rhythm for the planned distance or time.",
+  "Stop by lowering your knees to the floor under control."
+ ],
+ "cues": [
+  "Keep your back flat like a table top",
+  "Push the floor away with your hands",
+  "Move the opposite hand and foot together",
+  "Keep your knees low and close to the floor"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or rise too high",
+  "Moving the same-side hand and foot together",
+  "Rushing the steps and losing control of the trunk",
+  "Letting the elbows flare out or collapse inward"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "gait",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "quadruped"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "triceps",
+   "abs"
+  ],
+  "secondary": [
+   "quads",
+   "glutes",
+   "obliques"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "transversus_abdominis",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Shoulders",
+   "Triceps (back of the upper arms)",
+   "Abdominals (front of the core)"
+  ],
+  "secondary": [
+   "Quadriceps (front of the thighs)",
+   "Glutes (buttocks)",
+   "Obliques (sides of the waist)"
+  ],
+  "stabilizers": [
+   "Rotator cuff (deep shoulder muscles)",
+   "Deep core muscles",
+   "Forearms"
+  ]
+ },
+ "body_parts": [
+  "full_body",
+  "core",
+  "shoulders",
+  "arms",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_minute",
+  "notes": "Energy cost rises with pace and distance covered. Counted per minute of continuous crawling. Lower MET for slow, controlled crawling.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Wrist, elbow or shoulder injuries without clearance from a professional",
+   "Lower back pain or recent back injury",
+   "Knee problems, if the knees are dragged on the floor",
+   "Pregnancy or high blood pressure, check with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips level with the shoulders, do not let the hips sag or pike up",
+   "Keep the knees just off the floor and do not drop them onto the ground",
+   "Land hands and feet softly and move in a controlled way, not in jerks",
+   "Stop if wrists or shoulders feel sharp pain",
+   "Use a non-slip surface and clear space ahead before moving"
+  ]
+ },
+ "progressions": [
+  "Longer distance or time at the same pace",
+  "Slower tempo with each step placed deliberately",
+  "Bear crawl with reverse direction backwards",
+  "Bear crawl with a pause at the end of each step"
+ ],
+ "regressions": [
+  "Quadruped crawl with knees resting on the floor",
+  "Bear hold, holding the knees off the floor for time",
+  "Opposite arm and leg crawl over a short distance with frequent rests"
+ ],
+ "alternatives": [
+  "Crab walk",
+  "Inchworm",
+  "Mountain climber",
+  "Plank with alternating hand reach"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "cardio",
+  "calisthenics",
+  "bodyweight",
+  "core",
+  "shoulders",
+  "full body",
+  "conditioning",
+  "floor"
+ ],
+ "source": "exercise-library"
+}

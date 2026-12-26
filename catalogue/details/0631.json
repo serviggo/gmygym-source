@@ -1,0 +1,181 @@
+{
+ "id": "0631",
+ "schema": "afitapp.movement/1",
+ "slug": "muscle_up_0631",
+ "name": "Muscle up",
+ "aliases": [
+  "Bar muscle-up",
+  "Pull-up to dip"
+ ],
+ "summary": "A advanced bar skill that pulls the body above a high bar and then presses up into a dip, training the lats, chest and triceps through a powerful transition.",
+ "description": "The muscle up starts from a hang and combines a pull-up with a dip, moving the body over the bar in one continuous motion. It builds explosive upper body pulling and pressing strength and coordination through the transition. It suits people who already do strict pull-ups and dips with good control, and beginners should build those first.",
+ "instructions": [
+  "Hang from a pull-up bar with palms facing away and arms fully extended.",
+  "Engage the core and pull the body up toward the bar, leading with the chest.",
+  "As the chest nears the bar, turn the wrists so the palms face toward you.",
+  "Press up and lean slightly forward until the chest is above the bar and the arms are straight.",
+  "Lower the body slowly back down to the hanging start position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Pull the chest to the bar",
+  "Turn the wrists over at the top",
+  "Finish with straight arms above the bar",
+  "Lower slowly under control"
+ ],
+ "common_mistakes": [
+  "Kicking or swinging the legs to get over the bar",
+  "Bending the arms at the top instead of locking out above the bar",
+  "Turning the wrists too late, which stalls the transition",
+  "Dropping quickly on the way down, which strains the shoulders"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "biceps",
+   "front_delts",
+   "traps"
+  ],
+  "stabilizers": [
+   "forearms",
+   "abs",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back wing muscles (lats)",
+   "chest muscles (pecs)",
+   "back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "front arm muscles (biceps)",
+   "front shoulder muscles",
+   "upper back muscles (traps)"
+  ],
+  "stabilizers": [
+   "forearm muscles",
+   "abdominal muscles",
+   "shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 6,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, pushups, pullups, situps",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Body weight only. Cost rises with a slow lowering and with added load on a dip belt or weight vest. Rest between reps adds little to the total.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.735
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 1,
+  "reps_high": 5,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with shoulder impingement, a rotator cuff injury or recent shoulder surgery",
+   "Anyone with elbow or wrist tendon problems",
+   "Anyone who cannot do several strict pull-ups and strict dips with control",
+   "Anyone with uncontrolled high blood pressure or heart conditions should check with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Warm up the shoulders, elbows and wrists thoroughly before attempting it.",
+   "Avoid kipping or swinging hard, which strains the shoulders and elbows.",
+   "Keep the bar at a height where you can hang with arms straight and feet clear of the floor.",
+   "Lower under control rather than dropping back into the hang.",
+   "Stop if you feel sharp pain in the shoulder or elbow, especially at the top transition."
+  ]
+ },
+ "progressions": [
+  "Slow eccentric muscle up with a three to five second lowering",
+  "Ring muscle up on gymnastic rings",
+  "Weighted muscle up with a dip belt or weight vest"
+ ],
+ "regressions": [
+  "Band-assisted muscle up using a resistance band looped over the bar",
+  "Negative muscle up, jumping or stepping to the top and lowering slowly",
+  "High pull-up followed by a straight-arm dip transition"
+ ],
+ "alternatives": [
+  "Strict pull-up",
+  "Chest-to-bar pull-up",
+  "Parallel bar dip",
+  "Straight bar dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calisthenics",
+  "upper body",
+  "lats",
+  "pull",
+  "bodyweight",
+  "advanced",
+  "gymnastics"
+ ],
+ "source": "exercise-library"
+}

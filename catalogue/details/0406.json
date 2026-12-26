@@ -1,0 +1,181 @@
+{
+ "id": "0406",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_shrug_0406",
+ "name": "Dumbbell shrug",
+ "aliases": [
+  "Dumbbell shrugs",
+  "Standing dumbbell shrug"
+ ],
+ "summary": "A standing lift of the shoulders toward the ears with dumbbells held at the sides, training the upper trapezius and grip.",
+ "description": "The dumbbell shrug moves only the shoulder blades, lifting the shoulders straight up while the arms stay straight. It builds the upper traps, which support the neck and shoulders, and it also loads the grip. It suits anyone building upper back and shoulder size or strength, and it is a simple lift to learn first.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart.",
+  "Hold a dumbbell in each hand with your palms facing your body and your arms straight.",
+  "Let the dumbbells hang by your sides with your shoulders relaxed down.",
+  "Raise your shoulders straight up toward your ears as high as you can.",
+  "Pause for a second at the top while keeping your arms straight.",
+  "Lower your shoulders slowly back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lift straight up, not forward or backward",
+  "Keep the arms straight and loose",
+  "Pause at the top for a second",
+  "Lower slowly under control"
+ ],
+ "common_mistakes": [
+  "Rolling the shoulders in circles instead of lifting straight up",
+  "Bending the elbows to lift the weight",
+  "Using a load so heavy that the body swings or leans",
+  "Dropping the shoulders quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "shrug",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "upper_traps"
+  ],
+  "secondary": [
+   "levator_scapulae"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Upper trapezius, the upper back muscles that lift the shoulders"
+  ],
+  "secondary": [
+   "Levator scapulae, the muscle running from the neck to the shoulder blade"
+  ],
+  "stabilizers": [
+   "Forearm muscles that hold the dumbbells",
+   "Core muscles that keep the torso upright"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, hand weights)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load and pace change the cost. Heavier dumbbells and slower reps raise it toward the high end. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.072,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.232,
+   "per_minute": 3.98
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, until cleared by a professional",
+   "Neck pain or injury, ask a professional first",
+   "Recent shoulder or neck surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift straight up and lower under control. Do not roll the shoulders backward or forward.",
+   "Keep the neck long and the head neutral. Do not push the head forward.",
+   "Use a weight you can control through the full range. Avoid jerking the dumbbells up.",
+   "Keep the arms straight and let the shoulders do the work. Do not bend the elbows to lift."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells",
+  "Barbell shrug",
+  "Trap bar shrug",
+  "Paused shrugs with a one-second hold at the top",
+  "Rest-pause shrugs"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Seated dumbbell shrug",
+  "Bodyweight shrug"
+ ],
+ "alternatives": [
+  "Barbell shrug",
+  "Cable shrug",
+  "Trap bar shrug",
+  "Upright row with a light load",
+  "Farmer's carry"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shrug",
+  "traps",
+  "upper traps",
+  "grip",
+  "back",
+  "shoulders"
+ ],
+ "source": "exercise-library"
+}

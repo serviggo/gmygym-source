@@ -1,0 +1,182 @@
+{
+ "id": "0476",
+ "schema": "afitapp.movement/1",
+ "slug": "hanging_straight_twisting_leg_hip_raise_0476",
+ "name": "Hanging straight twisting leg hip raise",
+ "aliases": [
+  "Hanging straight leg raise with oblique twist",
+  "Hanging windshield wiper leg raise"
+ ],
+ "summary": "A hanging leg raise in which straight legs are lifted and then swung to each side to train the abs and obliques.",
+ "description": "You hang from a pull-up bar and raise your straight legs toward parallel, then rotate your hips so the legs travel to one side before returning to the start and switching sides. It builds core flexion strength and rotational control, along with grip endurance. It suits people who already perform hanging leg raises with control and have healthy shoulders and lower back.",
+ "instructions": [
+  "Hang from a pull-up bar with your arms fully extended and your legs straight.",
+  "Brace your core and lift your straight legs toward your chest.",
+  "When your legs reach about parallel to the floor, rotate your hips to one side so the legs move toward that side.",
+  "Pause briefly at the side position.",
+  "Return the legs to the centre line and lower them back to the starting hang.",
+  "Repeat the movement, this time rotating to the opposite side.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Keep the legs straight throughout",
+  "Lift from the abs, not by swinging",
+  "Rotate from the hips, not the shoulders",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Swinging the body to create momentum",
+  "Bending the knees to make the lift easier",
+  "Rotating the shoulders instead of the hips",
+  "Letting the lower back arch hard at the bottom"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "abs"
+  ],
+  "stabilizers": [
+   "lats",
+   "forearm_flexors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side abdominal muscles",
+   "front abdominal muscles"
+  ],
+  "secondary": [
+   "hip front muscles",
+   "abdominal muscles"
+  ],
+  "stabilizers": [
+   "back wing muscles",
+   "forearm gripping muscles",
+   "shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Cost rises with slower lowering, longer pauses at the top and more reps. Lower effort if the legs swing with momentum.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 7.35,
+   "per_rep": 0.49
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury",
+   "Low back pain or disc problems",
+   "Recent hip flexor or groin strain",
+   "Poor grip or unable to hang safely for the full set",
+   "Should ask a professional first if returning from injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check the pull-up bar is secure before hanging",
+   "Keep the movement controlled and avoid swinging, which strains the lower back",
+   "Lift the legs using the abs, not the momentum of a kick",
+   "Twist slowly and only as far as the hips move freely",
+   "Stop if you feel pinching or pain in the lower back or shoulders",
+   "Bend the knees if straight legs are too hard, and use a hanging knee raise instead"
+  ]
+ },
+ "progressions": [
+  "Hold the top position with legs parallel for a count of two to three seconds",
+  "Slow the lowering phase to three or four seconds",
+  "Add a longer pause at the top of the twist before returning"
+ ],
+ "regressions": [
+  "Hanging knee raise with a slight twist",
+  "Lying leg raise on a mat",
+  "Captain's chair knee raise with side twist"
+ ],
+ "alternatives": [
+  "Hanging leg raise",
+  "Hanging knee raise",
+  "Captain's chair leg raise",
+  "Lying leg raise",
+  "Cable crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "hip flexors",
+  "hanging",
+  "core",
+  "bodyweight",
+  "pull-up bar",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

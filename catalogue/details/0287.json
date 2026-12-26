@@ -1,0 +1,188 @@
+{
+ "id": "0287",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_arnold_press_v_2_0287",
+ "name": "Dumbbell Arnold press v. 2",
+ "aliases": [
+  "Seated dumbbell Arnold press",
+  "Arnold press"
+ ],
+ "summary": "A seated overhead press where the palms rotate from facing you to facing forward, training the front and side heads of the shoulders.",
+ "description": "The Arnold press is a seated overhead press with a built-in wrist rotation that works the shoulder through a wider range than a standard press. Holding a dumbbell in each hand, you press overhead while turning the palms from facing you to facing forward. It builds shoulder strength and size and suits lifters who want a shoulder-focused pressing movement with a bench for back support.",
+ "instructions": [
+  "Sit on a bench with back support and hold a dumbbell in each hand at shoulder height, palms facing your body and elbows bent.",
+  "Brace your core and keep your back against the bench.",
+  "Press the dumbbells upward while rotating your wrists so your palms turn to face forward.",
+  "Finish with arms extended overhead and palms facing forward, without locking the elbows hard.",
+  "Pause briefly at the top.",
+  "Lower the dumbbells slowly while rotating the palms back to face you, returning to the starting position."
+ ],
+ "cues": [
+  "Rotate the palms smoothly as you press",
+  "Keep the core braced and back on the bench",
+  "Lower under control",
+  "Keep the elbows under the wrists"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to push the weight up",
+  "Rotating the wrists too early or too late so the motion feels rushed",
+  "Using momentum from the legs or torso",
+  "Locking the elbows hard at the top",
+  "Letting the dumbbells drift too far forward or back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "upper_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles",
+   "side shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper chest"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "upper back and neck muscles that support the shoulder blades"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and shorter rest. Counting by reps and sets gives a fair estimate for a seated press.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.552,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.392,
+   "per_minute": 6.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Uncontrolled high blood pressure",
+   "Recent shoulder or elbow surgery, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control through the full rotation, especially on the way down.",
+   "Rotate the wrists smoothly and keep the movement slow to protect the shoulders.",
+   "Keep the back supported against the bench and avoid arching the lower back to push the weight up.",
+   "Do not lock the elbows hard at the top; keep a slight bend and control the weight.",
+   "Lower the dumbbells under control rather than letting them drop."
+  ]
+ },
+ "progressions": [
+  "Standing Arnold press",
+  "Heavier dumbbells with the same controlled tempo",
+  "Single-arm seated Arnold press"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Half-range Arnold press that stops below full lockout",
+  "Seated shoulder press with palms facing forward throughout"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Landmine press",
+  "Standing dumbbell overhead press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "arnold press",
+  "dumbbell",
+  "seated",
+  "upper body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,199 @@
+{
+ "id": "0548",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_sumo_high_pull_0548",
+ "name": "Kettlebell sumo high pull",
+ "aliases": [
+  "Sumo kettlebell high pull",
+  "Wide stance kettlebell high pull",
+  "Sumo kettlebell upright row"
+ ],
+ "summary": "A wide-stance, hip-driven pull that lifts one kettlebell from between the legs to chest height, training the upper back, shoulders and hips.",
+ "description": "The sumo high pull starts with a wide stance and a squat, then drives through the legs and hips to pull a kettlebell up the front of the body with high elbows. It builds explosive hip extension and upper back strength and suits people who already have a solid hinge and squat. Keep the load moderate until the timing and back position are reliable.",
+ "instructions": [
+  "Stand with your feet wider than shoulder-width, toes turned out, and hold one kettlebell in both hands in front of your thighs.",
+  "Bend your knees and hips to lower into a sumo squat, keeping your chest up and back flat.",
+  "Drive through your heels and extend your hips and knees to stand tall, letting the kettlebell rise.",
+  "Pull the kettlebell up the front of your body, keeping it close to you, until it reaches about chest height.",
+  "Lead the movement with your elbows, keeping them high and out to the sides, and squeeze your shoulder blades together at the top.",
+  "Lower the kettlebell under control back between your legs, reset your squat, and repeat for the set."
+ ],
+ "cues": [
+  "Push the floor away with your legs",
+  "Elbows high and wide",
+  "Keep the bell close to your body",
+  "Hips and legs start the pull, arms finish it"
+ ],
+ "common_mistakes": [
+  "Pulling with the arms before the hips have driven",
+  "Letting the back round during the squat",
+  "Lifting the bell above chest height and shrugging into the neck",
+  "Using a weight too heavy to control on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "upper_traps",
+   "side_delts",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quads",
+   "biceps"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "upper back muscles between the neck and shoulders",
+   "side shoulder muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of the thighs",
+   "front of the thighs",
+   "upper arm front muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles along the spine",
+   "abdominal muscles",
+   "forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 4.5,
+  "met_high": 8,
+  "compendium_activity": "weight lifting, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load is the kettlebell weight; a heavier bell raises the cost. Explosive reps with full rest between sets cost less per minute than continuous circuits.",
+  "met_base": 4.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 1.055,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.467,
+   "per_minute": 8.24
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "wrists",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain or disc problems, until cleared by a professional",
+   "Shoulder impingement or rotator cuff injury when lifting overhead or high",
+   "Recent knee or hip injury that limits a deep squat",
+   "Anyone who cannot keep a flat back while hinging at the hips"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back flat and chest up through the squat; do not round the lower back.",
+   "Drive with the hips and legs, not the arms; the arms only guide the bell up.",
+   "Let the bell settle between reps instead of bouncing it off your thighs.",
+   "Choose a weight you can control to chest height without jerking your torso.",
+   "Keep a firm grip to avoid the bell slipping, and keep your wrists straight.",
+   "Stop if you feel sharp pain in the lower back or shoulders."
+  ]
+ },
+ "progressions": [
+  "Use a heavier kettlebell while keeping the same clean form",
+  "Pause for one to two seconds at the top of each pull",
+  "Perform with two kettlebells, one in each hand"
+ ],
+ "regressions": [
+  "Dumbbell sumo upright row with a light weight",
+  "Kettlebell deadlift with a light bell and slow tempo",
+  "Goblet squat followed by a slow upright row"
+ ],
+ "alternatives": [
+  "Kettlebell upright row",
+  "Barbell upright row",
+  "Trap bar high pull",
+  "Kettlebell swing"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "kettlebell",
+  "sumo",
+  "high pull",
+  "traps",
+  "shoulders",
+  "glutes",
+  "hamstrings",
+  "power",
+  "conditioning",
+  "posterior chain"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,178 @@
+{
+ "id": "0627",
+ "schema": "afitapp.movement/1",
+ "slug": "mixed_grip_chin_up_0627",
+ "name": "Mixed grip chin-up",
+ "aliases": [
+  "Mixed grip pull-up",
+  "Alternating grip chin-up"
+ ],
+ "summary": "A bodyweight pulling exercise done with one palm facing you and one palm facing away, which trains the lats and biceps in a vertical pull.",
+ "description": "You hang from a bar with one hand in an underhand grip and the other in an overhand grip, then pull your body up until your chin clears the bar. The mixed grip shifts a little load between the arms and helps build back and arm strength together. It suits people who can already do a basic chin-up or pull-up and want a grip variation, and you switch which hand is on top between sets to keep the work even.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with one hand palm facing you and the other palm facing away, with hands about shoulder-width apart.",
+  "Hang with your arms fully extended and your feet off the ground.",
+  "Pull your shoulder blades down and back, then drive your elbows down to lift your body towards the bar, leading with your chest.",
+  "Keep pulling until your chin is above the bar.",
+  "Pause briefly at the top.",
+  "Lower your body under control until your arms are fully extended again.",
+  "Repeat for the set, then switch which hand is overhand before the next set."
+ ],
+ "cues": [
+  "Pull your elbows down towards your ribs",
+  "Lead with your chest, not your chin",
+  "Keep your ribs down and avoid swinging"
+ ],
+ "common_mistakes": [
+  "Kicking or swinging the legs to get the chin over the bar",
+  "Stopping short of full extension at the bottom, which cuts the range of motion",
+  "Shrugging the shoulders up towards the ears at the start of the pull",
+  "Dropping quickly on the way down instead of lowering with control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "rhomboids",
+   "lower_traps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the upper back",
+   "the front of the upper arm"
+  ],
+  "secondary": [
+   "the muscles between the shoulder blades",
+   "the lower part of the upper back",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, pull-ups, chin-ups, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted by repetitions. Cost rises with added load from a dip belt or weight vest and with slower lowering. Easier at fewer reps and with a band for assistance.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or current shoulder, elbow or wrist injury, or rotator cuff problems, until cleared by a physiotherapist or doctor",
+   "Elbow tendinopathy",
+   "Anyone who cannot yet hang from the bar with control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start from a full dead hang with the shoulders engaged, not relaxed into the joints.",
+   "Avoid kipping or swinging, which strains the shoulders and elbows.",
+   "Lower under control rather than dropping back down.",
+   "Switch the grip hand position between sets as planned, keeping the same bar and a steady setup.",
+   "Stop if you feel sharp pain in the shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Add weight with a dip belt or weight vest",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a pause with the chin held above the bar",
+  "Move to single-arm assisted progressions once the set is strong"
+ ],
+ "regressions": [
+  "Band-assisted chin-up with a resistance band looped over the bar",
+  "Negative chin-up: jump or step to the top and lower slowly",
+  "Lat pulldown with an underhand grip",
+  "Inverted row with the body angled under a low bar"
+ ],
+ "alternatives": [
+  "Pull-up with an overhand grip",
+  "Neutral grip pull-up",
+  "Underhand lat pulldown",
+  "Seated cable row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "biceps",
+  "grip",
+  "pull",
+  "bodyweight",
+  "calisthenics",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

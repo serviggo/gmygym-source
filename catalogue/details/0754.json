@@ -1,0 +1,190 @@
+{
+ "id": "0754",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_decline_reverse_grip_press_0754",
+ "name": "Smith decline reverse-grip press",
+ "aliases": [
+  "Reverse-grip decline smith press",
+  "Smith machine reverse-grip decline bench press"
+ ],
+ "summary": "A decline pressing movement done on a Smith machine with a reverse grip, training the lower chest and triceps.",
+ "description": "You lie on a decline bench under a Smith machine bar and press it from the lower chest up to arm's length. The reverse, palms-facing-you grip shifts more work onto the triceps and lower chest than a standard grip does. The fixed bar path makes it a steadier option for lifters who want to push heavy loads without balancing the bar, and it suits people with some pressing experience.",
+ "instructions": [
+  "Set the Smith machine bar at a height you can unrack from, and set the bench to a decline angle beneath it.",
+  "Lie back on the decline bench and hook your feet securely under the foot pads.",
+  "Grip the bar with palms facing you, hands slightly wider than shoulder-width.",
+  "Unrack the bar and hold it above your lower chest with arms straight.",
+  "Lower the bar under control until it touches the lower part of your chest, with elbows tucked in.",
+  "Pause briefly at the bottom, then press the bar back up to full arm extension.",
+  "Rerack the bar once the set is finished."
+ ],
+ "cues": [
+  "Keep elbows tucked in at about 45 degrees from your body",
+  "Drive the bar up and slightly back over your upper chest",
+  "Keep your shoulder blades pulled back and down on the bench",
+  "Control the descent for about three seconds"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out to shoulder height, which strains the shoulders",
+  "Bouncing the bar off the chest instead of pausing",
+  "Letting the hips lift off the bench to finish the rep",
+  "Setting the bench angle too steep, which makes the press awkward and hard to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the chest muscles",
+   "the lower part of the chest"
+  ],
+  "secondary": [
+   "the back of the upper arms",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight bench exercises (nearest match)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest between sets change the cost. A heavier load and the pause at the bottom raise the effort per rep. Decline and reverse grip do not change the calorie estimate much.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.18,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.316,
+   "per_minute": 5.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or a history of shoulder impingement or rotator cuff injury",
+   "Recent chest or pectoral muscle tear",
+   "Elbow or wrist pain that worsens with pressing",
+   "Uncontrolled high blood pressure",
+   "Anyone new to pressing should ask a coach or physiotherapist first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below chest height before unracking, so the bar cannot drop onto you.",
+   "Keep your feet firmly secured under the pads and your back flat on the bench throughout.",
+   "Lower the bar under control to the chest and do not bounce it off the body.",
+   "Keep elbows tucked to protect the shoulders.",
+   "Reverse grip can strain the wrists and biceps tendon, so start light.",
+   "Unrack and rerack with care, and avoid using the decline to load very heavy weights without a spotter."
+  ]
+ },
+ "progressions": [
+  "Increase load gradually while keeping the same controlled tempo",
+  "Add a longer pause at the bottom",
+  "Move to a barbell decline press with a standard grip",
+  "Use a decline dumbbell press to add stabilisation demand"
+ ],
+ "regressions": [
+  "Flat bench smith reverse grip press with a lighter load",
+  "Decline dumbbell press with light weights",
+  "Incline press with a neutral grip"
+ ],
+ "alternatives": [
+  "Barbell decline bench press",
+  "Decline dumbbell press",
+  "Close grip bench press",
+  "Incline dumbbell press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "triceps",
+  "decline press",
+  "smith machine",
+  "reverse grip",
+  "upper chest",
+  "pressing"
+ ],
+ "source": "exercise-library"
+}

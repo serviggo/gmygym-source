@@ -1,0 +1,173 @@
+{
+ "id": "1386",
+ "schema": "afitapp.movement/1",
+ "slug": "one_leg_donkey_calf_raise_1386",
+ "name": "One leg donkey calf raise",
+ "aliases": [
+  "Single leg donkey calf raise",
+  "One leg bent over calf raise"
+ ],
+ "summary": "A bodyweight calf raise done one leg at a time with the hips bent forward, which trains the calf muscles through a deep stretch.",
+ "description": "You bend forward at the hips and rise up onto the ball of one foot, lifting the heel as high as you can. The bent-over position stretches the calf at the bottom of each rep, which builds strength through a longer range of motion. It suits anyone who wants to build calf strength and ankle stability with no equipment, and you can hold a wall or sturdy bar for balance.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and your toes pointing forward.",
+  "Hinge forward at the hips and place your hands on a wall or sturdy bar for support.",
+  "Lift one foot off the floor and keep your standing knee slightly bent.",
+  "Raise your heel as high as you can by pressing through the ball of the foot.",
+  "Pause briefly at the top, then slowly lower your heel until the calf is stretched.",
+  "Complete your reps, then switch legs."
+ ],
+ "cues": [
+  "Press through the ball of the foot",
+  "Keep the standing knee soft, not locked",
+  "Pause at the top and lower slowly",
+  "Use the wall only for balance"
+ ],
+ "common_mistakes": [
+  "Bouncing through the bottom of the rep",
+  "Letting the knee lock or collapse inward",
+  "Rising onto the toes without a full heel lift",
+  "Leaning too hard on the wall or bar instead of using the calf"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large calf muscle at the back of the lower leg",
+   "the flatter calf muscle under it"
+  ],
+  "secondary": [
+   "the back of the thigh",
+   "the buttocks"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "calves",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": [
+   "a sturdy bar for support, if no wall is available"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, lunges), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the load is one leg's share of body weight. Holding a dumbbell or wearing a weight vest raises the cost. Slow lowering and a pause at the stretch add time under tension but change calories little.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees",
+   "hips"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury",
+   "Knee or hip problems that make bending forward or standing on one leg painful",
+   "Balance problems: ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a light hand on a wall or bar for balance, not to pull yourself up.",
+   "Keep the standing knee soft, not locked, and keep the hips level.",
+   "Lower the heel slowly to a controlled stretch without bouncing at the bottom.",
+   "Stop if you feel sharp pain in the calf or Achilles tendon."
+  ]
+ },
+ "progressions": [
+  "Raise and lower on the edge of a step for a deeper stretch and full range.",
+  "Hold a dumbbell in the free hand or wear a weight vest.",
+  "Slow the lowering phase to 4 to 5 seconds."
+ ],
+ "regressions": [
+  "Two-leg donkey calf raise with both heels on the floor.",
+  "Seated calf raise.",
+  "Use a stronger hand grip on the support and reduce the number of reps."
+ ],
+ "alternatives": [
+  "Standing calf raise",
+  "Seated calf raise",
+  "Single leg calf raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "single leg",
+  "bodyweight",
+  "donkey",
+  "lower legs",
+  "isolation",
+  "home"
+ ],
+ "source": "exercise-library"
+}

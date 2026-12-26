@@ -1,0 +1,172 @@
+{
+ "id": "0304",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_decline_shrug_v_2_0304",
+ "name": "Dumbbell decline shrug v. 2",
+ "aliases": [
+  "Prone dumbbell shrug",
+  "Decline dumbbell shrug",
+  "Chest-supported dumbbell shrug"
+ ],
+ "summary": "A dumbbell shrug done lying face down on an inclined bench that isolates the upper trapezius while supporting the torso.",
+ "description": "You lie prone on a decline bench and hold dumbbells with straight arms, then lift your shoulders toward your ears and squeeze your shoulder blades together. The chest support takes load off the lower back, so the work stays in the upper traps and upper back. It suits anyone who wants to build upper back and shoulder strength with less lower back strain than standing shrugs.",
+ "instructions": [
+  "Set a bench to a decline angle of about 45 degrees.",
+  "Lie face down on the bench with your chest and stomach resting on the pad.",
+  "Hold a dumbbell in each hand with palms facing each other and arms fully extended below you.",
+  "Raise your shoulders straight up toward your ears while keeping your elbows straight.",
+  "Pause briefly at the top and squeeze your shoulder blades together.",
+  "Lower the dumbbells slowly back to the starting position under control."
+ ],
+ "cues": [
+  "Keep the arms long and straight, the shoulders do the lifting",
+  "Lift straight up, not forward or back",
+  "Pause and squeeze at the top",
+  "Let the shoulders fully lengthen at the bottom"
+ ],
+ "common_mistakes": [
+  "Bending the elbows so the arms do the work instead of the traps",
+  "Rolling the shoulders in circles instead of lifting straight up",
+  "Using momentum or bouncing at the bottom",
+  "Using a load so heavy that the range of motion is cut short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shrug",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "upper_traps"
+  ],
+  "secondary": [
+   "shoulders",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "lower_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Upper trapezius, the top of the shoulders"
+  ],
+  "secondary": [
+   "Shoulder muscles",
+   "Rhomboids, between the shoulder blades"
+  ],
+  "stabilizers": [
+   "Lower trapezius, the lower shoulder blade muscle"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, free weights, moderate effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost is low because the load is small and the movement is short. Heavier dumbbells and longer rest between sets raise the total cost per set only modestly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "neck"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Recent neck or upper back injury",
+   "Anyone with lower back pain who cannot lie face down on a bench comfortably"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the neck neutral and let the head rest on the bench; do not crane the neck up to look forward.",
+   "Lift straight up with the shoulders only. Do not roll the shoulders or bend the elbows.",
+   "Use a weight you can control through the full range; jerking the weight increases strain on the neck and shoulders.",
+   "Set the bench to a stable angle and secure it before getting on. Stop if you feel sharp pain in the shoulder or neck."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Hold the top contraction for 2 to 3 seconds",
+  "Add a slower lowering phase of 3 to 4 seconds",
+  "Use a heavier load in the low-rep range once form is consistent"
+ ],
+ "regressions": [
+  "Use lighter dumbbells or a set with no weight, arms straight",
+  "Perform the movement with a shorter range of motion",
+  "Use a lower bench angle to reduce the stretch on the upper back"
+ ],
+ "alternatives": [
+  "Dumbbell shrug (standing)",
+  "Barbell shrug",
+  "Trap bar shrug",
+  "Cable shrug",
+  "Seated dumbbell shrug"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "traps",
+  "upper back",
+  "shrug",
+  "dumbbell",
+  "decline bench",
+  "isolation",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

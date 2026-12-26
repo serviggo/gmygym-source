@@ -1,0 +1,183 @@
+{
+ "id": "0436",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_tate_press_0436",
+ "name": "Dumbbell tate press",
+ "aliases": [
+  "Tate press",
+  "Dumbbell Tate press"
+ ],
+ "summary": "A lying dumbbell press with the elbows flared out, which mainly works the triceps.",
+ "description": "You lie on a flat bench holding a dumbbell in each hand over your chest. You bend the elbows out to the sides to lower the dumbbells toward the chest, then press them back up until the arms are straight. The wide elbow path shifts the work onto the triceps, so it suits lifters who want targeted arm training after their main pressing.",
+ "instructions": [
+  "Lie back on a flat bench with a dumbbell in each hand and your arms extended over your chest, palms facing each other.",
+  "Bend your elbows out to the sides and lower the dumbbells toward the sides of your chest, keeping the upper arms fixed.",
+  "Pause briefly when the dumbbells are just above your chest.",
+  "Press the dumbbells back up until your arms are fully extended over your chest.",
+  "Repeat for the set, keeping the movement controlled throughout."
+ ],
+ "cues": [
+  "Keep the elbows pointed out to the sides",
+  "Move only at the elbows",
+  "Keep the upper arms still",
+  "Press the dumbbells up and slightly back toward the face"
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift forward or tuck in, which changes the exercise",
+  "Bouncing the dumbbells off the chest",
+  "Moving the shoulders instead of the elbows",
+  "Using loads too heavy to control, which strains the elbows"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles on the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, hand weights, or kettlebells)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.258,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.313,
+   "per_minute": 5.37
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Elbow pain or a history of triceps tendon problems",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone unsure about pressing heavy weight overhead or near the chest without a professional's advice"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Lower the dumbbells slowly to the lower chest with elbows flared, and do not bounce them off the chest.",
+   "Keep wrists straight and stacked over the elbows to avoid strain.",
+   "Start with light dumbbells to learn the wrist rotation and bar path.",
+   "Use a spotter or an empty bench stop position when handling heavy loads.",
+   "Stop if you feel sharp pain in the elbow or shoulder.",
+   "Set the dumbbells down to the thighs before standing up from the bench."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells while keeping the same form",
+  "Add a 1-second pause at the bottom of each rep",
+  "Single-arm Tate press with the free hand braced on the bench",
+  "Slower lowering tempo such as 3 seconds down"
+ ],
+ "regressions": [
+  "Lighter dumbbells with more reps",
+  "Seated version with back support",
+  "Reduce the range of motion to the mid-chest",
+  "Use a close-grip press with a light load first"
+ ],
+ "alternatives": [
+  "Lying triceps extension with ez bar",
+  "Close grip bench press with barbell",
+  "Dumbbell floor press",
+  "Cable triceps pushdown",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "dumbbell",
+  "isolation",
+  "chest press variation",
+  "bench",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

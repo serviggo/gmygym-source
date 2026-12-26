@@ -1,0 +1,193 @@
+{
+ "id": "1361",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_reverse_grip_bent_over_row_1361",
+ "name": "Smith reverse grip bent over row",
+ "aliases": [
+  "Smith machine underhand bent over row",
+  "Smith supinated bent over row",
+  "Reverse grip smith row"
+ ],
+ "summary": "A bent over row done on a smith machine with an underhand grip that trains the upper back and lats while the bar follows a fixed path.",
+ "description": "You hinge forward at the hips and pull a barbell fixed to a smith machine up toward your lower chest with an underhand grip. The guided bar keeps the path steady, so you can focus on pulling with your back and arms. It suits lifters who want a controlled back exercise and can hold a hinged torso without strain in the lower back.",
+ "instructions": [
+  "Set the smith machine bar at about hip height and load it with plates.",
+  "Stand facing the bar with feet about shoulder-width apart.",
+  "Bend your knees slightly, hinge forward at the hips and keep your back flat.",
+  "Grip the bar with an underhand grip, hands about shoulder-width apart.",
+  "Pull the bar toward your lower chest while squeezing your shoulder blades together.",
+  "Pause briefly at the top, then lower the bar slowly to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your back flat and your chest up.",
+  "Lead the pull with your elbows.",
+  "Squeeze your shoulder blades together at the top.",
+  "Lower under control rather than letting the bar drop."
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to lift more weight.",
+  "Standing too upright so the pull becomes a shrug.",
+  "Jerking the bar with momentum instead of pulling with the back.",
+  "Letting the bar drift down too fast at the bottom."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "erectors",
+   "hamstrings"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back",
+   "the muscles between the shoulder blades",
+   "the middle of the upper back"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the muscles on the underside of the forearm"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the back of the thighs"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight, bent-over rowing",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and rest is short. The guided bar path lets you lift a little more than with free weights, so calories per rep are similar at the same load.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.1,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.28,
+   "per_minute": 4.93
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current or recent low back pain or disc problems, who should ask a professional first",
+   "Shoulder impingement or rotator cuff injury, who should avoid heavy pulling",
+   "Anyone with elbow or wrist pain from gripping"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the smith machine safety stops just below the bar's lowest position so the bar cannot drop onto you.",
+   "Keep the back flat and the torso angle fixed. Do not round the lower back or swing the body to lift the bar.",
+   "Pull with the back, not the arms. Let the shoulder blades move first.",
+   "Use a load you can control on the way down. Do not jerk the bar up or let it drop."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping strict form",
+  "Add a one second pause with the bar at the lower chest",
+  "Switch to a barbell or dumbbell bent over row with free weights",
+  "Use a single arm dumbbell row with a bench for support, once you have good control"
+ ],
+ "regressions": [
+  "Use a lighter load and focus on a slow, controlled pull",
+  "Perform the row with the chest supported on an incline bench to remove low back load",
+  "Use a seated cable row with a neutral grip",
+  "Reduce the hinge angle and use a shorter range of motion"
+ ],
+ "alternatives": [
+  "Seated cable row with an underhand grip",
+  "Barbell reverse grip bent over row",
+  "Dumbbell bent over row",
+  "Underhand lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "row",
+  "back",
+  "upper back",
+  "lats",
+  "biceps",
+  "underhand grip",
+  "smith machine",
+  "pulling",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

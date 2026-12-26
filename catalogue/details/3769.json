@@ -1,0 +1,178 @@
+{
+ "id": "3769",
+ "schema": "afitapp.movement/1",
+ "slug": "curtsey_squat_3769",
+ "name": "Curtsey squat",
+ "aliases": [
+  "Curtsy squat",
+  "Curtsy lunge"
+ ],
+ "summary": "A bodyweight squat where one leg steps diagonally behind and across the body, training the glutes and thighs.",
+ "description": "The curtsey squat is a bodyweight movement where one leg crosses diagonally behind the other as you lower into a squat, like a curtsy. It mainly works the glutes and the front of the thighs, and it also places demand on the inner and outer hip muscles. It suits people who want a bodyweight hip and leg exercise with some balance challenge, and it can be made harder by adding load once the movement is controlled.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and your torso upright.",
+  "Step your right foot diagonally behind and across your left leg.",
+  "Bend both knees and lower your body towards the floor as if curtsying.",
+  "Keep your torso upright and your weight mostly on your front foot.",
+  "Push through your front foot to return to the starting position.",
+  "Repeat on the other side, stepping your left foot diagonally behind and across your right leg."
+ ],
+ "cues": [
+  "Keep your chest tall throughout the movement",
+  "Keep your front foot flat and your weight through the heel and midfoot",
+  "Step far enough across that your front knee tracks over your toes",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Leaning the torso forward excessively",
+  "Letting the front knee collapse inward",
+  "Stepping too short so the back knee drops with little hip movement",
+  "Rushing the movement and losing balance"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal",
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quads"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "gluteus_medius"
+  ],
+  "stabilizers": [
+   "core",
+   "gluteus_minimus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Big buttock muscle",
+   "Front thigh muscles"
+  ],
+  "secondary": [
+   "Back of thigh muscles",
+   "Inner thigh muscles",
+   "Side hip muscle on the top of the hip"
+  ],
+  "stabilizers": [
+   "Deep abdominal and trunk muscles",
+   "Small side hip muscle deep to the glute medius"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Counted per rep, each side separately. Holding dumbbells or wearing a weight vest raises the energy cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.278
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee injury",
+   "Recent hip or ankle injury",
+   "Balance problems",
+   "Anyone who cannot control a step-and-squat movement, should ask a physiotherapist or qualified coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the front knee tracking over the middle of the foot and do not let it collapse inward.",
+   "Keep the torso upright and avoid leaning forward.",
+   "Step behind and across gently, and do not force the back leg into a deep stretch.",
+   "Push through the front heel and midfoot to stand up.",
+   "Hold a wall or chair for balance if needed."
+  ]
+ },
+ "progressions": [
+  "Hold dumbbells at the sides",
+  "Slow the lowering phase to three or four seconds",
+  "Pause for two seconds at the bottom",
+  "Wear a weight vest",
+  "Use a stability ball against a wall to change the balance demand"
+ ],
+ "regressions": [
+  "Use a shorter step and a shallower squat",
+  "Hold a chair or wall for support",
+  "Perform the movement without a step, as a half curtsy squat"
+ ],
+ "alternatives": [
+  "Reverse lunge",
+  "Lateral lunge",
+  "Bulgarian split squat",
+  "Cable hip abduction",
+  "Hip thrust"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "outer thighs",
+  "lower body",
+  "bodyweight",
+  "squat variation",
+  "hip abduction",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

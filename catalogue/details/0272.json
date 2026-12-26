@@ -1,0 +1,172 @@
+{
+ "id": "0272",
+ "schema": "afitapp.movement/1",
+ "slug": "crunch_on_stability_ball_arms_straight_0272",
+ "name": "Crunch (on stability ball, arms straight)",
+ "aliases": [
+  "stability ball crunch",
+  "exercise ball crunch",
+  "ball crunch"
+ ],
+ "summary": "A crunch performed on a stability ball with the arms held straight, which trains the abdominal muscles to flex the spine.",
+ "description": "You lie back over a stability ball and curl the upper body up toward the hips while keeping the arms straight in front of you. The ball supports the lower back and increases the range of motion, while the straight arms add load to the upper body and make the abs work harder to lift the torso. It suits people who can already do basic crunches with control and want a more challenging core exercise.",
+ "instructions": [
+  "Sit on the stability ball with your feet flat on the floor, hip-width apart, and knees bent at about 90 degrees.",
+  "Walk your feet forward slightly and roll back until the ball supports your lower back and your upper body sits at about parallel to the floor.",
+  "Extend your arms straight in front of you, in line with your shoulders.",
+  "Brace your abs and curl your shoulders up toward your hips, keeping your arms straight.",
+  "Pause briefly at the top without pulling on your neck.",
+  "Lower slowly back to the starting position under control and repeat for the set."
+ ],
+ "cues": [
+  "Brace your abs before you lift",
+  "Move your ribcage toward your hips",
+  "Keep your neck long and your gaze at the ceiling",
+  "Lower slowly, without letting the ball roll you back"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands",
+  "Lifting too far and letting the lower back arch hard",
+  "Swinging the arms or using momentum instead of the abs",
+  "Letting the hips drop or the feet slide out, which makes balance harder and reduces core control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "obliques",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Abdominal muscles",
+   "Front stomach wall muscle (rectus abdominis)"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hip"
+  ],
+  "stabilizers": [
+   "Side stomach muscles (obliques)",
+   "Deep corset-like stomach muscle (transversus abdominis)"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, abdominal crunches",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Straight arms and the unstable ball raise the effort, so count the upper end of the range if the set is done slowly with arms extended.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or injury",
+   "Neck problems",
+   "Pregnancy beyond the first trimester unless cleared by a professional",
+   "Poor balance or low confidence on a stability ball"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the neck relaxed and do not pull on the head with the hands.",
+   "Lift only as far as the shoulders leave the ball; do not sit all the way up or use momentum.",
+   "Use a stable, properly inflated ball and place feet firmly on the floor.",
+   "Move slowly and control the lowering phase to protect the lower back.",
+   "Stop if you feel pain in the lower back or neck, and dismount the ball carefully."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate against the chest",
+  "Extend the arms further overhead before curling up",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a pause at the top of each rep"
+ ],
+ "regressions": [
+  "Crunch on the floor with knees bent and arms crossed on the chest",
+  "Crunch on the ball with arms crossed over the chest instead of straight",
+  "Shorten the range by lifting only the shoulder blades off the ball"
+ ],
+ "alternatives": [
+  "Cable crunch",
+  "Ab wheel rollout",
+  "Hanging knee raise",
+  "Dead bug",
+  "Decline sit-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "stability ball",
+  "crunch",
+  "bodyweight",
+  "abdominals",
+  "intermediate"
+ ],
+ "source": "exercise-library"
+}

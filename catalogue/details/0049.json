@@ -1,0 +1,197 @@
+{
+ "id": "0049",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_incline_row_0049",
+ "name": "Barbell incline row",
+ "aliases": [
+  "Chest-supported barbell row",
+  "Incline bench barbell row",
+  "Prone barbell row"
+ ],
+ "summary": "A chest-supported pulling exercise that rows a barbell toward the lower chest to train the upper back with little lower back load.",
+ "description": "You lie face down on a bench set at an incline and row a barbell up toward your chest. The bench supports your torso, so the upper back does most of the work and the lower back is largely spared. It suits lifters who want to build the mid back and rear shoulders, or who find bent-over rows hard on the lower back.",
+ "instructions": [
+  "Set an adjustable bench to about 45 degrees and place a barbell on the floor beneath it.",
+  "Lie face down on the bench with your chest against the pad and your feet flat on the floor.",
+  "Grip the barbell with an overhand grip, slightly wider than shoulder width, with arms straight.",
+  "Pull the bar toward your lower chest, driving your elbows back and squeezing your shoulder blades together.",
+  "Pause briefly at the top, then lower the bar under control until your arms are fully extended.",
+  "Repeat for the set, keeping your chest on the pad throughout."
+ ],
+ "cues": [
+  "Keep your chest on the pad",
+  "Lead with the elbows",
+  "Squeeze the shoulder blades together at the top",
+  "Lower the bar slowly"
+ ],
+ "common_mistakes": [
+  "Lifting the chest off the pad to swing the weight up",
+  "Shrugging the shoulders toward the ears",
+  "Letting the bar drop fast on the way down",
+  "Gripping too narrow or too wide, which shifts the load away from the upper back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "mid_traps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Middle upper back muscles between the shoulder blades",
+   "Muscles that pull the shoulder blades together",
+   "Back of the shoulder"
+  ],
+  "secondary": [
+   "Broad muscles of the back",
+   "Front upper arm muscles",
+   "Forearm muscles"
+  ],
+  "stabilizers": [
+   "Deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the energy cost. A heavier load and shorter rest push toward the high MET. The chest support keeps the effort mostly in the upper back.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.161,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.364,
+   "per_minute": 5.47
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury until cleared by a professional",
+   "Shoulder impingement or rotator cuff problems where pulling the bar to the chest causes pain",
+   "Anyone who cannot safely load and unload a barbell on an incline bench without help"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your chest firmly on the pad and do not swing or heave the bar, since that shifts the work to the lower back and removes the point of the support.",
+   "Stop the bar short of a bounce on the chest and control the lowering phase.",
+   "Use a bench that stays stable at 45 degrees, and place the bar on it with care so it does not roll or fall.",
+   "Pull with the elbows, not by shrugging the shoulders toward the ears.",
+   "Choose a weight that lets you keep a straight back and full control on every rep."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping the same strict form",
+  "Lengthen the pause at the top to two or three seconds",
+  "Slow the lowering phase to three or four seconds",
+  "Move to a single-arm chest supported dumbbell row for more unilateral work",
+  "Use a narrower grip to bias the lats more"
+ ],
+ "regressions": [
+  "Chest supported dumbbell row with lighter weights",
+  "Barbell incline row with a lighter bar or lower load",
+  "Resistance band row lying chest down on a bench",
+  "Reduce the range of motion while keeping the chest on the pad"
+ ],
+ "alternatives": [
+  "Chest supported dumbbell row",
+  "Seated cable row",
+  "T-bar row",
+  "Single-arm dumbbell row",
+  "Lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "chest supported",
+  "barbell",
+  "incline bench",
+  "pull",
+  "strength",
+  "lower back friendly",
+  "hypertrophy"
+ ],
+ "source": "exercise-library"
+}

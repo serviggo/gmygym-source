@@ -1,0 +1,182 @@
+{
+ "id": "1430",
+ "schema": "afitapp.movement/1",
+ "slug": "chest_dip_on_dip_pull_up_cage_1430",
+ "name": "Chest dip (on dip-pull-up cage)",
+ "aliases": [
+  "Chest dips",
+  "Parallel bar dip",
+  "Forward-lean dip"
+ ],
+ "summary": "A bodyweight pressing exercise on dip bars with a forward lean that trains the chest, triceps and front shoulders.",
+ "description": "You support your body on two parallel bars and lower yourself by bending the elbows, then press back up. Leaning the torso forward shifts more work onto the chest, especially the lower chest. It suits people with solid shoulder health who want a demanding upper-body pressing movement, and it can be made easier with a dip assist machine or harder with added weight.",
+ "instructions": [
+  "Set the dip bars to a height that lets you grip them comfortably with your arms straight.",
+  "Stand between the bars and grip each one, hands slightly wider than shoulder-width apart.",
+  "Jump or step up and straighten your arms so your body is supported on the bars.",
+  "Lean your torso forward slightly, bend your knees and cross your ankles behind you.",
+  "Lower your body by bending your elbows, keeping your chest up and shoulders down, until your shoulders are about level with your elbows or you feel a comfortable stretch in your chest.",
+  "Press through your palms to straighten your elbows and return to the top position."
+ ],
+ "cues": [
+  "Lean forward from the hips to load the chest",
+  "Keep shoulders pulled down away from the ears",
+  "Lower under control, do not drop into the bottom",
+  "Press the bars down to lift yourself up"
+ ],
+ "common_mistakes": [
+  "Going too low and stressing the front of the shoulders",
+  "Shrugging the shoulders up toward the ears",
+  "Swinging or kicking the legs to gain momentum",
+  "Keeping the torso upright, which shifts more work onto the triceps"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "lower_chest",
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lower part of the chest",
+   "chest muscles",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "shoulder rotator cuff muscles",
+   "forearms"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "dip_bars"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Adding a dip belt or holding a dumbbell between the feet raises the cost in proportion to total load. Slower tempo raises time under tension but not much total energy.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Anterior shoulder instability or a history of shoulder dislocation",
+   "Elbow or wrist pain",
+   "Recent chest or shoulder surgery",
+   "Ask a professional first if you have any shoulder pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lower only to a depth you control and that feels comfortable for your shoulders, not to the point of a hard stretch.",
+   "Keep elbows tracking back rather than flaring wide, to protect the shoulders.",
+   "Do not bounce at the bottom or swing the body.",
+   "Use a forward lean to target the chest; stay upright to shift more work to the triceps.",
+   "Set the bars at a height that lets you start with arms straight and feet clear of the floor."
+  ]
+ },
+ "progressions": [
+  "Add a dip belt with weight plates",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Pause at the bottom for 2 seconds",
+  "Move to gymnastic rings for added stability demand",
+  "Perform weighted dips with a dumbbell held between the feet"
+ ],
+ "regressions": [
+  "Assisted dips using the assisted machine",
+  "Partial range dips with a shorter lowering phase",
+  "Negative dips where you jump to the top and lower slowly",
+  "Bench dips with feet on the floor for a triceps-focused version",
+  "Incline push-ups as a lower load chest option"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Dumbbell bench press",
+  "Pec deck",
+  "Chest press",
+  "Cable crossover"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "lower chest",
+  "triceps",
+  "bodyweight",
+  "dip",
+  "compound",
+  "calisthenics",
+  "upper body push"
+ ],
+ "source": "exercise-library"
+}

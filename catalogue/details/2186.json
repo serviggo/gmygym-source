@@ -1,0 +1,184 @@
+{
+ "id": "2186",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_decline_triceps_extension_2186",
+ "name": "EZ barbell decline triceps extension",
+ "aliases": [
+  "Decline EZ bar skull crusher",
+  "Decline lying triceps extension",
+  "Decline EZ bar triceps extension"
+ ],
+ "summary": "A lying elbow extension on a decline bench that lowers an EZ bar toward the forehead and trains the triceps.",
+ "description": "You lie on a decline bench with your head lower than your hips and extend your arms while holding an EZ bar. The decline angle changes the arm position at the bottom of the lift and keeps the upper arms more stretched. It suits lifters who already know how to control a lying triceps extension and want a strong, isolated triceps builder.",
+ "instructions": [
+  "Set a decline bench to a low angle, lie on it with your head lower than your hips, and hook your feet under the pads.",
+  "Hold the EZ bar with an overhand grip, hands about shoulder-width apart, and lift it so your arms are straight above your chest.",
+  "Keep your upper arms still and close to your head, with elbows pointing toward the ceiling.",
+  "Bend your elbows to lower the bar slowly toward your forehead.",
+  "Pause briefly when the bar is just above your forehead.",
+  "Extend your elbows to press the bar back to the starting position without moving your upper arms.",
+  "Repeat for the set, then rack the bar safely."
+ ],
+ "cues": [
+  "Keep your upper arms fixed and move only at the elbows",
+  "Lower the bar slowly, about three seconds down",
+  "Stop the bar just above the forehead or hairline",
+  "Press the bar back up over the chest and finish with the triceps fully locked out"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift back toward the floor",
+  "Dropping the bar fast onto the head or forehead",
+  "Using the shoulders to swing the bar instead of the elbows",
+  "Setting the decline too steep, which makes the bar hard to control",
+  "Losing the bar path by letting the wrists bend back under load"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the forearms"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Cost rises with a heavier EZ bar and slower lowering. Count reps and sets, not time.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.263,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.295,
+   "per_minute": 5.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow pain, tendinopathy or a recent elbow injury",
+   "Shoulder impingement or rotator cuff problems",
+   "Recent neck or head injury, or dizziness when lying head-down",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a spotter or safety bars, since the bar is lowered close to the forehead.",
+   "Start with a light EZ bar and build up slowly.",
+   "Keep elbows pointing toward the ceiling and do not let them flare out.",
+   "Lower the bar slowly and control it. Do not bounce it off the forehead.",
+   "Secure your feet on the decline bench before starting.",
+   "Sit up slowly after the set, because head-down positions can cause dizziness.",
+   "If your wrists or elbows hurt, switch to dumbbells or a flat bench."
+  ]
+ },
+ "progressions": [
+  "Add load to the EZ bar over time",
+  "Slow the lowering phase and add a longer pause at the bottom",
+  "Move to a single-arm or dumbbell version once control improves"
+ ],
+ "regressions": [
+  "Flat bench EZ bar lying triceps extension",
+  "Lying dumbbell triceps extension",
+  "Cable triceps pushdown"
+ ],
+ "alternatives": [
+  "Lying triceps extension on a flat bench",
+  "Cable overhead triceps extension",
+  "Close-grip bench press",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "skull crusher",
+  "arms",
+  "isolation",
+  "decline",
+  "EZ bar"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,192 @@
+{
+ "id": "3194",
+ "schema": "afitapp.movement/1",
+ "slug": "frankenstein_squat_3194",
+ "name": "Frankenstein squat",
+ "aliases": [
+  "Front-held barbell squat",
+  "Straight-arm front squat"
+ ],
+ "summary": "A squat with a barbell held out in front of the body on straight arms, which trains the quadriceps and glutes while demanding a tall, braced torso.",
+ "description": "The Frankenstein squat is a barbell squat where the bar is held out in front of the body with straight arms instead of on the back or shoulders. Because the load sits forward, the torso has to stay upright and braced to keep the bar balanced. It builds leg strength and works the front of the thighs and the glutes, and it suits lifters who want a squat variation that places more demand on posture and trunk control.",
+ "instructions": [
+  "Set the barbell at about hip height in a rack, or lift it to the front of your body with straight arms.",
+  "Stand with your feet about shoulder-width apart and brace your core before you start.",
+  "Keep your back straight and bend at the knees and hips to lower your body, as if sitting back into a chair.",
+  "Continue down until your thighs are parallel to the floor, or only as low as you can control comfortably.",
+  "Pause briefly, then push through your heels to stand back up to the starting position.",
+  "Repeat for the planned number of repetitions, then return the bar to the rack."
+ ],
+ "cues": [
+  "Keep your arms straight and the bar steady in front of you",
+  "Brace your core as if about to take a punch",
+  "Keep your chest tall and your back flat",
+  "Push through the whole foot, with weight over the mid-foot and heels"
+ ],
+ "common_mistakes": [
+  "Letting the torso fold forward as the bar pulls you down",
+  "Allowing the knees to cave inward on the way up",
+  "Letting the heels lift off the floor",
+  "Bending the arms so the bar drifts away from the body"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Main buttock muscle"
+  ],
+  "secondary": [
+   "Back of the thigh muscles",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Abdominal muscles",
+   "Deep trunk muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, etc.), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted by reps. Heavier load, longer pauses and tempo work raise the cost. Light, fast sets sit nearer the low MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.529,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.501,
+   "per_minute": 8.84
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back injury until cleared by a professional",
+   "Recent ankle or knee surgery without clearance",
+   "Anyone who cannot hold a braced, upright torso under load"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the bar at about mid-chest height in a squat rack and use the safety pins so you can rack it quickly.",
+   "Keep the arms straight and the torso tall; the load pulls forward, so a loss of posture can tip you onto the toes.",
+   "Brace the core before each rep and keep the heels down throughout.",
+   "Start with a light bar to learn the position before adding weight.",
+   "Stop if you feel sharp pain in the knees or lower back."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same reps and form",
+  "Pause for 2 to 3 seconds at the bottom",
+  "Slow tempo squats such as 3-1-1-0",
+  "Move to a standard back squat once the front-loaded version feels stable"
+ ],
+ "regressions": [
+  "Goblet squat holding a dumbbell or kettlebell at the chest",
+  "Bodyweight squat with arms straight out in front",
+  "Box squat to a bench set at a comfortable depth"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Front squat",
+  "Leg press",
+  "Hack squat",
+  "Box squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "glutes",
+  "barbell",
+  "strength",
+  "lower body",
+  "front loaded"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,173 @@
+{
+ "id": "3667",
+ "schema": "afitapp.movement/1",
+ "slug": "side_lying_hip_adduction_male_3667",
+ "name": "Side lying hip adduction (male)",
+ "aliases": [
+  "side lying hip abduction",
+  "side leg raise",
+  "side lying leg lift"
+ ],
+ "summary": "A side-lying bodyweight exercise that lifts the top leg away from the body to train the outer hip muscles.",
+ "description": "Lie on one side and lift the top leg up and away from the body, then lower it under control. Although the catalogue labels it as adductor work, the top leg moves away from the midline, which loads the hip abductors, mainly gluteus medius. It builds hip stability and strength for walking, running and single-leg balance, and suits beginners or anyone rehabbing the hip with light loading.",
+ "instructions": [
+  "Lie on your side with your legs straight and stacked on top of each other.",
+  "Rest your head on your bottom arm, or support it with your bottom hand on the floor.",
+  "Keep your top hand on the floor or on your hip for balance.",
+  "Lift your top leg up and away from the body as high as is comfortable without rotating your hips or leaning back.",
+  "Pause briefly at the top.",
+  "Lower the leg slowly back to the starting position.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Keep the hips stacked and facing forward",
+  "Lift with the outer hip, not by swinging the leg",
+  "Point the toes forward or slightly down",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Rolling the hips backward or forward to gain height",
+  "Swinging the leg or using momentum",
+  "Lifting the leg too high so the trunk tilts",
+  "Letting the top leg drop quickly on the way down"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "hip_abduction",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "side_lying"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_medius",
+   "gluteus_minimus",
+   "abductors"
+  ],
+  "secondary": [
+   "tensor_fasciae_latae",
+   "gluteus_maximus"
+  ],
+  "stabilizers": [
+   "obliques",
+   "adductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the outer hip muscle that lifts the leg sideways",
+   "the small hip muscle beneath it",
+   "the outer thigh and hip muscles that move the leg away from the body"
+  ],
+  "secondary": [
+   "the muscle on the front outer thigh that helps lift the leg",
+   "the large buttock muscle"
+  ],
+  "stabilizers": [
+   "the side waist muscles that keep the trunk steady",
+   "the inner thigh muscles of the bottom leg"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Body weight only, slow controlled reps. Adding an ankle weight raises the cost somewhat.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.233
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips"
+  ],
+  "contraindications": [
+   "Recent hip, groin or pelvic injury or surgery, until cleared by a physiotherapist or doctor",
+   "Hip replacement, unless the surgeon or physiotherapist has approved it"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "The name says adduction (bringing the leg in), but the instructions lift the top leg away from the body, which works the abductors. To train adduction, lift the bottom leg up toward the top leg against the floor, or hold the top leg still and squeeze it down. Confirm which movement is intended before programming it.",
+   "Keep the hips stacked and the torso still; do not roll backward to gain height.",
+   "Stop if you feel sharp pain in the hip or groin rather than a working burn in the inner thigh."
+  ]
+ },
+ "progressions": [
+  "Add an ankle weight",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a short pause at the top of each rep with the leg lifted",
+  "Standing cable hip adduction with an ankle strap"
+ ],
+ "regressions": [
+  "Reduce the range of motion to a shorter lift",
+  "Perform with the top knee bent and the foot resting on the floor in front",
+  "Use fewer reps per set and build up gradually"
+ ],
+ "alternatives": [
+  "Standing cable hip adduction",
+  "Hip adduction machine",
+  "Copenhagen plank",
+  "Side lying hip abduction"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "adductors",
+  "inner thigh",
+  "hip stability",
+  "side lying",
+  "bodyweight",
+  "beginner",
+  "glutes",
+  "hamstrings"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,195 @@
+{
+ "id": "0314",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_bench_press_0314",
+ "name": "Dumbbell incline bench press",
+ "aliases": [
+  "incline dumbbell press",
+  "incline DB press",
+  "incline dumbbell chest press"
+ ],
+ "summary": "A pressing movement done lying back on an inclined bench with a dumbbell in each hand, which trains the upper chest, front shoulders and triceps.",
+ "description": "You press two dumbbells up from the sides of your upper chest while seated on a bench set at a moderate incline. The incline shifts more of the work onto the upper part of the chest compared with a flat press. It suits anyone building upper chest and pressing strength, and dumbbells let each arm work on its own path.",
+ "instructions": [
+  "Set an adjustable bench to a moderate incline of about 30 to 45 degrees.",
+  "Sit on the bench with a dumbbell on each thigh, then lie back with your feet flat on the floor.",
+  "Bring the dumbbells up to shoulder height with your palms facing forward.",
+  "Lower the dumbbells slowly to the sides of your upper chest, keeping your elbows at roughly 75 to 90 degrees.",
+  "Press the dumbbells up over your chest until your arms are almost straight, without locking the elbows.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down against the bench",
+  "Drive the dumbbells up and slightly together over the upper chest",
+  "Lower with control, taking about two to three seconds",
+  "Keep your feet planted and your core braced"
+ ],
+ "common_mistakes": [
+  "Setting the bench too steep, which moves the work into the shoulders",
+  "Letting the elbows flare out wide and strain the shoulders",
+  "Bouncing the dumbbells off the chest instead of controlling the lowering phase",
+  "Arching the lower back or lifting the hips off the bench",
+  "Lowering the dumbbells too far below the chest, which strains the front of the shoulder"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper chest muscles"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "deep shoulder rotator muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), bench press, power lifting or body building, vigorous effort (nearest match)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the cost. Heavier dumbbells and fewer rest seconds push the MET toward the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.47,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.372,
+   "per_minute": 6.2
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder impingement or rotator cuff injury",
+   "Recent chest, shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Pain in the shoulder or elbow when pressing overhead or to the chest"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the bench to about 30 to 45 degrees; steeper angles shift more load onto the shoulders.",
+   "Keep your back and head firmly on the bench and your feet flat on the floor.",
+   "Lower the dumbbells under control and do not let them drop or bounce off your chest.",
+   "Keep wrists stacked over the elbows and avoid letting the elbows flare wide.",
+   "Get into position with the dumbbells one at a time, using your thighs to lift them to shoulder height.",
+   "Use a spotter or step back safely when the dumbbells are heavy, and set them down by sitting up and placing them on your thighs."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping clean form",
+  "Add a 1 to 2 second pause at the bottom",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Use a steeper incline within the safe range of about 45 degrees",
+  "Move to a single-arm version with control"
+ ],
+ "regressions": [
+  "Lower the bench angle toward 30 degrees",
+  "Use lighter dumbbells and fewer reps per set",
+  "Perform the movement with a flat bench",
+  "Use a seated chest press machine with a guided path",
+  "Perform incline push-ups with hands on a raised surface"
+ ],
+ "alternatives": [
+  "Incline barbell bench press",
+  "Incline chest press machine",
+  "Incline dumbbell fly",
+  "Incline push-up",
+  "Flat dumbbell bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "incline",
+  "dumbbell",
+  "bench press",
+  "pressing",
+  "strength",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

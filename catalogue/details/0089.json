@@ -1,0 +1,183 @@
+{
+ "id": "0089",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_seated_close_grip_concentration_curl_0089",
+ "name": "Barbell seated close-grip concentration curl",
+ "aliases": [
+  "Seated close-grip barbell curl",
+  "Seated concentration barbell curl"
+ ],
+ "summary": "A seated barbell curl with the upper arms braced on the inner thighs that isolates the biceps.",
+ "description": "You sit on a bench and curl a barbell held with an underhand, close grip while your upper arms rest against your inner thighs. Bracing the arms removes most of the body's help, so the biceps does nearly all the work. It suits lifters who want controlled, strict elbow-bending work to build arm size and strength.",
+ "instructions": [
+  "Sit on the front of a flat bench with your feet flat on the floor.",
+  "Hold a barbell with an underhand grip, hands shoulder-width apart.",
+  "Rest your upper arms against your inner thighs, just above your knees, and let the bar hang in front of you.",
+  "Keeping your upper arms still, exhale and curl the bar up toward your shoulders.",
+  "Pause briefly at the top with the biceps fully contracted.",
+  "Inhale and slowly lower the bar until your arms are straight.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your upper arms pinned to your thighs throughout.",
+  "Curl the bar up with control, not momentum.",
+  "Squeeze the biceps at the top.",
+  "Lower slowly over about three seconds."
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the thighs to swing the bar up.",
+  "Leaning back to help the lift.",
+  "Dropping the bar quickly on the way down.",
+  "Letting the wrists bend back under load."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis deep in the upper arm",
+   "the brachioradialis in the forearm"
+  ],
+  "stabilizers": [
+   "the forearm muscles that hold the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and slower lowering. A light bar and a controlled pace give the low end; a heavier bar with pauses gives the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.443,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.424,
+   "per_minute": 7.49
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Distal biceps tendon injury or history of tendinitis at the elbow",
+   "Recent elbow or wrist injury until cleared by a professional",
+   "Lower back problems if you must lean forward to load the bar"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your upper arms pinned to your inner thighs and do not swing the bar up with your back.",
+   "Use a weight you can control on the way down; avoid dropping the bar onto the thighs.",
+   "Keep wrists straight and do not let them bend back under load.",
+   "Stand up and reposition the bar carefully so you do not strain your lower back or lose your grip."
+  ]
+ },
+ "progressions": [
+  "Increase the barbell load in small steps while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a 1 to 2 second squeeze at the top of each rep",
+  "Use a drop set by reducing the weight after the last rep of a set"
+ ],
+ "regressions": [
+  "Seated dumbbell concentration curl with one arm at a time",
+  "Lighter barbell or an empty bar",
+  "Reduce range of motion and keep the top pause short"
+ ],
+ "alternatives": [
+  "Dumbbell concentration curl",
+  "Seated dumbbell curl",
+  "Preacher curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "isolation",
+  "seated",
+  "curl",
+  "arm",
+  "strength",
+  "barbell",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

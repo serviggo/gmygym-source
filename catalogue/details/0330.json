@@ -1,0 +1,180 @@
+{
+ "id": "0330",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_triceps_extension_0330",
+ "name": "Dumbbell incline triceps extension",
+ "aliases": [
+  "Incline dumbbell overhead triceps extension",
+  "Seated incline dumbbell triceps extension"
+ ],
+ "summary": "A seated overhead elbow extension with dumbbells on an incline bench that isolates the triceps.",
+ "description": "You lie back on an incline bench and lower a dumbbell in each hand behind your head, then press them back up by straightening your elbows. The incline keeps your upper body supported and puts the triceps in a stretched position at the bottom. It suits anyone building triceps size and strength who can control a dumbbell overhead with the elbows close to the head.",
+ "instructions": [
+  "Set an incline bench to a moderate angle, sit back on it, and hold one dumbbell in each hand with palms facing inward.",
+  "Press both dumbbells up until your arms are straight overhead, with your elbows close to your head.",
+  "Keep your upper arms still and bend your elbows to lower the dumbbells behind your head.",
+  "Stop when you feel a stretch in the back of your upper arms, pause briefly, and keep your shoulders down.",
+  "Straighten your elbows to raise the dumbbells back to the starting position overhead.",
+  "Repeat for the set, then lower the dumbbells under control to finish."
+ ],
+ "cues": [
+  "Keep your elbows pointed up and close to your head",
+  "Move only at the elbows, not the shoulders",
+  "Lower slowly and press up with control",
+  "Keep your lower back pressed against the bench"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out wide instead of keeping them close to the head",
+  "Letting the upper arms drift forward or back during the movement",
+  "Lowering the weights too far and losing control of the shoulders",
+  "Using momentum or arching the back to lift the weights"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps), which straightens the elbow"
+  ],
+  "secondary": [
+   "The shoulder muscles, which help hold the arms overhead"
+  ],
+  "stabilizers": [
+   "The deep shoulder muscles that keep the upper arm steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load is the main driver: heavier dumbbells raise the cost per rep. Rest between sets lowers the total per session.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.445,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.329,
+   "per_minute": 5.48
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder impingement, instability or recent shoulder surgery; ask a professional first",
+   "Elbow pain or recent elbow injury; ask a professional first",
+   "Anyone with wrist pain who cannot hold the dumbbells in a neutral grip comfortably"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still and close to the head; do not let the elbows flare wide.",
+   "Lower the dumbbells slowly behind the head only as far as the shoulders allow without pain.",
+   "Use a bench set to a comfortable incline with your back fully supported.",
+   "Choose a weight you can control; never let the dumbbells drop back toward the head.",
+   "Stop if you feel sharp pain in the elbows or shoulders."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping the tempo controlled",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform one arm at a time to challenge stability",
+  "Use an EZ bar or cable rope overhead for a different loading angle"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform the movement seated on a flat or upright bench with less range",
+  "Use a resistance band anchored overhead instead of dumbbells"
+ ],
+ "alternatives": [
+  "Lying dumbbell triceps extension (skull crusher)",
+  "Cable overhead triceps extension",
+  "Close grip bench press",
+  "Triceps dips on dip bars"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "dumbbell",
+  "incline bench",
+  "upper arms",
+  "strength",
+  "hypertrophy",
+  "overhead extension"
+ ],
+ "source": "exercise-library"
+}

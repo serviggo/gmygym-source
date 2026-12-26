@@ -1,0 +1,183 @@
+{
+ "id": "0253",
+ "schema": "afitapp.movement/1",
+ "slug": "chin_ups_narrow_parallel_grip_0253",
+ "name": "Chin-ups (narrow parallel grip)",
+ "aliases": [
+  "Narrow grip chin-up",
+  "Parallel grip chin-up",
+  "Supinated pull-up",
+  "Close grip chin-up"
+ ],
+ "summary": "A bodyweight vertical pull with palms facing you and a narrow grip that trains the lats and biceps.",
+ "description": "You hang from a bar with a narrow parallel grip and palms facing you, then pull your body up until your chin clears the bar. The underhand grip brings the biceps into the lift more than a wide overhand pull-up does. It suits anyone building pulling strength, and it can be scaled with a band or assisted machine when full reps are too hard.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with both hands about shoulder-width apart, palms facing you.",
+  "Let your arms straighten fully and let your shoulders rise slightly so you hang with control.",
+  "Brace your core and pull your shoulder blades down and back to start the movement.",
+  "Pull your body up until your chin is above the bar, keeping your elbows close to your sides.",
+  "Pause briefly at the top without swinging.",
+  "Lower yourself slowly until your arms are straight again.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Pull your elbows down towards your hips",
+  "Chest up towards the bar",
+  "Control the lowering phase",
+  "Keep your legs still and avoid kicking"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking to create momentum",
+  "Stopping short of chin over the bar",
+  "Dropping quickly on the way down",
+  "Shrugging the shoulders up to the ears at the bottom"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "rhomboids",
+   "mid_traps",
+   "brachialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "abs",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back under the arms",
+   "the front of the upper arm"
+  ],
+  "secondary": [
+   "the muscles between the shoulder blades",
+   "the muscle along the upper arm below the biceps",
+   "the muscles of the forearm that bend the wrist and fingers"
+  ],
+  "stabilizers": [
+   "the abdominal muscles that keep the body from swinging",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, pushups, pullups, situps",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Costs rise with added load, slower lowering and fewer rest breaks between sets. Assisted machines or bands lower the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent elbow or biceps tendon injury",
+   "Unable to hang from the bar with control",
+   "Ask a professional first if you have a history of shoulder instability"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not kip or swing to get the chin over the bar.",
+   "Control the lowering phase rather than dropping into the hang.",
+   "Start from a dead hang with shoulders engaged, not fully relaxed in the joints.",
+   "Stop if you feel sharp pain in the shoulder, elbow or wrist.",
+   "Check the pull-up bar is secure and rated for your body weight."
+  ]
+ },
+ "progressions": [
+  "Add load with a dip belt or weight vest",
+  "Slow eccentric chin-ups with a 4 to 5 second lowering",
+  "Pause chin-ups holding the top position for 3 to 5 seconds",
+  "Chin-ups with a towel grip or thicker bar for forearm demand"
+ ],
+ "regressions": [
+  "Assisted chin-up on an assisted_machine",
+  "Band-assisted chin-up using a resistance_band looped over the bar",
+  "Negative chin-up, jumping to the top and lowering slowly",
+  "Scapular pull-up hangs to build initial pulling strength",
+  "Inverted row under a sturdy table or bar"
+ ],
+ "alternatives": [
+  "Narrow grip lat_pulldown",
+  "Neutral grip pull-up",
+  "Seated_row with a close grip handle",
+  "Chin-up on a captains_chair"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "biceps",
+  "calisthenics",
+  "pull",
+  "bodyweight",
+  "upper body",
+  "chin-up"
+ ],
+ "source": "exercise-library"
+}

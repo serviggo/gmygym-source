@@ -1,0 +1,197 @@
+{
+ "id": "0124",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_wide_squat_0124",
+ "name": "Barbell wide squat",
+ "aliases": [
+  "Wide stance back squat",
+  "Sumo style barbell squat"
+ ],
+ "summary": "A back squat with a wide stance and the bar on the upper back that builds the quads, glutes and inner thighs.",
+ "description": "This is a barbell squat performed with the feet set wider than shoulder width and the toes turned slightly out. The wider stance shifts more work onto the glutes and adductors while the quads still take much of the load. It suits lifters who already have basic squat control and want a squat variation for leg and hip strength, though those with knee or hip pain should check with a coach first.",
+ "instructions": [
+  "Set the bar on a squat rack at about mid-chest height, step under it and rest it across your upper back.",
+  "Take a grip just outside your shoulders, then unrack the bar and step back with your feet wider than shoulder width, toes turned slightly out.",
+  "Brace your core and keep your chest up before you start the descent.",
+  "Push your hips back and bend your knees to lower until your thighs reach about parallel to the floor, or as low as you can keep your back flat.",
+  "Pause briefly at the bottom, then drive through your heels and stand back up to the start.",
+  "Re-rack the bar when the set is finished."
+ ],
+ "cues": [
+  "Point your toes out in line with your knees",
+  "Spread the floor apart with your feet",
+  "Keep your chest tall and your back flat",
+  "Sit the hips down and back between your legs"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward during the descent",
+  "Rounding the lower back at the bottom of the squat",
+  "Rising onto the toes instead of driving through the heels",
+  "Dropping the chest and folding forward out of position"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes",
+   "adductors"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Buttock muscles",
+   "Inner thigh muscles"
+  ],
+  "secondary": [
+   "Back of the thigh muscles",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Deep abdominal and core muscles",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell, bar bell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and depth. Wide stance adds some hip and adductor work, so effort per rep is slightly higher than a narrow squat at the same weight. Rest between sets is not counted in the per-rep figure.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.374,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.44,
+   "per_minute": 7.33
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back injury",
+   "Recent knee or hip surgery until cleared by a physiotherapist",
+   "Limited hip or ankle mobility that prevents a deep, upright squat",
+   "Anyone new to loaded squatting should learn bodyweight or goblet squats first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety bars just below the bottom position of the squat before loading the bar.",
+   "Keep the bar on the upper back, not the neck, and brace the core before each rep.",
+   "Keep the chest up and the spine neutral. Stop the set if the lower back rounds.",
+   "Push the knees out in line with the toes. Do not let them collapse inward.",
+   "Keep the heels and whole foot planted. Do not let the weight shift onto the toes.",
+   "Go only as deep as your mobility and control allow, and do not bounce out of the bottom."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping the same depth and tempo",
+  "Pause squat with a 2-3 second hold at the bottom",
+  "Tempo squat with a 4-second lowering phase",
+  "Wide stance squat with heavier loads and deeper range once technique is solid"
+ ],
+ "regressions": [
+  "Wide stance goblet squat holding a dumbbell or kettlebell at the chest",
+  "Wide stance bodyweight squat to a box or bench",
+  "Leg press with a wide foot stance"
+ ],
+ "alternatives": [
+  "Sumo squat with dumbbell",
+  "Hack squat",
+  "Leg press with wide stance",
+  "Goblet squat",
+  "Front squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "legs",
+  "quads",
+  "glutes",
+  "adductors",
+  "barbell",
+  "strength",
+  "lower body",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

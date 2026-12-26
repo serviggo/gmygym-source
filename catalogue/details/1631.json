@@ -1,0 +1,179 @@
+{
+ "id": "1631",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_concentration_curl_1631",
+ "name": "Cable concentration curl",
+ "aliases": [
+  "Seated single-arm cable curl",
+  "Cable preacher-style concentration curl"
+ ],
+ "summary": "A seated, single-arm curl performed against a low cable with the elbow braced on the thigh, to isolate the biceps.",
+ "description": "This is a seated curl where you rest your upper arm against your inner thigh and curl a cable handle toward your shoulder one arm at a time. Bracing the elbow keeps the upper arm still, so the biceps does nearly all the work. It suits anyone wanting to build arm size and control, and it is a useful way to add controlled biceps volume with light to moderate loads.",
+ "instructions": [
+  "Sit on a bench or chair facing a low cable pulley, with your feet flat on the floor and knees slightly bent.",
+  "Hold the handle in an underhand grip with your arm straight and your elbow resting against the inside of your thigh.",
+  "Exhale and curl the handle toward your shoulder by bending the elbow, keeping the upper arm still.",
+  "Pause briefly when the forearm is near vertical and the biceps is fully contracted.",
+  "Inhale and lower the handle slowly back to full arm extension, then complete the set and switch arms."
+ ],
+ "cues": [
+  "Keep the elbow pinned to the inner thigh",
+  "Curl up slowly and lower with control",
+  "Squeeze the biceps at the top",
+  "Let the forearm do the moving, not the shoulder"
+ ],
+ "common_mistakes": [
+  "Lifting the elbow off the thigh to swing the weight up",
+  "Leaning the torso back to create momentum",
+  "Letting the weight drop on the way down instead of resisting it",
+  "Using a load too heavy to control through the full range"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm (biceps)"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow (brachialis)",
+   "the forearm muscles"
+  ],
+  "stabilizers": [
+   "the front of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "a single-hand cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and a slower lowering phase. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.442,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.37,
+   "per_minute": 6.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or chronic distal biceps tendon or elbow tendon pain, unless cleared by a professional",
+   "Recent elbow or wrist injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still against the thigh and do not swing the body to move the weight.",
+   "Do not let the elbow lock out hard at the bottom; lower under control.",
+   "Choose a load that lets you finish the reps with strict form.",
+   "Keep the shoulder down and relaxed so the work stays in the arm."
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack gradually",
+  "Use a slower lowering phase, such as 4 to 5 seconds",
+  "Add a longer hold at the top of each rep"
+ ],
+ "regressions": [
+  "Reduce the cable load",
+  "Use a lighter cable with a shorter range of motion",
+  "Curl with the free arm supported to reduce effort"
+ ],
+ "alternatives": [
+  "dumbbell concentration curl",
+  "preacher curl",
+  "incline dumbbell curl",
+  "hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arm",
+  "isolation",
+  "cable",
+  "concentration curl",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

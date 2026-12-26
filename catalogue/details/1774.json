@@ -1,0 +1,179 @@
+{
+ "id": "1774",
+ "schema": "afitapp.movement/1",
+ "slug": "side_bridge_hip_abduction_1774",
+ "name": "Side bridge hip abduction",
+ "aliases": [
+  "Side plank leg lift",
+  "Side bridge leg raise",
+  "Side plank hip abduction"
+ ],
+ "summary": "A side plank on one forearm with a raised top leg that trains the outer hip and core while the body stays in a straight line.",
+ "description": "You lie on your side, prop up on one forearm and lift your hips into a straight line, then raise the top leg without letting the hips roll. It builds the hip abductors and glutes while the obliques and deep trunk muscles hold the body steady. It suits people who want hip and trunk stability work with no equipment and can already hold a basic side plank.",
+ "instructions": [
+  "Lie on one side with both legs straight and stacked on top of each other.",
+  "Prop yourself up on your bottom forearm with the elbow directly under the shoulder.",
+  "Brace the core and lift the hips until the body forms a straight line from head to feet.",
+  "Keep the hips level and lift the top leg as high as is comfortable without rotating the hips.",
+  "Pause briefly at the top, then lower the leg under control.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Keep hips stacked, not rolling forward or back",
+  "Lift from the hip, not by swinging the leg",
+  "Pull the elbow under the shoulder and press the floor away"
+ ],
+ "common_mistakes": [
+  "Rotating the hips backward to gain height on the lift",
+  "Letting the hips sag toward the floor",
+  "Swinging the leg instead of controlling it"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "hip_abduction",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "side_lying"
+ },
+ "muscles": {
+  "primary": [
+   "abductors",
+   "gluteus_medius"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "obliques"
+  ],
+  "stabilizers": [
+   "quadratus_lumborum",
+   "rectus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Outer hip muscles",
+   "Upper outer glute muscle"
+  ],
+  "secondary": [
+   "Main glute muscle",
+   "Side abdominal muscles"
+  ],
+  "stabilizers": [
+   "Deep side waist muscle",
+   "Front abdominal muscle",
+   "Shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "An ankle weight or band on the top leg raises the cost. A slow tempo adds little. Count reps for both sides.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.326
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder injury or pain when bearing weight on the arm",
+   "Elbow or wrist pain",
+   "Hip joint pain or recent hip injury",
+   "Recent lower back injury; ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the elbow directly under the shoulder to protect the shoulder.",
+   "Do not let the hips sag or roll forward; keep a straight line from head to feet.",
+   "Lift the top leg straight without rotating the hips to avoid stressing the lower back.",
+   "Stop if you feel sharp pain in the hip or shoulder.",
+   "Do not let the top leg drop quickly; lower it under control."
+  ]
+ },
+ "progressions": [
+  "Hold a light ankle weight on the top leg",
+  "Add a resistance band around the thighs or ankles",
+  "Hold the top position for a longer count",
+  "Perform the bridge with the top leg lift on a slow tempo"
+ ],
+ "regressions": [
+  "Side bridge on the knees with the top leg lift",
+  "Side-lying hip abduction with no bridge",
+  "Side plank with the bottom knee bent and the top leg lift held shorter"
+ ],
+ "alternatives": [
+  "Side-lying hip abduction",
+  "Banded lateral walk",
+  "Side plank",
+  "Clamshell",
+  "Standing hip abduction"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "side bridge",
+  "hip abduction",
+  "glutes",
+  "abductors",
+  "obliques",
+  "core",
+  "calisthenics",
+  "bodyweight",
+  "outer hips"
+ ],
+ "source": "exercise-library"
+}

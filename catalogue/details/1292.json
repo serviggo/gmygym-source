@@ -1,0 +1,190 @@
+{
+ "id": "1292",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_leg_fly_on_exercise_ball_1292",
+ "name": "Dumbbell one leg fly on exercise ball",
+ "aliases": [
+  "Single leg dumbbell fly on stability ball",
+  "One leg dumbbell chest fly on ball"
+ ],
+ "summary": "A dumbbell chest fly performed on a stability ball with one leg extended, which trains the chest while challenging balance and trunk stability.",
+ "description": "You hold a dumbbell in each hand and move your arms in a wide arc, as if hugging a large tree, while your upper back rests on or sits on a stability ball. Lifting one leg makes the set harder to balance and keeps the trunk working to stay steady. It suits people who already have control with basic dumbbell flyes and want to add a stability challenge.",
+ "instructions": [
+  "Sit on the stability ball with a dumbbell in each hand, palms facing each other, and place one foot flat on the floor.",
+  "Extend the other leg straight out in front of you and find your balance.",
+  "Lean slightly forward and bring the dumbbells up over your chest with a soft bend in the elbows.",
+  "Open your arms out to the sides in a wide arc until you feel a stretch across the chest.",
+  "Squeeze the chest to bring the dumbbells back up over the chest, then finish all reps before switching legs."
+ ],
+ "cues": [
+  "Keep a soft, fixed bend in the elbows throughout",
+  "Move the arms in a wide arc, not by pressing the weights down",
+  "Keep the hips level and the trunk braced",
+  "Control the weights on the way down"
+ ],
+ "common_mistakes": [
+  "Bending the elbows too much so the movement turns into a press",
+  "Lowering the weights too far and straining the shoulders",
+  "Letting the hips drop or the ball roll out from under you",
+  "Using momentum to swing the weights up"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "front and side shoulder muscles",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "deep trunk muscles",
+   "side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (dumbbell, barbell)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Light load and slow tempo keep the cost modest. Balance demands on the ball and the lifted leg raise effort somewhat above a seated fly. Heavier dumbbells raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.084,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.235,
+   "per_minute": 4.03
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability or a history of dislocation",
+   "Rotator cuff injury or recent pectoral muscle tear",
+   "Recent elbow injury",
+   "Poor balance or any history of falls, until the ball is mastered on both feet",
+   "Pregnancy or recent abdominal surgery, without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells until balance and control are reliable.",
+   "Keep a slight bend in the elbows throughout to protect the shoulders and elbows.",
+   "Lower only as far as you can control, and stop if you feel pinching or pain at the front of the shoulder.",
+   "Place the ball on a non-slip surface and keep the lifted leg controlled so you do not tip off.",
+   "Do not let the dumbbells drop to the sides with momentum.",
+   "Switch legs evenly and keep the same number of reps on each side."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping good form.",
+  "Perform the same movement on a flat bench instead of the ball.",
+  "Hold the top position for two seconds before lowering.",
+  "Use a slower lowering tempo of four to five seconds."
+ ],
+ "regressions": [
+  "Keep both feet on the floor while seated on the ball.",
+  "Use lighter dumbbells or no weight at first.",
+  "Perform the fly lying on a flat bench with both feet on the floor.",
+  "Reduce the range of motion so the dumbbells stop at shoulder height."
+ ],
+ "alternatives": [
+  "Dumbbell fly on a flat bench",
+  "Cable crossover",
+  "Pec deck",
+  "Push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "flyes",
+  "dumbbell",
+  "stability ball",
+  "balance",
+  "core stability",
+  "one leg",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

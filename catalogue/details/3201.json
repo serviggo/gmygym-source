@@ -1,0 +1,168 @@
+{
+ "id": "3201",
+ "schema": "afitapp.movement/1",
+ "slug": "quarter_sit_up_3201",
+ "name": "Quarter sit-up",
+ "aliases": [
+  "Partial sit-up",
+  "Short-range sit-up",
+  "Mini sit-up"
+ ],
+ "summary": "A short-range trunk curl done lying on your back that trains the rectus abdominis through a limited range.",
+ "description": "You lie on your back with knees bent and curl your upper body only part way up, to about a 45-degree angle, then lower under control. The short range keeps tension on the abs while placing less strain on the lower back than a full sit-up. It suits beginners, people building core endurance, and anyone who needs a gentler trunk exercise.",
+ "instructions": [
+  "Lie flat on your back on a mat with your knees bent and feet flat on the floor.",
+  "Place your fingertips lightly behind your head with your elbows pointing out to the sides.",
+  "Brace your abs, then lift your shoulder blades off the floor by curling your torso forward.",
+  "Stop when your torso reaches about 45 degrees from the floor.",
+  "Pause briefly at the top while keeping your abs tight.",
+  "Lower your upper body slowly back to the starting position.",
+  "Repeat for the set's target number of reps."
+ ],
+ "cues": [
+  "Curl the ribcage toward the hips",
+  "Keep the neck relaxed and the chin slightly tucked",
+  "Exhale on the way up and inhale on the way down",
+  "Lower slowly rather than dropping"
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands",
+  "Lifting too far and letting the lower back arch off the floor",
+  "Using momentum instead of the abs",
+  "Holding the breath during the set"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The front abdominal wall muscles that bend the trunk forward"
+  ],
+  "secondary": [
+   "The hip flexor muscles at the front of the hip that assist the curl"
+  ],
+  "stabilizers": [
+   "The deep abdominal muscle that wraps around the waist and holds the core firm"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 2.8,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, sit-ups, moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Short range means each rep costs less energy than a full sit-up. Adding a plate or holding a weight on the chest raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Neck pain or recent neck injury",
+   "Lower back pain or disc problems",
+   "Recent abdominal or hernia surgery",
+   "Pregnancy or diastasis recti, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hands light behind the head and do not pull on the neck to lift.",
+   "Keep elbows wide and let the abs do the lifting.",
+   "Keep feet flat and lift only until the torso reaches about 45 degrees.",
+   "Exhale as you curl up and move slowly on the way down."
+  ]
+ },
+ "progressions": [
+  "Hold a light plate on the chest during the quarter sit-up",
+  "Quarter sit-up on a decline bench",
+  "Add a pause of two to three seconds at the top",
+  "Cable crunch with a rope"
+ ],
+ "regressions": [
+  "Quarter sit-up with arms crossed over the chest",
+  "Quarter sit-up with a smaller range and a shorter pause",
+  "Dead bug"
+ ],
+ "alternatives": [
+  "Crunch",
+  "Dead bug",
+  "Cable crunch",
+  "Ab wheel rollout from knees"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "bodyweight",
+  "sit-up",
+  "beginner",
+  "short range",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

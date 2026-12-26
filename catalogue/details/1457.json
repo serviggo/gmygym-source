@@ -1,0 +1,188 @@
+{
+ "id": "1457",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_wide_military_press_1457",
+ "name": "Barbell standing wide military press",
+ "aliases": [
+  "Wide grip standing barbell press",
+  "Wide grip overhead press",
+  "Standing wide grip shoulder press"
+ ],
+ "summary": "A standing overhead press with a wide overhand grip on a barbell, which mainly trains the shoulders and the back of the arms.",
+ "description": "Standing barbell overhead press with a wide overhand grip, which shifts more of the work onto the shoulders. The bar travels from shoulder height to full lockout overhead and back. It suits lifters who want to build shoulder and upper arm strength and who can keep the ribs down and the trunk braced while pressing.",
+ "instructions": [
+  "Set the barbell at shoulder height in a rack, or clean it to your shoulders, then grip it overhand slightly wider than shoulder-width.",
+  "Stand with feet about shoulder-width apart, brace your core and squeeze your glutes.",
+  "Unrack the bar and hold it at shoulder height with elbows slightly in front of the bar.",
+  "Press the bar straight up over your head until your arms are fully extended.",
+  "Lower the bar under control back to shoulder height.",
+  "Repeat for the set, then return the bar to the rack."
+ ],
+ "cues": [
+  "Ribs down, core tight",
+  "Bar path straight up over the middle of your head",
+  "Finish with the bar over your mid-foot and shoulders"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to push the bar up",
+  "Leaning the head back instead of moving the bar around it",
+  "Pressing with the bar starting too low or too far in front of the body",
+  "Flaring the elbows out too far and losing control of the bar"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Shoulder muscles",
+   "Side of the shoulders"
+  ],
+  "secondary": [
+   "Back of the upper arms",
+   "Upper back muscles at the top of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep abdominal and trunk muscles",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load and rest between sets change the cost. Heavier sets with longer rest raise the MET toward the high end. Use a barbell weight you can control for every rep.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.548,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.525,
+   "per_minute": 8.74
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury",
+   "Shoulder or elbow pain when pressing overhead",
+   "Uncontrolled high blood pressure",
+   "Existing lower back problems",
+   "Anyone new to overhead pressing should ask a qualified coach before loading heavy"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the bar in a squat rack at about shoulder height and use the safety pins so a failed rep can be dropped safely.",
+   "Brace the core and keep the ribs down. Do not arch the lower back to push the bar up.",
+   "Keep the wrists stacked over the elbows and the bar path close to the face as it passes the head.",
+   "Stop the set if you feel sharp shoulder pain. Do not push through it."
+  ]
+ },
+ "progressions": [
+  "Push press using leg drive",
+  "Heavier barbell standing wide press with a spotter",
+  "Single arm dumbbell press with a pause at the top"
+ ],
+ "regressions": [
+  "Seated dumbbell shoulder press",
+  "Landmine press",
+  "Standing dumbbell press with lighter load"
+ ],
+ "alternatives": [
+  "Dumbbell shoulder press",
+  "Seated barbell overhead press",
+  "Landmine press",
+  "Machine shoulder press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "overhead press",
+  "barbell",
+  "strength",
+  "wide grip",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

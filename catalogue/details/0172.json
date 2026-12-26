@@ -1,0 +1,179 @@
+{
+ "id": "0172",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_incline_pushdown_0172",
+ "name": "Cable incline pushdown",
+ "aliases": [
+  "Straight bar cable pushdown",
+  "Cable triceps pushdown",
+  "Leaning cable pushdown"
+ ],
+ "summary": "A cable pushdown done with a slight forward lean that works the triceps by straightening the elbows against a high pulley.",
+ "description": "Standing at a high cable with a straight bar, you push the bar down by straightening your elbows while your upper arms stay close to your sides. The slight forward lean changes the angle of the pull but the elbows do the work, so the triceps are the main target. It suits anyone building arm size or elbow strength and works well as an accessory after pressing.",
+ "instructions": [
+  "Attach a straight bar to a high pulley on a cable machine.",
+  "Stand facing the machine with feet hip-width apart and a slight forward lean from the hips.",
+  "Grasp the bar with an overhand grip, hands about shoulder-width apart.",
+  "Keep your elbows tucked at your sides and your upper arms still.",
+  "Push the bar down toward your thighs by straightening your elbows until your arms are fully extended.",
+  "Pause briefly at the bottom, then slowly let the bar rise until your forearms are near horizontal."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Move only from the elbows",
+  "Squeeze the triceps at the bottom",
+  "Control the bar on the way up"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to move the weight",
+  "Letting the elbows flare out wide",
+  "Shrugging the shoulders as the bar goes down",
+  "Using a weight too heavy to keep full control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Triceps, the muscles on the back of the upper arm"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "Abs and lower back muscles, which keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Cable stack load, pace and rest change the cost. A heavier stack and a slower lowering raise it. Counted per rep at a controlled pace.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.423,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.351,
+   "per_minute": 6.58
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder or elbow pain or recent injury, ask a professional first",
+   "Existing lower back problems, keep the load light and the torso still"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms close to the sides and the elbows fixed, so the movement comes from the elbows.",
+   "Do not swing the body or lean further forward to move the stack.",
+   "Keep the back straight and the torso steady throughout.",
+   "Do not lock the elbows hard at the bottom, and control the return up.",
+   "Choose a stack weight you can control on the way up."
+  ]
+ },
+ "progressions": [
+  "Increase the stack weight gradually while keeping strict form",
+  "Slow the lowering phase to a 3 or 4 second count",
+  "Use a single arm version to add balance demand",
+  "Use a rope attachment for a longer range of movement"
+ ],
+ "regressions": [
+  "Reduce the stack weight to a light load",
+  "Shorten the range of motion while keeping control",
+  "Perform the movement with the elbows resting on a fixed support"
+ ],
+ "alternatives": [
+  "Cable triceps pushdown",
+  "Overhead cable triceps extension",
+  "Straight arm lat pulldown",
+  "Close grip bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "cable",
+  "triceps",
+  "lats",
+  "pushdown",
+  "isolation",
+  "back",
+  "arms",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

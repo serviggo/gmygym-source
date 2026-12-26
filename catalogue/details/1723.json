@@ -1,0 +1,180 @@
+{
+ "id": "1723",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_tricep_pushdown_1723",
+ "name": "Cable one arm tricep pushdown",
+ "aliases": [
+  "Single arm cable triceps pushdown",
+  "One arm cable pushdown",
+  "Single arm rope-free cable pushdown"
+ ],
+ "summary": "A single-arm cable pushdown that isolates the triceps on one side at a time.",
+ "description": "Stand at a cable machine with a straight bar attachment set at chest height and push the handle down until the arm is straight, then let it return under control. Working one arm at a time lets you correct imbalances and focus on the triceps. It suits anyone building elbow extension strength or adding accessory triceps volume to a pressing or upper body routine.",
+ "instructions": [
+  "Set the cable at chest height, attach a straight bar, and stand facing the machine.",
+  "Grip the bar overhand with one hand and step back until the cable has tension.",
+  "Set your feet about shoulder-width apart with a slight bend in the knees and a tall, braced torso.",
+  "Start with the upper arm tucked by your side and the forearm bent so the bar is near chest height.",
+  "Keeping the upper arm still, extend the elbow and push the bar down until the arm is straight.",
+  "Pause briefly at the bottom, then slowly let the bar return until the forearm is level again.",
+  "Complete the set on one side, then switch arms."
+ ],
+ "cues": [
+  "Pin the upper arm to your side",
+  "Squeeze the triceps at lockout",
+  "Let the forearm lower slowly"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arm or shoulder to move the weight",
+  "Leaning forward with the whole torso to push the bar down",
+  "Letting the elbow drift away from the body",
+  "Rushing the return and losing tension in the triceps"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the core muscles around the belly and lower back"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Counted per arm. Energy cost rises with cable load and tempo. Rest between arms adds time but little extra cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.352,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.374,
+   "per_minute": 5.61
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow tendon pain or recent triceps injury: check with a physiotherapist or doctor first",
+   "Wrist pain: use a rope or a neutral grip if the straight bar causes discomfort"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still against the side. Do not let the shoulder drive the bar down.",
+   "Do not lean your body weight into the bar or swing it.",
+   "Let the elbow fully extend at the bottom, but do not slam or hyperextend it.",
+   "Choose a load you can control on the way back up. Use a lighter cable if the elbow aches.",
+   "Keep the cable under control on the return so it does not pull you forward."
+  ]
+ },
+ "progressions": [
+  "Increase cable load in small steps while keeping strict form",
+  "Switch to a rope attachment for a fuller range at the bottom",
+  "Overhead cable triceps extension",
+  "Bench or parallel bar dips once the cable version is easy"
+ ],
+ "regressions": [
+  "Two arm cable pushdown with a straight bar",
+  "Lighter cable load",
+  "Band pushdown anchored overhead"
+ ],
+ "alternatives": [
+  "Two arm cable triceps pushdown",
+  "Cable overhead triceps extension",
+  "Dumbbell overhead triceps extension",
+  "Close grip bench press",
+  "Triceps dip on dip bars"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "cable",
+  "isolation",
+  "unilateral",
+  "upper arms",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

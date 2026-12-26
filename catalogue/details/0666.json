@@ -1,0 +1,182 @@
+{
+ "id": "0666",
+ "schema": "afitapp.movement/1",
+ "slug": "raise_single_arm_push_up_0666",
+ "name": "Raise single arm push-up",
+ "aliases": [
+  "Push-up with arm raise",
+  "Single arm reach push-up"
+ ],
+ "summary": "A push-up variation where one arm is lifted out to the side at the top, training the chest and triceps while challenging core and shoulder stability.",
+ "description": "You perform a standard push-up and, at the top, lift one arm straight out to the side while keeping the body in a straight line. The arm lift adds a demand on the core and shoulders to resist rotation and sagging. It suits people who can already do controlled push-ups and want more stability work, but it is harder than a regular push-up, so start with a slower tempo and keep the hips level.",
+ "instructions": [
+  "Set up in a high plank with hands slightly wider than shoulder width and feet together, with the body in a straight line from head to heels.",
+  "Brace the core and squeeze the glutes so the hips do not sag or pike.",
+  "Lower the chest towards the floor by bending the elbows, keeping them at roughly 45 degrees from the body.",
+  "Press back up to the top of the push-up position.",
+  "At the top, extend one arm straight out to the side at shoulder height while keeping the hips level and the body still.",
+  "Lower the arm back to the floor position, then repeat the push-up and switch to the other arm on the next rep."
+ ],
+ "cues": [
+  "Keep the body in one straight line from head to heels",
+  "Hold the hips level and do not rotate when the arm lifts",
+  "Push the floor away to finish each rep",
+  "Reach the arm out, do not swing it"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or rise when the arm lifts",
+  "Rotating the torso to lift the arm higher",
+  "Flaring the elbows out wide during the lowering phase",
+  "Holding the breath through the whole set",
+  "Rushing reps so the arm lift becomes a swing"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques",
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms (triceps)"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Shoulder muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscles",
+   "Abdominals",
+   "Side abdominal muscles",
+   "Rotator cuff muscles of the shoulder",
+   "Lower back muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "push ups",
+  "rep_seconds": 5.1,
+  "basis": "per_rep",
+  "notes": "Counted per repetition. Lifting one arm adds balance demand and slightly slows the pace, so effort per rep is a little above a standard push-up at the same tempo.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.521
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury",
+   "Wrist pain or wrist injury",
+   "Unable to do standard push-ups with good form",
+   "Recent abdominal or lower back injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips level and avoid rotating the torso when the arm lifts.",
+   "Lift the arm only to parallel with the floor, not higher.",
+   "Keep the core braced so the lower back does not sag.",
+   "Lower the chest under control and stop the set if form breaks down."
+  ]
+ },
+ "progressions": [
+  "Raise the arm while the feet are elevated on a bench",
+  "Hold the raised-arm position for a pause at the top",
+  "Use a stability ball under the feet or hands for more instability"
+ ],
+ "regressions": [
+  "Perform on the knees instead of the toes",
+  "Perform with hands on a raised surface such as a bench",
+  "Perform the arm lift from a standing plank on the hands with no push-up"
+ ],
+ "alternatives": [
+  "Standard push-up",
+  "Incline push-up",
+  "Push-up with reach-through",
+  "Side plank with arm reach"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "push-up",
+  "chest",
+  "core",
+  "stability",
+  "bodyweight",
+  "calisthenics",
+  "single arm"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,181 @@
+{
+ "id": "0190",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_curl_0190",
+ "name": "Cable one arm curl",
+ "aliases": [
+  "Standing one arm cable curl",
+  "Single arm cable biceps curl"
+ ],
+ "summary": "A standing single-arm curl against a cable that works the biceps through the full range of motion.",
+ "description": "Stand facing a low cable pulley and curl the handle toward your shoulder with one arm while the elbow stays close to your side. The cable keeps steady tension on the biceps from the bottom of the movement to the top, which makes it a useful isolation exercise for arm size and control. It suits anyone building the biceps who wants to train one arm at a time.",
+ "instructions": [
+  "Stand facing the cable machine with your feet shoulder-width apart.",
+  "Grasp the cable handle with an underhand grip, palm facing up.",
+  "Keep your elbow close to your side and curl your forearm up toward your shoulder.",
+  "Pause briefly at the top with the biceps fully contracted.",
+  "Lower the forearm slowly back to the starting position with the arm straight.",
+  "Complete the set on one arm, then switch sides."
+ ],
+ "cues": [
+  "Keep the elbow pinned beside your ribs",
+  "Squeeze the biceps at the top",
+  "Lower the weight slowly over about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the elbow drift forward or out from the side",
+  "Cutting the lowering short and losing tension at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "Brachialis, a muscle under the biceps",
+   "Brachioradialis, a muscle of the forearm",
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Forearm muscles that grip the handle",
+   "Shoulder muscles that keep the upper arm still"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (bicep curls)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per repetition. Each arm is a separate set of reps, so the cost roughly doubles if both arms are trained. Energy cost rises with cable load and slower lowering.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.412,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.359,
+   "per_minute": 6.33
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Existing elbow tendon pain, such as tennis or golfer's elbow, should be checked with a professional before training",
+   "Recent biceps or elbow injury should be cleared by a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still and the torso upright; do not swing the body to lift the load",
+   "Choose a weight that lets you control the lowering phase rather than letting the stack drop",
+   "Keep the wrist straight and avoid bending it backward under load",
+   "Stand with a stable stance so the cable does not pull you off balance"
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of each rep",
+  "Use a split stance to build stability while curling"
+ ],
+ "regressions": [
+  "Two-arm cable curl with a lighter stack",
+  "Seated one-arm dumbbell curl with light weight",
+  "Use a shorter range of motion while keeping the elbow fixed"
+ ],
+ "alternatives": [
+  "Dumbbell curl",
+  "Hammer curl",
+  "Preacher curl",
+  "Barbell curl",
+  "Incline dumbbell curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "isolation",
+  "cable",
+  "one arm",
+  "strength",
+  "upper arms",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

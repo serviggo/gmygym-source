@@ -1,0 +1,270 @@
+<title>gmygym Brand Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400..700&display=swap">
+<style>
+/* Layout: one reading column of specimen sheets; each section is a labelled row, specimens sit on fixed brand grounds. */
+:root {
+  --ink-900:#0E1330; --ink-800:#171D42; --ink-700:#232A58;
+  --cobalt-600:#2238D6; --cobalt-500:#2F4BFF; --cobalt-300:#8E9DFF; --cobalt-100:#E3E7FF;
+  --coral-600:#F0492B; --coral-500:#FF6A52; --coral-300:#FFA898; --coral-100:#FFE4DE;
+  --mist-50:#F4F6FB; --mist-100:#E9EDF6; --mist-300:#C5CCDD; --slate-500:#6B7391; --slate-300:#9AA3C4;
+  --mint-500:#1FB57A; --amber-500:#F5A524; --rose-600:#D92D5B; --white:#FFFFFF;
+  --bg:#F4F6FB; --surface:#FFFFFF; --surface-2:#E9EDF6; --line:#DCE1EE;
+  --text:#0E1330; --text-muted:#5D6585;
+  --brand:#2F4BFF; --brand-soft:#E3E7FF; --on-brand:#FFFFFF;
+  --active:#F0492B; --active-soft:#FFE4DE; --success:#12875A;
+  --muscle-stabilizer:#FFD3CA; --muscle-rest:#C5CCDD;
+  --font-display:"Archivo","Arial Black",system-ui,sans-serif;
+  --font-body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-data:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg:#0E1330; --surface:#171D42; --surface-2:#232A58; --line:#2C3466;
+    --text:#F4F6FB; --text-muted:#9AA3C4;
+    --brand:#5468FF; --brand-soft:#1E2760; --on-brand:#FFFFFF;
+    --active:#FF6A52; --active-soft:#4A2230; --success:#3DD598;
+    --muscle-stabilizer:#7A4A4C; --muscle-rest:#2F376B; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg:#0E1330; --surface:#171D42; --surface-2:#232A58; --line:#2C3466;
+  --text:#F4F6FB; --text-muted:#9AA3C4;
+  --brand:#5468FF; --brand-soft:#1E2760; --on-brand:#FFFFFF;
+  --active:#FF6A52; --active-soft:#4A2230; --success:#3DD598;
+  --muscle-stabilizer:#7A4A4C; --muscle-rest:#2F376B; color-scheme:dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font: 16px/1.55 var(--font-body); padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.page { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font: 800 clamp(2.1rem, 6vw, 3.6rem)/1.02 var(--font-display); font-stretch: 112%; letter-spacing: -0.02em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--active); }
+h2 { font: 800 1.45rem/1.15 var(--font-display); font-stretch: 112%; letter-spacing: -0.01em; }
+h3 { font: 600 0.78rem/1.3 var(--font-body); letter-spacing: 0.09em; text-transform: uppercase; color: var(--text-muted); }
+.lede { max-width: 62ch; color: var(--text-muted); font-size: 1.08rem; }
+.note { max-width: 65ch; color: var(--text-muted); font-size: 0.95rem; }
+.note b, .lede b { color: var(--text); font-weight: 600; }
+code { font: 0.86em var(--font-data); }
+header { display: flex; flex-direction: column; gap: 20px; }
+header .logo svg { height: 44px; width: auto; display: block; }
+.logo-light { display: block; } .logo-dark { display: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .logo-light { display: none; } :root:not([data-theme="light"]) .logo-dark { display: block; } }
+:root[data-theme="dark"] .logo-light { display: none; } :root[data-theme="dark"] .logo-dark { display: block; }
+section { display: flex; flex-direction: column; gap: 20px; }
+.head { display: flex; flex-direction: column; gap: 8px; }
+.grid { display: grid; gap: 14px; }
+.g2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.g4 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
+/* specimen grounds are fixed brand colours on purpose: they show the logo on its real backgrounds */
+.spec { border-radius: 18px; padding: 36px 24px; display: flex; align-items: center; justify-content: center; min-height: 170px; min-width: 0; border: 1px solid var(--line); }
+.spec svg { width: 100%; max-width: 330px; height: auto; }
+.on-light { background: #F4F6FB; } .on-white { background: #FFFFFF; } .on-ink { background: #0E1330; } .on-ink2 { background: #171D42; }
+.on-cobalt { background: #2F4BFF; } .on-coral { background: #FF6A52; }
+.spec.small svg { max-width: 84px; display: block; }
+.icons { gap: 22px; align-items: flex-end; flex-wrap: wrap; }
+.icons figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; font: 0.72rem var(--font-data); color: #6B7391; }
+.icons svg { width: 100%; max-width: none; display: block; }
+.alts { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+.alts figure { margin: 0; display: flex; align-items: center; gap: 12px; font-size: 0.92rem; color: var(--text-muted); }
+.alts svg { width: 56px; height: 56px; flex: none; }
+.sw { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); min-width: 0; }
+.sw i { display: block; height: 76px; }
+.sw div { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 2px; }
+.sw b { font-weight: 600; font-size: 0.92rem; }
+.sw span { font: 0.78rem var(--font-data); color: var(--text-muted); }
+.sw small { font-size: 0.8rem; color: var(--text-muted); line-height: 1.35; }
+.scale { display: grid; grid-template-columns: repeat(4, 1fr); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+.scale div { padding: 14px 10px 12px; min-width: 0; font-size: 0.82rem; font-weight: 600; color: #0E1330; display: flex; flex-direction: column; gap: 2px; }
+.scale span { font: 400 0.72rem var(--font-data); opacity: 0.8; }
+.type { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.t-display { font: 800 clamp(1.7rem, 5vw, 2.6rem)/1.05 var(--font-display); font-stretch: 112%; letter-spacing: -0.02em; }
+.t-body { font-size: 1.02rem; max-width: 60ch; }
+.t-data { font: 500 1.5rem/1.2 var(--font-data); font-variant-numeric: tabular-nums; }
+.t-data small { font-size: 0.6em; color: var(--text-muted); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.card .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.card .name { font: 800 1.3rem/1.1 var(--font-display); font-stretch: 112%; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font-size: 0.82rem; font-weight: 600; padding: 5px 11px; border-radius: 999px; background: var(--surface-2); color: var(--text); display: inline-flex; align-items: center; gap: 7px; }
+.chip::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--dot); }
+.sets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.set { border-radius: 12px; padding: 10px 6px; text-align: center; background: var(--surface-2); font: 500 0.95rem var(--font-data); font-variant-numeric: tabular-nums; }
+.set small { display: block; font: 600 0.66rem var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+.set.done { background: var(--brand-soft); } .set.now { background: var(--active-soft); outline: 2px solid var(--active); }
+.btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn { font: 600 0.98rem var(--font-body); padding: 12px 20px; border-radius: 14px; border: 1.5px solid transparent; cursor: pointer; }
+.btn.primary { background: var(--brand); color: var(--on-brand); } .btn.ghost { background: transparent; color: var(--text); border-color: var(--line); }
+.btn:focus-visible { outline: 3px solid var(--cobalt-300); outline-offset: 2px; }
+.voice { display: grid; gap: 10px; }
+.voice p { font-size: 1.05rem; } .voice p b { font-family: var(--font-display); font-stretch: 112%; font-weight: 800; }
+ul.files { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+ul.files li { display: flex; gap: 14px; flex-wrap: wrap; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 0.93rem; }
+ul.files code { flex: 0 0 min(100%, 280px); color: var(--text); overflow-wrap: anywhere; }
+ul.files span { color: var(--text-muted); flex: 1 1 240px; min-width: 0; }
+/* motion: the loading animations (motion.py) take the text colour; --ground cuts the gaps */
+.on-cobalt { --ground: #2F4BFF; } .on-ink { --ground: #0E1330; } .on-light { --ground: #F4F6FB; }
+.moves { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.move { margin: 0; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.move .spec { aspect-ratio: 1 / 1; min-height: 0; padding: 22px; color: #FFFFFF; }
+.move .spec.on-light { color: #2F4BFF; }
+.move .spec svg { max-width: 220px; color: inherit; }
+.move figcaption { display: flex; flex-direction: column; gap: 2px; font-size: 0.92rem; color: var(--text-muted); }
+.move figcaption b { color: var(--text); font-weight: 600; }
+.move .spec.mini { flex-direction: column; gap: 20px; }
+.move .spec.mini svg { width: 3em; max-width: none; flex: none; }
+.mini .btn { display: inline-flex; align-items: center; gap: 10px; }
+.mini .row { display: inline-flex; align-items: center; gap: 8px; color: #6B7391; font-size: 0.92rem; }
+</style>
+
+<div class="page">
+<header>
+  <div class="logo"><span class="logo-light">{{svg:lockup-on-light}}</span><span class="logo-dark">{{svg:lockup-on-dark}}</span></div>
+  <h1>Say it like <em>Jimmy</em> Gym. See the muscle, do the rep.</h1>
+  <p class="lede">Brand board for <b>gmygym.com</b>. The identity rests on one idea taken from the product: the body is drawn in calm blue and ink, and <b>coral marks whatever is working</b>. The same rule colours the logo, the 3D anatomy and the interface.</p>
+</header>
+
+<section>
+  <div class="head"><h2>Logo</h2><p class="note">The mark is a kettlebell made of two G's. The second G is turned half round, and their crossbars meet across the bell as a bolt; the upper G carries the handle. The wordmark is always lowercase and one word, with <b>gmy</b> picked out in coral, so it reads in two halves, gmy gym, said like Jimmy Gym. The coral G is gmy, the white one gym.</p></div>
+  <div class="grid g2">
+    <div class="spec on-light">{{svg:lockup-on-light}}</div>
+    <div class="spec on-ink">{{svg:lockup-on-dark}}</div>
+    <div class="spec on-white">{{svg:lockup-domain-on-light}}</div>
+    <div class="spec on-ink2">{{svg:lockup-domain-on-dark}}</div>
+  </div>
+  <h3>App icon and small sizes</h3>
+  <div class="spec on-light icons">
+    <figure><span style="width:120px;display:block">{{svg:app-icon}}</span>120 px</figure>
+    <figure><span style="width:60px;display:block">{{svg:app-icon}}</span>60 px</figure>
+    <figure><span style="width:32px;display:block">{{svg:app-icon}}</span>32 px</figure>
+    <figure><span style="width:16px;display:block">{{svg:app-icon}}</span>16 px</figure>
+  </div>
+  <h3>Mark without the tile</h3>
+  <div class="grid g4">
+    <div class="spec small on-white">{{svg:mark-color}}</div>
+    <div class="spec small on-light">{{svg:mark-ink}}</div>
+    <div class="spec small on-cobalt">{{svg:mark-white}}</div>
+    <div class="spec small on-coral">{{svg:mark-white}}</div>
+  </div>
+  <p class="note">Keep clear space around the logo equal to the thickness of the kettlebell's handle. Smallest sizes: 16 px for the icon, 90 px wide for the full lockup. Do not recolour <b>gmy</b>, stretch the mark, or set the name in capitals.</p>
+  <h3>Two other marks drawn and set aside</h3>
+  <div class="alts">
+    <figure><svg viewBox="0 0 96 96" role="img" aria-label="Two g mark"><rect width="96" height="96" rx="22" fill="#2F4BFF"/><g transform="translate(29 44) skewX(-10) translate(-29 -44)"><circle cx="29" cy="44" r="12.5" stroke="#FF6A52" stroke-width="11" fill="none"/><path d="M41.5 29.5V62.5Q41.5 78.0 29 78.0Q19.62 78.0 15.5 72.0" stroke="#FF6A52" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(66 32) skewX(-10) translate(-66 -32)"><circle cx="66" cy="32" r="12.5" stroke="#2F4BFF" stroke-width="18" fill="none"/><path d="M78.5 17.5V50.5Q78.5 66.0 66 66.0Q56.62 66.0 52.5 60.0" stroke="#2F4BFF" stroke-width="18" fill="none" stroke-linecap="round"/><circle cx="66" cy="32" r="12.5" stroke="#FFFFFF" stroke-width="11" fill="none"/><path d="M78.5 17.5V50.5Q78.5 66.0 66 66.0Q56.62 66.0 52.5 60.0" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Two g's, the second one lifting: lively, but nothing in it says gym.</figure>
+    <figure><svg viewBox="0 0 96 96" role="img" aria-label="Kettlebell g mark"><rect width="96" height="96" rx="22" fill="#2F4BFF"/><path d="M36 11H60Q75 11 75 26V35Q75 50 60 50H36Q21 50 21 35V26Q21 11 36 11ZM40 21Q32 21 32 29V29Q32 37 40 37H56Q64 37 64 29V29Q64 21 56 21Z" fill="#FFFFFF" fill-rule="evenodd"/><path d="M48 34C66 34 80 47 80 63C80 71 77 78 72 84H24C19 78 16 71 16 63C16 47 30 34 48 34Z" fill="#FFFFFF"/><g transform="translate(34.27 69.50) scale(0.03)"><path d="M152.56 200.72Q114.87 200.72 82.28 185.79Q49.69 170.86 30.00 142.42Q10.32 113.98 10.32 74.67Q10.32 33.09 37.04 3.35Q63.76 -26.37 102.39 -40.94Q74.49 -56.27 59.87 -80.00Q45.25 -103.73 45.25 -132.39Q45.25 -173.74 74.74 -202.77Q104.22 -231.81 148.98 -239.66Q110.57 -261.65 86.54 -295.14Q62.51 -328.62 62.51 -368.82Q62.51 -431.42 98.08 -468.75Q133.64 -506.08 197.58 -522.69Q261.52 -539.30 345.86 -539.30Q377.42 -539.30 404.29 -536.64Q431.16 -533.98 454.04 -528.61Q499.13 -552.65 517.95 -579.05Q536.78 -605.45 538.11 -621.92H694.46Q694.24 -582.35 678.73 -554.81Q663.23 -527.26 634.64 -509.93Q606.06 -492.59 566.01 -483.28Q595.88 -461.72 612.24 -432.32Q628.61 -402.93 628.61 -367.80Q628.61 -309.10 597.57 -271.25Q566.53 -233.39 511.25 -215.10Q455.97 -196.80 382.54 -196.80H278.24Q248.42 -196.80 234.31 -188.01Q220.19 -179.23 220.19 -164.20Q220.19 -149.89 232.98 -140.10Q245.77 -130.32 278.39 -130.32H529.47Q610.13 -130.32 651.51 -85.72Q692.90 -41.12 692.90 28.01Q692.90 80.08 664.77 118.86Q636.65 157.63 589.81 179.17Q542.97 200.72 486.00 200.72ZM237.13 98.25H460.88Q477.05 98.25 489.97 92.02Q502.90 85.79 510.47 73.84Q518.05 61.89 518.05 46.46Q518.05 22.09 501.87 8.87Q485.70 -4.34 462.78 -4.34H238.23Q214.66 -4.34 198.76 8.84Q182.87 22.04 182.87 45.69Q182.87 69.35 198.32 83.80Q213.76 98.25 237.13 98.25ZM345.80 -295.60Q398.44 -295.60 427.30 -313.13Q456.16 -330.67 456.16 -368.06Q456.16 -405.45 427.30 -422.97Q398.44 -440.50 345.80 -440.50Q294.55 -440.50 265.27 -422.97Q235.99 -405.45 235.99 -368.06Q235.99 -343.12 248.82 -326.85Q261.65 -310.58 286.23 -303.09Q310.80 -295.60 345.80 -295.60Z" fill="#FF6A52"/></g></svg>A kettlebell with the g on its bell: clear, but the letter is only printed on it.</figure>
+  </div>
+</section>
+
+<section>
+  <div class="head"><h2>Colour</h2><p class="note">Cobalt is the brand and every control you can press. Coral is reserved for effort: the working muscle, the current set, a record. Ink and mist are the two grounds.</p></div>
+  <div class="grid g4">
+    <div class="sw"><i style="background:#2F4BFF"></i><div><b>Cobalt</b><span>#2F4BFF</span><small>Brand, buttons, links</small></div></div>
+    <div class="sw"><i style="background:#FF6A52"></i><div><b>Coral</b><span>#FF6A52</span><small>Working muscle, current set</small></div></div>
+    <div class="sw"><i style="background:#0E1330"></i><div><b>Ink</b><span>#0E1330</span><small>Text, dark ground</small></div></div>
+    <div class="sw"><i style="background:#F4F6FB"></i><div><b>Mist</b><span>#F4F6FB</span><small>Light ground</small></div></div>
+    <div class="sw"><i style="background:#2238D6"></i><div><b>Cobalt 600</b><span>#2238D6</span><small>Pressed, hover</small></div></div>
+    <div class="sw"><i style="background:#8E9DFF"></i><div><b>Cobalt 300</b><span>#8E9DFF</span><small>Links on dark, focus ring</small></div></div>
+    <div class="sw"><i style="background:#F0492B"></i><div><b>Coral 600</b><span>#F0492B</span><small>Coral text on light</small></div></div>
+    <div class="sw"><i style="background:#6B7391"></i><div><b>Slate</b><span>#6B7391</span><small>Secondary text</small></div></div>
+    <div class="sw"><i style="background:#1FB57A"></i><div><b>Mint</b><span>#1FB57A</span><small>Done, recovered</small></div></div>
+    <div class="sw"><i style="background:#F5A524"></i><div><b>Amber</b><span>#F5A524</span><small>Caution, near limit</small></div></div>
+    <div class="sw"><i style="background:#D92D5B"></i><div><b>Rose</b><span>#D92D5B</span><small>Error, pain flag</small></div></div>
+    <div class="sw"><i style="background:#171D42"></i><div><b>Ink 800</b><span>#171D42</span><small>Cards on dark</small></div></div>
+  </div>
+  <h3>Muscle activation scale</h3>
+  <div class="scale">
+    <div style="background:#FF6A52">Primary mover<span>#FF6A52</span></div>
+    <div style="background:#FFA898">Secondary<span>#FFA898</span></div>
+    <div style="background:#FFD3CA">Stabiliser<span>#FFD3CA</span></div>
+    <div style="background:#C5CCDD">At rest<span>#C5CCDD</span></div>
+  </div>
+  <p class="note">This scale is what the 3D body uses. In a squat the quadriceps take the first step, glutes and adductors the second, the spinal erectors the third, and everything else stays at rest.</p>
+</section>
+
+<section>
+  <div class="head"><h2>Type</h2><p class="note">Three faces, all free on Google Fonts.</p></div>
+  <div class="grid">
+    <div class="type"><h3>Display: Archivo, width 112, weight 800</h3><p class="t-display">Leg day, without the guesswork.</p></div>
+    <div class="type"><h3>Text: Instrument Sans</h3><p class="t-body">Keep your chest up and push the floor away. The bar should travel in a straight line over the middle of your foot from the bottom of the squat to lockout.</p></div>
+    <div class="type"><h3>Numbers: JetBrains Mono</h3><p class="t-data">4 × 8 <small>reps</small> &nbsp;82.5 <small>kg</small> &nbsp;01:30 <small>rest</small></p></div>
+  </div>
+</section>
+
+<section>
+  <div class="head"><h2>In use</h2><p class="note">A sample workout card built only from the tokens. Example data.</p></div>
+  <div class="grid g2">
+    <div class="card">
+      <div class="row"><span class="name">Barbell back squat</span><span class="t-data" style="font-size:1rem">82.5 kg</span></div>
+      <div class="chips">
+        <span class="chip" style="--dot:#FF6A52">Quadriceps</span>
+        <span class="chip" style="--dot:#FFA898">Glutes</span>
+        <span class="chip" style="--dot:#FFA898">Adductors</span>
+        <span class="chip" style="--dot:var(--muscle-stabilizer)">Erectors</span>
+      </div>
+      <div class="sets">
+        <div class="set done"><small>Set 1</small>8</div>
+        <div class="set done"><small>Set 2</small>8</div>
+        <div class="set now"><small>Set 3</small>5/8</div>
+        <div class="set"><small>Set 4</small>8</div>
+      </div>
+      <div class="btns"><button class="btn primary" id="btn-log" type="button">Log set</button><button class="btn ghost" id="btn-form" type="button">Watch form</button></div>
+    </div>
+    <div class="card voice">
+      <h3>Voice</h3>
+      <p><b>Say what to do.</b> "Push the floor away", not "optimise your concentric phase".</p>
+      <p><b>Name the muscle.</b> The app shows anatomy, so the words do too.</p>
+      <p><b>Count, don't cheer.</b> "3 of 4 sets done" beats "You're crushing it!".</p>
+      <h3 style="margin-top:8px">Taglines</h3>
+      <p>See the muscle. Do the rep.</p>
+      <p>Say it like Jimmy Gym.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="head"><h2>Company</h2><p class="note"><b>gmygym is a serviggo product.</b> gmygym is the brand people see and use. serviggo is the company that makes it and stands behind it, and it signs the app, the website, the stores and every invoice.</p></div>
+  <div class="grid g2">
+    <div class="card voice">
+      <h3>Saying who makes it</h3>
+      <p><b>gmygym is a serviggo product.</b> The full line, for an About page or a footer.</p>
+      <p><b>gmygym by serviggo</b> Where space is short: a store listing, a slide, a press mention.</p>
+      <p>Both names are lowercase. The legal name, <b>serviggo Inc.</b>, goes only with the address, on invoices and in legal text. gmygym always comes first; serviggo's name is never set larger than gmygym's.</p>
+    </div>
+    <div class="card voice">
+      <h3>Company details</h3>
+      <p>serviggo Inc.<br>213 N Market Street<br>Wilmington, DE 19801, US</p>
+      <p><a href="mailto:support@serviggo.com" style="color:var(--brand)">support@serviggo.com</a><br><span class="note">Support, press and partnerships.</span></p>
+      <h3 style="margin-top:8px">Built on openGym</h3>
+      <p class="note">gmygym is built on openGym, free software under the AGPL v3. That credit and a link to the source stay in the app and on the website.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="head"><h2>Motion</h2><p class="note">Loading animations are made from the mark's own parts. Coral keeps its meaning: it is the bar, the plates and the working muscle, never the floor. Every move is a controlled rep, eased in and out with a short hold at each end. Nothing bounces.</p></div>
+  <div class="grid moves">
+    <figure class="move"><div class="spec on-cobalt">{{svg:motion/press}}</div><figcaption><b>The kettlebell lifts</b>Start screen. The two G's slide together along the bolt, then the kettlebell does its reps.</figcaption></figure>
+    <figure class="move"><div class="spec on-ink">{{svg:motion/pushup}}</div><figcaption><b>Push-ups</b>Waits of a few seconds, like the coach writing a plan. The arms do the work, so they are coral.</figcaption></figure>
+    <figure class="move"><div class="spec on-light">{{svg:motion/squat}}</div><figcaption><b>Back squat</b>The same longer waits, taking turns with the others. The plate stays over the middle of the foot.</figcaption></figure>
+    <figure class="move"><div class="spec on-cobalt">{{svg:motion/pullup}}</div><figcaption><b>Pull-ups</b>Syncing, and pull to refresh, where the figure can follow your finger.</figcaption></figure>
+    <figure class="move"><div class="spec on-ink">{{svg:motion/plates}}</div><figcaption><b>Loading the bar</b>Waits with a real percentage, like a download. A pair of plates for each quarter, one lift at the end.</figcaption></figure>
+    <figure class="move"><div class="spec on-light mini"><button class="btn primary" id="btn-saving" type="button">{{svg:motion/mini-reps}}Saving</button><span class="row">{{svg:motion/mini-reps}}Syncing your workouts</span></div><figcaption><b>Mini reps</b>Buttons while they save, the coach's typing dots, a row that is syncing. Takes the text colour.</figcaption></figure>
+  </div>
+  <p class="note">With reduced motion turned on, each one holds a still pose. In the app the start screen builds the kettlebell once and then keeps lifting, and each pair of plates is a real quarter of the download. The files loop so the whole idea can be seen.</p>
+</section>
+
+<section>
+  <div class="head"><h2>Files</h2><p class="note">Everything is in the project under <code>brand/</code>.</p></div>
+  <ul class="files">
+    <li><code>logo/lockup-on-light.svg, -on-dark.svg</code><span>Icon and wordmark together, the default logo.</span></li>
+    <li><code>logo/lockup-domain-on-*.svg</code><span>The same with .com, for the website and marketing.</span></li>
+    <li><code>logo/wordmark-on-*.svg</code><span>Name only.</span></li>
+    <li><code>logo/app-icon.svg, app-icon-maskable.svg, favicon.svg</code><span>Icon for stores, home screens and the browser tab.</span></li>
+    <li><code>logo/mark-color.svg, mark-ink.svg, mark-white.svg</code><span>The kettlebell without its tile.</span></li>
+    <li><code>png/</code><span>Icons at 512, 192, 180 and 32 px, lockups, and the 1200 × 630 link preview image.</span></li>
+    <li><code>motion/*.svg</code><span>The loading animations, as animated SVG with the CSS inside and no script. The figure takes the text colour; set <code>--ground</code> to the colour behind it.</span></li>
+    <li><code>tokens.css</code><span>Colours, fonts, radii and the muscle scale as CSS variables, light and dark.</span></li>
+    <li><code>src/build_brand.py</code><span>Regenerates every file above from one definition. <code>src/build_glyphs.py</code> outlines the letters it uses from Archivo.</span></li>
+  </ul>
+</section>
+</div>

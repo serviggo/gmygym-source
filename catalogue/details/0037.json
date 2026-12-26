@@ -1,0 +1,192 @@
+{
+ "id": "0037",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_decline_wide_grip_pullover_0037",
+ "name": "Barbell decline wide-grip pullover",
+ "aliases": [
+  "Decline barbell pullover",
+  "Wide-grip decline pullover",
+  "Decline straight-arm barbell pullover"
+ ],
+ "summary": "A straight-arm barbell pullover performed on a decline bench that trains the lats through shoulder extension while stretching the chest.",
+ "description": "You lie head-down on a decline bench and move a barbell held with a wide grip from above the chest, back over the head and then return it. The arms stay mostly straight, so the lats do most of the work, with the chest and triceps helping. It suits lifters who want a deep stretch and lat work with a wide range of motion, but the head-down position and overhead loading need a controlled pace and a spotter or safe setup.",
+ "instructions": [
+  "Set a decline bench so your head sits lower than your hips, and secure your feet under the pads.",
+  "Hold the barbell with a wide overhand grip and press it straight above your chest with arms extended.",
+  "Keep your elbows nearly straight and lower the bar in an arc behind your head until you feel a stretch in your lats and chest.",
+  "Pause briefly at the bottom without letting the bar drop onto your head.",
+  "Pull the bar back up along the same arc to the starting position over your chest.",
+  "Repeat for the planned number of reps, then lift the bar off the bench by pressing it back to your chest with help from a spotter."
+ ],
+ "cues": [
+  "Keep a slight bend in the elbows throughout",
+  "Lead with your chest and pull the bar down the same arc",
+  "Squeeze the lats to bring the bar back over the chest"
+ ],
+ "common_mistakes": [
+  "Bending the elbows into a press so the triceps take over",
+  "Lowering the bar too far, which strains the shoulders",
+  "Letting the bar drift away from the line of the chest",
+  "Arching the lower back excessively on the decline"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "pecs",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Large back muscles under the armpits"
+  ],
+  "secondary": [
+   "Chest muscles",
+   "Back of the upper arms"
+  ],
+  "stabilizers": [
+   "Deep shoulder cuff muscles",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "chest",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbells, dumbbells, bar bells)",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the cost. A heavier bar or slower lowering raises it. The decline angle adds stretch but does not change the MET much.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.223,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.384,
+   "per_minute": 5.13
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability, rotator cuff injury or recent shoulder surgery",
+   "Elbow or wrist pain under load",
+   "Neck or upper back problems that make lying with the head below the hips uncomfortable",
+   "Uncontrolled high blood pressure or a history of heart problems",
+   "Beginners without a supervised shoulder mobility base"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light weight first and build up slowly, since the bar sits behind the head where control is hardest.",
+   "Secure your feet and use a bench that does not slide or tip.",
+   "Lower the bar only as far as your shoulders allow without pain or the lower back arching off the bench.",
+   "Keep the movement slow and controlled with no bouncing at the bottom.",
+   "Use collars and have a spotter ready to take the bar if you lose control.",
+   "Never let the bar drop toward your head or face; if it gets away, let it go to the side."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the tempo.",
+  "Increase the lowering time to 4 or 5 seconds.",
+  "Add a longer pause at the stretched position.",
+  "Use a slightly steeper decline as mobility allows."
+ ],
+ "regressions": [
+  "Dumbbell pullover on a flat bench, holding one dumbbell with both hands.",
+  "Cable straight-arm pulldown with a light load.",
+  "Band straight-arm pulldown while standing.",
+  "Use an empty bar with a shorter range of motion."
+ ],
+ "alternatives": [
+  "Dumbbell pullover",
+  "Cable straight-arm pulldown",
+  "Lat pulldown with a wide grip",
+  "Straight-arm lat pushdown",
+  "Bent-over barbell row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lats",
+  "chest",
+  "triceps",
+  "pullover",
+  "decline",
+  "barbell",
+  "strength",
+  "upper body",
+  "stretch"
+ ],
+ "source": "exercise-library"
+}

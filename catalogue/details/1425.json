@@ -1,0 +1,195 @@
+{
+ "id": "1425",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_45_degrees_one_leg_press_1425",
+ "name": "Sled 45 degrees one leg press",
+ "aliases": [
+  "45 degree sled one leg press",
+  "single leg sled press",
+  "one leg leg press"
+ ],
+ "summary": "A single-leg press on a 45 degree sled machine that trains the quads, glutes and hamstrings one leg at a time.",
+ "description": "You push a sled away with one leg while seated on a 45 degree incline machine, then control it back down. Working one leg at a time helps reveal and correct strength differences between sides and builds leg strength with less load on the spine than a squat. It suits lifters who want a machine-supported lower body movement, and can be used by beginners or as an accessory after squats.",
+ "instructions": [
+  "Set the sled to a 45 degree angle and select a light load.",
+  "Sit on the sled with your back flat against the pad and your hands on the handles.",
+  "Place one foot in the centre of the footplate with the knee slightly bent.",
+  "Press through the foot and extend the knee to push the sled away without locking the knee.",
+  "Slowly bend the knee and lower the sled back until the knee is comfortably bent.",
+  "Complete the set on one leg, then switch feet and repeat on the other leg."
+ ],
+ "cues": [
+  "Keep your whole foot on the plate",
+  "Press through the heel and midfoot",
+  "Lower under control, do not let the sled drop",
+  "Keep your lower back pressed into the pad"
+ ],
+ "common_mistakes": [
+  "Locking out the knee hard at the top",
+  "Lifting the hips off the pad or rounding the lower back",
+  "Letting the knee cave inward",
+  "Dropping the sled too fast at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "knee_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "adductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep belly and trunk muscles",
+   "inner thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "leg_press"
+  ],
+  "optional": [],
+  "other": [
+   "sled machine set to 45 degrees"
+  ]
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort (free weight, power lifting, bodybuilding) to vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Count each leg's reps separately. Single-leg work uses a lighter load per leg than a two-leg press, so energy cost per rep is modest. Rest between sets adds little to total burn.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "leg_press",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.099,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.279,
+   "per_minute": 4.93
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent knee, hip or ankle surgery or injury until cleared by a professional",
+   "Knee pain or instability under load",
+   "Lower back problems that worsen when the spine is loaded",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your lower back and hips pressed into the pad throughout, and never let your hips lift off it.",
+   "Do not lock out the knee hard at the top. Stop just short of full extension.",
+   "Keep the knee tracking over the middle of the foot and do not let it cave inward.",
+   "Keep the whole foot on the footplate with the heel down, and push through the midfoot.",
+   "Set the safety stops before loading the sled and lower the weight under control.",
+   "Start with a light load to learn the path and your own range."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same tempo",
+  "Slow the lowering phase further or add a one-second pause at the bottom",
+  "Increase range of motion gradually while staying out of pain",
+  "Hold a light dumbbell in each hand or wear a weight vest for extra load on a stable setup"
+ ],
+ "regressions": [
+  "Use a two-leg leg press with a lighter load",
+  "Reduce the range of motion to a comfortable partial squat depth",
+  "Use a lighter load and slower tempo",
+  "Practise the single-leg pattern first with bodyweight on a stable surface"
+ ],
+ "alternatives": [
+  "Leg press",
+  "Hack squat",
+  "Bulgarian split squat",
+  "Step-up",
+  "Leg extension",
+  "Goblet squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "large",
+  "noise": "moderate"
+ },
+ "tags": [
+  "legs",
+  "quads",
+  "glutes",
+  "hamstrings",
+  "single leg",
+  "machine",
+  "strength",
+  "leg press",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

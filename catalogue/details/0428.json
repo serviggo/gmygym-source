@@ -1,0 +1,183 @@
+{
+ "id": "0428",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_preacher_curl_0428",
+ "name": "Dumbbell standing preacher curl",
+ "aliases": [
+  "Standing preacher curl",
+  "Standing dumbbell preacher curl"
+ ],
+ "summary": "A standing dumbbell curl with the upper arms resting on a preacher pad, which isolates the biceps through a strict range of motion.",
+ "description": "You curl two dumbbells toward your shoulders while your upper arms rest against a preacher pad, so the upper arms stay still and the elbows do the work. The support removes swinging and cheating, which keeps the load on the biceps. It suits anyone building arm size or strength who wants a controlled isolation exercise, and it is best done with moderate weights.",
+ "instructions": [
+  "Stand upright with your feet shoulder-width apart and hold a dumbbell in each hand, palms facing forward.",
+  "Rest the back of your upper arms against the preacher pad, with your elbows slightly bent.",
+  "Exhale and curl both dumbbells up while keeping your upper arms still on the pad.",
+  "Continue lifting until the dumbbells reach about shoulder height and your biceps are fully contracted.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and lower the dumbbells slowly until your arms are nearly straight, then repeat."
+ ],
+ "cues": [
+  "Keep your upper arms glued to the pad",
+  "Squeeze the biceps at the top",
+  "Lower the weight slowly over about three seconds",
+  "Keep your wrists straight"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the pad to swing the weight up",
+  "Dropping the weights quickly on the way down",
+  "Stopping the lowering phase short of full extension",
+  "Leaning back to lift the weight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm (biceps)"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow (brachialis)",
+   "the forearm muscle that helps bend the elbow (brachioradialis)"
+  ],
+  "stabilizers": [
+   "the muscles on the inside of the forearm that grip and steady the wrist"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "preacher_bench"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, free weights (dumbbell), light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises mainly with load and rest time. Slow lowering and the top squeeze add little extra energy but add muscle work. Calories are small per rep at light loads.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.385,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.302,
+   "per_minute": 5.33
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear, including the distal biceps",
+   "Elbow pain or tendinopathy; ask a physiotherapist or doctor first",
+   "Recent elbow or shoulder surgery until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms firmly on the pad and do not swing the weights up.",
+   "Use a lighter load than standing curls. The elbow is fully stretched at the bottom, where the biceps tendon takes the most strain.",
+   "Do not fully lock out or jerk the weights at the bottom of the lowering phase.",
+   "Stop if you feel sharp pain at the front of the elbow or a pop in the arm.",
+   "Keep wrists straight and do not let the dumbbells roll toward the fingers."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Single-arm dumbbell preacher curl",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use a lighter pair of dumbbells",
+  "Reduce the range of motion slightly at the bottom",
+  "Seated dumbbell curl with back support"
+ ],
+ "alternatives": [
+  "Dumbbell incline curl",
+  "Ez bar preacher curl",
+  "Cable preacher curl",
+  "Concentration curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "isolation",
+  "preacher",
+  "dumbbell",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

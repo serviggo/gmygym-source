@@ -1,0 +1,179 @@
+{
+ "id": "2403",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_alternate_biceps_curl_with_arm_blaster_2403",
+ "name": "Dumbbell alternate biceps curl (with arm blaster)",
+ "aliases": [
+  "Alternating dumbbell curl with arm blaster",
+  "Arm blaster alternating dumbbell curl",
+  "Isolated alternating dumbbell curl"
+ ],
+ "summary": "A standing elbow curl done one arm at a time with the upper arm locked in an arm blaster, trains the biceps.",
+ "description": "You curl one dumbbell at a time while the arm blaster keeps your upper arms fixed against your sides. Locking the upper arms in place removes the body's help from the shoulders and back, so the biceps do most of the work. It suits anyone building arm size or strength who wants a strict, isolated curl.",
+ "instructions": [
+  "Stand tall with feet about shoulder-width apart, holding a dumbbell in each hand with palms facing forward.",
+  "Fit the arm blaster around your upper arms so they stay fixed and snug against it.",
+  "Exhale and curl one dumbbell toward your shoulder, keeping the upper arm still.",
+  "Raise the dumbbell until the biceps are fully contracted and the weight is near shoulder level.",
+  "Pause briefly at the top while squeezing the biceps.",
+  "Inhale and lower the dumbbell slowly to the starting position with the elbow straight.",
+  "Repeat with the other arm and keep alternating for the set."
+ ],
+ "cues": [
+  "Keep your upper arms still against the blaster.",
+  "Turn the palm up as you lift.",
+  "Lower the weight slowly, taking about three seconds."
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight.",
+  "Lifting the weight too fast and losing control on the way down.",
+  "Not fully straightening the elbow at the bottom of each rep.",
+  "Letting the upper arm lift out of the blaster."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow",
+   "the forearm muscle that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "the forearm muscles that grip the dumbbell"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "arm_blaster"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight, bench, multiple exercises",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Counted per curl, one arm at a time. Light dumbbells keep this near the low end; heavier loads or fast reps push it toward high. The arm blaster adds no real energy cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.473,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.385,
+   "per_minute": 5.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current biceps tendon or elbow tendon injury, ask a physiotherapist or doctor first",
+   "Recent distal biceps rupture or surgery until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a weight you can control through the full lowering phase.",
+   "Keep the upper arms locked in the arm blaster; do not swing the torso to lift the weight.",
+   "Let the wrists stay neutral and avoid bending them back at the top.",
+   "Stop and reduce load if the elbow or the front of the biceps hurts rather than just burns."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Add a longer pause at the top of each curl."
+ ],
+ "regressions": [
+  "Use lighter dumbbells.",
+  "Perform the same curl seated on a bench with the arm supported on the thigh.",
+  "Curl both arms together for a simpler start."
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Seated dumbbell curl",
+  "Cable curl",
+  "Preacher curl with dumbbell"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "isolation",
+  "arm blaster",
+  "dumbbell",
+  "beginner",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

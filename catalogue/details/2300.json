@@ -1,0 +1,180 @@
+{
+ "id": "2300",
+ "schema": "afitapp.movement/1",
+ "slug": "inverted_row_bent_knees_2300",
+ "name": "Inverted row bent knees",
+ "aliases": [
+  "Bodyweight bar row",
+  "Australian pull-up bent knees",
+  "Reverse row bent knees"
+ ],
+ "summary": "A bodyweight horizontal pull performed under a fixed bar with the knees bent, training the upper back and biceps.",
+ "description": "You hang under a bar set at waist height with your heels on the floor and your knees bent, then pull your chest toward the bar. Bending the knees shortens the lever and makes the row easier than a straight-body version, so it suits beginners and people building pulling strength. It mainly develops the upper back muscles that control shoulder blade position, with the biceps and forearms helping.",
+ "instructions": [
+  "Set a bar at about waist height in a squat rack or on a fixed bar and lie underneath it.",
+  "Grip the bar with an overhand grip, hands slightly wider than shoulder width.",
+  "Walk your heels out so your body is straight from shoulders to heels, with knees bent.",
+  "Squeeze your shoulder blades together and pull your chest up toward the bar.",
+  "Pause briefly at the top with your chest near the bar.",
+  "Lower your body slowly until your arms are fully extended, then repeat."
+ ],
+ "cues": [
+  "Pull your chest to the bar, not your chin",
+  "Drive your elbows down and back",
+  "Keep your body in one straight line from shoulders to heels",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Sagging or piking the hips, which turns the movement into a hip-dominated swing",
+  "Shrugging the shoulders up toward the ears instead of squeezing the shoulder blades",
+  "Pulling with the arms only and not letting the shoulder blades move",
+  "Letting the bar height or foot position change mid-set, which changes the difficulty unevenly"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the mid upper back",
+   "the wide muscles of the back"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the abs",
+   "the buttocks"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": [
+   "fixed bar at waist height"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general (push-ups, sit-ups, pull-ups, jumping jacks, etc.)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight is the load, so cost rises with body weight and with straighter legs or raised feet. Slow lowering and pauses add time under load but little extra energy.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.278
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury until cleared by a professional",
+   "Rotator cuff problems",
+   "Lower back pain that worsens when the body is held in a plank position"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a bar that is fixed and rated to hold your full body weight, such as a squat rack set pins or a sturdy fixed bar. Never use a bar that could move or roll.",
+   "Keep the body in one straight line from heels to head. Do not let the hips sag or pike up.",
+   "Pull with the back, not by jerking with the hips or swinging.",
+   "Lower under control and stop before the shoulders round forward or the elbows flare sharply."
+  ]
+ },
+ "progressions": [
+  "Straight-body inverted row with heels on the ground",
+  "Inverted row with feet elevated on a stable box",
+  "Inverted row with a weight vest or dip belt",
+  "Single-arm inverted row"
+ ],
+ "regressions": [
+  "Inverted row with bent knees and feet flat on the floor",
+  "Inverted row with the bar set higher",
+  "Towel row on a fixed bar, with the body more upright"
+ ],
+ "alternatives": [
+  "suspension_trainer row",
+  "gymnastic_rings row",
+  "seated_row",
+  "lat_pulldown",
+  "dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "inverted row",
+  "bodyweight row",
+  "upper back",
+  "biceps",
+  "beginner",
+  "calisthenics",
+  "back",
+  "pulling"
+ ],
+ "source": "exercise-library"
+}

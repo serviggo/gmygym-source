@@ -1,0 +1,181 @@
+{
+ "id": "0473",
+ "schema": "afitapp.movement/1",
+ "slug": "hanging_pike_0473",
+ "name": "Hanging pike",
+ "aliases": [
+  "Hanging straight leg raise",
+  "Pike raise from hang",
+  "Hanging leg raise to pike"
+ ],
+ "summary": "A hanging core exercise where you lift straight legs in front of you while hanging from a bar, training the abs and hip flexors.",
+ "description": "You hang from a pull-up bar and raise your straight legs in front of your body, folding at the hips until your legs reach about horizontal or a little higher. The movement mainly trains the abdominal muscles, with the hip flexors helping. It suits people who want to build core strength and grip endurance, and it is a step up from knee raises for those with reasonable grip and shoulder health.",
+ "instructions": [
+  "Grip a pull-up bar with both hands, palms facing away from you, and let your arms fully extend.",
+  "Brace your core and keep your legs straight with your feet together.",
+  "Lift your legs forward and up by folding at the hips, keeping your knees straight.",
+  "Raise your legs until they are about level with the floor or slightly above, and pause briefly.",
+  "Lower your legs slowly under control back to the starting position without swinging.",
+  "Repeat for the set, resetting your grip and breathing between reps as needed."
+ ],
+ "cues": [
+  "Pull your ribs down toward your hips as you lift.",
+  "Keep your legs straight and your feet together.",
+  "Lower slowly, resisting the swing.",
+  "Stop the lift when your lower back starts to round or you lose control."
+ ],
+ "common_mistakes": [
+  "Swinging the body to create momentum instead of using the abs.",
+  "Bending the knees heavily, which turns the exercise into a knee raise.",
+  "Lifting the legs above the hips while the lower back arches sharply.",
+  "Dropping the legs quickly on the way down."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "lats",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the abdominal muscles (six-pack muscles)"
+  ],
+  "secondary": [
+   "the hip flexors at the front of the hips and thighs"
+  ],
+  "stabilizers": [
+   "the forearm muscles that grip the bar",
+   "the large back muscles under the arms",
+   "the deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Effort rises with slower lowering and a longer hold at the top. Swinging lowers the real demand, so use strict control.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder pain or instability, or a history of shoulder dislocation",
+   "Lower back pain or disc problems",
+   "Recent hip flexor or groin strain",
+   "Weak grip or grip-related pain",
+   "Anyone unable to hang from a bar with control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing or kip to lift the legs; the movement should come from the abs.",
+   "Keep the shoulders packed down and away from the ears while hanging.",
+   "Lower the legs slowly and stop short of the point where the lower back starts to arch or the shoulders start to strain.",
+   "Use an overhand grip with the palms facing away, as the instructions say, and check the bar is secure before hanging.",
+   "Stop if you feel sharp pain in the shoulders, elbows or lower back."
+  ]
+ },
+ "progressions": [
+  "Hanging pike with straight legs held at the top for longer",
+  "Toes-to-bar",
+  "Hanging pike with a slower lowering phase",
+  "Hanging pike with ankle weights"
+ ],
+ "regressions": [
+  "Hanging knee raise",
+  "Hanging knee raise with a pause at the top",
+  "Lying leg raise",
+  "Reverse crunch"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Toes-to-bar",
+  "Ab wheel rollout",
+  "Lying leg raise",
+  "Captain's chair leg raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "hip flexors",
+  "calisthenics",
+  "bodyweight",
+  "hanging",
+  "core",
+  "pull-up bar",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

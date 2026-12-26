@@ -1,0 +1,181 @@
+{
+ "id": "2399",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_seated_twist_2399",
+ "name": "Cable seated twist",
+ "aliases": [
+  "Seated cable twist",
+  "Seated cable rotation",
+  "Seated cable woodchop"
+ ],
+ "summary": "A seated rotation of the torso against a cable, which trains the obliques and the wider core.",
+ "description": "You sit facing a cable machine and turn your torso against the resistance of the cable, then return to the centre under control. It builds rotational strength through the trunk, which helps with twisting and bracing in sport and daily life. It suits people who want core rotation work with a steady, adjustable load and little stress on the lower back when done with good form.",
+ "instructions": [
+  "Sit on a bench or stable seat beside a cable machine with the handle set at about chest height, feet flat on the floor and knees slightly bent.",
+  "Hold the cable handle with both hands and extend your arms straight in front of your chest.",
+  "Brace your core and keep your hips facing forward as you slowly rotate your upper body toward one side, pulling the handle across your body.",
+  "Pause briefly at the end of the range, keeping control and avoiding any jerk.",
+  "Slowly rotate back through the centre to the starting position.",
+  "Rotate to the other side in the same controlled way, then continue alternating sides for the set."
+ ],
+ "cues": [
+  "Keep your hips square and let your upper body do the turning.",
+  "Move slowly and keep tension on the cable the whole time.",
+  "Exhale as you rotate and keep your ribs down.",
+  "Keep your arms long and your shoulders relaxed."
+ ],
+ "common_mistakes": [
+  "Letting the hips and knees swing around instead of rotating through the torso.",
+  "Using momentum or yanking the cable across the body.",
+  "Rounding the lower back or leaning backward at the end of the turn.",
+  "Letting the cable pull you out of the starting position too quickly on the return."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "spinal_erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles that twist and turn the torso"
+  ],
+  "secondary": [
+   "the front abdominal muscles"
+  ],
+  "stabilizers": [
+   "the deep belly wrap muscle",
+   "the muscles along the spine that keep the back steady"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and slower tempo. Rest between sets adds little to total burn.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.166,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.336,
+   "per_minute": 4.48
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent or current low back pain or disc problems, until cleared by a professional",
+   "Recent abdominal or oblique strain",
+   "Shoulder injury that makes pulling a cable across the body painful"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Rotate from the upper torso with the hips and pelvis kept facing forward.",
+   "Use a light load first to learn the movement and keep the cable path smooth.",
+   "Do not jerk the cable or let it snap back; control both the pull and the return.",
+   "Stop if you feel sharp pain in the lower back or sides."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping clean form.",
+  "Add a 2 second pause at the end of each twist.",
+  "Move to a standing cable woodchop for more balance and total body demand."
+ ],
+ "regressions": [
+  "Seated twist with no load or a very light cable.",
+  "Seated twist with the arms held close to the chest instead of straight out."
+ ],
+ "alternatives": [
+  "Standing cable woodchop",
+  "Pallof press",
+  "Seated dumbbell russian twist",
+  "Ab wheel rollout"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "obliques",
+  "core",
+  "rotation",
+  "cable",
+  "seated",
+  "abs",
+  "waist"
+ ],
+ "source": "exercise-library"
+}

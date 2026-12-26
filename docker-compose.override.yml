@@ -1,0 +1,109 @@
+# gmygym.com (afitapp.online before): build both images from this checkout instead of pulling the stock openGym ones.
+# web gets the gmygym name, icons and colour (frontend/src/lib/brand.js); api gets Sign in with
+# Google (api/google-login.js), switched on by GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET in .env.
+#   docker compose up -d --build
+services:
+  api:
+    image: gmygym-api:local
+    # The page reader (reader/): menus behind QR codes that only show with their scripts (api/menu/).
+    environment:
+      - READER_URL=http://reader:3100
+      - READER_TOKEN=${READER_TOKEN:-}
+      # The AI: Serviggo's Google Cloud only (Vertex AI, project afitapp-online, EU). The key file is
+      # secrets/vertex-live.json (git-ignored, chmod 600); see CLAUDE.md "gmygym's AI".
+      - VERTEX_KEY_FILE=/run/secrets/vertex.json
+      - VERTEX_LOCATION=eu
+      # The coach offers only exercises with a 3D movement, the same set the web server shows (web below).
+      - ANIM3D_SET=${ANIM3D_SET:-approved}
+    volumes:
+      - ./secrets/vertex-live.json:/run/secrets/vertex.json:ro
+    networks: [default, reader]
+    # The shared Postgres and S3 (~/project/postgres, ~/project/s3), through shared-bridge. Without
+    # this file the API uses the db and s3 containers below, which stay as the way back.
+    env_file:
+      - { path: .env.shared, required: false }
+  # A headless browser that opens one public web page for the API. No secrets, no data, no port,
+  # on a network of its own that only the API shares.
+  reader:
+    image: gmygym-reader:local
+    build:
+      context: ./reader
+    restart: unless-stopped
+    environment:
+      - READER_TOKEN=${READER_TOKEN:-}
+    networks: [reader]
+    read_only: true
+    tmpfs: [/tmp]
+    shm_size: 256m
+    mem_limit: 1g
+  web:
+    image: gmygym-web:local
+    build:
+      args:
+        VITE_BRAND: gmygym
+        VITE_OWN_MEDIA: "1"
+
+# afitapp keeps its documents in Postgres and its own media in S3. Both are named only by the
+# environment (.env): DATABASE_URL for the API (api/store.js), S3_* for the uploads of media
+# (scripts/afitapp/s3_sync.sh) and MEDIA_S3_URL for where the web server reads it. The two services
+# below are the local ones; pointing those variables at a managed Postgres and at AWS S3 is all a
+# move takes (docs/dev/STORAGE.md). Neither publishes a port: only this stack talks to them.
+    environment:
+      - MEDIA_S3_URL=${MEDIA_S3_URL:-}
+      # The home page flies through the real-time 3D world (home-3d/); "film" brings the clips back.
+      - HOME_WORLD=${HOME_WORLD:-3d}
+      # The exercises that play in 3D: the ones approved in the exercise library ("all" shows every one, as dev does).
+      - ANIM3D_SET=${ANIM3D_SET:-approved}
+  db:
+    # The old storage, kept only as the way back; the API uses the shared servers.
+    profiles: ["old-storage"]
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=${POSTGRES_USER:-afitapp}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      - POSTGRES_DB=${POSTGRES_DB:-afitapp}
+    volumes:
+      - ./data-db:/var/lib/postgresql/data      # the database — BACK THIS UP with ./data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-afitapp} -d ${POSTGRES_DB:-afitapp}"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+  s3:
+    # The old storage, kept only as the way back; the API uses the shared servers.
+    profiles: ["old-storage"]
+    image: minio/minio:latest
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      - MINIO_ROOT_USER=${S3_ACCESS_KEY_ID:?set S3_ACCESS_KEY_ID in .env}
+      - MINIO_ROOT_PASSWORD=${S3_SECRET_ACCESS_KEY:?set S3_SECRET_ACCESS_KEY in .env}
+    volumes:
+      - ./data-s3:/data
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+  # One-shot: puts catalogue/media-afitapp into the bucket (scripts/afitapp/s3_sync.sh runs it).
+  s3-sync:
+    image: minio/mc:latest
+    profiles: ["tools"]
+    environment:
+      - S3_ENDPOINT=${S3_ENDPOINT:-http://s3:9000}
+      - S3_BUCKET=${S3_BUCKET:-afitapp-media}
+      - S3_ACCESS_KEY_ID=${S3_ACCESS_KEY_ID:-}
+      - S3_SECRET_ACCESS_KEY=${S3_SECRET_ACCESS_KEY:-}
+    volumes:
+      - ./catalogue/media-afitapp:/media:ro
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >-
+        mc alias set dst "$$S3_ENDPOINT" "$$S3_ACCESS_KEY_ID" "$$S3_SECRET_ACCESS_KEY" >/dev/null &&
+        mc mb --ignore-existing dst/"$$S3_BUCKET" &&
+        mc anonymous set download dst/"$$S3_BUCKET"/own &&
+        mc mirror --overwrite --remove /media dst/"$$S3_BUCKET"/own
+
+networks:
+  reader: {}

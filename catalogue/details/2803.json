@@ -1,0 +1,189 @@
+{
+ "id": "2803",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_supported_squat_2803",
+ "name": "Dumbbell supported squat",
+ "aliases": [
+  "Dumbbell squat with support",
+  "Supported dumbbell squat"
+ ],
+ "summary": "A squat held with dumbbells in the hands and a support for balance, training the quads with help from the glutes.",
+ "description": "This is a squat performed while holding a dumbbell in each hand, with a support such as a wall, rack or chair to steady the body. It builds leg strength, mainly in the quads, and works the glutes and hamstrings as the hips drive back up. It suits beginners learning squat depth and anyone who needs balance help while loading the legs.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart, holding a dumbbell in each hand at your sides.",
+  "Place one hand lightly on a stable support such as a wall, squat rack or chair for balance.",
+  "Keep your chest up and core braced, then slowly bend your knees and push your hips back to lower your body.",
+  "Lower until your thighs are parallel to the floor, or only as far as you can comfortably control.",
+  "Pause briefly at the bottom, then push through your heels to stand back up to the start."
+ ],
+ "cues": [
+  "Keep your chest tall",
+  "Push the knees out over the toes",
+  "Drive through the whole foot, especially the heels",
+  "Use the support for balance only, not to pull yourself up"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward",
+  "Rising onto the toes at the bottom",
+  "Leaning heavily on the support",
+  "Rounding the lower back as you descend"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "rectus_abdominis",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "large buttock muscle"
+  ],
+  "secondary": [
+   "back of thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "abdominal muscles",
+   "outer hip muscle"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack",
+   "wall"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weight, body building, vigorous",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Bodyweight-style sets burn less per rep. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.488,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.405,
+   "per_minute": 6.07
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle pain or recent surgery in those joints; ask a physiotherapist or doctor first",
+   "Current or recent low back injury; check with a professional before loading the spine",
+   "Limited ankle mobility, which can force the heels up and the torso forward"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the whole foot, especially the heels, on the floor throughout the rep.",
+   "Keep the back neutral and the chest up; stop the descent if the lower back starts to round.",
+   "Choose a weight you can control on the way down; do not drop into the bottom.",
+   "Hold the dumbbells close to the sides and avoid swinging them."
+  ]
+ },
+ "progressions": [
+  "Goblet squat with a heavier dumbbell held at the chest",
+  "Dumbbell front squat with a heavier load",
+  "Barbell back squat in a squat rack",
+  "Dumbbell squat with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Bodyweight squat to a box or bench",
+  "Dumbbell squat with a lighter weight and a slower tempo",
+  "Partial range squat to a comfortable depth"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Barbell back squat",
+  "Leg press",
+  "Hack squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "glutes",
+  "dumbbell",
+  "legs",
+  "lower body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

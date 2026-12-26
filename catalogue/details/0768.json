@@ -1,0 +1,176 @@
+{
+ "id": "0768",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_single_leg_split_squat_0768",
+ "name": "Smith single leg split squat",
+ "aliases": [
+  "Smith machine rear foot elevated split squat",
+  "Smith machine Bulgarian split squat"
+ ],
+ "summary": "A single-leg squat on a Smith machine with the back foot raised, training the front leg's quads and glutes one side at a time.",
+ "description": "The front foot stays planted while the back foot rests on a bench, and you lower the hips straight down and drive back up. The fixed bar gives hand support for balance, so the work stays on the front leg. It suits people building leg strength and single-leg control, though beginners should use light loads.",
+ "instructions": [
+  "Set a bench behind you and place the Smith bar at a height you can hold comfortably.",
+  "Stand in front of the bench with the bar set at chest height, then place the top of one foot on the bench behind you.",
+  "Hold the Smith bar for balance with both hands.",
+  "Bend the front knee and lower the hips straight down until the front thigh is near parallel with the floor.",
+  "Pause briefly at the bottom, keeping the torso upright.",
+  "Push through the front heel to return to standing, then complete the set and switch legs."
+ ],
+ "cues": [
+  "Keep the front knee tracking over the middle of the foot",
+  "Keep the torso tall and the chest up",
+  "Use the bar for balance, not to pull yourself up",
+  "Drive through the whole front foot"
+ ],
+ "common_mistakes": [
+  "Standing too close to the bench, which pushes the knee too far forward and hurts balance",
+  "Letting the front knee cave inward",
+  "Leaning forward and pulling on the bar instead of driving through the front leg",
+  "Using a load that breaks the control of the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back thigh muscles"
+  ],
+  "stabilizers": [
+   "hip side muscles",
+   "calf muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance (weight) training, free weight or machine, moderate to vigorous effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Counted per leg, so each rep on one side is one rep. Load and tempo raise the cost. Rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.349
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee surgery or ligament injury",
+   "Hip or ankle problems that limit lunge depth",
+   "Balance problems or dizziness",
+   "Pregnancy, unless cleared by a clinician"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use the bar for light support only. Do not hang on it or pull yourself down with it.",
+   "Keep the front knee tracking over the middle of the foot and do not let it cave inward.",
+   "Set the back foot on a stable bench or step at a height where the back knee can lower safely.",
+   "Keep the torso upright and the front heel planted during the push up.",
+   "Start with the bar at a height that lets you stand tall without bending the arms.",
+   "Do not add load until the movement is smooth on both sides."
+  ]
+ },
+ "progressions": [
+  "Hold dumbbells in each hand",
+  "Bulgarian split squat with a rear foot on a bench and no Smith bar",
+  "Increase the load in small steps while keeping the same rep range",
+  "Slow the lowering phase to a 4 second tempo"
+ ],
+ "regressions": [
+  "Hold the Smith bar with both hands for more support",
+  "Shorten the stance and use a shallower range of motion",
+  "Bodyweight split squat with the back foot on the floor",
+  "Reverse lunge with a hand on a fixed support"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Dumbbell split squat",
+  "Reverse lunge",
+  "Step-up onto a bench"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "single leg",
+  "split squat",
+  "quads",
+  "glutes",
+  "smith machine",
+  "unilateral",
+  "lower body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

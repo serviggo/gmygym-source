@@ -1,0 +1,180 @@
+{
+ "id": "0655",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_on_stability_ball_0655",
+ "name": "Push-up (on stability ball)",
+ "aliases": [
+  "Stability ball push-up",
+  "Ball push-up",
+  "Hands-on-ball push-up"
+ ],
+ "summary": "A push-up performed with the hands resting on a stability ball, training the chest, triceps and shoulders while the unstable ball adds demand on the core.",
+ "description": "The hands rest on a stability ball while the feet stay on the floor, so the body lowers and presses as in a standard push-up. The ball is less stable than the floor, which asks the shoulders and core to hold the body steady. It suits people who have built basic push-up strength and want more stabilisation work, but it is harder to control than a floor push-up, so beginners should start with hands on the floor.",
+ "instructions": [
+  "Place the stability ball on the floor and kneel or stand in a plank with your hands on top of the ball, shoulder-width apart.",
+  "Extend your legs straight behind you so that your weight is on your hands and toes.",
+  "Brace your core and keep your body in a straight line from head to heels.",
+  "Bend your elbows and lower your chest towards the ball, keeping your elbows at roughly 45 degrees from your body.",
+  "Pause briefly at the bottom while keeping the ball steady.",
+  "Press through your palms to straighten your arms and return to the start position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep the body in one straight line from head to heels",
+  "Hold the ball steady with even pressure through both palms",
+  "Brace the core before each rep"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Letting the ball roll out from under the hands",
+  "Flaring the elbows out wide"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "serratus"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms",
+   "Front of the shoulders"
+  ],
+  "secondary": [
+   "Muscles along the side of the ribs that help move the shoulder blade"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Side abdominal muscles",
+   "Deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "stability ball"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 4,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, push-ups (standard)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only, no added load. The unstable ball adds balance demand and can raise effort a little above a standard push-up, so the MET is set conservatively. Rest between sets changes total burn but not the per-rep figure.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 7.35,
+   "per_rep": 0.49
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury",
+   "Shoulder pain when pressing or lowering the body",
+   "Unable to hold a straight plank position for the full set",
+   "Late pregnancy or anyone who has been advised to avoid floor pressing"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Make sure the ball is fully inflated and sits still on a non-slip floor before you start.",
+   "Keep the body in one straight line from head to heels. Do not let the hips sag or pike up.",
+   "Keep the ball under the hands at all times. If it rolls away, stop and reset.",
+   "Stop the set if the shoulders or wrists feel sharp pain rather than muscle effort."
+  ]
+ },
+ "progressions": [
+  "Push-up on stability ball with feet raised on a bench",
+  "Push-up on stability ball with a weight vest",
+  "Push-up on stability ball with a slower tempo such as 3-1-1-0",
+  "Push-up on stability ball with one hand moved slightly forward to add a rotational challenge"
+ ],
+ "regressions": [
+  "Incline push-up on stability ball with hands on a higher surface",
+  "Push-up on stability ball from the knees",
+  "Incline push-up with hands on a bench on a flat floor"
+ ],
+ "alternatives": [
+  "Standard push-up on the floor",
+  "Dumbbell bench press",
+  "Chest press machine",
+  "Push-up with hands on a bosu ball"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "push-up",
+  "stability ball",
+  "bodyweight",
+  "core stability",
+  "upper body",
+  "calisthenics",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "3635",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_contralateral_forward_lunge_3635",
+ "name": "Dumbbell contralateral forward lunge",
+ "aliases": [
+  "Opposite arm forward lunge",
+  "Alternating forward dumbbell lunge"
+ ],
+ "summary": "A forward lunge done with a dumbbell in each hand that trains the glutes and legs while challenging balance.",
+ "description": "You step forward on one leg, lower until both knees are bent, then push back to standing and alternate legs. Holding a dumbbell in each hand adds load to the lunge and makes the trunk work to stay upright. It suits people who already have basic bodyweight lunge control and want to build leg and glute strength.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and a dumbbell in each hand at your sides.",
+  "Step forward with your right foot, keeping your torso upright and your core braced.",
+  "Lower your body by bending both knees until your right thigh is about parallel to the floor.",
+  "Push through your right heel to return to the starting position.",
+  "Repeat the movement with your left leg.",
+  "Alternate legs for the set."
+ ],
+ "cues": [
+  "Keep your chest up and back straight.",
+  "Keep the front knee in line with your toes.",
+  "Push through the whole front foot, mainly the heel.",
+  "Control the lowering phase."
+ ],
+ "common_mistakes": [
+  "Letting the front knee cave inward.",
+  "Leaning the torso forward excessively.",
+  "Pushing off the back foot instead of the front leg.",
+  "Taking a step that is too short, which strains the front knee."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large muscle of the buttock",
+   "the front muscles of the thigh"
+  ],
+  "secondary": [
+   "the back muscles of the thigh",
+   "the calf muscles"
+  ],
+  "stabilizers": [
+   "the side hip muscle that keeps the pelvis level",
+   "the deep trunk muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "medium",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), light or moderate effort",
+  "rep_seconds": 7.2,
+  "basis": "per_rep",
+  "notes": "Counted per leg. Heavier dumbbells or a faster pace raise the cost toward the high MET. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.344,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.598,
+   "per_minute": 4.99
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee injury, unless cleared by a professional",
+   "Recent hip or ankle injury",
+   "Balance problems or dizziness",
+   "Low back pain that worsens when standing or stepping"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your torso upright and your back straight throughout.",
+   "Step far enough forward that your front shin stays near vertical and your front knee does not pass well past your toes.",
+   "Lower under control and push through the whole front foot, not just the toes.",
+   "Start with light dumbbells to learn the balance before adding load.",
+   "Hold the dumbbells at your sides and let the arms swing gently in opposition to the legs; do not swing them hard."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells held at the sides",
+  "Walking lunge, moving forward through the set",
+  "Lunge with a short pause at the bottom of each rep",
+  "Deficit lunge standing on a low step or plate",
+  "Barbell front or back lunge on a squat rack"
+ ],
+ "regressions": [
+  "Stationary split squat holding a light dumbbell in each hand",
+  "Reverse lunge, which is easier on the knees for many people",
+  "Lunge while holding a wall or squat rack for balance",
+  "Lunge with bodyweight only"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Reverse lunge",
+  "Step-up",
+  "Goblet squat",
+  "Hip thrust"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lunge",
+  "glutes",
+  "quads",
+  "unilateral",
+  "legs",
+  "dumbbell",
+  "balance",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "0286",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_alternate_side_press_0286",
+ "name": "Dumbbell alternate side press",
+ "aliases": [
+  "Alternating dumbbell shoulder press",
+  "Alternating dumbbell press"
+ ],
+ "summary": "A standing dumbbell press where each arm takes a turn pressing overhead while the other rests at shoulder height, training the shoulders and challenging the core.",
+ "description": "You stand and press one dumbbell overhead while the other stays at shoulder height, then swap sides. Because each arm works alone, the movement builds shoulder strength and control with less total load than a double press, and it asks the trunk to resist side-to-side tipping. It suits lifters who want shoulder strength and balance work, and beginners can use light dumbbells to learn overhead pressing.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand at shoulder height, palms facing forward.",
+  "Brace your core and keep your ribs down so your lower back does not arch.",
+  "Press one dumbbell straight up until the arm is fully extended overhead.",
+  "Lower that dumbbell back to shoulder height while keeping the other dumbbell at shoulder height.",
+  "Press the other dumbbell overhead, then lower it back to shoulder height.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Keep the non-working dumbbell still at shoulder height",
+  "Press in a straight line over the shoulder",
+  "Brace the core to stop the torso from leaning",
+  "Control the lowering phase on each rep"
+ ],
+ "common_mistakes": [
+  "Leaning the torso to the side to get the weight up",
+  "Arching the lower back to finish the press",
+  "Letting the resting dumbbell drift down or forward",
+  "Rushing the reps and losing control of the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the rounded muscles of the shoulder",
+   "the front part of the shoulder muscles"
+  ],
+  "secondary": [
+   "the muscles on the back of the upper arm",
+   "the upper muscles of the back and neck"
+  ],
+  "stabilizers": [
+   "the deep muscles of the trunk",
+   "the small muscles that hold the shoulder joint in place"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weights (barbell, dumbbell, universal weight machine), moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Count each press as one rep. Heavier dumbbells raise the cost toward the high end. Alternating arms means each rep works one shoulder at a time, so the effort is spread across both sides.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.488,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.433,
+   "per_minute": 5.91
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone with a history of shoulder instability should check with a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Brace the core and keep the ribs down so the lower back does not arch as the weight goes up.",
+   "Do not lean the torso to one side to push the dumbbell up; use a weight you can press with a straight, upright body.",
+   "Lower each dumbbell under control back to shoulder height before pressing the other arm.",
+   "Keep the wrists stacked over the elbows and the dumbbell path close to the head.",
+   "Start with a light weight to learn the balance demands of alternating sides."
+  ]
+ },
+ "progressions": [
+  "Seated alternating dumbbell press with a back support to reduce trunk involvement",
+  "Alternating dumbbell press with a pause at the top of each rep",
+  "Half-kneeling alternating dumbbell press to add core demand",
+  "Heavier dumbbells with the same controlled tempo"
+ ],
+ "regressions": [
+  "Seated alternating dumbbell press with a back support",
+  "Lighter dumbbells with slower lowering",
+  "Alternating press with a resistance band anchored under the feet"
+ ],
+ "alternatives": [
+  "Standing dumbbell shoulder press",
+  "Seated dumbbell shoulder press",
+  "Arnold press",
+  "Landmine press",
+  "Dumbbell lateral raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dumbbell",
+  "shoulders",
+  "delts",
+  "alternating",
+  "overhead press",
+  "unilateral",
+  "standing",
+  "core"
+ ],
+ "source": "exercise-library"
+}

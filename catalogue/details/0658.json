@@ -1,0 +1,173 @@
+{
+ "id": "0658",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_wall_v_2_0658",
+ "name": "Push-up (wall) v. 2",
+ "aliases": [
+  "Wall push-up",
+  "Standing wall push-up",
+  "Incline wall push-up"
+ ],
+ "summary": "A standing wall push-up that lowers and presses the body against a wall, a gentle beginner version of the push-up that trains the chest, shoulders and triceps.",
+ "description": "You stand facing a wall and press your hands into it, then bend the elbows to bring the chest toward the wall and push back out. The steep angle of the body makes it much lighter than a floor push-up, so it suits beginners, people building up to full push-ups, or anyone who needs a low-impact pressing option. It builds pressing strength and control through the chest, front shoulders and triceps.",
+ "instructions": [
+  "Stand facing a wall about arm's length away.",
+  "Place your hands on the wall at shoulder height, slightly wider than shoulder-width apart.",
+  "Step your feet back so your body forms a straight line from head to heels, with feet hip-width apart.",
+  "Brace your core and keep your body straight.",
+  "Bend your elbows and lower your chest toward the wall.",
+  "Pause briefly, then press back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Lower under control, elbows at about 45 degrees to the torso",
+  "Push the wall away from you to finish each rep"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or the lower back arch",
+  "Standing too close, so the elbows flare wide",
+  "Dropping the head forward instead of keeping the neck neutral"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "anterior_deltoid",
+   "triceps"
+  ],
+  "secondary": [
+   "serratus"
+  ],
+  "stabilizers": [
+   "abs",
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "front shoulder muscles",
+   "back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "muscles along the side of the ribs that help move the shoulder blade"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "deep core muscles",
+   "muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "wall"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general (e.g., push ups, sit ups, pull ups, jumping jacks)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight is only partly lifted at a wall, so the energy cost is lower than a floor push-up. Slower lowering and longer pauses raise the cost slightly. No added load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury until cleared by a professional",
+   "Wrist pain when bearing weight through the hands"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels and do not let the hips sag or pike.",
+   "Place hands at shoulder height on a stable, non-slip wall surface.",
+   "Keep the elbows at a comfortable angle rather than flaring them wide.",
+   "Stop if you feel sharp pain in the shoulders, elbows or wrists."
+  ]
+ },
+ "progressions": [
+  "Incline push-up with hands on a bench",
+  "Knee push-up on the floor",
+  "Standard floor push-up",
+  "Feet-elevated push-up"
+ ],
+ "regressions": [
+  "Stand closer to the wall to reduce the load further",
+  "Shorten the range of motion by lowering the chest only partway"
+ ],
+ "alternatives": [
+  "Incline push-up on a bench",
+  "Chest press machine",
+  "Dumbbell floor press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "wall push-up",
+  "beginner chest",
+  "chest",
+  "triceps",
+  "shoulders",
+  "calisthenics",
+  "bodyweight",
+  "low impact"
+ ],
+ "source": "exercise-library"
+}

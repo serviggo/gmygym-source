@@ -1,0 +1,183 @@
+{
+ "id": "2333",
+ "schema": "afitapp.movement/1",
+ "slug": "arm_slingers_hanging_straight_legs_2333",
+ "name": "Arm slingers hanging straight legs",
+ "aliases": [
+  "hanging straight leg raise",
+  "hanging leg raise",
+  "straight leg hanging raise"
+ ],
+ "summary": "A bodyweight exercise where you hang from a bar and raise straight legs to train the abs and hip flexors while challenging your grip.",
+ "description": "You hang from a pull-up bar and lift your straight legs in front of you until they reach about parallel to the floor, then lower them with control. The movement mainly trains the lower abs and hip flexors, and the hanging position also works your grip, forearms and shoulders. It suits people who already have solid grip strength and can control their body in a hang, and it is a common step up from bent-knee raises.",
+ "instructions": [
+  "Grip a pull-up bar with your hands about shoulder-width apart and let your body hang with your arms fully extended.",
+  "Brace your core and keep your legs straight and together.",
+  "Lift your legs forward and up until they are about parallel to the floor, keeping them straight.",
+  "Pause briefly at the top without swinging.",
+  "Lower your legs slowly back to the starting position.",
+  "Repeat for the set without letting your body swing."
+ ],
+ "cues": [
+  "Pull your ribs down toward your hips as you lift.",
+  "Keep your legs straight and squeezed together.",
+  "Lower with the same control you used to lift.",
+  "Keep your shoulders packed down away from your ears."
+ ],
+ "common_mistakes": [
+  "Swinging the body to generate momentum instead of using the abs.",
+  "Letting the lower back arch hard at the bottom without bracing.",
+  "Lowering the legs too fast and losing control.",
+  "Stopping well short of parallel, which reduces the work on the abs.",
+  "Hanging on the shoulders with no active grip or shoulder engagement."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "iliopsoas"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "obliques"
+  ],
+  "stabilizers": [
+   "lats",
+   "forearm_flexors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abs muscle that runs down the stomach",
+   "the deep hip muscle that lifts the thigh toward the body"
+  ],
+  "secondary": [
+   "the hip flexor muscles at the front of the hip",
+   "the side abs muscles"
+  ],
+  "stabilizers": [
+   "the large muscles on the sides of the back",
+   "the muscles of the forearm that close the grip",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "forearms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Straight legs make the lever long and the load high. Bodyweight only. Slower lowering and a pause at the top raise the cost per rep. Swinging lowers the effective effort.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 7.35,
+   "per_rep": 0.441
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder instability or rotator cuff injury",
+   "Current lower back pain or disc problems",
+   "Hip flexor strain",
+   "Grip or wrist problems that make hanging unsafe",
+   "Pregnancy without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing. Keep the torso still and lift with the abs.",
+   "Stop if the lower back arches or the legs pull you into a swing.",
+   "Lower under control rather than dropping the legs.",
+   "Keep the shoulders pulled down and back rather than shrugged up to the ears.",
+   "Hang from a bar that is secure and at a safe height so the feet clear the floor."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights",
+  "Slow the lowering to 4 to 5 seconds with a longer pause at the top",
+  "Hold the top position for a set time",
+  "Use a towel or thicker grip to challenge the forearms"
+ ],
+ "regressions": [
+  "Hanging knee raise",
+  "Hanging knee tuck with a bent-knee lift to the chest",
+  "Lying reverse crunch",
+  "Captain's chair knee raise with back support"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Captain's chair leg raise",
+  "Lying leg raise",
+  "Ab wheel rollout"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "hip flexors",
+  "hanging",
+  "grip",
+  "calisthenics",
+  "bodyweight",
+  "pull-up bar",
+  "core"
+ ],
+ "source": "exercise-library"
+}

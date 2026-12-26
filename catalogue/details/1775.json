@@ -1,0 +1,188 @@
+{
+ "id": "1775",
+ "schema": "afitapp.movement/1",
+ "slug": "side_plank_hip_adduction_1775",
+ "name": "Side plank hip adduction",
+ "aliases": [
+  "Side plank leg raise",
+  "Side plank with top leg raise",
+  "Side bridge leg lift"
+ ],
+ "summary": "A side plank hold with the top leg lifted, training the side core and the hip muscles that hold the pelvis level.",
+ "description": "Lie on your side and support your body on one forearm and the outside of your bottom foot while lifting your hips into a straight line. From there, raise the top leg toward the ceiling and lower it with control. The movement builds side core strength and hip stability, and it suits people who want to strengthen the hips and waist without equipment. Keep the range modest if the lower back or shoulder feels strained.",
+ "instructions": [
+  "Lie on your left side with your legs straight and stacked, and place your left forearm on the mat with the elbow under the shoulder.",
+  "Brace your core and lift your hips off the floor so your head, torso and legs form one straight line.",
+  "Hold this position with your feet stacked and your hips level.",
+  "Slowly raise your top leg up toward the ceiling, keeping the knee straight and the hips still.",
+  "Lower the top leg back down with control until it lightly touches the bottom leg.",
+  "Complete the set, lower your hips to the floor, then switch sides."
+ ],
+ "cues": [
+  "Keep your hips up and in one straight line",
+  "Stack your feet and keep the top leg in line with the torso",
+  "Lift the leg from the hip, not by arching the lower back",
+  "Lower the leg slowly rather than letting it drop"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag toward the floor",
+  "Rotating the torso forward or backward as the leg lifts",
+  "Swinging the leg up with momentum",
+  "Lifting the leg too high so the lower back arches"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "hip_abduction",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "side_lying"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "gluteus_medius",
+   "abductors"
+  ],
+  "secondary": [
+   "quadratus_lumborum",
+   "gluteus_maximus",
+   "adductors"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "transversus_abdominis",
+   "rotator_cuff",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles",
+   "the upper outer buttock muscle that lifts the leg sideways",
+   "the outer hip muscles that lift the leg away from the body"
+  ],
+  "secondary": [
+   "the side of the lower back",
+   "the large buttock muscle",
+   "the inner thigh muscles that hold the bottom leg"
+  ],
+  "stabilizers": [
+   "the front abdominal wall muscles",
+   "the deep abdominal corset muscle",
+   "the shoulder cuff muscles",
+   "the muscles along the side of the ribs that hold the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate, general (e.g., push ups, sit ups, pull ups, jumping jacks, lunges)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Each rep is one leg lift and lower, counted per side. Holding the plank between reps adds cost, so harder holds raise the total.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist pain or injury",
+   "Recent groin (adductor) strain or hip injury",
+   "Recent lower back injury or pain",
+   "Pregnancy or a condition that makes lying on the side uncomfortable; ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips lifted and the body in one straight line; do not let the hips sag or rotate forward.",
+   "Lift the top leg with control and do not swing it.",
+   "Keep the neck neutral and look forward rather than down.",
+   "Stop if you feel sharp pain in the groin, hip or shoulder.",
+   "Train both sides equally and start with a shorter hold if the shoulder is loaded for the first time."
+  ]
+ },
+ "progressions": [
+  "Hold the side plank longer before adding leg lifts",
+  "Add a light ankle weight to the top leg",
+  "Use a resistance band loop around the ankles for the leg lift",
+  "Raise the top leg with a short pause at the top",
+  "Perform the plank with the top foot resting on a bench, lifting the leg from there"
+ ],
+ "regressions": [
+  "Perform the side plank on the bottom knee instead of the feet",
+  "Do side lying hip abduction without lifting the hips off the floor",
+  "Hold a shorter side plank with only the leg lift performed slowly",
+  "Do the leg lifts with the hips supported by a partner or a bench"
+ ],
+ "alternatives": [
+  "Side plank",
+  "Side lying hip adduction",
+  "Copenhagen plank",
+  "Standing cable hip adduction",
+  "Side lying hip abduction"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "obliques",
+  "adductors",
+  "inner thigh",
+  "side plank",
+  "bodyweight",
+  "floor",
+  "stability"
+ ],
+ "source": "exercise-library"
+}

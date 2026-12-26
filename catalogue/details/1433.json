@@ -1,0 +1,196 @@
+{
+ "id": "1433",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_front_squat_clean_grip_1433",
+ "name": "Smith front squat (clean grip)",
+ "aliases": [
+  "Smith machine front squat",
+  "Smith clean grip front squat",
+  "Guided front squat"
+ ],
+ "summary": "A front-loaded squat done on a Smith machine, where the bar travels on a fixed vertical path, that mainly trains the quadriceps.",
+ "description": "You hold a barbell across the front of your shoulders on a Smith machine and squat down and back up while the bar moves on its fixed track. The guided path takes the balance work out of the lift, so you can focus on the legs and glutes. It suits people who want a front squat-style quad exercise with a safer, more controlled setup than a free barbell.",
+ "instructions": [
+  "Set the bar on the Smith machine at about shoulder height and load the plates evenly on both sides.",
+  "Stand under the bar with the bar resting on the front of your shoulders, then grip it with a clean grip: hands just outside the shoulders, palms up, elbows high.",
+  "Unhook the bar by turning slightly, step your feet forward, and set your feet about shoulder-width apart with toes slightly turned out.",
+  "Brace your core, keep your chest up and your elbows high, then bend at the hips and knees to lower until your thighs are at or just below parallel.",
+  "Pause briefly, then drive through your mid-foot and heels to stand back up to the start.",
+  "Re-hook the bar on the safety catches and reset before you finish the set."
+ ],
+ "cues": [
+  "Elbows up and forward to keep the bar on your shoulders",
+  "Sit straight down between your hips",
+  "Keep your torso upright and chest tall",
+  "Drive the floor away through the whole foot"
+ ],
+ "common_mistakes": [
+  "Letting the elbows drop so the bar rolls forward",
+  "Leaning forward and rounding the lower back",
+  "Knees caving inward as you stand up",
+  "Going too deep without the control to keep the back neutral",
+  "Stepping under the bar with feet placed too close or too far from the bar's path"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the thighs",
+   "buttocks"
+  ],
+  "secondary": [
+   "back of the thighs",
+   "inner thighs"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "lower back muscles",
+   "calves"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weights, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load, depth and rest between sets change the cost. Heavier sets and short rest raise it toward the high end. The guided bar path lowers the balance demand slightly.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.444,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.42,
+   "per_minute": 6.99
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back pain",
+   "Recent wrist or elbow injury that limits a front rack position",
+   "Uncontrolled high blood pressure",
+   "Anyone new to squatting should learn the movement with a coach first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below the depth you can control, so the bar can be caught if you fail.",
+   "Keep the elbows high and the chest up. If the bar rolls forward, lower the load.",
+   "Set your feet so the knees track over the toes and do not cave inward.",
+   "Do not bounce out of the bottom. Keep the heels down and the back neutral.",
+   "Step out and in with control, and check the bar is locked on the hooks before you start each set."
+  ]
+ },
+ "progressions": [
+  "Pause front squat with a one-second hold at the bottom",
+  "Heavier smith front squat with lower rep ranges",
+  "Barbell front squat in a squat rack with a clean grip",
+  "Front squat with a small heel lift on a weight plate"
+ ],
+ "regressions": [
+  "Smith box squat to a set height",
+  "Goblet squat holding a dumbbell or kettlebell at the chest",
+  "Leg press with feet shoulder-width apart"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Leg press",
+  "Hack squat",
+  "Belt squat",
+  "Bulgarian split squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "glutes",
+  "front squat",
+  "smith machine",
+  "lower body",
+  "strength",
+  "clean grip"
+ ],
+ "source": "exercise-library"
+}

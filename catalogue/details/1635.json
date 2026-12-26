@@ -1,0 +1,187 @@
+{
+ "id": "1635",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_reverse_preacher_curl_1635",
+ "name": "Cable one arm reverse preacher curl",
+ "aliases": [
+  "One arm reverse grip cable preacher curl",
+  "Single arm reverse cable preacher curl",
+  "Reverse grip one arm cable preacher curl"
+ ],
+ "summary": "A single-arm elbow flexion exercise done with an overhand grip on a cable, with the upper arm supported on a preacher pad, that trains the biceps, brachialis and forearms.",
+ "description": "This is a one-arm curl using a reverse (overhand) grip on a low cable, with the upper arm resting on a preacher pad so the shoulder stays fixed and the elbow does the work. The reverse grip shifts more load onto the brachialis and forearm muscles than a standard curl. It suits lifters who want controlled arm work and steady cable tension through the whole range, and it can be scaled by adjusting the weight.",
+ "instructions": [
+  "Set the cable pulley to its lowest position and attach a single handle.",
+  "Stand facing the cable machine with your feet about shoulder-width apart.",
+  "Rest the upper part of your working arm on the preacher pad and grip the handle with an overhand grip.",
+  "Keep your back straight and your core braced throughout the set.",
+  "Curl the handle toward your shoulder by bending the elbow, keeping the upper arm pinned to the pad.",
+  "Pause briefly at the top and squeeze the biceps and forearm.",
+  "Lower the handle slowly until the arm is nearly straight, then complete the reps and switch arms."
+ ],
+ "cues": [
+  "Keep the upper arm pinned to the pad",
+  "Lower slowly for about three seconds",
+  "Keep the wrist firm, not bent",
+  "Squeeze at the top without swinging"
+ ],
+ "common_mistakes": [
+  "Lifting the elbow off the pad to swing the weight up",
+  "Leaning back or rocking the torso to create momentum",
+  "Letting the wrist bend backward under load",
+  "Stopping the lowering phase short of full extension"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearm_extensors"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps (front of upper arm)",
+   "brachialis (muscle under the biceps)"
+  ],
+  "secondary": [
+   "brachioradialis (upper forearm)",
+   "forearm extensors (back of forearm)"
+  ],
+  "stabilizers": [
+   "core (abdominals and lower back)"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "preacher_bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights or machines",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per rep, per arm. Energy cost rises with cable load and tempo. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.385,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.349,
+   "per_minute": 6.16
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current or recent distal biceps tendon injury",
+   "Elbow pain or recent elbow surgery, until cleared by a professional",
+   "Wrist pain that is aggravated by gripping or wrist extension"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm pinned to the pad and do not let the shoulder roll forward to lift the weight.",
+   "Lower the handle slowly to protect the biceps tendon at the bottom of the movement.",
+   "Do not snap or lock out the elbow at the bottom of each rep.",
+   "Choose a weight that lets you keep strict form, since jerking the cable adds stress to the elbow.",
+   "Keep the wrist straight and avoid bending it back during the curl."
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight while keeping strict form",
+  "Lengthen the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use a lighter cable weight and a slower tempo",
+  "Perform the exercise with a light dumbbell seated on the preacher bench"
+ ],
+ "alternatives": [
+  "Reverse barbell curl",
+  "EZ bar reverse curl",
+  "Reverse dumbbell curl",
+  "Hammer curl",
+  "Cable reverse curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "cable",
+  "preacher bench",
+  "reverse grip",
+  "isolation",
+  "arm",
+  "one arm"
+ ],
+ "source": "exercise-library"
+}

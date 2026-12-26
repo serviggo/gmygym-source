@@ -1,0 +1,192 @@
+{
+ "id": "0772",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_standing_behind_head_military_press_0772",
+ "name": "Smith standing behind head military press",
+ "aliases": [
+  "Smith behind the neck press",
+  "Smith machine behind neck press",
+  "Smith standing behind neck press"
+ ],
+ "summary": "A standing overhead press done on a smith machine with the bar lowered behind the head, which trains the shoulders and triceps.",
+ "description": "The bar sits on the machine's track and is pressed overhead from behind the head, with the lifter standing in a stable stance. It builds the shoulder muscles and triceps and uses the fixed bar path for support. Because the bar travels behind the head, it demands good shoulder mobility, so it suits experienced lifters who already press comfortably in front of the head and can keep a stable upper back.",
+ "instructions": [
+  "Set the bar on the smith machine at about shoulder height, and set the safety stops just below the bottom of the movement.",
+  "Stand under the bar with feet shoulder-width apart and knees slightly bent.",
+  "Grip the bar overhand, slightly wider than shoulder width.",
+  "Unhook the bar, step back, and position it behind your head on your upper back and traps.",
+  "Brace your core, keep your chest up, and press the bar straight up until your arms are fully extended overhead.",
+  "Pause briefly at the top, then lower the bar slowly back to the start position.",
+  "Rack the bar on the stops when the set is finished."
+ ],
+ "cues": [
+  "Brace your core before you press",
+  "Keep your chest up and ribs down",
+  "Press the bar in a straight line over your upper back",
+  "Lower under control rather than letting the bar drop"
+ ],
+ "common_mistakes": [
+  "Letting the lower back arch to push the bar up",
+  "Lowering the bar too far behind the head when mobility is limited",
+  "Flaring the elbows out wide and straining the shoulders",
+  "Leaning the head forward to meet the bar instead of keeping the neck neutral",
+  "Using momentum from the knees instead of pressing with the shoulders"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "triceps"
+  ],
+  "secondary": [
+   "upper_traps",
+   "pecs"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles",
+   "back of the upper arm muscles"
+  ],
+  "secondary": [
+   "upper back and neck muscles",
+   "chest muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal and trunk muscles",
+   "shoulder cuff muscles",
+   "buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting (free weight, body building, vigorous effort)",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the cost. Heavier sets and short rests raise it toward the high MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.47,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.436,
+   "per_minute": 7.08
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "neck",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Limited shoulder or thoracic mobility",
+   "Neck or cervical spine problems",
+   "Recent shoulder or elbow surgery",
+   "Anyone who cannot raise the arms fully overhead without pain"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below the bottom of the movement so the bar can be dropped safely.",
+   "Keep the bar path over the upper traps and do not let the head poke forward to meet it.",
+   "Stop if you feel pinching, numbness or pain in the shoulder or neck.",
+   "Most lifters do better with the front press; choose the behind-the-neck version only with good mobility and a professional's guidance.",
+   "Do not arch the lower back to finish the press."
+  ]
+ },
+ "progressions": [
+  "Heavier load for the same reps",
+  "Slower lowering tempo, such as 3 seconds down"
+ ],
+ "regressions": [
+  "Smith machine front overhead press",
+  "Seated dumbbell shoulder press",
+  "Landmine press"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Barbell overhead press",
+  "Landmine press",
+  "Arnold press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "overhead press",
+  "behind the neck",
+  "smith machine",
+  "delts",
+  "triceps",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

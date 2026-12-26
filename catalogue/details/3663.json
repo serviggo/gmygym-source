@@ -1,0 +1,181 @@
+{
+ "id": "3663",
+ "schema": "afitapp.movement/1",
+ "slug": "reverse_plank_with_leg_lift_3663",
+ "name": "Reverse plank with leg lift",
+ "aliases": [
+  "Reverse plank leg raise",
+  "Reverse tabletop leg lift",
+  "Bridge plank leg lift"
+ ],
+ "summary": "A bodyweight reverse plank where you lift one leg at a time, training the abs, glutes and hamstrings while the arms and shoulders hold the body up.",
+ "description": "You hold a reverse plank with your hands and heels on the floor and your body lifted in a straight line, then raise one leg at a time. The hold keeps the trunk rigid while the leg lift works the glutes and hamstrings. It suits people building trunk endurance and posterior chain strength, and it can be made easier by keeping the lifted leg low or harder by holding longer.",
+ "instructions": [
+  "Sit on the floor with your legs straight in front of you and your hands flat behind your hips, fingers pointing toward your feet.",
+  "Press through your hands and feet to lift your hips until your body forms a straight line from shoulders to heels.",
+  "Brace your abs and squeeze your glutes to keep your hips level.",
+  "Lift one leg off the floor, keeping it straight, until it is in line with your body.",
+  "Hold briefly, then lower the leg back down with control.",
+  "Repeat on the other leg and continue alternating for the set."
+ ],
+ "cues": [
+  "Keep your hips up and in one straight line",
+  "Squeeze the glutes as you lift the leg",
+  "Lift from the hip, not by arching the lower back",
+  "Keep the shoulders stacked over the wrists"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag toward the floor",
+  "Arching the lower back as the leg goes up",
+  "Lifting the leg too high and rotating the hips",
+  "Shrugging the shoulders toward the ears"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "erectors",
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "abs",
+   "buttock muscles",
+   "back of the thigh muscles"
+  ],
+  "secondary": [
+   "lower back muscles",
+   "back of the arm muscles",
+   "front of the shoulder muscles"
+  ],
+  "stabilizers": [
+   "side abdominal muscles",
+   "shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "glutes",
+  "legs",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Body weight only. Each leg lift counts as one rep, with a brief hold at the top. Cost rises slightly with longer holds or faster sets.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.233
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Wrist pain or wrist injury, unless you can bear weight on the hands comfortably",
+   "Shoulder injury or pain when bearing weight through the arms overhead or behind the body",
+   "Current low back pain or a recent back injury",
+   "Late pregnancy or any condition that makes lying on the back or holding a plank uncomfortable; ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips lifted and level; do not let them sag toward the floor.",
+   "Lift the leg only as high as you can keep the pelvis steady and the lower back from arching.",
+   "Keep the head in line with the spine and avoid letting it drop back.",
+   "Stop if the wrists or shoulders hurt; switch to the regression instead."
+  ]
+ },
+ "progressions": [
+  "Hold the lifted leg for two to three seconds at the top",
+  "Lift the leg slowly with a longer lowering phase",
+  "Add ankle weights once the form is steady",
+  "Perform a reverse plank hold with a single leg lift and a short pulse at the top"
+ ],
+ "regressions": [
+  "Reverse tabletop hold with bent knees, lifting one foot a few centimetres",
+  "Reverse plank with hips lifted and both feet on the floor, holding for time",
+  "Seated hip raise on the hands with feet flat, then progress to the full reverse plank"
+ ],
+ "alternatives": [
+  "Glute bridge with single-leg extension",
+  "Bird dog",
+  "Dead bug",
+  "Side plank with hip abduction"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "glutes",
+  "hamstrings",
+  "reverse plank",
+  "bodyweight",
+  "posterior chain",
+  "abs"
+ ],
+ "source": "exercise-library"
+}

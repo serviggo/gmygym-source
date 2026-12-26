@@ -1,0 +1,195 @@
+{
+ "id": "0047",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_incline_bench_press_0047",
+ "name": "Barbell incline bench press",
+ "aliases": [
+  "Incline barbell bench press",
+  "Incline bench press",
+  "Incline barbell press"
+ ],
+ "summary": "A pressing movement on an inclined bench that trains the upper chest, front shoulders and triceps.",
+ "description": "You press a loaded barbell up from the chest while lying on a bench set at a moderate incline. The angle shifts more of the work onto the upper part of the chest and the front of the shoulders compared with a flat press. It suits anyone building pressing strength and upper chest size, and it needs a bench that adjusts and a barbell.",
+ "instructions": [
+  "Set the bench to a moderate incline, roughly 30 to 45 degrees, and rack the barbell at chest height.",
+  "Lie back on the bench with your head, upper back and hips in contact with it and your feet flat on the floor.",
+  "Grip the bar with hands slightly wider than shoulder-width, with your wrists stacked over your elbows.",
+  "Unrack the bar and hold it above your upper chest with your arms straight.",
+  "Lower the bar slowly to the upper chest, keeping your elbows at roughly 45 to 60 degrees from your torso.",
+  "Pause briefly on the chest without bouncing, then press the bar back up to full arm extension.",
+  "Rack the bar once the set is complete."
+ ],
+ "cues": [
+  "Drive your feet into the floor to stay tight through the body",
+  "Keep the bar path straight from upper chest to over the shoulders",
+  "Squeeze your shoulder blades together and down throughout the set",
+  "Lower under control for about three seconds"
+ ],
+ "common_mistakes": [
+  "Setting the incline too steep, which turns the press into a shoulder-dominant lift",
+  "Flaring the elbows out to 90 degrees, which stresses the shoulder joint",
+  "Bouncing the bar off the chest instead of pausing with control",
+  "Lifting the hips or butt off the bench to push the weight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "upper_chest",
+   "pecs",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "upper part of the chest",
+   "chest muscles",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "back of the upper arms (triceps)"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles around the shoulder",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weight bench press, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and with rest kept short. A controlled 2 second lowering and a pause at the chest add time under tension but little extra energy cost per rep.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.548,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.525,
+   "per_minute": 8.74
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder pain, rotator cuff injury or shoulder impingement",
+   "Recent shoulder, chest or elbow surgery until cleared by a professional",
+   "Uncontrolled high blood pressure",
+   "Anyone without a spotter or safety bars who plans to lift heavy"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use safety bars or a spotter whenever lifting heavy, and set the bar in the rack at the right height before lying down.",
+   "Keep feet flat on the floor and the back pressed gently into the bench. Do not arch the lower back to lift the bar.",
+   "Lower the bar to the upper chest under control. Do not bounce it off the chest.",
+   "Keep wrists straight over the forearms and elbows at a moderate angle, not flared out wide.",
+   "Use a lower incline angle if the shoulders feel strained. Stop if you feel sharp pain."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping clean form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a 1 to 2 second pause at the chest",
+  "Move to lower reps with heavier load once technique is solid"
+ ],
+ "regressions": [
+  "Incline dumbbell bench press",
+  "Incline chest press machine",
+  "Reduce the incline angle",
+  "Lighter barbell load with a longer rest"
+ ],
+ "alternatives": [
+  "Dumbbell incline bench press",
+  "Smith machine incline bench press",
+  "Incline chest press machine",
+  "Incline push-up with feet on a raised surface"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "front delts",
+  "incline",
+  "barbell",
+  "press",
+  "strength",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

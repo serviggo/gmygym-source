@@ -1,0 +1,185 @@
+{
+ "id": "0158",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_decline_fly_0158",
+ "name": "Cable decline fly",
+ "aliases": [
+  "Low-to-high cable fly",
+  "Decline cable crossover",
+  "Decline cable chest fly"
+ ],
+ "summary": "A cable chest fly done on a decline angle that brings the arms together across the body and trains the chest, with the lower chest emphasised.",
+ "description": "The cable decline fly is an isolation chest movement where the arms sweep out and back in against cable resistance while the torso sits at a downward angle. The decline angle shifts emphasis toward the lower part of the chest. It suits lifters who want controlled chest work with constant tension and gentle loading on the shoulders, and it is best kept at a light to moderate weight with a steady pace.",
+ "instructions": [
+  "Set the cable pulleys to a low position and attach handles, or set the bench to a decline angle with its head end lower than its feet.",
+  "Stand or lie in position between the cables so that the handles sit in line with your lower chest, with your feet firmly planted.",
+  "Hold the handles with palms facing forward and arms extended out to the sides, with a slight bend in the elbows.",
+  "Open the arms out to the sides in a slow, controlled arc until you feel a stretch across the chest.",
+  "Pause briefly at the fully open position.",
+  "Squeeze the chest to bring the handles back together in front of the lower chest, keeping the elbow bend fixed.",
+  "Repeat for the set without letting the weight stack touch down between reps."
+ ],
+ "cues": [
+  "Keep a soft, fixed bend in the elbows throughout",
+  "Lead with the elbows and think of hugging a large tree",
+  "Squeeze the lower chest at the top of each rep",
+  "Lower the weight slowly and under control"
+ ],
+ "common_mistakes": [
+  "Turning the movement into a press by bending and straightening the elbows",
+  "Letting the shoulders roll forward or shrug up toward the ears",
+  "Using too much weight and swinging the torso to finish each rep",
+  "Opening the arms so wide that the shoulders are pushed past a comfortable stretch"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Lower part of the chest"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep core muscles",
+   "Muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_crossover"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Light cable load keeps the cost near the low end. Heavier load, a longer pause at the stretch, or a faster set raises it toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.691,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.485,
+   "per_minute": 7.67
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability or a history of shoulder dislocation",
+   "Current shoulder impingement or rotator cuff injury",
+   "Recent pectoral muscle tear",
+   "Recent chest or shoulder surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a slight bend in the elbows throughout so the load sits on the chest, not the elbow joints.",
+   "Open the arms only as far as you can control. Stop before you feel a stretch or pinch at the front of the shoulder.",
+   "Choose a light load first and let the cable guide the movement. Do not swing the handles.",
+   "Keep your shoulder blades back and down and your chest up. Do not let the torso rock."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping control",
+  "Add a 1 to 2 second pause at the stretched position",
+  "Perform the fly one arm at a time to challenge balance and core control"
+ ],
+ "regressions": [
+  "Reduce the cable load",
+  "Shorten the range of motion and stop short of full stretch",
+  "Use a lighter set with slower reps to build control"
+ ],
+ "alternatives": [
+  "Decline dumbbell fly",
+  "Pec deck fly",
+  "Low cable crossover",
+  "Decline dumbbell press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "lower chest",
+  "cable",
+  "fly",
+  "isolation",
+  "decline",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

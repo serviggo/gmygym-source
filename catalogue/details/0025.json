@@ -1,0 +1,195 @@
+{
+ "id": "0025",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_bench_press_0025",
+ "name": "Barbell bench press",
+ "aliases": [
+  "flat bench press",
+  "bench press"
+ ],
+ "summary": "A flat-bench pressing movement that lowers a barbell to the chest and presses it back up, training the chest, front shoulders and triceps.",
+ "description": "The barbell bench press is the classic horizontal pressing exercise, done lying on a flat bench with a barbell. It builds strength and size in the chest, with the triceps and front shoulders helping. It suits anyone who wants a foundational upper body pressing lift, though beginners should start with light loads and a spotter.",
+ "instructions": [
+  "Lie flat on the bench with your eyes under the bar, feet flat on the floor and back pressed into the bench.",
+  "Grip the bar with hands slightly wider than shoulder-width.",
+  "Unrack the bar and hold it above your chest with arms fully extended.",
+  "Lower the bar slowly to the lower chest while keeping your elbows tucked at a moderate angle.",
+  "Pause briefly when the bar touches your chest.",
+  "Press the bar back up to the starting position by extending your arms.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Pull your shoulder blades back and down into the bench.",
+  "Keep your feet planted and drive through the floor.",
+  "Lower the bar under control to the lower chest.",
+  "Press the bar in a slight arc back over your shoulders."
+ ],
+ "common_mistakes": [
+  "Bouncing the bar off the chest.",
+  "Flaring the elbows out to 90 degrees, which strains the shoulders.",
+  "Lifting the hips or back off the bench.",
+  "Letting the bar drift forward toward the face or down toward the belly.",
+  "Lowering the bar unevenly so one side goes up first."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms (triceps)"
+  ],
+  "secondary": [
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles of the shoulder",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load lifted and falls with longer rest between sets. Lighter, higher-rep sets with short rests sit nearer the low end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.412,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.444,
+   "per_minute": 7.83
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or a history of shoulder impingement or rotator cuff problems, without clearance from a professional",
+   "Recent chest, shoulder or elbow injury or surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone who cannot safely press a bar with a spotter or safety bars nearby"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety bars just below chest height when working heavy, and use a spotter when going to failure.",
+   "Keep feet flat, hips and upper back on the bench, and the bar over the lower chest or nipple line.",
+   "Lower the bar under control to the chest and do not bounce it off the chest.",
+   "Keep wrists stacked straight over the forearms and elbows at roughly 45 to 75 degrees from the torso.",
+   "Re-rack the bar carefully after the set and never try to lift it off the rack with the arms bent."
+  ]
+ },
+ "progressions": [
+  "Add a pause of 1 to 2 seconds on the chest before pressing",
+  "Increase the load in small steps while keeping clean form",
+  "Incline barbell bench press to shift emphasis to the upper chest",
+  "Board or floor press to reduce the range of motion and build lockout strength"
+ ],
+ "regressions": [
+  "Dumbbell bench press",
+  "Machine chest press",
+  "Push-up with hands elevated on a bench"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Incline dumbbell press",
+  "Chest press machine",
+  "Push-up",
+  "Dips on dip bars"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "triceps",
+  "shoulders",
+  "compound",
+  "barbell",
+  "strength",
+  "bench",
+  "horizontal press",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

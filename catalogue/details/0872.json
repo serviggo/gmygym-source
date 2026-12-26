@@ -1,0 +1,169 @@
+{
+ "id": "0872",
+ "schema": "afitapp.movement/1",
+ "slug": "reverse_crunch_0872",
+ "name": "Reverse crunch",
+ "aliases": [
+  "Reverse curl",
+  "Knee-to-chest reverse crunch"
+ ],
+ "summary": "A supine core exercise where the hips curl off the floor toward the chest, training the lower abs.",
+ "description": "The reverse crunch lies on your back with knees bent and feet lifted, then curls the hips up off the floor so the knees move toward the chest. It targets the lower abdominals and helps build control of the pelvis and spine. It suits beginners and intermediate lifters who want core work without equipment, though the hip flexors can take over if the movement is rushed.",
+ "instructions": [
+  "Lie flat on your back on a mat with your arms extended along your sides.",
+  "Bend your knees and lift your feet off the floor so your thighs are roughly perpendicular to the ground.",
+  "Brace your abs and curl your hips off the floor, bringing your knees toward your chest.",
+  "Pause briefly at the top while keeping your lower back in contact with the floor as far as possible.",
+  "Lower your hips slowly back to the starting position without letting your feet drop to the floor.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Think of rolling your pelvis up rather than kicking your legs up",
+  "Keep your shoulders and arms relaxed on the floor",
+  "Exhale as your hips lift"
+ ],
+ "common_mistakes": [
+  "Swinging the legs for momentum",
+  "Lifting only the legs without curling the hips off the floor",
+  "Letting the lower back arch hard at the bottom"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Lower abdominal muscles",
+   "Abs"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hip",
+   "Deep hip flexor muscle"
+  ],
+  "stabilizers": [
+   "Deep corset-like abdominal muscle",
+   "Side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Slower lowering and a pause at the top raise the energy cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems, unless cleared by a professional",
+   "Recent abdominal or hip surgery or hernia, until cleared by a doctor",
+   "Neck problems, as people often pull on the neck during crunches",
+   "Late pregnancy or diastasis recti, without professional advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift the hips with the abs, not by swinging the legs or using momentum.",
+   "Keep the lower back controlled and avoid arching it when lowering.",
+   "Keep the neck relaxed and the shoulders down on the floor.",
+   "Stop if you feel sharp pain in the lower back or hip flexors."
+  ]
+ },
+ "progressions": [
+  "Hanging reverse crunch from a pull up bar",
+  "Reverse crunch on a decline bench",
+  "Reverse crunch with a slow, longer lowering phase and a longer pause at the top"
+ ],
+ "regressions": [
+  "Tucked reverse crunch with the hands pressed under the hips for support",
+  "Smaller range of motion, lifting only the hips a few centimetres off the floor",
+  "Dead bug with the lower back kept on the floor"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Dead bug",
+  "Lying leg raise",
+  "Decline crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "core",
+  "bodyweight",
+  "calisthenics",
+  "beginner",
+  "floor exercise",
+  "reverse crunch"
+ ],
+ "source": "exercise-library"
+}

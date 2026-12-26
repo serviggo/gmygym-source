@@ -1,0 +1,172 @@
+{
+ "id": "0003",
+ "schema": "afitapp.movement/1",
+ "slug": "air_bike_0003",
+ "name": "Air bike",
+ "aliases": [
+  "Bicycle crunch",
+  "Bicycle crunches",
+  "Cycling crunch"
+ ],
+ "summary": "A lying twisting crunch where you bring one elbow toward the opposite knee while the other leg extends, trained in a pedaling rhythm.",
+ "description": "The air bike is a bodyweight floor exercise that alternates a crunch with a rotation of the torso. Each rep brings one elbow toward the opposite knee while the other leg straightens, then the sides switch in a pedaling motion. It builds the front and side abdominal muscles and teaches controlled trunk rotation, and it suits anyone who can lie on the floor and hold a crunch position. Keep the pace controlled, since speed tends to replace control.",
+ "instructions": [
+  "Lie on your back on a mat with your hands lightly behind your head and your elbows out wide.",
+  "Lift your feet off the floor and bend both knees to about 90 degrees over your hips.",
+  "Crunch up and rotate your torso so your right elbow moves toward your left knee while your right leg straightens without touching the floor.",
+  "Return to the start position with control, keeping your lower back in contact with the floor.",
+  "Repeat on the other side, bringing your left elbow toward your right knee while your left leg straightens.",
+  "Continue alternating sides in a steady pedaling rhythm for the set number of reps."
+ ],
+ "cues": [
+  "Lead the twist with your ribs, not your elbows",
+  "Keep your lower back pressed gently into the floor",
+  "Move slowly enough that each side is controlled",
+  "Breathe out as you crunch and rotate"
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands instead of crunching the abs",
+  "Rushing the reps so the legs and torso swing without control",
+  "Letting the lower back lift off the floor at the bottom of each rep",
+  "Keeping the knees fully straight or the feet too low to the floor"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "obliques"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front belly muscles",
+   "the side belly muscles"
+  ],
+  "secondary": [
+   "the muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "the deep belly muscle that wraps around the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, etc.), moderate effort to vigorous effort",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Each rep is one alternating crunch, so count both sides. Faster pedaling pushes the cost toward the vigorous end. Adding a plate or holding a weight on the chest raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.34
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 16,
+  "reps_high": 30,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Neck or lower back pain",
+   "Recent abdominal surgery or abdominal hernia, until cleared by a doctor or physiotherapist",
+   "Hip flexor strain",
+   "Anyone who cannot lie flat or hold the legs up without pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift the shoulder blades only slightly and do not pull on the neck with the hands.",
+   "Keep the lower back gently pressed toward the floor and reduce the range if it arches.",
+   "Move with control rather than speed to protect the neck and lower back.",
+   "Stop if you feel sharp pain in the neck, lower back or hips."
+  ]
+ },
+ "progressions": [
+  "Slow the pedal tempo and pause briefly at each crunch.",
+  "Hold a light plate or medicine ball on the chest.",
+  "Perform on a decline bench for a greater range and load.",
+  "Increase the number of reps per set."
+ ],
+ "regressions": [
+  "Keep the knees more bent and shorten the range, tapping the elbow toward the knee rather than fully crunching.",
+  "Keep the feet on the floor and perform a slow alternating crunch.",
+  "Place the hands lightly beside the head instead of behind it."
+ ],
+ "alternatives": [
+  "Dead bug",
+  "Lying leg raise",
+  "Cable crunch",
+  "Hanging knee raise",
+  "Reverse crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "bodyweight",
+  "floor",
+  "crunch",
+  "bicycle crunch",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

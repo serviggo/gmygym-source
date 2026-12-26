@@ -1,0 +1,196 @@
+{
+ "id": "0292",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_bent_over_row_0292",
+ "name": "Dumbbell one arm bent-over row",
+ "aliases": [
+  "One arm dumbbell row",
+  "Single arm dumbbell row",
+  "Dumbbell bent-over row one arm"
+ ],
+ "summary": "A one-arm row from a hinged stance that pulls a dumbbell towards the hip to train the upper back, one side at a time.",
+ "description": "Stand with one hand on a dumbbell and hinge forward at the hips with a flat back, letting the weight hang under the shoulder. Drive the elbow back and up to bring the dumbbell towards your hip, then lower it under control. It builds upper back and lat strength and balances the muscles on each side of the body, so it suits lifters who want to strengthen pulling and posture.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in one hand, palm facing your body.",
+  "Bend your knees slightly and hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat.",
+  "Let the dumbbell hang straight down with your arm fully extended.",
+  "Pull the dumbbell up towards your hip, keeping your elbow close to your body and squeezing your shoulder blade back.",
+  "Pause briefly at the top, then lower the dumbbell slowly to the starting position.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep your back flat and your chest steady",
+  "Lead with the elbow, not the hand",
+  "Pull towards the hip, not up to the shoulder",
+  "Squeeze the shoulder blade at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back under load",
+  "Twisting the torso to lift the weight",
+  "Shrugging the shoulder up towards the ear",
+  "Jerking the weight up with momentum instead of pulling with the back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Wide back muscles",
+   "Muscles between the shoulder blades",
+   "Middle upper back muscles",
+   "Back of the shoulder"
+  ],
+  "secondary": [
+   "Front of the upper arm",
+   "Forearm muscles"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 3.1,
+  "basis": "per_rep",
+  "notes": "Counted per repetition on each arm. Heavier dumbbell or faster pace raises the cost toward the high MET. Calories roughly double when both sides are done.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.107,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.203,
+   "per_minute": 3.93
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Disc problems or sciatica",
+   "Recent shoulder or elbow injury",
+   "Anyone who cannot hold a neutral spine while hinged forward should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine long and neutral throughout. Do not round the back to get the weight up.",
+   "Support your free hand on a bench or the thigh to reduce strain on the lower back.",
+   "Do not twist the torso to lift the weight. Pull with the back, keeping the hips square.",
+   "Lower the dumbbell under control instead of letting it drop.",
+   "Choose a weight you can control for the full range of motion."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually",
+  "Chest-supported one-arm row on an incline bench to remove lower back load",
+  "Add a 1 to 2 second pause with the weight held at the top",
+  "Use a single-arm cable row or seated cable row with a heavier stack"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Brace the free hand and knee on a bench to shorten the range of motion",
+  "Perform the row with a resistance band anchored at a low point"
+ ],
+ "alternatives": [
+  "Two-arm dumbbell bent-over row",
+  "Chest-supported dumbbell row",
+  "Seated cable row",
+  "Single-arm cable row",
+  "Inverted row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "unilateral",
+  "dumbbell",
+  "hinge",
+  "beginner",
+  "rhomboids",
+  "lats",
+  "pulling"
+ ],
+ "source": "exercise-library"
+}

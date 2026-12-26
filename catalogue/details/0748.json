@@ -1,0 +1,190 @@
+{
+ "id": "0748",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_bench_press_0748",
+ "name": "Smith bench press",
+ "aliases": [
+  "Smith machine bench press",
+  "Smith press",
+  "Smith machine chest press"
+ ],
+ "summary": "A lying pressing movement done on a bench with a bar guided by a Smith machine, training the chest, front shoulders and triceps.",
+ "description": "You lie on a flat bench under a Smith machine bar and press it up from your chest. The fixed bar path makes it easier to stay balanced than a free barbell press, which suits beginners and lifters who want to push hard on a set. It is a solid choice for building pressing strength and chest size.",
+ "instructions": [
+  "Set the bench under the Smith bar and adjust the bar so it sits at about chest level when you lie down.",
+  "Lie flat on the bench with your eyes under the bar and your feet firmly planted on the floor.",
+  "Grip the bar with an overhand grip slightly wider than shoulder width.",
+  "Unrack the bar by rotating the hooks, then hold it straight over your chest with your arms extended.",
+  "Lower the bar under control until it lightly touches the middle of your chest, elbows tucked at about 45 degrees.",
+  "Pause briefly on your chest.",
+  "Press the bar back up until your arms are fully extended, then rack it."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down on the bench.",
+  "Lower the bar with control over about two to three seconds.",
+  "Drive your feet into the floor to stay stable.",
+  "Keep your wrists stacked directly over your elbows."
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out to a right angle, which strains the shoulders.",
+  "Bouncing the bar off the chest instead of pausing.",
+  "Lifting the hips or head off the bench to get the bar moving.",
+  "Setting the bar height so you must reach to unrack it, which wastes effort and can strain the shoulders."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arm muscles",
+   "front of the shoulder muscles"
+  ],
+  "stabilizers": [
+   "deep shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight, bench press, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the bar and with rest kept short. The fixed bar path of the Smith machine makes the effort slightly lower than a free barbell press at the same weight.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.25,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.334,
+   "per_minute": 5.9
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent shoulder injury, unless cleared by a professional",
+   "Recent chest, pectoral or rotator cuff injury",
+   "Uncontrolled high blood pressure",
+   "Anyone with a history of shoulder instability should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the safety stops just below chest height so the bar cannot fall far if you fail a rep.",
+   "Keep feet flat on the floor and your back stable on the bench throughout the set.",
+   "Lower the bar under control to the chest; do not bounce it off your body.",
+   "Keep elbows at roughly 45 degrees to the torso rather than flared out to the sides.",
+   "Do not lock out or hold the bar on your chest with elbows tucked too tight if it irritates your shoulders.",
+   "Reduce the load and stop if you feel sharp pain in the shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same reps and form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a pause of 1 to 2 seconds on the chest",
+  "Move to a barbell bench press with a spotter"
+ ],
+ "regressions": [
+  "Reduce the load and focus on a full range of motion",
+  "Use an incline Smith bench press to reduce the load on the chest",
+  "Perform dumbbell bench press with a lighter load",
+  "Use a chest press machine"
+ ],
+ "alternatives": [
+  "Barbell bench press",
+  "Dumbbell bench press",
+  "Incline dumbbell press",
+  "Push-up",
+  "Chest press machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "bench press",
+  "smith machine",
+  "triceps",
+  "shoulders",
+  "compound",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

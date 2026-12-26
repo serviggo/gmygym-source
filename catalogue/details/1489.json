@@ -1,0 +1,178 @@
+{
+ "id": "1489",
+ "schema": "afitapp.movement/1",
+ "slug": "sissy_squat_1489",
+ "name": "Sissy squat",
+ "aliases": [
+  "Sissy squats",
+  "Reverse-lean squat",
+  "Knee-over-toe lean back squat"
+ ],
+ "summary": "A bodyweight squat where the torso leans back and the knees travel forward, mainly working the front of the thighs.",
+ "description": "The sissy squat is a bodyweight knee-dominant exercise in which you bend the knees and lean the upper body backward while keeping the hips and torso in a straight line. It loads the quadriceps hard through a long range of knee bend with little or no hip movement. It suits people who want a quad-focused movement without equipment, but it puts a lot of stress on the knees, so beginners should start with a short range and a support.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and your toes pointing slightly outward.",
+  "Hold a wall, a sturdy rack or the back of a chair for balance if needed.",
+  "Lean your torso back as a single straight line from knees to shoulders while you bend your knees and move them forward.",
+  "Lower until your thighs are about parallel to the floor or only as far as you can control comfortably.",
+  "Pause briefly at the bottom with your heels down.",
+  "Push through the balls of your feet to return to the start while keeping your torso leaned back."
+ ],
+ "cues": [
+  "Keep the body in one straight line from knees to shoulders",
+  "Let the knees travel forward over the toes",
+  "Keep the heels planted",
+  "Control the descent with the quads"
+ ],
+ "common_mistakes": [
+  "Bending at the hips instead of the knees",
+  "Letting the heels lift off the floor",
+  "Going deeper than the knees and ankles can control",
+  "Using momentum to bounce out of the bottom"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "rectus_femoris",
+   "vastus_lateralis",
+   "vastus_medialis"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "stabilizers": [
+   "calves",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles (quadriceps)",
+   "the straight muscle on the front of the thigh",
+   "the outer front thigh muscle",
+   "the inner front thigh muscle"
+  ],
+  "secondary": [
+   "buttock muscles"
+  ],
+  "stabilizers": [
+   "calf muscles",
+   "deep trunk muscles around the waist"
+  ]
+ },
+ "body_parts": [
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall",
+   "vertical_pole"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so energy cost depends on depth and tempo. Slow lowering with a pause raises the cost. Holding a dumbbell or plate at the chest adds load and moves it toward the vigorous value.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee pain or a history of patellofemoral problems, unless cleared by a physiotherapist or doctor",
+   "Recent knee, ankle or hip surgery or injury",
+   "Limited ankle mobility, since the heels may lift and the lean may be hard to control",
+   "Anyone with a knee condition who has not checked the movement with a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Go only as deep as your knees and ankles allow without pain. Stop short of parallel if needed.",
+   "Hold a stable support such as a wall, rack or chair until balance is good.",
+   "Keep the knees tracking over the toes and control the lean. Do not let the torso collapse backward.",
+   "Stop if you feel sharp pain in the front of the knee. Mild quad burn is expected.",
+   "Start with bodyweight and a short range before adding any load."
+  ]
+ },
+ "progressions": [
+  "Hold a dumbbell or weight plate at the chest",
+  "Perform on a decline slant board to increase the knee travel",
+  "Single-leg sissy squat",
+  "Slow the lowering phase to 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Hold a wall or chair firmly for balance",
+  "Reduce the depth and work in a shorter range",
+  "Use a leg extension machine to train the quads with less balance demand",
+  "Perform a partial range sissy squat with a pause at the top"
+ ],
+ "alternatives": [
+  "Leg extension",
+  "Hack squat",
+  "Goblet squat",
+  "Bulgarian split squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "quads",
+  "isolation",
+  "bodyweight",
+  "knee-dominant",
+  "calisthenics",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

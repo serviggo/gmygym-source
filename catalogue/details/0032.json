@@ -1,0 +1,193 @@
+{
+ "id": "0032",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_deadlift_0032",
+ "name": "Barbell deadlift",
+ "aliases": [
+  "conventional deadlift",
+  "deadlift"
+ ],
+ "summary": "A hip hinge where you lift a loaded barbell from the floor to standing, training the glutes, hamstrings and back.",
+ "description": "The barbell deadlift lifts a loaded bar from the floor by driving the hips and legs until you stand tall. It is a foundational full-body strength movement that builds posterior chain strength and supports everyday lifting. It suits people who have learned basic hip hinge mechanics and can keep a neutral spine under load.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart with the barbell over the middle of your feet.",
+  "Bend your knees and hinge at the hips to lower your torso, then grip the bar just outside your knees with an overhand or mixed grip.",
+  "Brace your core, keep your chest lifted and your back flat, and push the floor away through your heels.",
+  "Extend your hips and knees together until you stand fully upright with the bar against your thighs.",
+  "Squeeze your glutes at the top and keep your shoulders back without leaning backward.",
+  "Lower the bar under control by hinging at the hips first and then bending the knees, keeping the bar close to your legs.",
+  "Reset your grip and posture before each repetition."
+ ],
+ "cues": [
+  "Push the floor away rather than pulling the bar up",
+  "Keep the bar close to your shins and thighs",
+  "Keep your chest up and back neutral",
+  "Stand tall and squeeze your glutes at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back under load",
+  "Starting with the hips too high or too low",
+  "Jerking the bar off the floor instead of building tension",
+  "Hyperextending or leaning back at the top",
+  "Letting the bar drift away from the body"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings",
+   "erectors"
+  ],
+  "secondary": [
+   "quads",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "core",
+   "traps",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the buttock muscles",
+   "the back of the thighs",
+   "the muscles along the spine"
+  ],
+  "secondary": [
+   "the front of the thighs",
+   "the lower back"
+  ],
+  "stabilizers": [
+   "the deep abdominal and trunk muscles",
+   "the upper back and shoulder blade muscles",
+   "the forearms and grip"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell, or bar bell), vigorous effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Load and rest between sets change the energy cost. Heavy sets of 3 to 6 reps with long rests burn less per rep than lighter, faster sets, but the total work is higher at heavier loads.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.586,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.607,
+   "per_minute": 8.1
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 180,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute or recent low back injury",
+   "Recent disc injury or hernia",
+   "Uncontrolled high blood pressure",
+   "Anyone who has not been cleared by a professional after a back or hip injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up. Never round the lower back under load.",
+   "Keep the bar close to the shins throughout the lift.",
+   "Start with an empty bar or light load to learn the hinge before adding weight.",
+   "Do not jerk the bar off the floor. Build tension first, then drive up.",
+   "Drop the bar under control at the end of each rep rather than letting it crash down."
+  ]
+ },
+ "progressions": [
+  "Deficit barbell deadlift standing on a low platform or plate",
+  "Heavier loading with progressive overload over weeks",
+  "Paused deadlift holding the bottom position for 2 to 3 seconds"
+ ],
+ "regressions": [
+  "Trap bar deadlift",
+  "Dumbbell deadlift",
+  "Kettlebell deadlift"
+ ],
+ "alternatives": [
+  "Trap bar deadlift",
+  "Romanian deadlift",
+  "Hip thrust",
+  "Back extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "loud"
+ },
+ "tags": [
+  "deadlift",
+  "posterior chain",
+  "glutes",
+  "hamstrings",
+  "lower back",
+  "strength",
+  "compound",
+  "barbell"
+ ],
+ "source": "exercise-library"
+}

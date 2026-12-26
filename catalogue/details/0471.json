@@ -1,0 +1,187 @@
+{
+ "id": "0471",
+ "schema": "afitapp.movement/1",
+ "slug": "handstand_push_up_0471",
+ "name": "Handstand push-up",
+ "aliases": [
+  "HSPU",
+  "Wall handstand push-up",
+  "Inverted shoulder press"
+ ],
+ "summary": "A bodyweight vertical press done upside down with the feet against a wall, training the shoulders and triceps.",
+ "description": "You start in a handstand with your hands on the floor and your feet against a wall, then lower your head towards the floor by bending the elbows and press back up to full arm extension. It builds strength and control in the shoulders and triceps and is a demanding step towards freestanding handstand work. It suits people who already have solid overhead pressing strength and good shoulder mobility, and beginners should build up with pike holds and partial range first.",
+ "instructions": [
+  "Stand a short distance in front of a wall with your back to it, and place a mat under your hands if the floor is hard.",
+  "Place your hands on the floor about shoulder-width apart, close to the wall.",
+  "Kick up with control until your feet rest against the wall and your body is in a handstand.",
+  "Bend your elbows and lower your head towards the floor, keeping your body in a straight line.",
+  "Push through your hands and extend your arms to return to the starting position.",
+  "Repeat for the set, then walk your feet down the wall with control."
+ ],
+ "cues": [
+  "Keep your ribs down and body tight",
+  "Move your hands slightly closer to the wall to stay balanced",
+  "Press the floor away as you rise",
+  "Lower until your head touches or nearly touches the floor"
+ ],
+ "common_mistakes": [
+  "Arching the lower back and letting the body sag away from the wall",
+  "Flaring the elbows wide instead of keeping them under control",
+  "Kicking up too hard and losing balance onto the wall or floor",
+  "Cutting the range short without a clear reason"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "core"
+  ],
+  "stabilizers": [
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles",
+   "back of the upper arm muscles"
+  ],
+  "secondary": [
+   "chest muscles",
+   "core muscles"
+  ],
+  "stabilizers": [
+   "muscles around the shoulder blade",
+   "shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "wall"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Strict, controlled reps cost more than kipping or partial reps. Calories rise with bodyweight and with a deeper range of motion.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "neck"
+  ],
+  "contraindications": [
+   "Shoulder, rotator cuff or elbow injury",
+   "Wrist pain or wrist injury",
+   "Neck problems or neck pain",
+   "Uncontrolled high blood pressure",
+   "Eye or inner ear problems that affect balance",
+   "Little or no overhead pressing strength or wall-based balance",
+   "Pregnancy, unless cleared by a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build strength with pike push-ups first and only progress when you can control full reps.",
+   "Kick up slowly and with control, not with a swinging kick that can strike the wall or the floor.",
+   "Keep the neck neutral and lower the head only to a padded surface or a marked spot, never onto a hard floor.",
+   "Stop if you feel sharp shoulder, wrist or neck pain, or dizziness.",
+   "Use a mat under the hands and head and keep the wall clear of objects.",
+   "Warm up the shoulders and wrists before training."
+  ]
+ },
+ "progressions": [
+  "Deficit handstand push-up with the head lowered below the hands",
+  "Freestanding handstand push-up without the wall",
+  "Handstand push-up with a longer, slower lowering phase",
+  "Ring handstand push-up"
+ ],
+ "regressions": [
+  "Elevated pike push-up with feet on a chair or bench",
+  "Pike push-up on the floor",
+  "Wall-supported handstand hold",
+  "Feet-elevated pike push-up with the head close to the floor"
+ ],
+ "alternatives": [
+  "Pike push-up",
+  "Elevated pike push-up",
+  "Dumbbell overhead press",
+  "Barbell overhead press",
+  "Arnold press",
+  "Landmine press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "calisthenics",
+  "handstand",
+  "shoulders",
+  "triceps",
+  "overhead press",
+  "advanced",
+  "wall"
+ ],
+ "source": "exercise-library"
+}

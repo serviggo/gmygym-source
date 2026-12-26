@@ -1,0 +1,187 @@
+{
+ "id": "1662",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_wide_curl_1662",
+ "name": "Dumbbell lying wide curl",
+ "aliases": [
+  "Lying wide dumbbell curl",
+  "Wide grip lying dumbbell curl",
+  "Lying spider-style dumbbell curl"
+ ],
+ "summary": "A supine dumbbell curl with the elbows set wide, which trains the biceps with the upper arms kept still.",
+ "description": "You lie face up on a bench and curl a dumbbell in each hand while your upper arms stay out to the sides and still. Lying down removes help from the torso and gravity pulls the arms into a stretched start, which makes the biceps work hard through a long range. It suits lifters who want an isolated arm exercise that emphasises the inner biceps, with light to moderate loads.",
+ "instructions": [
+  "Lie flat on a bench with a dumbbell in each hand, palms facing up, and let your arms hang straight down beside the bench.",
+  "Set your upper arms out to the sides so they stay still for the whole set.",
+  "Exhale and curl both weights up by bending the elbows, keeping the upper arms in place.",
+  "Continue until the dumbbells reach about shoulder height and your biceps are fully contracted.",
+  "Pause briefly and squeeze the biceps at the top.",
+  "Inhale and lower the dumbbells slowly back to the starting position with control."
+ ],
+ "cues": [
+  "Keep the upper arms still and move only the forearms.",
+  "Squeeze the biceps at the top.",
+  "Lower slowly and feel the stretch at the bottom.",
+  "Keep the wrists straight and the palms facing up."
+ ],
+ "common_mistakes": [
+  "Swinging the upper arms or lifting the shoulders off the bench to cheat the weight up.",
+  "Letting the elbows drift forward or back instead of staying wide.",
+  "Dropping the weights quickly on the way down instead of controlling the lowering.",
+  "Using loads too heavy, which forces the wrists to bend and the lower back to arch."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm (biceps)"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow (brachialis)",
+   "the muscle along the outer forearm (brachioradialis)",
+   "the forearm muscles"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint (rotator cuff)",
+   "the front of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, bench)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Light loads keep it near the low end. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.238,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.266,
+   "per_minute": 4.7
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear",
+   "Elbow or wrist tendinopathy, until cleared by a physiotherapist or doctor",
+   "Recent shoulder surgery, where lying with arms overhead is not advised"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells and add weight only when the form stays clean.",
+   "Keep the upper arms still and do not swing or lift the body to move the weights.",
+   "Lower the dumbbells under control, since the weights travel close to the head and face.",
+   "Use a stable bench and set it up before lifting the dumbbells.",
+   "Stop if you feel sharp elbow or wrist pain, rather than a muscle burn."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform one arm at a time to add stability demand",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use lighter dumbbells or reduce the range of motion",
+  "Perform the curl seated on the edge of a bench",
+  "Perform the curl standing with the upper arms against the sides"
+ ],
+ "alternatives": [
+  "Incline dumbbell curl",
+  "Preacher curl",
+  "Dumbbell hammer curl",
+  "Seated dumbbell curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "dumbbell",
+  "isolation",
+  "arm",
+  "curl",
+  "bench",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

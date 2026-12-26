@@ -1,0 +1,187 @@
+{
+ "id": "2136",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_cuban_press_v_2_2136",
+ "name": "Dumbbell cuban press v. 2",
+ "aliases": [
+  "Cuban press",
+  "Dumbbell Cuban press",
+  "Cuban rotation press"
+ ],
+ "summary": "A dumbbell press that combines an upright row, an external rotation of the shoulders and an overhead press, training the shoulders and rotator cuff.",
+ "description": "The Cuban press is a shoulder exercise that moves the weight from the hips up to the front of the shoulders, rotates the arms outward, and then presses overhead. It builds shoulder strength and stability, along with control of the rotator cuff. It suits lifters who want strong, healthy shoulders for overhead work, and it is usually done with light to moderate weights.",
+ "instructions": [
+  "Stand with feet shoulder-width apart, holding a dumbbell in each hand with palms facing your thighs and elbows bent.",
+  "Lift the dumbbells up in front of you to shoulder height, keeping elbows bent and out to the sides.",
+  "Rotate your forearms so the palms face forward and out, with the elbows still at shoulder height.",
+  "Press the dumbbells straight up overhead until your arms are fully extended.",
+  "Lower the dumbbells back to shoulder height while keeping control, then reverse the rotation to return to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep elbows at shoulder height during the rotation",
+  "Keep ribs down and core braced, without arching the lower back",
+  "Use light weight and move slowly through the rotation"
+ ],
+ "common_mistakes": [
+  "Swinging the dumbbells or using momentum from the legs and back",
+  "Arching the lower back to push the weight overhead",
+  "Rotating the wrists instead of the forearms and upper arms, which strains the wrists",
+  "Letting the elbows drop below shoulder height during the lift"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front and side shoulder muscles, which lift and press the arms"
+  ],
+  "secondary": [
+   "Back of the upper arm, which straightens the elbow",
+   "Upper back muscles between the shoulder blades"
+  ],
+  "stabilizers": [
+   "Deep shoulder cuff muscles that keep the joint steady",
+   "Core muscles that keep the trunk upright"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell or dumbbell)",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Lighter dumbbells and slower reps lower the cost; heavier loads and fast reps raise it toward the high MET. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.942,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.544,
+   "per_minute": 7.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury",
+   "Shoulder or wrist pain when pressing overhead",
+   "Uncontrolled high blood pressure",
+   "Recent shoulder or elbow surgery without clearance from a clinician"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells to learn the wrist rotation before adding load.",
+   "Keep the ribs down and avoid arching the lower back as the weights go overhead.",
+   "Rotate the wrists slowly and keep the dumbbells under control so they do not knock together or drop.",
+   "Stop if the shoulder pinches or the wrist turns become painful."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to three or four seconds",
+  "Press one arm at a time",
+  "Add a pause with the palms facing forward at the top"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform the press seated on a bench with back support",
+  "Press without the wrist rotation until the movement feels comfortable"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Dumbbell Arnold press",
+  "Landmine press",
+  "Dumbbell lateral raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "dumbbell",
+  "overhead press",
+  "rotator cuff",
+  "cuban press",
+  "upper body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

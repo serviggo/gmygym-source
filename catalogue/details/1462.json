@@ -1,0 +1,195 @@
+{
+ "id": "1462",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_full_squat_side_pov_1462",
+ "name": "Barbell full squat (side POV)",
+ "aliases": [
+  "Back squat",
+  "Full squat",
+  "Barbell back squat"
+ ],
+ "summary": "A full-depth squat with a barbell across the upper back, trained from the side view, that builds the quads, glutes and trunk strength.",
+ "description": "The barbell full squat is a foundational lower body lift where you bend at the hips and knees and lower the body until the thighs reach or pass parallel, then stand back up. It is one of the most effective ways to build leg and hip strength and to train the core to hold a rigid trunk under load. It suits anyone with the mobility to reach depth comfortably and a reason to build strength for sport, daily life or general fitness.",
+ "instructions": [
+  "Set the barbell on a squat rack at about upper chest height, step under it and rest it across your upper back on the traps or rear delts.",
+  "Stand with your feet about shoulder-width apart and your toes turned slightly out.",
+  "Brace your core, keep your chest up and unrack the bar by straightening your hips and knees, then take two or three steps back.",
+  "Bend at the hips and knees together, pushing your hips back and down as if sitting into a chair.",
+  "Lower until your thighs are parallel to the floor or slightly below, keeping your knees tracking over your toes.",
+  "Drive through your whole foot, mainly the heels, to stand back up by extending your hips and knees.",
+  "Rack the bar after your final rep and step out from under it."
+ ],
+ "cues": [
+  "Brace your core before you descend.",
+  "Sit back and down, not straight down.",
+  "Keep your chest up and your spine neutral.",
+  "Push the floor away through your heels."
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward as you stand up.",
+  "Rounding the lower back at the bottom of the squat.",
+  "Lifting the heels or shifting onto the toes.",
+  "Dropping the chest and leaning too far forward."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors",
+   "soleus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "inner thigh muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal and trunk muscles",
+   "lower back muscles",
+   "lower calf muscle"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell, or universal weight machine), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with external load and shorter rest between sets. Lighter sets with long rests sit nearer the low MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.442,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.459,
+   "per_minute": 8.09
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 150,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back injury until cleared by a professional",
+   "Recent hip or knee surgery without clearance",
+   "Uncontrolled high blood pressure or heart conditions: check with a doctor before loading heavily"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the bar at about chest height in a squat rack and use the safety bars set just below the bottom of your squat.",
+   "Brace your core before each rep and keep your spine neutral; stop if your lower back rounds.",
+   "Keep knees tracking over the toes and do not let them cave inward.",
+   "Start with an empty bar or light load to groove the pattern before adding weight.",
+   "Keep your heels planted; if they lift, your ankle mobility or balance needs work or the load is too heavy.",
+   "Re-rack the bar carefully and step out cleanly after each set."
+  ]
+ },
+ "progressions": [
+  "Pause squat with a 2 second hold at the bottom",
+  "Barbell front squat",
+  "Tempo squat with a 3 second lowering phase"
+ ],
+ "regressions": [
+  "Goblet squat holding a dumbbell or kettlebell at the chest",
+  "Box squat to a bench at a controlled depth",
+  "Bodyweight squat to a box"
+ ],
+ "alternatives": [
+  "Hack squat",
+  "Leg press",
+  "Smith machine squat",
+  "Goblet squat",
+  "Bulgarian split squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "legs",
+  "glutes",
+  "barbell",
+  "strength",
+  "compound",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

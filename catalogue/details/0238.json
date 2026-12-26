@@ -1,0 +1,182 @@
+{
+ "id": "0238",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_straight_arm_pulldown_0238",
+ "name": "Cable straight arm pulldown",
+ "aliases": [
+  "Straight arm lat pulldown",
+  "Cable lat sweep",
+  "Straight arm cable pullover"
+ ],
+ "summary": "A standing cable pull where the arms stay nearly straight while the bar is swept down to the thighs, training the lats.",
+ "description": "You stand facing a high cable pulley and pull a straight bar down in an arc to the thighs while keeping the elbows almost straight. The movement isolates the lats through shoulder extension and suits anyone building back strength or learning to engage the lats before heavier pulling. It is a useful bridge to pull-ups and pulldowns because it removes the elbow bend and lets you focus on the shoulder.",
+ "instructions": [
+  "Attach a straight bar to the high pulley of a cable machine.",
+  "Stand facing the machine with your feet shoulder-width apart and a slight forward lean from the hips.",
+  "Grasp the bar with an overhand grip, arms straight and palms facing down.",
+  "Pull the bar down in an arc towards your thighs by driving the arms down with the lats, keeping elbows almost straight.",
+  "Pause briefly when the bar reaches the thighs.",
+  "Slowly return the bar up until the lats are fully stretched, then repeat."
+ ],
+ "cues": [
+  "Think of pulling your elbows down to your pockets",
+  "Keep the arms straight but not locked",
+  "Let the shoulder blades move up at the top"
+ ],
+ "common_mistakes": [
+  "Bending the elbows and turning it into a triceps push",
+  "Leaning back and using body weight to swing the bar",
+  "Letting the shoulders shrug up instead of keeping the lats working"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "shoulders",
+   "biceps"
+  ],
+  "stabilizers": [
+   "core",
+   "rhomboids"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the upper back that pull the arms down and back"
+  ],
+  "secondary": [
+   "the front and side shoulder muscles",
+   "the upper arm muscles at the front"
+  ],
+  "stabilizers": [
+   "the deep core muscles",
+   "the muscles between the shoulder blades"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, moderate effort, general",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Light isolation work with a cable stack. Energy cost rises with heavier load and slower lowering, and falls with light loads and rest between sets.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 1.124,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.681,
+   "per_minute": 9.28
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder pain or a history of shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Recent elbow or shoulder surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a slight bend in the elbows rather than locking them, to protect the elbow joint.",
+   "Keep the torso still and do not lean back or swing the weight down.",
+   "Do not shrug the shoulders up; keep the shoulder blades relaxed and the movement arm-led.",
+   "Use a load you can control on the way back up rather than letting the stack drop."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Slow the lowering phase to three or four seconds",
+  "Perform the movement one arm at a time for greater control",
+  "Add a longer pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Reduce the cable load and focus on a full stretch at the top",
+  "Shorten the range of motion while keeping the arms straight",
+  "Use a resistance band anchored overhead instead of the cable"
+ ],
+ "alternatives": [
+  "Dumbbell pullover",
+  "Lat pulldown",
+  "Band straight arm pulldown",
+  "Cable lat pushdown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lats",
+  "back",
+  "cable",
+  "isolation",
+  "pulldown",
+  "straight arm",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

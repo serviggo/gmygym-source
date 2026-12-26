@@ -1,0 +1,194 @@
+{
+ "id": "1621",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_hammer_press_on_exercise_ball_1621",
+ "name": "Dumbbell one arm hammer press on exercise ball",
+ "aliases": [
+  "One arm neutral grip dumbbell press on stability ball",
+  "Single arm hammer press on exercise ball"
+ ],
+ "summary": "A one-arm neutral-grip dumbbell press done while lying back on a stability ball, which trains the chest and triceps while the core keeps the body steady.",
+ "description": "You lie back with your upper back supported on the ball and press a dumbbell up from chest height with one arm, keeping your palm facing your body. The ball makes the exercise less stable than a bench press, so it demands more work from the core and stabilizing muscles, and it suits people who already have solid pressing strength and control. Use a light weight at first and keep the movement slow and controlled.",
+ "instructions": [
+  "Sit on the stability ball, then walk your feet forward and roll back until your upper back rests on the ball with your hips level.",
+  "Hold a dumbbell in one hand with your palm facing your body and your elbow bent at about 90 degrees over your chest.",
+  "Place your other hand on your hip or thigh to help you balance.",
+  "Press the dumbbell straight up until your arm is fully extended.",
+  "Pause briefly at the top while keeping your hips level.",
+  "Lower the dumbbell slowly until your elbow is back at about 90 degrees.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep your hips level and your core braced",
+  "Keep your palm facing in throughout the press",
+  "Lower slowly and press with control"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or the ball roll from side to side",
+  "Flaring the elbow out wide instead of keeping it under the dumbbell",
+  "Bouncing the weight off the chest",
+  "Twisting the torso toward the working arm"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arm"
+  ],
+  "secondary": [
+   "Front of the shoulder"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Side abdominal muscles",
+   "Muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Counted per repetition with one arm at a time. Keeping balance on the ball adds effort, and a heavier dumbbell raises the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.404,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.282,
+   "per_minute": 4.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder or elbow injury or pain when pressing overhead",
+   "Anyone with poor balance who cannot sit on a ball safely",
+   "Recent wrist injury",
+   "Anyone with uncontrolled high blood pressure should ask a doctor before heavy pressing"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until balance and control are good.",
+   "Keep feet flat and the ball still; stop if you start to slide or roll off.",
+   "Lower the weight slowly and do not let the elbow flare or drop below shoulder level.",
+   "Do not lock the elbow hard at the top.",
+   "Stop if you feel sharp pain in the shoulder or elbow.",
+   "This mainly trains the triceps and shoulders rather than the chest."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same controlled tempo",
+  "Single-arm press while standing on one leg",
+  "Single-arm dumbbell press on a stable bench",
+  "Single-arm dumbbell press with a longer pause at the top"
+ ],
+ "regressions": [
+  "Seated on a flat bench instead of a ball",
+  "Two-arm dumbbell press on a bench",
+  "Light dumbbell with a slower tempo"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Single-arm dumbbell floor press",
+  "Push-up",
+  "Triceps press with dumbbell"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dumbbell",
+  "one arm",
+  "hammer press",
+  "exercise ball",
+  "triceps",
+  "shoulders",
+  "core stability",
+  "upper body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

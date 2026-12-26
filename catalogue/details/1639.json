@@ -1,0 +1,184 @@
+{
+ "id": "1639",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_rope_hammer_preacher_curl_1639",
+ "name": "Cable rope hammer preacher curl",
+ "aliases": [
+  "Rope hammer preacher curl",
+  "Cable hammer preacher curl",
+  "Preacher rope hammer curl"
+ ],
+ "summary": "A seated or standing elbow curl done on a low cable with a rope and a neutral grip, with the upper arms fixed on a preacher pad, that trains the biceps and brachialis.",
+ "description": "This curl uses a rope on a low cable with a neutral (hammer) grip while the upper arms rest on a preacher pad. The pad removes momentum and keeps the work in the elbow, so the biceps and brachialis carry the load through the full range. It suits lifters who want controlled arm work with steady tension, and it is a useful alternative to dumbbell hammer curls for building the upper arm.",
+ "instructions": [
+  "Attach a rope to a low pulley on the cable machine and set a light weight.",
+  "Stand facing the machine with feet about shoulder-width apart.",
+  "Take the rope with a neutral grip, palms facing each other.",
+  "Rest the upper arms on the preacher pad with the elbows slightly bent.",
+  "Keep the upper arms still and curl the rope toward the shoulders while breathing out.",
+  "Pause briefly at the top, then lower the rope slowly while breathing in until the arms are nearly straight."
+ ],
+ "cues": [
+  "Keep the upper arms pinned to the pad.",
+  "Hold a neutral grip throughout.",
+  "Lower slowly, taking about three seconds.",
+  "Squeeze the biceps at the top without shrugging."
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the pad to swing the weight up.",
+  "Letting the wrists bend or the rope rotate out of a neutral grip.",
+  "Lowering the rope too fast and losing tension.",
+  "Stopping the lowering short of full extension when the weight is light enough to control."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "Biceps (front of the upper arm)",
+   "Brachialis (muscle under the biceps that bends the elbow)"
+  ],
+  "secondary": [
+   "Brachioradialis (upper forearm)",
+   "Forearm flexors (muscles that grip and bend the wrist)"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight curls",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cable load, tempo and rest between sets change the energy cost. Heavier loads and longer rests raise total cost per session.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.33,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.329,
+   "per_minute": 5.81
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or current biceps tendon injury or pain",
+   "Elbow tendinopathy or distal biceps problems until cleared by a physiotherapist or doctor",
+   "Recent elbow or shoulder surgery without medical clearance"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your upper arms pressed on the preacher pad and do not swing or lean back to lift the load.",
+   "Keep a slight bend in the elbows at the bottom and avoid locking them out hard.",
+   "Choose a load you can control on the lowering phase, and stop if you feel sharp elbow pain.",
+   "Keep the wrists neutral and do not let the rope pull them into extension."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form.",
+  "Use a slower lowering phase, such as 3 to 4 seconds.",
+  "Add a 1 to 2 second squeeze at the top of each rep.",
+  "Switch to a single-arm version to address side-to-side imbalances."
+ ],
+ "regressions": [
+  "Reduce the cable load so each rep is smooth and controlled.",
+  "Perform the curl with a light dumbbell in a neutral grip on the preacher bench.",
+  "Use a seated hammer curl with the back supported and the upper arms still."
+ ],
+ "alternatives": [
+  "Dumbbell hammer preacher curl",
+  "Standing cable hammer curl with rope",
+  "Seated dumbbell hammer curl",
+  "EZ bar preacher curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "hammer curl",
+  "preacher curl",
+  "cable",
+  "arms",
+  "isolation",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

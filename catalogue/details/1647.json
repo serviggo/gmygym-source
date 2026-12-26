@@ -1,0 +1,184 @@
+{
+ "id": "1647",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_alternate_preacher_curl_1647",
+ "name": "Dumbbell alternate preacher curl",
+ "aliases": [
+  "Alternating dumbbell preacher curl",
+  "Alternate preacher curl",
+  "Seated alternating preacher curl"
+ ],
+ "summary": "A seated, arm-supported curl done one arm at a time that isolates the biceps.",
+ "description": "You sit at a preacher bench with the back of your upper arms resting on the pad and curl a dumbbell up with one arm, then switch to the other. Bracing the upper arm on the pad stops the body from swinging, so the biceps does most of the work. It suits anyone building arm size and strength, and it is a good choice when you want strict form without momentum.",
+ "instructions": [
+  "Sit on a preacher bench with a dumbbell in each hand, palms facing up.",
+  "Rest the back of your upper arms on the pad and let your arms fully extend.",
+  "Keeping your upper arm still, curl the right dumbbell up toward your shoulder.",
+  "Pause briefly at the top with the biceps fully contracted.",
+  "Lower the right dumbbell slowly back to full extension.",
+  "Repeat the same curl with the left arm.",
+  "Alternate arms until you complete the set."
+ ],
+ "cues": [
+  "Keep your upper arms pinned to the pad",
+  "Lower the weight slowly over about three seconds",
+  "Squeeze the biceps at the top",
+  "Keep your wrists straight"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the pad to swing the weight up",
+  "Lowering the dumbbell too fast or not fully extending the arm",
+  "Rushing through reps and using momentum",
+  "Letting the wrist bend back under the load"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "The brachialis, a muscle under the biceps that bends the elbow",
+   "The brachioradialis, a muscle along the outer forearm that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "The muscles on the inside of the forearm that hold the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Each rep works one arm, so count both arms. Energy cost rises with dumbbell weight and with a slower lowering phase. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.389,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.34,
+   "per_minute": 5.1
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a biceps tendon injury or distal biceps pain",
+   "Anyone with elbow pain or a recent elbow injury should ask a professional first",
+   "People with recent surgery on the elbow or shoulder should check with a clinician before starting"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your upper arms resting on the pad throughout, so the shoulder does not take over.",
+   "Do not let the elbow snap straight or hyperextend at the bottom. Lower under control and stop just short of full lockout.",
+   "Avoid swinging or using momentum to lift the weight.",
+   "Stop if you feel sharp pain at the front of the elbow or in the biceps tendon.",
+   "Start with a light dumbbell to learn the pad position before adding load."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells for the same rep range",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a 2-second hold at the top of each curl",
+  "Move to a barbell or EZ bar preacher curl"
+ ],
+ "regressions": [
+  "Use lighter dumbbells or a lighter weight for the first sessions",
+  "Do the curl seated on a flat bench with the elbows kept close to the body",
+  "Do the same curl with both arms at once to reduce the load per arm"
+ ],
+ "alternatives": [
+  "Barbell preacher curl",
+  "EZ bar preacher curl",
+  "Cable preacher curl",
+  "Dumbbell incline curl",
+  "Standing dumbbell hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "preacher curl",
+  "isolation",
+  "dumbbell",
+  "arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

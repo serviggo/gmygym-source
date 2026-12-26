@@ -1,0 +1,187 @@
+{
+ "id": "1674",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_prone_incline_hammer_curl_1674",
+ "name": "Dumbbell prone incline hammer curl",
+ "aliases": [
+  "Prone incline hammer curl",
+  "Chest supported hammer curl",
+  "Incline bench hammer curl"
+ ],
+ "summary": "A hammer curl done lying face down on an incline bench that isolates the elbow bend and works the upper arm and forearm.",
+ "description": "You lie chest down on a bench set at about 45 degrees and curl a dumbbell in each hand with palms facing each other. The bench supports your torso, so the upper body cannot swing and the arms do the work. It trains the brachialis and biceps and suits anyone who wants strict, controlled arm training or who tends to cheat standing curls.",
+ "instructions": [
+  "Set the bench to an incline of about 45 degrees and lie face down on it.",
+  "Hold a dumbbell in each hand with your palms facing each other and let your arms hang straight towards the floor.",
+  "Keep your upper arms still and your elbows slightly bent throughout.",
+  "Exhale and curl both dumbbells up until they reach about shoulder height.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Inhale and lower the dumbbells slowly back to the starting position.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Keep your chest on the bench",
+  "Let the arms hang fully at the bottom",
+  "Move only from the elbows",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Lifting the chest off the bench to swing the weights",
+  "Moving the upper arms forward or back during the curl",
+  "Dropping the dumbbells quickly on the way down",
+  "Letting the elbows lock straight at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm, which bends the elbow",
+   "the muscle under the biceps that also bends the elbow"
+  ],
+  "secondary": [
+   "the forearm muscle on the thumb side that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "the back of the shoulder that keeps the arm steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, hand weights, or bar bell), wrist curls, biceps curls",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Load and tempo change the cost. Heavier dumbbells and slower lowering raise it. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.34,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.279,
+   "per_minute": 5.23
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or rupture",
+   "Painful elbow tendinopathy such as tennis or golfer's elbow",
+   "Shoulder pain when the arm is loaded overhead or hanging, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a weight you can control through the full lowering phase.",
+   "Keep the upper arms still on the bench and do not swing the weights up.",
+   "Do not lock the elbows hard at the bottom of each rep.",
+   "Keep the neck relaxed and face resting on the bench or a folded towel for comfort.",
+   "Stop if the bench is unstable or the incline slips."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer squeeze at the top of each rep",
+  "Perform one arm at a time to load each side harder"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Lower the bench incline to reduce the load on the arms",
+  "Perform the curl seated on a bench with the back supported",
+  "Perform a standing hammer curl with the back against a wall"
+ ],
+ "alternatives": [
+  "Standing dumbbell hammer curl",
+  "Seated dumbbell hammer curl",
+  "Cable rope hammer curl",
+  "Dumbbell reverse curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "hammer curl",
+  "isolation",
+  "dumbbell",
+  "incline bench",
+  "arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

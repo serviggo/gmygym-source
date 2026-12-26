@@ -1,0 +1,193 @@
+{
+ "id": "0153",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_cross_over_lateral_pulldown_0153",
+ "name": "Cable cross-over lateral pulldown",
+ "aliases": [
+  "Cable crossover pulldown",
+  "Crossover lat pulldown",
+  "Cable crossover lat pulldown"
+ ],
+ "summary": "A cable pulldown where the hands travel down and across the body to work the lats, with the biceps and upper back helping.",
+ "description": "You stand at a cable machine with a handle in each hand and pull both handles down and across your body, finishing near your opposite hip. The path shifts the work toward the lats and the outer back while still training the pulling pattern of a lat pulldown. It suits lifters who want a variation of the standard pulldown for back development, and it can be done at moderate loads with controlled reps.",
+ "instructions": [
+  "Set the cable pulleys at shoulder height on each side of the machine and attach a handle to each.",
+  "Stand in the middle of the machine with your feet shoulder-width apart.",
+  "Grasp both handles with an overhand grip and step back until the cables are under tension.",
+  "Lean forward slightly from the hips, keeping your back straight and your chest up.",
+  "Pull the handles down and across your body, squeezing your shoulder blades together as you finish.",
+  "Pause briefly at the bottom, then slowly return the handles to the starting position under control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Pull the elbows down and across, not just the hands",
+  "Keep the chest up and the back flat",
+  "Finish by squeezing the shoulder blades",
+  "Control the return instead of letting the stack drop"
+ ],
+ "common_mistakes": [
+  "Rocking the torso back and forth to move the weight",
+  "Shrugging the shoulders up toward the ears",
+  "Letting the cables pull you forward at the top without bracing",
+  "Using a load too heavy to control the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles along the sides of the back"
+  ],
+  "secondary": [
+   "The front of the upper arm",
+   "The muscles between the shoulder blades",
+   "The back of the shoulders"
+  ],
+  "stabilizers": [
+   "The deep abdominal muscles",
+   "The muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "cable handles"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machines",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the cable load and slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.626,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.472,
+   "per_minute": 8.33
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Acute lower back pain",
+   "Anyone who has not yet cleared heavy shoulder work with a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a load you can control through the full range, and never let the weight stack drop or jerk.",
+   "Keep the shoulders down and away from the ears; do not shrug the handles down.",
+   "Do not round the lower back or lean so far that you swing the body to finish the rep.",
+   "Stop the handles above the face; pull across and down, not into the neck.",
+   "Move the handles in a set path, with the cables crossing in front of the body without twisting the torso."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Add a one-second pause at the bottom with the shoulder blades squeezed",
+  "Perform the movement one arm at a time for a greater range and control",
+  "Slow the return phase to three or four seconds"
+ ],
+ "regressions": [
+  "Reduce the cable load and focus on a full stretch at the top",
+  "Use a resistance band anchored overhead in place of the cable",
+  "Perform straight-arm cable pulldowns with a lighter load"
+ ],
+ "alternatives": [
+  "Lat pulldown",
+  "Straight-arm pulldown",
+  "Seated cable row",
+  "Pull-up",
+  "Assisted pull-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "cable",
+  "pulldown",
+  "upper body",
+  "strength",
+  "machine",
+  "lateral"
+ ],
+ "source": "exercise-library"
+}

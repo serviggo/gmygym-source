@@ -1,0 +1,196 @@
+{
+ "id": "1644",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_squatting_curl_1644",
+ "name": "Cable squatting curl",
+ "aliases": [
+  "Squat cable curl",
+  "Cable squat curl"
+ ],
+ "summary": "A cable biceps curl done while squatting down, which trains the biceps under a low, loaded position.",
+ "description": "You curl a cable handle toward your shoulders while lowering and raising your body in a squat. The squat adds leg and glute work to the curl, and the low position keeps tension on the biceps through the movement. It suits lifters who want a combined curl and squat, though beginners should use a light load and keep the squat shallow.",
+ "instructions": [
+  "Set a cable handle to the lowest pulley position on a cable machine.",
+  "Stand facing the machine with your feet about shoulder-width apart.",
+  "Hold the handle with an underhand grip and let your arms hang fully extended.",
+  "Squat down while keeping your back straight and your knees in line with your toes.",
+  "As you squat, curl the handle toward your shoulders while keeping your elbows close to your sides.",
+  "Pause briefly at the top, squeezing your biceps.",
+  "Lower the handle slowly while you stand back up to the starting position with your arms fully extended."
+ ],
+ "cues": [
+  "Keep your elbows pinned near your sides.",
+  "Move the squat and the curl together with control.",
+  "Keep your chest up and back flat.",
+  "Squeeze the biceps at the top."
+ ],
+ "common_mistakes": [
+  "Swinging the upper body to lift the weight instead of using the biceps.",
+  "Letting the elbows drift forward away from the body.",
+  "Rounding the lower back during the squat.",
+  "Letting the knees cave inward as you squat down."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearms",
+   "quads",
+   "gluteus_maximus"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "spinal_erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm",
+   "the brachialis muscle under the biceps"
+  ],
+  "secondary": [
+   "the forearm muscles",
+   "the front of the thighs",
+   "the glutes"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and with the squat depth. Count one rep as one full squat with curl. Bodyweight adds little; the legs work hard but the load is light compared with a squat with a barbell.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.141,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.297,
+   "per_minute": 4.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "knees",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or elbow pain",
+   "Knee pain or recent knee surgery; ask a professional before squatting",
+   "Lower back problems; ask a professional first",
+   "Limited hip or ankle mobility that prevents a deep squat with a straight back"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your chest up and back straight through the squat.",
+   "Keep your knees tracking over your toes and your heels on the floor.",
+   "Keep your elbows pinned to your sides so the curl does not turn into a shoulder swing.",
+   "Control the cable on the way back down; do not let it snap the arms straight.",
+   "Use a light enough cable that you can keep balance and form in the squat."
+  ]
+ },
+ "progressions": [
+  "Add a pause at the bottom of the squat",
+  "Increase the cable load in small steps",
+  "Perform the curl one arm at a time",
+  "Slow the lowering phase to four or five seconds"
+ ],
+ "regressions": [
+  "Squat only to a comfortable depth",
+  "Use a lighter cable load",
+  "Hold a fixed post or the machine for balance",
+  "Perform the standing cable curl without the squat"
+ ],
+ "alternatives": [
+  "Standing cable curl",
+  "Dumbbell goblet squat with curl",
+  "Dumbbell hammer curl",
+  "Barbell curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "legs",
+  "squat",
+  "curl",
+  "cable",
+  "compound",
+  "strength",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

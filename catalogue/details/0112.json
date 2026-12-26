@@ -1,0 +1,174 @@
+{
+ "id": "0112",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_twist_0112",
+ "name": "Barbell standing twist",
+ "aliases": [
+  "Standing barbell rotation",
+  "Barbell torso twist",
+  "Standing barbell oblique twist"
+ ],
+ "summary": "A standing rotational exercise where you turn the torso side to side while holding a barbell, training the obliques and the trunk's ability to resist and produce rotation.",
+ "description": "You stand with feet about shoulder-width apart and hold a barbell across the front of your chest. You rotate the upper body to one side while the hips and legs stay steady, pause briefly, then return and rotate to the other side. It builds rotational strength in the waist and trains the core to control twisting under load. It suits lifters who already have solid bracing and control, and it is best done with a light bar before adding weight.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and hold a barbell across the front of your chest with both hands.",
+  "Brace your core and keep your spine long and your chest up.",
+  "Keep your hips and legs facing forward and slowly rotate your upper body to one side.",
+  "Pause briefly at the end of the turn while staying tall.",
+  "Slowly rotate back through the centre to the starting position.",
+  "Rotate slowly to the other side and pause again.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Turn from the ribcage, not the lower back",
+  "Keep hips facing forward",
+  "Move slowly and under control",
+  "Brace before every rep"
+ ],
+ "common_mistakes": [
+  "Twisting from the lower back instead of the upper torso",
+  "Swinging the bar or using momentum",
+  "Letting the hips and knees rotate with the upper body",
+  "Using a load too heavy to control the rotation"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "rectus_abdominis",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side abdominal muscles"
+  ],
+  "secondary": [
+   "front abdominal muscles",
+   "lower back muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal muscles",
+   "buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Counts one rep as one twist to one side. Energy cost rises with barbell load and slower, controlled reps. An empty bar adds little load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.214
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "hips"
+  ],
+  "contraindications": [
+   "Anyone with current low back pain or a known spinal disc problem",
+   "Anyone with a recent back, hip or shoulder injury",
+   "Anyone with limited shoulder mobility when the bar is held across the shoulders",
+   "Anyone who is pregnant or recovering from abdominal surgery, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use an empty bar or a light load until the twist feels controlled.",
+   "Keep the spine long and neutral and turn from the hips and upper back, not by snapping the lower back.",
+   "Keep the feet planted and the knees soft so the twist does not pull the hips around.",
+   "Hold the bar securely and do not let it slip or swing.",
+   "Stop if you feel sharp pain in the back, hips or shoulders.",
+   "Do not rotate fast or under heavy load."
+  ]
+ },
+ "progressions": [
+  "Add small amounts of load to the bar while keeping the same slow pace.",
+  "Increase reps per side, then add a pause at the end of each twist.",
+  "Slow the lowering phase to three or four seconds for more time under tension."
+ ],
+ "regressions": [
+  "Hold a broomstick or empty bar at the chest instead of the shoulders.",
+  "Perform seated rotations with the back supported on a bench.",
+  "Reduce the range of the twist so the movement stays comfortable."
+ ],
+ "alternatives": [
+  "Cable woodchop",
+  "Pallof press",
+  "Assisted motion russian twist",
+  "Medicine ball rotational throw",
+  "Landmine rotation"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "rotation",
+  "core",
+  "barbell",
+  "standing",
+  "twist",
+  "abs"
+ ],
+ "source": "exercise-library"
+}

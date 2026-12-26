@@ -1,0 +1,196 @@
+{
+ "id": "0540",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_one_arm_push_press_0540",
+ "name": "Kettlebell one arm push press",
+ "aliases": [
+  "one arm kettlebell push press",
+  "single arm kettlebell push press"
+ ],
+ "summary": "A standing single-arm overhead press that uses a small leg dip and drive to move a kettlebell overhead, training the shoulders, triceps and legs.",
+ "description": "The one arm push press uses a quick dip of the knees and a drive from the legs to help the arm press a kettlebell overhead. Because the legs add force, you can handle more weight than in a strict press. It builds shoulder and triceps strength and power, and suits people who already have a stable overhead press and are comfortable with a dip and drive.",
+ "instructions": [
+  "Stand with feet about hip-width apart and hold a kettlebell in one hand at shoulder height in the rack position.",
+  "Brace your core and bend your knees slightly to dip, keeping your torso upright.",
+  "Drive up through your legs and press the kettlebell overhead in one smooth motion.",
+  "Lock out your elbow with the kettlebell stacked over your shoulder and wrist.",
+  "Lower the kettlebell back to the shoulder under control, then complete the set.",
+  "Switch hands and repeat on the other side."
+ ],
+ "cues": [
+  "Dip, then drive with the legs",
+  "Keep the kettlebell close to your body",
+  "Finish with the wrist stacked over the elbow",
+  "Brace the core before every rep"
+ ],
+ "common_mistakes": [
+  "Leaning back excessively to finish the press",
+  "Letting the elbow flare away from the body",
+  "Dipping too deep and losing control of the bell",
+  "Pressing with the arm alone without using the legs"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "triceps"
+  ],
+  "secondary": [
+   "quads",
+   "glutes"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles",
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "thigh muscles",
+   "buttock muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per rep on each arm. Energy cost rises with kettlebell weight and with a deeper, faster leg dip. Rest between sets adds little.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.669,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.355,
+   "per_minute": 5.92
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back",
+   "knees"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent shoulder injury",
+   "Pain when pressing overhead",
+   "Uncontrolled high blood pressure",
+   "Current low back pain or a history of back injury",
+   "Knee problems that make a quick dip painful"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can press overhead with control and a stable lockout, not one that forces you to lean or throw it up.",
+   "Keep the dip small and vertical. Drive from the legs, then press, so the bell does not swing out or pull the low back into an arch.",
+   "Keep ribs down and brace the core so the lower back does not hyperextend at the top.",
+   "Keep the wrist straight and the bell close to the body on the way down to protect the shoulder and wrist.",
+   "Lower the bell under control to the shoulder. Do not let it drop onto the wrist or forearm.",
+   "Complete all reps on one side before switching, and start with a light bell to learn the timing."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell for the same reps",
+  "Double kettlebell push press",
+  "Alternating one arm push press with no pause between reps",
+  "One arm push press with a pause at the bottom of the dip",
+  "Landmine push press"
+ ],
+ "regressions": [
+  "One arm strict kettlebell press",
+  "Light dumbbell push press",
+  "Seated one arm kettlebell press",
+  "Half kneeling one arm kettlebell press"
+ ],
+ "alternatives": [
+  "Dumbbell push press",
+  "Barbell push press",
+  "Dumbbell shoulder press",
+  "Landmine press",
+  "Single arm dumbbell push press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "overhead press",
+  "push press",
+  "kettlebell",
+  "unilateral",
+  "power",
+  "delts",
+  "triceps",
+  "full body"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,196 @@
+{
+ "id": "0536",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_lunge_pass_through_0536",
+ "name": "Kettlebell lunge pass through",
+ "aliases": [
+  "Kettlebell lunge with pass through",
+  "Kettlebell pass-through lunge"
+ ],
+ "summary": "A lunge with a kettlebell passed between the hands and under the front thigh, training the legs and glutes with added balance and core demand.",
+ "description": "You step into a lunge while holding a kettlebell, then pass it under the front thigh and switch hands as you rise and step back to start. Alternate sides for the set. It builds leg and glute strength and challenges balance and trunk control, so it suits people who already lunge comfortably with light weight and want more coordination work.",
+ "instructions": [
+  "Stand tall with feet about shoulder-width apart, holding a kettlebell in front of your chest with both hands.",
+  "Step forward with your right foot and lower into a lunge until your back knee is close to the floor.",
+  "As you lower, pass the kettlebell under your right thigh and transfer it to your left hand.",
+  "Push through your right foot to return to standing, bringing the kettlebell back to your right hand as you rise.",
+  "Step forward with your left foot and repeat the lunge, passing the kettlebell under your left thigh.",
+  "Keep alternating sides until you have completed the planned repetitions."
+ ],
+ "cues": [
+  "Keep your chest up and torso steady throughout.",
+  "Move the kettlebell slowly so it does not swing your balance off.",
+  "Drive through the front heel to stand.",
+  "Keep your front knee tracking over your toes."
+ ],
+ "common_mistakes": [
+  "Rushing the pass so the kettlebell swings and pulls you off balance.",
+  "Letting the front knee collapse inward during the lunge.",
+  "Leaning the torso forward excessively to reach the kettlebell under the thigh.",
+  "Using a weight too heavy to control, which turns the lunge into a stumble."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "quads",
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves",
+   "adductors"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Front thigh muscles",
+   "Back thigh muscles"
+  ],
+  "secondary": [
+   "Calf muscles",
+   "Inner thigh muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscles",
+   "Belly muscles",
+   "Side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell), moderate to vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per lunge, each leg separately. Load adds cost: a heavier kettlebell raises the MET toward the high end. Passing the bell between hands adds small transitions, and rest between sets adds little.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.582,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.342,
+   "per_minute": 5.71
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle pain or recent injury to the lower limb",
+   "Balance problems or dizziness",
+   "Recent back injury, ask a professional first",
+   "Anyone new to lunges should master the basic lunge before adding the pass"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light kettlebell so the pass stays controlled.",
+   "Keep the bell close to the body and do not let it swing or drop.",
+   "Keep the front knee tracking over the middle of the foot and the torso upright.",
+   "Step back to standing before passing the bell, and never rush the pass under the thigh.",
+   "Stop if the balance fails or the bell touches the floor or the leg hard."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell",
+  "Walking lunge pass through",
+  "Reverse lunge pass through",
+  "Pass through with a slower tempo, such as 3-1-1-0"
+ ],
+ "regressions": [
+  "Lunge holding the kettlebell at the chest with no pass",
+  "Static split squat holding the kettlebell at the chest",
+  "Lunge holding a light kettlebell at the side for balance",
+  "Bodyweight lunge with a hand on a wall or chair for support"
+ ],
+ "alternatives": [
+  "Dumbbell walking lunge",
+  "Reverse lunge with kettlebell at the chest",
+  "Goblet split squat",
+  "Bulgarian split squat",
+  "Kettlebell reverse lunge with a press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lunge",
+  "glutes",
+  "legs",
+  "kettlebell",
+  "balance",
+  "core",
+  "unilateral",
+  "coordination",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

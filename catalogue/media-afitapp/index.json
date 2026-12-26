@@ -1,0 +1,368 @@
+{
+ "0025": {
+  "name": "barbell bench press",
+  "file": "bench_press.json",
+  "m": "0025-24b96cb0",
+  "f": "0025_f-71e011e0"
+ },
+ "0027": {
+  "name": "barbell bent over row",
+  "file": "bent_over_row.json",
+  "m": "0027-2ecbdca3",
+  "f": "0027_f-2a62d42b"
+ },
+ "0030": {
+  "name": "barbell close-grip bench press",
+  "file": "close_grip_bench_press.json",
+  "m": "0030-0cfd321b",
+  "f": "0030_f-90bfad5a"
+ },
+ "0031": {
+  "name": "barbell curl",
+  "file": "barbell_curl.json",
+  "m": "0031-daa75c37",
+  "f": "0031_f-8f8316dd"
+ },
+ "0032": {
+  "name": "barbell deadlift",
+  "file": "barbell_deadlift.json",
+  "m": "0032-c0eda855",
+  "f": "0032_f-366576c7"
+ },
+ "0033": {
+  "name": "barbell decline bench press",
+  "file": "decline_bench_press.json",
+  "m": "0033-a6f01ac8",
+  "f": "0033_f-1c9be3a6"
+ },
+ "0042": {
+  "name": "barbell front squat",
+  "file": "barbell_front_squat.json",
+  "m": "0042-a2144d5b",
+  "f": "0042_f-b9295bb9"
+ },
+ "0043": {
+  "name": "barbell full squat",
+  "file": "barbell_squat.json",
+  "m": "0043-9a6e14e0",
+  "f": "0043_f-de82bd92"
+ },
+ "0044": {
+  "name": "barbell good morning",
+  "file": "barbell_good_morning.json",
+  "m": "0044-67a6b948",
+  "f": "0044_f-f34a13ba"
+ },
+ "0047": {
+  "name": "barbell incline bench press",
+  "file": "incline_bench_press.json",
+  "m": "0047-99c5a0f4",
+  "f": "0047_f-80c022e5"
+ },
+ "0060": {
+  "name": "barbell lying triceps extension skull crusher",
+  "file": "skull_crusher.json",
+  "m": "0060-d1a6d61d",
+  "f": "0060_f-2145634c"
+ },
+ "0071": {
+  "name": "barbell press sit-up",
+  "file": "barbell_press_sit_up_0071.json",
+  "m": "0071-04a0b589",
+  "f": "0071_f-02a50fc5"
+ },
+ "0085": {
+  "name": "barbell romanian deadlift",
+  "file": "romanian_deadlift.json",
+  "m": "0085-30209472",
+  "f": "0085_f-b374a352"
+ },
+ "0091": {
+  "name": "barbell seated overhead press",
+  "file": "barbell_seated_overhead_press.json",
+  "m": "0091-3b35ccbd",
+  "f": "0091_f-cc59e649"
+ },
+ "0095": {
+  "name": "barbell shrug",
+  "file": "barbell_shrug.json",
+  "m": "0095-9152c378",
+  "f": "0095_f-4abd0104"
+ },
+ "0120": {
+  "name": "barbell upright row",
+  "file": "barbell_upright_row.json",
+  "m": "0120-776a5d08",
+  "f": "0120_f-0e2e5efe"
+ },
+ "0178": {
+  "name": "cable lateral raise",
+  "file": "cable_lateral_raise.json",
+  "m": "0178-dc80dfd9",
+  "f": "0178_f-8d739f06"
+ },
+ "0227": {
+  "name": "cable standing fly",
+  "file": "cable_standing_fly.json",
+  "m": "0227-326a1500",
+  "f": "0227_f-797d6ecd"
+ },
+ "0241": {
+  "name": "cable triceps pushdown (v-bar)",
+  "file": "cable_triceps_pushdown.json",
+  "m": "0241-72065d59",
+  "f": "0241_f-6119fa14"
+ },
+ "0251": {
+  "name": "chest dip",
+  "file": "chest_dip.json",
+  "m": "0251-bed6879b",
+  "f": "0251_f-71460013"
+ },
+ "0274": {
+  "name": "crunch floor",
+  "file": "crunch.json",
+  "m": "0274-5f859d4d",
+  "f": "0274_f-dd03294e"
+ },
+ "0289": {
+  "name": "dumbbell bench press",
+  "file": "dumbbell_bench_press.json",
+  "m": "0289-ad20eeae",
+  "f": "0289_f-4f5e7a2f"
+ },
+ "0292": {
+  "name": "dumbbell one arm bent-over row",
+  "file": "dumbbell_one_arm_row.json",
+  "m": "0292-c0385817",
+  "f": "0292_f-9d4e3596"
+ },
+ "0294": {
+  "name": "dumbbell biceps curl",
+  "file": "dumbbell_curl.json",
+  "m": "0294-5d58712a",
+  "f": "0294_f-76aa09f9"
+ },
+ "0308": {
+  "name": "dumbbell fly",
+  "file": "dumbbell_fly.json",
+  "m": "0308-52cc3572",
+  "f": "0308_f-c7871711"
+ },
+ "0313": {
+  "name": "dumbbell hammer curl",
+  "file": "dumbbell_hammer_curl.json",
+  "m": "0313-759ed858",
+  "f": "0313_f-80b8d4d9"
+ },
+ "0314": {
+  "name": "dumbbell incline bench press",
+  "file": "dumbbell_incline_bench_press.json",
+  "m": "0314-8fbe8573",
+  "f": "0314_f-bb9a4df4"
+ },
+ "0334": {
+  "name": "dumbbell lateral raise",
+  "file": "dumbbell_lateral_raise.json",
+  "m": "0334-47bdfab8",
+  "f": "0334_f-77a529af"
+ },
+ "0336": {
+  "name": "dumbbell lunge",
+  "file": "dumbbell_lunge.json",
+  "m": "0336-b67bf7b8",
+  "f": "0336_f-c2e74c8f"
+ },
+ "0405": {
+  "name": "dumbbell seated shoulder press",
+  "file": "dumbbell_seated_shoulder_press.json",
+  "m": "0405-0c4e860e",
+  "f": "0405_f-289fdbac"
+ },
+ "0406": {
+  "name": "dumbbell shrug",
+  "file": "dumbbell_shrug.json",
+  "m": "0406-c0055462",
+  "f": "0406_f-a68e28ce"
+ },
+ "0426": {
+  "name": "dumbbell standing overhead press",
+  "file": "dumbbell_overhead_press.json",
+  "m": "0426-95fb292a",
+  "f": "0426_f-6af00b4f"
+ },
+ "0447": {
+  "name": "ez barbell curl",
+  "file": "ez_bar_curl.json",
+  "m": "0447-db63ea35",
+  "f": "0447_f-c395b0a2"
+ },
+ "0463": {
+  "name": "front plank",
+  "file": "front_plank.json",
+  "m": "0463-899eb8ad",
+  "f": "0463_f-85f4821a"
+ },
+ "0472": {
+  "name": "hanging leg raise",
+  "file": "hanging_leg_raise.json",
+  "m": "0472-a49bc5dc",
+  "f": "0472_f-62f5b0a1"
+ },
+ "0499": {
+  "name": "inverted row",
+  "file": "inverted_row.json",
+  "m": "0499-4a7d166f",
+  "f": "0499_f-ca6c973c"
+ },
+ "0549": {
+  "name": "kettlebell swing",
+  "file": "kettlebell_swing.json",
+  "m": "0549-529f30a1",
+  "f": "0549_f-e9e3f5a0"
+ },
+ "0576": {
+  "name": "lever chest press",
+  "file": "machine_chest_press.json",
+  "m": "0576-66d5ce54",
+  "f": "0576_f-88770b6e"
+ },
+ "0585": {
+  "name": "lever leg extension",
+  "file": "leg_extension.json",
+  "m": "0585-034d6ff3",
+  "f": "0585_f-129e6513"
+ },
+ "0586": {
+  "name": "lever lying leg curl",
+  "file": "lying_leg_curl.json",
+  "m": "0586-d9624242",
+  "f": "0586_f-200451f6"
+ },
+ "0599": {
+  "name": "lever seated leg curl",
+  "file": "seated_leg_curl.json",
+  "m": "0599-dd61b94d",
+  "f": "0599_f-8edb565f"
+ },
+ "0603": {
+  "name": "lever shoulder press",
+  "file": "machine_shoulder_press.json",
+  "m": "0603-2c990b88",
+  "f": "0603_f-4b990704"
+ },
+ "0605": {
+  "name": "lever standing calf raise",
+  "file": "standing_calf_raise.json",
+  "m": "0605-75f8dd49",
+  "f": "0605_f-17050dee"
+ },
+ "0630": {
+  "name": "mountain climber",
+  "file": "mountain_climber.json",
+  "m": "0630-859365df",
+  "f": "0630_f-25e2fa7f"
+ },
+ "0652": {
+  "name": "pull-up",
+  "file": "pull_up.json",
+  "m": "0652-cabf0bc1",
+  "f": "0652_f-8a413f0e"
+ },
+ "0662": {
+  "name": "push-up",
+  "file": "push_up.json",
+  "m": "0662-6f29bce2",
+  "f": "0662_f-93f4b2f6"
+ },
+ "0687": {
+  "name": "russian twist",
+  "file": "russian_twist.json",
+  "m": "0687-4d339eba",
+  "f": "0687_f-32154e17"
+ },
+ "0715": {
+  "name": "side plank",
+  "file": "side_plank.json",
+  "m": "0715-fcc71771",
+  "f": "0715_f-7af93031"
+ },
+ "0739": {
+  "name": "sled 45° leg press",
+  "file": "leg_press.json",
+  "m": "0739-bcd7f4dc",
+  "f": "0739_f-c67195ce"
+ },
+ "0770": {
+  "name": "smith squat",
+  "file": "smith_squat.json",
+  "m": "0770-d4ba9337",
+  "f": "0770_f-42303e28"
+ },
+ "0781": {
+  "name": "split squat",
+  "file": "split_squat.json",
+  "m": "0781-a504681c",
+  "f": "0781_f-d9a2f89a"
+ },
+ "0868": {
+  "name": "cable curl",
+  "file": "cable_curl.json",
+  "m": "0868-b9b26428",
+  "f": "0868_f-5d5ff22b"
+ },
+ "1030": {
+  "name": "lever pec deck fly",
+  "file": "pec_deck_fly.json",
+  "m": "1030-e49df4a1",
+  "f": "1030_f-768ad408"
+ },
+ "1060": {
+  "name": "barbell hip thrust",
+  "file": "barbell_hip_thrust.json",
+  "m": "1060-48ea7d90",
+  "f": "1060_f-7e80621b"
+ },
+ "1197": {
+  "name": "squat",
+  "file": "squat.json",
+  "m": "1197-9aaddb7f",
+  "f": "1197_f-10849f7b"
+ },
+ "1323": {
+  "name": "cable rope seated row",
+  "file": "cable_seated_row.json",
+  "m": "1323-3cd1c692",
+  "f": "1323_f-0b937cae"
+ },
+ "1326": {
+  "name": "chin-up",
+  "file": "chin_up.json",
+  "m": "1326-b9d184ae",
+  "f": "1326_f-4b7f7bb1"
+ },
+ "1459": {
+  "name": "dumbbell romanian deadlift",
+  "file": "dumbbell_romanian_deadlift.json",
+  "m": "1459-d131beef",
+  "f": "1459_f-d7abd833"
+ },
+ "1760": {
+  "name": "dumbbell goblet squat",
+  "file": "dumbbell_goblet_squat.json",
+  "m": "1760-dd47780b",
+  "f": "1760_f-3d287da5"
+ },
+ "2188": {
+  "name": "dumbbell seated triceps extension",
+  "file": "dumbbell_seated_triceps_extension.json",
+  "m": "2188-6a24d522",
+  "f": "2188_f-91bd33f8"
+ },
+ "2330": {
+  "name": "cable lat pulldown full range of motion",
+  "file": "lat_pulldown.json",
+  "m": "2330-cacbb914",
+  "f": "2330_f-503151e8"
+ }
+}

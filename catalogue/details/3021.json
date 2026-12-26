@@ -1,0 +1,175 @@
+{
+ "id": "3021",
+ "schema": "afitapp.movement/1",
+ "slug": "scapula_push_up_3021",
+ "name": "Scapula push-up",
+ "aliases": [
+  "Scapular push-up",
+  "Serratus push-up",
+  "Scapular push up"
+ ],
+ "summary": "A plank-position exercise where you move only your shoulder blades, training the serratus anterior and upper back.",
+ "description": "The scapula push-up is a short, controlled movement done in a high plank with straight arms. You keep the elbows locked and move only the shoulder blades, pulling them together and then spreading them apart against the floor. It builds shoulder blade control and strength in the serratus anterior, the muscle that keeps the shoulder blade pressed against the ribs, and it suits people learning to stabilise the shoulder before harder pressing work.",
+ "instructions": [
+  "Set up in a high plank with hands directly under the shoulders, arms straight and body in one straight line from head to heels.",
+  "Keep the elbows straight and the arms locked, and let the shoulders stay relaxed.",
+  "Lower the chest slightly by letting the shoulder blades spread apart, moving the upper body only a few centimetres.",
+  "Pause briefly, then push the floor away by drawing the shoulder blades together and back up to the start.",
+  "Keep the hips and legs still and repeat for the set."
+ ],
+ "cues": [
+  "Move the shoulder blades, not the elbows",
+  "Push the floor away with the upper back",
+  "Keep the body in one straight line",
+  "Pause briefly at the top of each rep"
+ ],
+ "common_mistakes": [
+  "Bending the elbows, which turns it into a regular push-up",
+  "Sagging or piking the hips instead of holding a straight body line",
+  "Dropping the chest too far, which strains the shoulder joint",
+  "Rushing the reps without the pause that makes the serratus work"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "serratus"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "pectoralis_minor",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The serratus, the side muscles under the armpit that pull the shoulder blade around the ribs"
+  ],
+  "secondary": [
+   "The back of the upper arm (triceps)",
+   "The front of the shoulder"
+  ],
+  "stabilizers": [
+   "The abdominal wall",
+   "The small chest muscle under the pec",
+   "The buttocks"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "push-ups",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Body weight only. The movement is small and slow, so the energy cost per rep is modest. Cost rises with more reps, slower tempo, or a weighted vest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.256
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder or rotator cuff injury",
+   "Shoulder impingement or pain when pressing overhead or lowering the body",
+   "Wrist pain or injury that makes weight bearing on the hands uncomfortable",
+   "Anyone with a recent shoulder or wrist surgery should ask a physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels and do not let the hips sag or pike.",
+   "Move only the shoulder blades; the range is short, so do not force the chest toward the floor.",
+   "Keep the neck long and gaze at the floor just ahead of the hands.",
+   "Stop if sharp pain appears in the shoulder or wrist.",
+   "Place hands under the shoulders and spread the fingers for wrist comfort."
+  ]
+ },
+ "progressions": [
+  "Scapular push-up with feet elevated on a low step",
+  "Scapular push-up with a weighted vest",
+  "Push-up plus, adding a full protraction at the top",
+  "Slow scapular push-up with a 3 second lowering tempo"
+ ],
+ "regressions": [
+  "Wall scapular push-up standing and leaning on a wall",
+  "Scapular push-up from an incline, such as a bench or sturdy table",
+  "Scapular push-up on the knees"
+ ],
+ "alternatives": [
+  "Push-up plus",
+  "Serratus wall slide",
+  "Serratus punch with light resistance band",
+  "Incline push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "serratus anterior",
+  "scapula",
+  "push-up variation",
+  "shoulder stability",
+  "beginner",
+  "calisthenics",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

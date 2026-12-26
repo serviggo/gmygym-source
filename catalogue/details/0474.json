@@ -1,0 +1,177 @@
+{
+ "id": "0474",
+ "schema": "afitapp.movement/1",
+ "slug": "hanging_straight_leg_hip_raise_0474",
+ "name": "Hanging straight leg hip raise",
+ "aliases": [
+  "Hanging leg raise",
+  "Straight leg hanging raise",
+  "Hanging toes to bar raise"
+ ],
+ "summary": "A bodyweight core exercise where you hang from a bar and raise straight legs to train the lower abs and hip flexors.",
+ "description": "You hang from a pull-up bar and keep your legs straight while lifting them in front of you, then lower them under control. The movement flexes the hips and curls the pelvis up, which loads the lower abdominals. It suits lifters who already have a solid grip and shoulder control and want a harder core exercise than crunches or knee raises.",
+ "instructions": [
+  "Hang from a pull-up bar with your arms fully extended and your palms facing away from you.",
+  "Brace your core and keep your legs straight and together.",
+  "Lift your legs in front of you, rolling your pelvis up, until they reach about hip height or parallel to the floor if you can control it.",
+  "Pause briefly at the top without swinging.",
+  "Lower your legs slowly back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Think about curling the pelvis up rather than just lifting the legs",
+  "Keep the legs straight and the ribs down",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the legs to build momentum",
+  "Arching the lower back instead of tilting the pelvis",
+  "Lowering the legs quickly and losing control",
+  "Lifting only as high as the hips bend without rolling the pelvis"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "lats"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lower abdominal muscles"
+  ],
+  "secondary": [
+   "hip flexors"
+  ],
+  "stabilizers": [
+   "forearm grip muscles",
+   "back and shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, situps), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Slow lowering and a pause at the top raise the cost per rep. Swinging lowers the effort and is not recommended. Ankle weights would raise the cost but are not part of the standard version.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder injury or instability",
+   "Current lower back pain or disc problems",
+   "Recent hip flexor or groin strain",
+   "Grip problems that make hanging unsafe",
+   "Uncontrolled high blood pressure or heart conditions, since bracing and straining raise blood pressure",
+   "Pregnancy, unless cleared by a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hang from a secure bar that is rated for your body weight.",
+   "Do not swing. Use a slow, controlled lift and lowering.",
+   "Keep the lower back from arching sharply at the bottom of each rep.",
+   "Stop if you feel pinching or pain in the lower back or hips.",
+   "Breathe out as you lift and do not hold your breath."
+  ]
+ },
+ "progressions": [
+  "Hanging straight leg raise with the legs lifted higher, toward the bar",
+  "Toes to bar",
+  "Hanging straight leg raise with a slower tempo or longer pause at the top",
+  "Hanging straight leg raise with ankle weights"
+ ],
+ "regressions": [
+  "Hanging knee raise",
+  "Hanging knee tuck with the knees bent",
+  "Lying straight leg raise on a mat",
+  "Captain's chair knee raise"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Captain's chair leg raise",
+  "Lying straight leg raise",
+  "Ab wheel rollout",
+  "Dragon flag"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "hip flexors",
+  "hanging",
+  "bodyweight",
+  "core",
+  "pull-up bar",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

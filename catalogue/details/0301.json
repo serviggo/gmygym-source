@@ -1,0 +1,190 @@
+{
+ "id": "0301",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_decline_bench_press_0301",
+ "name": "Dumbbell decline bench press",
+ "aliases": [
+  "Decline dumbbell press",
+  "Decline dumbbell chest press"
+ ],
+ "summary": "A pressing movement done with a dumbbell in each hand on a decline bench that trains the chest, with extra emphasis on the lower chest.",
+ "description": "You lie on a bench set at a downward angle and press a dumbbell in each hand up from the lower chest until the arms are straight. The decline angle shifts more of the work onto the lower part of the chest, while the triceps and front shoulders assist. It suits lifters who want chest development with free weights and a little more lower-chest focus than a flat press.",
+ "instructions": [
+  "Set a decline bench to a moderate angle, lie back with your head lower than your hips, and secure your feet under the pads.",
+  "Hold a dumbbell in each hand and press them up over your chest with palms facing forward until your arms are straight.",
+  "Lower the dumbbells slowly toward the sides of your chest, keeping the elbows at roughly 90 degrees to the torso.",
+  "Pause briefly when the dumbbells are level with your lower chest.",
+  "Press the dumbbells back up to the starting position, finishing with arms fully extended.",
+  "Repeat for the set, then rack or lower the dumbbells under control before getting up."
+ ],
+ "cues": [
+  "Drive the dumbbells up and slightly together over the lower chest.",
+  "Keep your shoulder blades pinned back and down on the bench.",
+  "Lower under control, feeling a stretch across the chest.",
+  "Keep your feet firmly planted and your core tight throughout."
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide, which strains the shoulders.",
+  "Bouncing the dumbbells off the chest instead of controlling the lowering phase.",
+  "Arching the lower back excessively or lifting the hips off the bench.",
+  "Using a decline angle so steep that the setup becomes unstable."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles, especially the lower part of the chest"
+  ],
+  "secondary": [
+   "Back of the upper arms",
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles that keep the joint steady",
+   "Core muscles that keep the body still on the bench"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Counted per rep. Heavier dumbbells, longer sets and shorter rest raise the cost. Rest between sets is not counted in the per-rep figure.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.362,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.338,
+   "per_minute": 5.8
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or recent shoulder surgery; ask a professional first",
+   "Recent chest or pectoral muscle injury",
+   "Uncontrolled high blood pressure or heart conditions; check with a doctor first",
+   "Anyone who cannot safely get on and off a decline bench or control heavy dumbbells overhead"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Secure your feet before you lie back and keep the bench locked at its angle.",
+   "Get into position with the dumbbells resting on your thighs, then lift them to the start position with a spotter's help if they are heavy.",
+   "Lower the dumbbells under control to a point level with the chest, keeping elbows at about 90 degrees and wrists stacked over elbows.",
+   "Do not bounce the weights off your chest or lock out with a jolt.",
+   "Stop and sit up slowly if you feel dizzy, since blood can pool toward the head on a decline.",
+   "Use a weight you can control for every rep; drop the load before your form breaks down."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells across the same rep range",
+  "Slower lowering tempo such as 3-1-1-0",
+  "Decline barbell bench press with a spotter or safety bars"
+ ],
+ "regressions": [
+  "Flat dumbbell bench press",
+  "Incline dumbbell press at a low angle",
+  "Dumbbell floor press"
+ ],
+ "alternatives": [
+  "Incline dumbbell bench press",
+  "Decline barbell bench press",
+  "Dumbbell floor press",
+  "Chest press machine",
+  "Pec deck fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "lower chest",
+  "pectorals",
+  "dumbbell",
+  "decline",
+  "press",
+  "strength",
+  "upper body",
+  "bench"
+ ],
+ "source": "exercise-library"
+}

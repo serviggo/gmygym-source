@@ -1,0 +1,186 @@
+{
+ "id": "0225",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_cross_over_high_reverse_fly_0225",
+ "name": "Cable standing cross-over high reverse fly",
+ "aliases": [
+  "Standing cable high reverse fly",
+  "Cable cross-over rear delt fly",
+  "High cable reverse crossover fly"
+ ],
+ "summary": "A standing cable fly done from high pulleys that trains the rear shoulders and upper back.",
+ "description": "You stand between two high cable pulleys, cross the handles in front of you, and open the arms out to the sides at shoulder height. The movement isolates the rear delts and helps build the upper back and posture. It suits anyone building shoulder balance or upper back strength and works well as an accessory after pressing.",
+ "instructions": [
+  "Set both pulleys of the cable crossover to a high position and attach a D-handle to each side.",
+  "Stand in the middle with feet shoulder-width apart and a slight forward lean from the hips.",
+  "Grasp each handle with a palms-down grip and cross your arms so the handles sit in front of your body.",
+  "Keep a slight bend in the elbows and draw the arms out and back in a wide arc until they reach shoulder height.",
+  "Squeeze the shoulder blades together at the end of the movement and pause briefly.",
+  "Return slowly to the crossed starting position under control and repeat for the desired reps."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the elbows soft and fixed",
+  "Pull the arms wide, not down",
+  "Keep the chest up and the back flat"
+ ],
+ "common_mistakes": [
+  "Using heavy weight and swinging the torso to move the handles",
+  "Pulling the arms down toward the hips instead of out at shoulder height",
+  "Letting the shoulders shrug up toward the ears",
+  "Locking the elbows straight, which shifts the load to the wrists and joints"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the shoulders (rear delts)"
+  ],
+  "secondary": [
+   "the middle of the upper back",
+   "the muscles between the shoulder blades"
+  ],
+  "stabilizers": [
+   "the deep shoulder cuff muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_crossover"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cable stack weight, tempo and rest between sets all change the energy cost. Light loads and short rests keep it near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.412,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.359,
+   "per_minute": 6.33
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or elbow injury, until cleared by a physiotherapist or doctor",
+   "Shoulder impingement or pain when raising the arms to shoulder height",
+   "Anyone with a history of shoulder instability or dislocation should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight and build up slowly. Momentum and swinging add stress to the shoulders.",
+   "Keep a soft bend in the elbows and do not lock them out.",
+   "Stop at shoulder height or a little above. Do not shrug the traps up toward the ears.",
+   "Keep the ribs down and the lower back neutral. Do not lean back to lift the weight.",
+   "Control the return to the start. Do not let the stack slam down between reps.",
+   "Set the pulleys at shoulder height or higher and check the handles are secure before starting."
+  ]
+ },
+ "progressions": [
+  "Heavier cable stack with the same controlled tempo",
+  "Single-arm standing cable reverse fly",
+  "Face-down reverse fly on an incline bench using dumbbells",
+  "Longer pause at the peak of each rep"
+ ],
+ "regressions": [
+  "Lighter cable stack with a slower tempo",
+  "Seated reverse pec deck fly",
+  "Band pull-apart with a light resistance band",
+  "Dumbbell rear delt fly bent over a bench"
+ ],
+ "alternatives": [
+  "Reverse pec deck fly",
+  "Dumbbell rear delt fly",
+  "Face pull with a cable or resistance band",
+  "Band pull-apart"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "rear delts",
+  "upper back",
+  "cable",
+  "isolation",
+  "posterior deltoid",
+  "reverse fly",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,192 @@
+{
+ "id": "3142",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_sumo_squat_3142",
+ "name": "Smith sumo squat",
+ "aliases": [
+  "Smith machine sumo squat",
+  "Wide stance smith squat"
+ ],
+ "summary": "A squat done with a wide stance on a smith machine, with the bar fixed on the back, that mainly trains the glutes and inner thighs along with the quads.",
+ "description": "The smith machine guides the barbell on a fixed vertical path, so you can focus on squatting with a wide stance and turned-out toes. The wide stance shifts more work onto the glutes and adductors than a standard squat. It suits lifters who want a controlled squat variation for hip and thigh strength, and it is a useful option for those learning the wide stance pattern.",
+ "instructions": [
+  "Set the bar on the smith machine at about hip height and load it to a suitable weight.",
+  "Stand under the bar, then place it on your upper back and shoulders and unhook it.",
+  "Step your feet wider than shoulder width with toes turned slightly outward.",
+  "Brace your core, keep your chest up, and push your hips back as you bend your knees to lower into a squat.",
+  "Lower until your thighs are parallel to the floor or as deep as you can control.",
+  "Pause briefly, then drive through your heels to stand back up and re-rack the bar."
+ ],
+ "cues": [
+  "Spread the floor with your feet",
+  "Knees track over your toes",
+  "Sit down and back between your hips",
+  "Drive up through your heels"
+ ],
+ "common_mistakes": [
+  "Letting the knees collapse inward as you stand up",
+  "Rounding the lower back at the bottom of the squat",
+  "Lifting the heels off the floor",
+  "Setting the stance too narrow so the movement becomes a standard squat"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps",
+   "adductors"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Front thigh muscles",
+   "Inner thigh muscles"
+  ],
+  "secondary": [
+   "Back thigh muscles"
+  ],
+  "stabilizers": [
+   "Lower back muscles",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the bar and with the pause at the bottom. Use a lower MET for light loads and a higher one for heavy sets with short rest.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.357,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.381,
+   "per_minute": 6.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current knee, hip or lower back pain or injury without clearance from a professional",
+   "Limited hip or ankle mobility that prevents a comfortable deep squat",
+   "Recent hip or knee surgery until cleared by a professional",
+   "Pregnancy, unless approved by a health professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the safety stops just below the bottom of your squat so you can rack the bar if you get stuck.",
+   "Keep your toes and knees tracking in the same direction and do not let the knees collapse inward.",
+   "Keep your back neutral and chest up; do not round the lower back at the bottom.",
+   "Do not bounce out of the bottom position; control the descent and pause before pushing up.",
+   "Start with a light bar to learn the movement, since the fixed path can encourage poor balance habits.",
+   "Stop if you feel sharp pain in the knees, hips or lower back."
+  ]
+ },
+ "progressions": [
+  "Add load to the bar in small steps while keeping the tempo controlled",
+  "Lengthen the pause at the bottom to 2 to 3 seconds",
+  "Slow the lowering phase to 4 seconds",
+  "Move to a free barbell sumo squat in a squat rack"
+ ],
+ "regressions": [
+  "Bodyweight sumo squat with a wide stance",
+  "Goblet sumo squat holding one dumbbell at the chest",
+  "Box sumo squat, sitting to a bench or box at the bottom",
+  "Smith machine sumo squat with the bar set at a low load"
+ ],
+ "alternatives": [
+  "Goblet sumo squat",
+  "Dumbbell sumo squat",
+  "Barbell sumo squat in a squat rack",
+  "Leg press with feet wide and toes out",
+  "Hack squat with a wide stance"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "sumo squat",
+  "smith machine",
+  "glutes",
+  "inner thighs",
+  "quadriceps",
+  "hamstrings",
+  "lower body",
+  "strength",
+  "squat variation"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,179 @@
+{
+ "id": "1628",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_spider_curl_1628",
+ "name": "EZ barbell spider curl",
+ "aliases": [
+  "Spider curl",
+  "Prone incline EZ bar curl",
+  "Incline EZ bar spider curl"
+ ],
+ "summary": "A chest-supported curl done lying face down on an incline bench that isolates the biceps.",
+ "description": "The spider curl is performed lying chest down on an incline bench, so your arms hang straight down past the bench and gravity keeps the upper arms out of the movement. You curl an EZ bar up toward your shoulders and lower it under control. Because the body is supported and the arms cannot swing, it suits anyone wanting strict, isolated biceps work, including people building arm size or training around lower back strain.",
+ "instructions": [
+  "Set an incline bench at a low to moderate angle and lie chest down on it, with your head at the top end.",
+  "Let your arms hang straight down past the end of the bench, then take an EZ bar with an underhand grip, hands shoulder-width apart.",
+  "Keep your upper arms still and against the bench, and let the bar hang at full arm extension.",
+  "Exhale and curl the bar up toward your shoulders by bending only at the elbows.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Inhale and lower the bar slowly back to full extension without letting it drop.",
+  "Complete the set, then rest the bar on the floor before getting up."
+ ],
+ "cues": [
+  "Keep your upper arms pinned to the bench",
+  "Curl with the biceps, not the shoulders",
+  "Lower slowly for a full stretch at the bottom",
+  "Keep your chest on the bench throughout"
+ ],
+ "common_mistakes": [
+  "Lifting the chest or hips off the bench to swing the bar up",
+  "Letting the upper arms drift forward or lift away from the bench",
+  "Cutting the range short instead of reaching full extension at the bottom",
+  "Dropping the bar on the way down instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm (biceps)"
+  ],
+  "secondary": [
+   "the muscle under the biceps at the elbow (brachialis)",
+   "the forearm muscles"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight exercises",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Calories rise with bar load and total reps. The arms do little work, so the total is modest even at heavier loads.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.443,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.343,
+   "per_minute": 6.06
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Biceps tendon or elbow pain or past tendon injury; ask a physiotherapist or doctor first",
+   "Wrist pain, since the underhand grip loads the wrists",
+   "Recent elbow or shoulder surgery until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms pinned on the support and do not swing the bar; swinging moves the load to the shoulders and back.",
+   "Use a light EZ bar until the form is steady, because the lockout position puts the elbow under high load.",
+   "Lower the bar under control and do not let it drop at the bottom.",
+   "Stop if you feel sharp elbow pain; mild muscle burn is normal.",
+   "Keep the chest resting on the bench, do not lift the body off it."
+  ]
+ },
+ "progressions": [
+  "Heavier EZ bar load with the same strict form",
+  "Slower lowering phase, such as 4 seconds down",
+  "Single-arm dumbbell spider curl",
+  "Cable spider curl for constant tension"
+ ],
+ "regressions": [
+  "Dumbbell spider curl with a light load",
+  "Lighter EZ bar with a shorter range of motion",
+  "Seated incline dumbbell curl for practice of the elbow position"
+ ],
+ "alternatives": [
+  "Preacher curl",
+  "Incline dumbbell curl",
+  "Cable curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "isolation",
+  "arms",
+  "strength",
+  "preacher bench",
+  "EZ bar",
+  "curl"
+ ],
+ "source": "exercise-library"
+}

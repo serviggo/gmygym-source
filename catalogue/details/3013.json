@@ -1,0 +1,174 @@
+{
+ "id": "3013",
+ "schema": "afitapp.movement/1",
+ "slug": "low_glute_bridge_on_floor_3013",
+ "name": "Low glute bridge on floor",
+ "aliases": [
+  "Floor glute bridge",
+  "Glute bridge",
+  "Hip thrust on floor"
+ ],
+ "summary": "A floor-based hip extension where you lift the hips from a lying position to train the glutes and hamstrings.",
+ "description": "The low glute bridge is done lying on your back with knees bent and feet flat on the floor, then driving the hips up until the body forms a straight line from knees to shoulders. It is a simple way to build glute and hamstring strength and to practise hip extension without loading the spine. It suits beginners, people building glute strength, and anyone rehabbing hip or lower back issues under guidance.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor, about hip width apart.",
+  "Place your arms by your sides with palms facing down.",
+  "Brace your core and squeeze your glutes.",
+  "Drive through your heels to lift your hips until your body forms a straight line from knees to shoulders.",
+  "Pause briefly at the top while squeezing your glutes.",
+  "Lower your hips slowly back to the floor under control.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Drive through your heels",
+  "Squeeze your glutes at the top",
+  "Keep ribs down and avoid arching the lower back",
+  "Pause at the top, lower slowly"
+ ],
+ "common_mistakes": [
+  "Overarching the lower back instead of extending at the hips",
+  "Pushing through the toes rather than the heels",
+  "Letting the hips drop quickly on the way down",
+  "Feet placed too far from the body or too close, reducing glute work"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "stabilizers": [
+   "abs",
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Large buttock muscle"
+  ],
+  "secondary": [
+   "Back of the thigh muscles"
+  ],
+  "stabilizers": [
+   "Deep abdominal muscles",
+   "Lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Load is body weight plus a short pause at the top, so energy cost rises slightly with a longer hold or added weight on the hips.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent hip, knee or lower back injury; ask a professional first",
+   "Pregnancy after the first trimester: check with a clinician before lying flat on the back for long sets"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Drive through the heels and lift with the glutes, not by arching the lower back.",
+   "Stop at a straight line from knees to shoulders; do not push the hips higher than that.",
+   "Keep feet flat and roughly hip width apart, with knees in line with the toes.",
+   "Lower under control rather than dropping the hips to the floor."
+  ]
+ },
+ "progressions": [
+  "Single-leg glute bridge",
+  "Glute bridge with feet elevated on a bench",
+  "Barbell hip thrust",
+  "Weighted glute bridge with a dumbbell or weight plate across the hips"
+ ],
+ "regressions": [
+  "Glute bridge with a shorter range of motion",
+  "Isometric glute bridge hold",
+  "Glute bridge with feet closer to the hips"
+ ],
+ "alternatives": [
+  "Barbell hip thrust",
+  "Cable pull-through",
+  "Glute kickback",
+  "Hip thrust on a bench"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "hamstrings",
+  "core",
+  "bodyweight",
+  "beginner",
+  "floor",
+  "hip extension",
+  "bridge"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,201 @@
+{
+ "id": "3545",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_alternate_press_3545",
+ "name": "Dumbbell incline alternate press",
+ "aliases": [
+  "Alternating incline dumbbell press",
+  "Incline alternating dumbbell press"
+ ],
+ "summary": "A seated incline press where you push one dumbbell at a time, trained mainly for the upper chest and front shoulders.",
+ "description": "You sit on an inclined bench holding a dumbbell in each hand and press them up, one arm at a time, while the other arm lowers. The incline shifts the work toward the upper part of the chest and the front of the shoulders, and the alternating pattern makes each side work on its own. It suits lifters who want upper chest development or a controlled pressing variation that is easier on the shoulders than a heavy bench press.",
+ "instructions": [
+  "Set an incline bench to a moderate angle and sit on it with a dumbbell in each hand, resting on your thighs.",
+  "Lean back and kick the dumbbells up to shoulder height with your palms facing forward.",
+  "Brace your core and plant your feet firmly on the floor.",
+  "Press one dumbbell up until that arm is straight above your shoulder.",
+  "Lower that dumbbell under control back to shoulder height as the other arm starts to press.",
+  "Continue alternating arms until you finish the set."
+ ],
+ "cues": [
+  "Keep your shoulder blades pinned back and down against the bench",
+  "Press in a smooth arc, not straight up from the chest",
+  "Control the lowering phase on each rep",
+  "Keep your elbows slightly below the level of your shoulders"
+ ],
+ "common_mistakes": [
+  "Arching the lower back and lifting the hips off the bench",
+  "Using a swinging motion from the thighs to start the press",
+  "Letting the dumbbells drift too far forward or in toward the chest",
+  "Dropping the weight quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper chest",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "shoulder muscles"
+  ],
+  "stabilizers": [
+   "shoulder rotator cuff",
+   "abdominal muscles",
+   "muscles along the ribs at the side of the chest"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, bar bell, etc.), vigorous effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Counted per repetition, each arm counts as one rep. Energy cost rises with dumbbell weight and with a slower lowering phase. Calories scale with body weight.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.343,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.312,
+   "per_minute": 5.86
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or chest surgery",
+   "Uncontrolled high blood pressure",
+   "Pain in the elbows or wrists under pressing load",
+   "Anyone new to pressing should ask a qualified coach or physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not use your thighs to heave the dumbbells up. Set up with the dumbbells held at shoulder height under control, or ask a partner to hand them to you.",
+   "Keep your lower back in a natural arch and your head and shoulders on the bench. Do not arch hard or lift your hips.",
+   "Keep wrists straight and stacked over the elbows, and do not let the dumbbells drift inward or outward.",
+   "Lower under control. Do not bounce the dumbbells off your chest or shoulders.",
+   "Use a weight you can control on every rep. Stop if you feel sharp shoulder pain.",
+   "Set the bench angle moderately inclined, roughly 30 to 45 degrees, so the shoulders stay comfortable.",
+   "Return dumbbells to your thighs and put them down safely when finished."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping control",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Pause for 1 to 2 seconds with arms extended",
+  "Switch to the standard incline dumbbell press with both arms pressing together",
+  "Add a rotation or hold at the top to challenge stability"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Lower the incline angle toward flat or a slight incline",
+  "Perform the movement seated on a bench with back support and a controlled tempo",
+  "Use a neutral grip press with lighter weight for practice"
+ ],
+ "alternatives": [
+  "Dumbbell incline press",
+  "Dumbbell incline bench press",
+  "Dumbbell bench press",
+  "Cable crossover upper chest press",
+  "Machine chest press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "shoulders",
+  "triceps",
+  "dumbbell",
+  "incline",
+  "alternating",
+  "press",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

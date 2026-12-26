@@ -1,0 +1,172 @@
+{
+ "id": "0735",
+ "schema": "afitapp.movement/1",
+ "slug": "sit_up_v_2_0735",
+ "name": "Sit-up v. 2",
+ "aliases": [
+  "Sit-up",
+  "Crunch with full range",
+  "Abdominal sit-up"
+ ],
+ "summary": "A floor exercise where you curl your upper body up from lying on your back, training the abs and hip flexors.",
+ "description": "The sit-up lifts the torso off the floor from a lying start, working the front of the trunk and the hip flexors that help the lift. It is a classic bodyweight core exercise suited to beginners and intermediate trainees who want to build abdominal strength through a larger range than a crunch. Keep the neck relaxed and let the abs do the lifting, as pulling on the head can strain the neck.",
+ "instructions": [
+  "Lie on your back with your knees bent and feet flat on the floor, optionally on a mat.",
+  "Place your hands behind your head or across your chest, with elbows pointing out to the sides.",
+  "Brace your abs and curl your upper body forward and up until your shoulder blades leave the floor.",
+  "Pause briefly at the top while keeping your abs tight.",
+  "Lower your upper body slowly back to the starting position with control.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Lead with your chest, not your head.",
+  "Keep your feet anchored flat on the floor.",
+  "Exhale as you rise and inhale as you lower.",
+  "Lower slowly for control."
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands.",
+  "Using momentum to swing up instead of the abs.",
+  "Letting the feet lift off the floor.",
+  "Holding the breath through the whole set."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Upper and front abdominal muscles"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "Deep abdominal wall muscles",
+   "Side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "sit-ups, moderate",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so cost rises with reps and pace. Fast, high-volume sets move toward the vigorous value. Holding a weight on the chest adds load and raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck",
+   "hips"
+  ],
+  "contraindications": [
+   "Existing lower back or disc problems, unless cleared by a professional",
+   "Neck problems or recent neck injury",
+   "Recent abdominal surgery or an abdominal hernia",
+   "Later stages of pregnancy, or any pregnancy with abdominal pain or pelvic concerns, without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not pull on the back of your head or neck with your hands. Keep the hands light or across the chest.",
+   "Curl up with the abs, not by swinging or using momentum.",
+   "Keep the feet flat and the lower back in contact with the floor as you lower.",
+   "Stop if you feel sharp pain in the lower back or neck.",
+   "Exhale as you curl up and inhale as you lower."
+  ]
+ },
+ "progressions": [
+  "Decline sit-up on a slight incline bench",
+  "Weighted sit-up holding a plate or dumbbell on the chest",
+  "Sit-up with a rotation at the top"
+ ],
+ "regressions": [
+  "Crunch with the shoulders lifted only slightly off the floor",
+  "Supported sit-up with the arms reaching forward",
+  "Reverse crunch with the knees drawn toward the chest"
+ ],
+ "alternatives": [
+  "Crunch",
+  "Cable crunch",
+  "Reverse crunch",
+  "Dead bug",
+  "Bicycle crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "hip flexors",
+  "bodyweight",
+  "floor",
+  "sit-up",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

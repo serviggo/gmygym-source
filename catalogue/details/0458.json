@@ -1,0 +1,185 @@
+{
+ "id": "0458",
+ "schema": "afitapp.movement/1",
+ "slug": "floor_fly_with_barbell_0458",
+ "name": "Floor fly (with barbell)",
+ "aliases": [
+  "Barbell floor fly",
+  "Lying barbell floor fly",
+  "Floor press fly"
+ ],
+ "summary": "A lying chest exercise where you open and close a barbell in an arc, training the chest while the floor limits how far the arms can drop.",
+ "description": "You lie on your back and hold a barbell above your chest, then lower it out to the sides and bring it back up in a wide arc. The floor stops the elbows at about shoulder height, which keeps the stretch in a safer range for the shoulders than a standing or bench fly. It suits lifters who want chest work with less shoulder strain, though it is still a moderate load that should be built up gradually.",
+ "instructions": [
+  "Lie flat on your back on the floor with your knees bent and feet flat.",
+  "Hold the barbell with an overhand grip and extend your arms straight above your chest.",
+  "Lower the bar slowly out to the sides, keeping a slight bend in the elbows, until the upper arms touch or nearly touch the floor.",
+  "Pause briefly with the chest stretched.",
+  "Squeeze the chest to bring the bar back up over the middle of the chest and repeat."
+ ],
+ "cues": [
+  "Keep a soft bend in the elbows throughout",
+  "Move the bar in a wide arc, not a press",
+  "Squeeze the chest to lift the bar",
+  "Keep the shoulder blades flat on the floor"
+ ],
+ "common_mistakes": [
+  "Bending the elbows so much that the movement becomes a press",
+  "Letting the bar drop too far and straining the shoulders",
+  "Lifting the hips or arching the lower back to gain range",
+  "Using a load too heavy to control the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front shoulder muscles",
+   "Back of the upper arm"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles that keep the joint steady"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Load is moderate and the range is short, so the cost stays low. A heavier bar or faster lowering raises the cost somewhat.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.14,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.301,
+   "per_minute": 4.75
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff problems",
+   "Recent chest or pectoral muscle tear",
+   "Recent shoulder or elbow surgery",
+   "Elbow pain under load",
+   "Anyone unable to safely control a barbell lying on the floor without help"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light weight and add load slowly, since a barbell held over the chest can cause serious injury if it drops.",
+   "Lower only as far as the chest and shoulders allow without pain. The floor already limits the range, so do not force it.",
+   "Keep a slight elbow bend throughout and do not lock the elbows at the top.",
+   "Do not bounce the bar off the chest or lower it quickly.",
+   "Use collars on the bar and have a spotter ready when the load is heavy.",
+   "If the barbell feels awkward or unstable, switch to dumbbells."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping the same controlled tempo",
+  "Add a 1-second pause at the bottom of each rep",
+  "Use a slower lowering phase such as 4 seconds",
+  "Move to a standard bench fly once the floor version feels easy"
+ ],
+ "regressions": [
+  "Use two dumbbells instead of a barbell",
+  "Use a lighter bar or an empty bar",
+  "Shorten the range by lowering only until the arms are comfortable",
+  "Use resistance bands anchored behind you"
+ ],
+ "alternatives": [
+  "Dumbbell floor fly",
+  "Dumbbell fly on a bench",
+  "Cable crossover fly",
+  "Pec deck fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "fly",
+  "floor",
+  "barbell",
+  "strength",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

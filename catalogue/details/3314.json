@@ -1,0 +1,186 @@
+{
+ "id": "3314",
+ "schema": "afitapp.movement/1",
+ "slug": "straddle_maltese_3314",
+ "name": "Straddle maltese",
+ "aliases": [
+  "Straddle planche on rings",
+  "Ring straddle maltese hold"
+ ],
+ "summary": "A straight-arm ring hold with the body horizontal and the legs spread wide, training the chest, front shoulders and core.",
+ "description": "The straddle maltese is an advanced isometric hold on gymnastic rings. You support your body with straight arms while it stays level and the legs are held apart in a straddle. It builds pressing strength, shoulder stability and body tension, and it is a stepping stone toward the full maltese. It suits experienced lifters who already have strong shoulders and can hold a straight-arm support safely.",
+ "instructions": [
+  "Hang from the rings with your arms straight and your hands set firmly on the rings.",
+  "Lean forward and press your shoulders down and forward until your body is close to horizontal, keeping your arms straight.",
+  "Spread your legs wide into a straddle, keeping your knees straight and your toes pointed.",
+  "Squeeze your glutes and brace your core so your hips do not drop.",
+  "Hold the position for a set time while breathing steadily.",
+  "Lower your legs and return to the hanging start in a controlled way."
+ ],
+ "cues": [
+  "Push the floor away with your shoulders",
+  "Keep your arms locked straight",
+  "Keep your body in one straight line",
+  "Stay tight through the core and glutes"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or the lower back arch",
+  "Bending the elbows to hold the position",
+  "Shrugging the shoulders up toward the ears",
+  "Attempting the hold before the shoulders and wrists can handle the load"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "lats"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Front shoulder muscles"
+  ],
+  "secondary": [
+   "Back of the upper arms",
+   "Wide back muscles"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Side waist muscles",
+   "Serratus muscles along the ribs",
+   "Deep shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "gymnastic_rings"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Secure overhead anchor for the rings"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 4,
+  "basis": "per_minute",
+  "notes": "Isometric hold, so energy cost depends mostly on how long the hold lasts and how hard the shoulders and chest work to stay level. Counted by minutes held, not reps.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 5,
+  "rest_seconds": 120,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injuries, or any history of rotator cuff or labrum problems, until cleared by a physiotherapist or doctor",
+   "Anyone who cannot hold a straight-arm ring support for at least 20 seconds with control",
+   "Anyone with uncontrolled high blood pressure or heart conditions, who should ask a doctor first",
+   "Pregnancy, unless a qualified professional approves"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Build the hold in small steps and never force the position; the shoulders and chest take heavy load.",
+   "Keep the rings turned out and the arms straight and locked, with the shoulders pushed down away from the ears.",
+   "Do not let the rings swing or twist; set the straps so the rings sit still and the feet clear the floor.",
+   "Warm up the shoulders and wrists with band pull-aparts, scapular pulls and ring support holds before training.",
+   "Stop if you feel sharp pain in the shoulder, elbow or wrist, or if the rings begin to rotate or drop.",
+   "Learn to lower and bail out safely from the hold, with the feet ready to catch you, before adding time."
+  ]
+ },
+ "progressions": [
+  "Straddle maltese hold for longer durations",
+  "Full maltese hold with arms out and legs together",
+  "Straddle press from a ring support into the maltese position",
+  "Straddle maltese with a slow, controlled lowering from a ring support"
+ ],
+ "regressions": [
+  "Ring support hold with feet on the floor for support",
+  "Band-assisted straddle hold with a resistance band looped under the feet",
+  "Straddle support hold with the arms bent slightly and feet resting on a box",
+  "Ring support hold with the legs together and the body in a straight line"
+ ],
+ "alternatives": [
+  "Full maltese hold",
+  "Ring support hold",
+  "Planche lean on parallettes",
+  "Pseudo planche push-up",
+  "Ring dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "gymnastic rings",
+  "isometric",
+  "calisthenics",
+  "straight arm strength",
+  "shoulders",
+  "chest",
+  "advanced skill",
+  "ring hold"
+ ],
+ "source": "exercise-library"
+}

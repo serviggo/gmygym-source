@@ -1,0 +1,195 @@
+{
+ "id": "0445",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_anti_gravity_press_0445",
+ "name": "EZ barbell anti gravity press",
+ "aliases": [
+  "EZ bar anti gravity press",
+  "EZ bar overhead press"
+ ],
+ "summary": "A standing overhead press with an EZ bar that mainly trains the shoulders, with the triceps and upper chest helping.",
+ "description": "This is a standing press where you lift an EZ bar from shoulder height to overhead and lower it under control. The angled grip is easier on the wrists and elbows than a straight bar. It builds shoulder and triceps strength and suits lifters who want a steady pressing exercise with a comfortable grip.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and hold the EZ bar with an overhand grip at about shoulder width.",
+  "Brace your core and squeeze your glutes to keep your torso upright.",
+  "Lift the bar from the shoulders to overhead by extending your arms, keeping the path close to your face.",
+  "Lock out your arms overhead without arching your lower back.",
+  "Lower the bar slowly back to shoulder height under control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Brace your core before you press",
+  "Keep wrists stacked over elbows",
+  "Move your head back slightly so the bar passes in front of your face",
+  "Lower the bar slowly"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to push the bar up",
+  "Letting the elbows flare far out to the sides",
+  "Using leg drive or swinging the torso to get the bar moving",
+  "Lowering the bar too fast or letting it drop to the shoulders"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "anterior_deltoid"
+  ],
+  "secondary": [
+   "triceps",
+   "chest",
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front and side shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper chest"
+  ],
+  "stabilizers": [
+   "core muscles",
+   "rotator cuff muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), moderate to vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and rest is short. Light loads with long rests cost less. Count each rep as one controlled press up and down.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.579,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.434,
+   "per_minute": 7.23
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Unstable shoulder joint",
+   "Uncontrolled high blood pressure",
+   "Elbow or wrist pain under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Despite its name, this is a standard EZ bar overhead press. The anti gravity label does not make it safer or lighter.",
+   "Keep the ribs down and avoid arching the lower back as the bar goes overhead.",
+   "Do not swing or use leg drive to start the press. Use controlled strict reps.",
+   "Choose a load you can lower with control. Stop if the shoulder pinches or the wrists ache.",
+   "Use the bar path directly over the head, not in front of the face, and keep the wrists stacked over the elbows."
+  ]
+ },
+ "progressions": [
+  "Heavier EZ bar load over the same rep range",
+  "Standing barbell overhead press",
+  "Standing dumbbell overhead press with a neutral grip",
+  "Single arm half-kneeling dumbbell press to build stability"
+ ],
+ "regressions": [
+  "Seated EZ bar press with back support",
+  "Light dumbbell seated overhead press",
+  "Resistance band overhead press",
+  "Half-range press to shoulder height with light load"
+ ],
+ "alternatives": [
+  "Dumbbell overhead press",
+  "Barbell overhead press",
+  "Kettlebell press",
+  "Landmine press",
+  "Machine shoulder press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "ez bar",
+  "overhead press",
+  "shoulder press",
+  "delts",
+  "triceps",
+  "upper body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

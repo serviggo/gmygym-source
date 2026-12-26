@@ -1,0 +1,195 @@
+{
+ "id": "3560",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_alternate_hammer_curl_and_press_3560",
+ "name": "Dumbbell standing alternate hammer curl and press",
+ "aliases": [
+  "alternating hammer curl to overhead press",
+  "dumbbell curl and press combo",
+  "standing curl to press"
+ ],
+ "summary": "A standing dumbbell sequence that alternates hammer curls with overhead presses, training the biceps, arms and shoulders.",
+ "description": "You stand holding a dumbbell in each hand with palms facing in, then curl one weight with a neutral grip and press the other overhead, alternating sides. The curls build the biceps and forearms, and the presses build the shoulders and triceps. It suits lifters who want a combined arm and shoulder session with a simple set of dumbbells, though the pace should stay controlled to keep the shoulders safe.",
+ "instructions": [
+  "Stand tall with a dumbbell in each hand, palms facing your body and feet about hip width apart.",
+  "Keep your elbows close to your sides and your back straight.",
+  "Curl the right dumbbell up toward your shoulder with a neutral grip while the upper arm stays still.",
+  "Lower the right dumbbell slowly to the starting position.",
+  "Curl the left dumbbell up in the same way and lower it slowly.",
+  "Press the right dumbbell overhead until the arm is straight, pause briefly, then lower it to the start.",
+  "Press the left dumbbell overhead in the same way, then lower it to the start.",
+  "Continue alternating curl and press for the set."
+ ],
+ "cues": [
+  "Keep the upper arms pinned to your sides during the curls.",
+  "Brace the core and keep the ribs down.",
+  "Press in a smooth arc that stays over the shoulder.",
+  "Lower each weight slowly, taking about three seconds."
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight.",
+  "Letting the elbows drift forward during curls.",
+  "Arching the lower back when pressing overhead.",
+  "Rushing the lowering phase, which removes much of the work."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "front_delts",
+   "triceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps (front of upper arm)",
+   "front shoulder muscles",
+   "triceps (back of upper arm)"
+  ],
+  "secondary": [
+   "brachialis (deep upper arm muscle)",
+   "brachioradialis (forearm muscle)",
+   "forearms"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator cuff (small shoulder muscles)"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, or bar bell)",
+  "rep_seconds": 7.2,
+  "basis": "per_rep",
+  "notes": "Each rep is one arm movement, so a full curl and press cycle counts as four reps. Cost rises with heavier dumbbells and faster, less controlled reps.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 1.198,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.807,
+   "per_minute": 6.72
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or a history of rotator cuff or shoulder impingement problems",
+   "Recent elbow or wrist injury or tendon problems",
+   "Recent shoulder surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone with a shoulder or elbow injury should ask a professional before overhead pressing"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the torso still and the back neutral. Do not arch the lower back to push the weight up.",
+   "Use a weight you can control on both the lift and the lower.",
+   "Do not swing the dumbbell up or let it bounce off the shoulder.",
+   "Press overhead only to a comfortable height and do not lock the elbow with a jolt.",
+   "Keep the upper arm still during curls so the shoulder does not take over."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Add a one second pause at the top of each curl and press",
+  "Perform the press seated on a bench with back support to add stability demands",
+  "Slow the lowering phase to three seconds"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform the press seated with back support",
+  "Perform hammer curls only, leaving out the overhead press"
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Dumbbell standing overhead press",
+  "Dumbbell seated overhead press",
+  "Dumbbell alternating curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "shoulders",
+  "dumbbell",
+  "hammer curl",
+  "overhead press",
+  "alternating",
+  "upper body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

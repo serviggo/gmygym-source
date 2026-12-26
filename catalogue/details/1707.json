@@ -1,0 +1,173 @@
+{
+ "id": "1707",
+ "schema": "afitapp.movement/1",
+ "slug": "prone_twist_on_stability_ball_1707",
+ "name": "Prone twist on stability ball",
+ "aliases": [
+  "Prone stability ball twist",
+  "Lying face down ball twist",
+  "Stability ball oblique twist"
+ ],
+ "summary": "A rotational core exercise done lying face down over a stability ball, where you twist the torso side to side to train the obliques and abs.",
+ "description": "You lie face down over a stability ball with your hips on the ball and your hands behind your head or across your chest. From there you lift the upper body slightly and rotate the torso to one side, then back through centre and to the other side. It builds control of trunk rotation and strengthens the obliques and abdominals, and suits people with some core training experience who can hold a neutral spine. Keep the range small and controlled.",
+ "instructions": [
+  "Lie face down over a stability ball with your hips on the ball and your toes on the floor, feet about shoulder-width apart.",
+  "Place your hands behind your head or cross them over your chest.",
+  "Brace your core and lift your upper body slightly off the ball, keeping your back long and neutral.",
+  "Rotate your torso to one side, bringing that shoulder towards the same hip, while your hips and legs stay still.",
+  "Pause briefly, then rotate back through the centre and across to the other side.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Keep the hips and legs still and let the torso do the turning",
+  "Move slowly and pause at the end of each side",
+  "Keep the neck in line with the spine"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to lift the chest higher",
+  "Swinging the upper body instead of controlling the rotation",
+  "Letting the hips rotate with the torso"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "erectors",
+   "lower_back",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side belly muscles that twist the torso"
+  ],
+  "secondary": [
+   "the front belly muscles"
+  ],
+  "stabilizers": [
+   "the lower back muscles",
+   "the buttock muscles that keep the hips steady"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "stability ball"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate, general (e.g., push ups, sit ups, pull ups, jumping jacks, situps, abdominal crunches)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Slow controlled rotations on an unstable ball raise the effort a little. Counting each side as one rep keeps the estimate simple.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Current or recent low back pain, disc problems or spinal injury without clearance from a doctor or physiotherapist",
+   "Neck problems or recent neck injury",
+   "Poor balance or a history of falls, since the ball can roll",
+   "Late pregnancy or abdominal surgery in recent months, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift the upper body only as far as you can keep the back straight. Do not arch or crank the lower back.",
+   "Keep the neck in line with the spine. Do not pull the head up with the hands.",
+   "Keep the hips and legs steady on the ball. Rotate from the torso, not by swinging the legs.",
+   "Move slowly. Fast twisting on an unstable ball raises the risk of strain and falls.",
+   "Stop if you feel sharp pain in the back, neck or shoulders."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate or medicine ball against the chest while rotating",
+  "Slow the lowering phase to 4 seconds and pause longer at the side",
+  "Hold the top position of each rotation for 2 seconds",
+  "Use a heavier medicine ball held at the chest"
+ ],
+ "regressions": [
+  "Perform the twist lying on the floor with the hips supported by a bench or low platform",
+  "Reduce the range of motion and rotate only as far as the back stays comfortable",
+  "Keep the hands lightly on the head or across the chest with no weight",
+  "Use a larger stability ball for a more stable base"
+ ],
+ "alternatives": [
+  "Cable woodchop",
+  "Seated russian twist with a medicine ball",
+  "Standing medicine ball rotational throw against a wall",
+  "Bench side plank with hip dip",
+  "Dead bug with a twist"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "rotation",
+  "stability ball",
+  "prone",
+  "bodyweight",
+  "twist"
+ ],
+ "source": "exercise-library"
+}

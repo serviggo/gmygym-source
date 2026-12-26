@@ -1,0 +1,188 @@
+{
+ "id": "1308",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_wide_grip_bench_press_1308",
+ "name": "Smith wide grip bench press",
+ "aliases": [
+  "Smith machine wide grip bench press",
+  "Wide grip Smith press",
+  "Smith machine bench press wide grip"
+ ],
+ "summary": "A supine press of a barbell on a fixed Smith machine track using a wide grip, training the chest with strong emphasis on the outer chest, the triceps and the front shoulders.",
+ "description": "Lie on a bench under a Smith machine barbell and press it up and down on a fixed vertical track. The wide grip shifts more work onto the outer chest. The fixed bar path makes it easier to focus on pressing, which suits beginners, people learning the bench press, and lifters who want a stable way to load the chest.",
+ "instructions": [
+  "Set the bench under the Smith machine bar so the bar sits over the chest when lying down.",
+  "Lie back on the bench with your eyes under the bar and your feet flat on the floor.",
+  "Grip the bar wider than shoulder width.",
+  "Unlock the bar and lower it under control until it lightly touches the middle of your chest, elbows angled out to the sides.",
+  "Pause briefly on the chest without bouncing.",
+  "Press the bar back up until your arms are straight, then lock it onto the rack and repeat."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down against the bench.",
+  "Lower the bar to the middle of the chest.",
+  "Press up and slightly back toward your face.",
+  "Keep your feet flat and your core braced."
+ ],
+ "common_mistakes": [
+  "Bouncing the bar off the chest.",
+  "Flaring the elbows so far that the shoulders are strained.",
+  "Lifting the hips or back off the bench to get the bar moving.",
+  "Letting the bar drift forward or backward instead of staying on the chest line."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arm muscles"
+  ],
+  "secondary": [
+   "front of the shoulder muscles",
+   "upper chest"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles of the shoulder",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, power lifting or bodybuilding, vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with bar load, slower lowering and longer rest sets. The fixed Smith bar path makes the lift easier to control, so effort is set mostly by the load chosen.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.2,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.323,
+   "per_minute": 5.54
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, as the wide grip loads the shoulders",
+   "Uncontrolled high blood pressure",
+   "Anyone with a recent shoulder or chest surgery should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below chest height before loading the bar",
+   "Keep the bar path controlled and do not bounce it off the chest",
+   "Keep wrists stacked over the elbows and feet flat on the floor",
+   "Use a lighter load than a free barbell bench, since the Smith bar gives no balancing demand",
+   "Stop the set if you feel sharp shoulder pain"
+  ]
+ },
+ "progressions": [
+  "Barbell bench press with a standard grip",
+  "Pause bench press with a longer hold at the chest",
+  "Dumbbell bench press"
+ ],
+ "regressions": [
+  "Smith machine incline press with a lighter load",
+  "Dumbbell floor press",
+  "Push-up with hands on a raised surface"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Barbell bench press",
+  "Chest press machine",
+  "Pec deck fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pecs",
+  "bench press",
+  "smith machine",
+  "strength",
+  "upper body",
+  "outer chest",
+  "push"
+ ],
+ "source": "exercise-library"
+}

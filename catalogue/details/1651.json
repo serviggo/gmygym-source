@@ -1,0 +1,194 @@
+{
+ "id": "1651",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_bicep_curl_lunge_with_bowling_motion_1651",
+ "name": "Dumbbell bicep curl lunge with bowling motion",
+ "aliases": [
+  "Bowling lunge curl",
+  "Lunge curl with torso twist",
+  "Dumbbell lunge curl with rotation"
+ ],
+ "summary": "A forward lunge combined with a bicep curl and a torso twist, trained alternately on each side.",
+ "description": "This is a dynamic lunge with a dumbbell curl and a rotation of the torso at the bottom, similar to a bowling release. It trains the biceps, glutes and legs together and builds coordination between the lower and upper body. It suits people who already control basic lunges and dumbbell curls, and it is best done with light to moderate weights.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart, holding a dumbbell in each hand with your palms facing forward.",
+  "Step forward with your right foot and lower into a lunge until your front knee is bent to about 90 degrees.",
+  "As you lower, curl both dumbbells up toward your shoulders while keeping your elbows close to your sides.",
+  "At the bottom of the lunge, rotate your torso to the right, as if releasing a bowling ball.",
+  "Push through your right foot to stand, step back to the start, and lower the dumbbells under control.",
+  "Repeat the lunge and curl on the left side, rotating your torso to the left, and alternate sides for the set."
+ ],
+ "cues": [
+  "Keep the front knee tracking over the middle of the foot",
+  "Curl with the elbows pinned close to the ribs",
+  "Rotate from the upper back and trunk, not the lower back",
+  "Lower the weights slowly on the way back"
+ ],
+ "common_mistakes": [
+  "Swinging the dumbbells up with the torso instead of curling with the arms",
+  "Letting the front knee cave inward during the lunge",
+  "Twisting too fast or with too much weight, which strains the lower back",
+  "Taking a step that is too short, so the front knee travels past the toes"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "forearms",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Upper arm front muscles (biceps)",
+   "Buttock muscles (glutes)",
+   "Front thigh muscles (quads)"
+  ],
+  "secondary": [
+   "Forearm muscles",
+   "Shoulder muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscles",
+   "Side abdominal muscles (obliques)"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 7.2,
+  "basis": "per_rep",
+  "notes": "Counted per lunge and curl. Heavier dumbbells, a deeper lunge or faster reps raise the cost. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.208,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.565,
+   "per_minute": 4.71
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee injury",
+   "Recent lower back injury or disc problems",
+   "Poor balance or dizziness",
+   "Shoulder or elbow pain when lifting overhead or curling"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the front knee tracking over the middle of the foot and the step long enough that the knee does not pass well beyond the toes.",
+   "Rotate the torso slowly and only as far as the hips stay stable; do not twist hard under load.",
+   "Use light dumbbells until the rotation and balance feel controlled.",
+   "Keep the elbows close to the body and avoid swinging the weights up.",
+   "Stop if you feel sharp pain in the knee, hip or lower back."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually",
+  "Walking lunge with the curl and bowling rotation",
+  "Pause for two seconds at the bottom of each lunge",
+  "Reverse lunge with the curl and rotation"
+ ],
+ "regressions": [
+  "Split squat hold with the curl, without stepping",
+  "Bodyweight lunge with the curl and no rotation",
+  "Lunge with one hand on a wall or chair for balance",
+  "Light dumbbells or no weights"
+ ],
+ "alternatives": [
+  "Dumbbell reverse lunge with biceps curl",
+  "Dumbbell split squat with hammer curl",
+  "Dumbbell walking lunge with curl",
+  "Goblet squat with biceps curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lunge",
+  "biceps",
+  "legs",
+  "dumbbell",
+  "rotation",
+  "unilateral",
+  "strength",
+  "glutes",
+  "bowling"
+ ],
+ "source": "exercise-library"
+}

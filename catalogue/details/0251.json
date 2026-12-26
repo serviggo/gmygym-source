@@ -1,0 +1,176 @@
+{
+ "id": "0251",
+ "schema": "afitapp.movement/1",
+ "slug": "chest_dip_0251",
+ "name": "Chest dip",
+ "aliases": [
+  "Parallel bar dip",
+  "Forward lean dip",
+  "Bodyweight dip"
+ ],
+ "summary": "A bodyweight pressing movement on parallel bars that trains the lower chest, triceps and front shoulders.",
+ "description": "You support your bodyweight on parallel bars and lower yourself by bending the elbows, then press back up to full arm extension. Leaning the torso forward shifts more of the work onto the chest. It is a strong compound option for building pressing strength and suits people who can control their own bodyweight through the shoulders and elbows.",
+ "instructions": [
+  "Grip the parallel bars and jump or step up so your arms are straight and your body is supported.",
+  "Lean your torso slightly forward and keep your legs together or bent behind you.",
+  "Lower your body by bending the elbows until your shoulders are just below your elbows.",
+  "Pause briefly at the bottom without letting the shoulders shrug or roll forward.",
+  "Press through your palms to straighten the arms and return to the start position.",
+  "Complete the set, then lower your feet to the floor or step off the bars."
+ ],
+ "cues": [
+  "Keep your chest tall and lean forward slightly.",
+  "Push the bars away from you rather than just lifting yourself.",
+  "Lower under control and keep your elbows close to your sides.",
+  "Keep your shoulders down and away from your ears."
+ ],
+ "common_mistakes": [
+  "Dropping too far down, which strains the front of the shoulders.",
+  "Letting the shoulders roll forward or shrug up at the bottom.",
+  "Swinging or kicking the legs to gain momentum.",
+  "Flaring the elbows out wide, which stresses the shoulder joint."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "lower_chest"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Lower part of the chest"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles",
+   "Core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "dip_bars"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous (push-ups, pull-ups)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Energy cost rises with a dip belt or added load, and with slow tempo or deeper range. Calories scale with body weight.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or shoulder instability",
+   "Recent shoulder or elbow surgery or injury",
+   "Elbow or wrist pain under body weight loading",
+   "Anyone who cannot press their own body weight with control, until they have built up with regressions"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lower only as far as the shoulders stay comfortable, usually until the upper arms are about parallel to the floor. Going deeper strains the front of the shoulder.",
+   "Keep the elbows tracking back rather than flaring wide, and do not let the shoulders roll forward.",
+   "Keep the body controlled on the way down. Do not drop into the bottom.",
+   "Set the bars so the hands can grip firmly, and step up onto them with a stable base."
+  ]
+ },
+ "progressions": [
+  "Add a dip belt with a weight plate or dumbbell",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Pause for 2 seconds at the bottom",
+  "Use a bar grip that is slightly narrower to shift load toward the triceps"
+ ],
+ "regressions": [
+  "Assisted dip on an assisted machine",
+  "Negative dip, stepping up to the top and lowering slowly with feet on a step or bench",
+  "Partial range dip within a comfortable depth",
+  "Bench dip with feet on the floor and hands on a bench, for triceps work at lower load"
+ ],
+ "alternatives": [
+  "Close grip push-up",
+  "Decline push-up",
+  "Chest press",
+  "Triceps dip on a bench"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dips",
+  "chest",
+  "lower chest",
+  "triceps",
+  "shoulders",
+  "calisthenics",
+  "bodyweight",
+  "upper body push"
+ ],
+ "source": "exercise-library"
+}

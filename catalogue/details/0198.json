@@ -1,0 +1,188 @@
+{
+ "id": "0198",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_pulldown_0198",
+ "name": "Cable pulldown",
+ "aliases": [
+  "Wide grip lat pulldown",
+  "Cable lat pulldown",
+  "Seated cable pulldown"
+ ],
+ "summary": "A seated cable pull to the chest that trains the lats and the muscles around the shoulder blades.",
+ "description": "You sit at a lat pulldown station and pull a wide bar down to your upper chest while keeping the torso mostly upright. It builds back width and is a common choice for people learning vertical pulling before progressing to pull-ups. It suits most lifters, and the load can be adjusted easily.",
+ "instructions": [
+  "Set the seat height and knee pad so your thighs are secured under the pad.",
+  "Sit tall with your feet flat on the floor and your back straight.",
+  "Grasp the wide bar with an overhand grip, a little wider than shoulder width.",
+  "Lean back slightly and brace your core.",
+  "Pull the bar down to your upper chest while driving your elbows down and back.",
+  "Pause briefly at the bottom, then let the bar rise slowly until your arms are fully extended."
+ ],
+ "cues": [
+  "Pull the elbows down toward the hips",
+  "Keep the chest up and proud",
+  "Squeeze the shoulder blades together at the bottom",
+  "Control the bar on the way up"
+ ],
+ "common_mistakes": [
+  "Leaning back too far and turning the movement into a row",
+  "Pulling the bar behind the neck",
+  "Using momentum and swinging the torso",
+  "Letting the shoulders shrug up toward the ears at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms",
+   "rhomboids",
+   "lower_traps"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad back muscles under the armpits"
+  ],
+  "secondary": [
+   "the front upper arm muscles",
+   "the forearm muscles",
+   "the muscles between the shoulder blades",
+   "the lower trapezius of the upper back"
+  ],
+  "stabilizers": [
+   "the deep core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "lat_pulldown"
+  ],
+  "optional": [],
+  "other": [
+   "wide bar attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting (free weight, bench, nautilus or universal-type), light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load and tempo change the cost. Heavier loads and a slower lowering raise it. A pause at the bottom adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "lat_pulldown",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.541,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.406,
+   "per_minute": 7.17
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Neck or upper back problems that make overhead pulling uncomfortable",
+   "Recent elbow tendon pain (use lighter loads or ask a professional first)"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pull the bar to the upper chest, not behind the neck.",
+   "Do not swing or lean far back. Keep the torso mostly upright with a slight lean.",
+   "Control the bar on the way up. Do not let the weight stack slam down.",
+   "Let the shoulder blades move up at the start and pull them down as you finish the pull.",
+   "Stop if you feel sharp pain in the shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Single-arm cable pulldown",
+  "Close-grip or V-bar cable pulldown",
+  "Pulldown with a slower eccentric and a longer pause at the bottom",
+  "Add load in small steps while keeping strict form"
+ ],
+ "regressions": [
+  "Band-assisted pull-up",
+  "Assisted pull-up machine",
+  "Lighter load with a slower tempo",
+  "Straight-arm cable pulldown"
+ ],
+ "alternatives": [
+  "Pull-up",
+  "Chin-up",
+  "Seated cable row",
+  "Straight-arm pulldown",
+  "Assisted pull-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lats",
+  "back",
+  "pulldown",
+  "cable",
+  "vertical pull",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

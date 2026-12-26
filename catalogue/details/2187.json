@@ -1,0 +1,191 @@
+{
+ "id": "2187",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_reverse_close_grip_bench_press_2187",
+ "name": "Barbell reverse close-grip bench press",
+ "aliases": [
+  "Reverse grip close-grip bench press",
+  "Underhand grip bench press",
+  "Reverse grip CGBP"
+ ],
+ "summary": "A bench press with an underhand grip and narrow hand spacing that mainly works the triceps and upper chest.",
+ "description": "You lie on a flat bench and press a barbell from the chest to full arm extension using a supinated, shoulder-width grip. The reverse grip shifts more work onto the triceps and upper chest than a standard grip. It suits lifters who want extra triceps and pressing strength, though it puts more strain on the elbows and wrists, so go lighter than a standard bench press at first.",
+ "instructions": [
+  "Lie on a flat bench with your eyes under the bar, feet flat on the floor and back pressed into the bench.",
+  "Grip the barbell with palms facing you, hands about shoulder-width apart.",
+  "Unrack the bar and hold it above your chest with arms fully extended.",
+  "Lower the bar slowly to the lower chest while keeping your elbows tucked toward your sides.",
+  "Pause briefly when the bar is just above your chest.",
+  "Press the bar back up until your arms are fully extended, then rack it or repeat."
+ ],
+ "cues": [
+  "Keep your wrists stacked over your elbows.",
+  "Tuck your elbows to about 45 degrees from your body.",
+  "Drive the bar up in a slight arc back over your shoulders."
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out wide, which strains the shoulders.",
+  "Bouncing the bar off the chest.",
+  "Letting the wrists bend back under the bar.",
+  "Using a grip so narrow that the wrists or elbows are uncomfortable."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "chest"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles at the back of the upper arm",
+   "the upper part of the chest"
+  ],
+  "secondary": [
+   "the front of the shoulders",
+   "the lower and middle chest"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint",
+   "the forearm muscles that hold the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench",
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load raises the cost sharply; heavier sets with long rest between them burn less per minute than the MET alone suggests. Use the low MET for light loads and the high MET for heavy sets.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.43,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.46,
+   "per_minute": 7.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Current elbow or wrist pain",
+   "Recent pectoral muscle tear",
+   "Anyone lifting heavy without a trained spotter or safety bars, or anyone new to barbell pressing, should ask a qualified coach first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set safety bars or have a spotter ready before loading the bar heavy.",
+   "The reverse grip and narrow hand position put extra strain on the elbows and wrists; keep wrists straight and stacked over the forearms.",
+   "Lower the bar under control to a point just above the chest; do not bounce it off the chest.",
+   "Keep elbows tucked toward the body and feet flat and planted throughout.",
+   "Stop the set if you feel sharp elbow pain, and reduce the load."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell close-grip reverse bench press with the same controlled tempo",
+  "Add a longer pause on the chest",
+  "Pin press from safety bars at chest height",
+  "Board press to limit range and handle heavier loads"
+ ],
+ "regressions": [
+  "Reverse-grip dumbbell floor press",
+  "Close-grip push-up with hands turned slightly outward",
+  "Lighter barbell with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Close-grip bench press",
+  "Dips on parallel bars",
+  "Triceps pushdown on a cable machine",
+  "Lying triceps extension with an ez bar",
+  "Dumbbell floor press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "upper chest",
+  "barbell",
+  "bench",
+  "strength",
+  "pressing",
+  "reverse grip"
+ ],
+ "source": "exercise-library"
+}

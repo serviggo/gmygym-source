@@ -1,0 +1,183 @@
+{
+ "id": "0642",
+ "schema": "afitapp.movement/1",
+ "slug": "outside_leg_kick_push_up_0642",
+ "name": "Outside leg kick push-up",
+ "aliases": [
+  "Side leg kick push-up",
+  "Alternating leg kick push-up"
+ ],
+ "summary": "A push-up with a side leg kick at the top that trains the chest, arms and hip muscles together.",
+ "description": "You perform a standard push-up and, as you press back up, kick one leg out to the side, then return it and alternate legs on the next rep. The push-up builds the chest, shoulders and triceps, while the side kick adds work for the glutes and hip stabilisers. It suits people who already have a solid push-up and want more core and hip control.",
+ "instructions": [
+  "Start in a push-up position with hands slightly wider than shoulder-width and feet together.",
+  "Lower your chest towards the floor by bending your elbows, keeping your back straight and core braced.",
+  "Press back up and, at the top, kick one leg out to the side while keeping your hips level.",
+  "Bring the leg back to the starting position under control.",
+  "Repeat the push-up, alternating the leg you kick on each rep."
+ ],
+ "cues": [
+  "Keep your hips level as the leg kicks out",
+  "Brace your core throughout",
+  "Keep the working elbows at a comfortable angle"
+ ],
+ "common_mistakes": [
+  "Rotating the hips or body as the leg kicks out",
+  "Sagging through the lower back",
+  "Kicking the leg too high and losing balance"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "glutes",
+   "abductors",
+   "core"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "outer hip muscles",
+   "core"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side waist muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous (push-ups)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Each rep is one push-up plus one controlled leg kick, so it costs a little more than a plain push-up. Lower MET if done slowly with rest; higher if fast with a full kick each rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "recent shoulder, elbow or wrist injury",
+   "wrist pain when loading the hands",
+   "lower back pain",
+   "pregnancy or late-stage pregnancy without medical advice",
+   "poor balance when on one hand-and-foot support"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels; do not let the hips sag or pike up.",
+   "Kick the leg out only as far as you can control without rotating the hips or twisting the lower back.",
+   "Do not swing the leg; slow, controlled kicks protect the lower back and hips.",
+   "Keep the kicking hip level with the other hip; do not let the body roll to one side.",
+   "Stop the set if the shoulders or wrists hurt, or if form breaks down before the target reps."
+  ]
+ },
+ "progressions": [
+  "Outside leg kick push-up with a slower lowering tempo",
+  "Outside leg kick push-up with feet raised on a low box",
+  "Outside leg kick push-up holding the leg out for one second at the top"
+ ],
+ "regressions": [
+  "Incline push-up with outside leg kick",
+  "Knee push-up with outside leg kick",
+  "Wall push-up with a standing leg kick"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Push-up plus",
+  "Side plank with leg raise",
+  "Standing cable hip abduction"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "push-up",
+  "chest",
+  "core",
+  "hip abduction",
+  "bodyweight",
+  "calisthenics",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,186 @@
+{
+ "id": "0157",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_deadlift_0157",
+ "name": "Cable deadlift",
+ "aliases": [
+  "low pulley deadlift"
+ ],
+ "summary": "A hip hinge pulled from a low cable, training the glutes and hamstrings with the back held steady.",
+ "description": "The cable deadlift is a hip hinge performed facing a low cable pulley, so the resistance stays on through the whole movement. You push the hips back, keep the spine neutral, then drive the hips forward to stand tall. It suits people learning the deadlift pattern or anyone wanting steady tension on the hamstrings and glutes with less load on the lower back than a heavy barbell pull.",
+ "instructions": [
+  "Stand facing the cable machine with the attachment at its lowest point and your feet about shoulder-width apart.",
+  "Grasp the attachment with both hands, arms straight, and step back until the cable is taut.",
+  "Brace your core and push your hips back while keeping a slight bend in the knees.",
+  "Lower your torso by hinging at the hips until you feel a stretch in the hamstrings, keeping your back flat.",
+  "Drive through your heels, squeeze your glutes and extend your hips to stand tall.",
+  "Pause briefly at the top, then control the cable back to the starting position for the next rep."
+ ],
+ "cues": [
+  "Push the hips back, not the knees forward",
+  "Keep the spine long and neutral",
+  "Squeeze the glutes at the top",
+  "Keep the arms straight and the lats engaged"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back during the lowering phase",
+  "Turning the movement into a squat by bending the knees too far",
+  "Letting the hips shoot up first on the way up",
+  "Standing too close to the machine so the cable does not pull tight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "lower_back",
+   "quadriceps"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Back of the thigh muscles"
+  ],
+  "secondary": [
+   "Lower back muscles",
+   "Front of the thigh muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "rope or bar cable attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, hand weights, or Nautilus-type), vigorous effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Cable stack load and rest periods change the energy cost. Heavier stacks and shorter rest raise it toward the high MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.357,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.452,
+   "per_minute": 6.03
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Disc problems or recent back injury",
+   "Hip or knee problems that limit hinging or squatting",
+   "Anyone who has not yet learned a neutral spine hinge should start with a light load or ask a coach"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up. Do not round the lower back under load.",
+   "Let the hips hinge back and keep the cable close to the legs throughout.",
+   "Lift with the legs and hips, not by jerking the back or pulling with the arms.",
+   "Start with a light stack to learn the pattern before adding weight.",
+   "Stand upright at the top without leaning back or hyperextending the lower back."
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack gradually while keeping good form",
+  "Single-leg cable deadlift",
+  "Slow eccentric tempo with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Cable pull-through",
+  "Light stack with a shorter range of motion",
+  "Glute bridge to build hip hinge control"
+ ],
+ "alternatives": [
+  "Romanian deadlift",
+  "Dumbbell deadlift",
+  "Kettlebell deadlift",
+  "Hip thrust",
+  "Back extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "hinge",
+  "glutes",
+  "hamstrings",
+  "lower back",
+  "cable",
+  "posterior chain",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

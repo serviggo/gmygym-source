@@ -1,0 +1,194 @@
+{
+ "id": "0532",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_figure_8_0532",
+ "name": "Kettlebell figure 8",
+ "aliases": [
+  "Kettlebell figure eight",
+  "Kettlebell figure-8 pass",
+  "Kettlebell between the legs figure 8"
+ ],
+ "summary": "A standing kettlebell pass that moves the weight in a figure 8 around and between the legs, training the core, hips and grip.",
+ "description": "You stand with feet about shoulder-width apart and hinge slightly at the hips while passing a single kettlebell between your legs and switching hands behind and in front of you. The movement works the anti-rotation and trunk control of the core, the hip hinge, and grip strength. It suits people who want a dynamic core and grip exercise that builds coordination and keeps the body moving.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and hold a kettlebell in one hand.",
+  "Bend the knees slightly and hinge forward at the hips with the back flat.",
+  "Pass the kettlebell backward between the legs and switch it to the other hand as it reaches the back of the legs.",
+  "Bring the kettlebell forward between the legs and pass it to the other hand in front.",
+  "Continue the figure 8 pattern, passing the bell between the legs in alternating directions.",
+  "Keep a steady pace and brace the core throughout the set.",
+  "Finish the set after the target number of passes and stand tall."
+ ],
+ "cues": [
+  "Keep the back flat and hinge from the hips",
+  "Pass the bell close to the legs",
+  "Brace the core before each pass",
+  "Move smoothly rather than throwing the bell"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back during the hinge",
+  "Swinging the kettlebell too wide or too fast",
+  "Standing too upright and losing the hip hinge",
+  "Holding the breath through the whole set"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "obliques"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "erectors",
+   "transversus_abdominis",
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front belly muscles",
+   "side belly muscles"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "back of thigh muscles",
+   "muscles that bend the fingers and wrist"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "deep belly wall muscle",
+   "shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "glutes",
+  "legs",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Counted per pass of the bell around the legs. A heavier bell or faster passes raise the cost. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.248,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.315,
+   "per_minute": 4.85
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current low back pain or a disc problem, unless cleared by a professional",
+   "Recent hip or groin injury",
+   "Pregnancy, without advice from a qualified professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light kettlebell until the hinge and the hand pass are smooth.",
+   "Keep the back flat and the hips hinging, not the lower back rounding.",
+   "Keep the bell close to the legs so it does not swing into the groin or knees.",
+   "Hold the bell with a firm grip and switch hands slowly to avoid dropping it.",
+   "Stop if the lower back or hips feel sharp pain."
+  ]
+ },
+ "progressions": [
+  "Use a heavier kettlebell",
+  "Pass the bell faster while keeping the back flat",
+  "Add a squat as the bell passes between the legs"
+ ],
+ "regressions": [
+  "Use a lighter kettlebell or a dumbbell",
+  "Slow the passes and pause briefly at each hand switch",
+  "Practice the hip hinge with no weight first"
+ ],
+ "alternatives": [
+  "Dead bug",
+  "Pallof press",
+  "Cable woodchop",
+  "Kettlebell halo"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "core",
+  "hips",
+  "grip",
+  "figure 8",
+  "hinge",
+  "abs",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

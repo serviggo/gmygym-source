@@ -1,0 +1,183 @@
+{
+ "id": "1643",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_seated_overhead_curl_1643",
+ "name": "Cable seated overhead curl",
+ "aliases": [
+  "Seated overhead cable curl",
+  "High cable overhead curl"
+ ],
+ "summary": "A seated cable curl performed with the arms raised overhead that trains the biceps through a different range of motion.",
+ "description": "You sit facing a cable machine set to a high pulley and curl the attachment toward your shoulders with your upper arms kept still overhead. The overhead start stretches the biceps more than a standard curl, which suits people who want variety or extra work on the long head. Keep the weight moderate so the elbows and shoulders stay comfortable.",
+ "instructions": [
+  "Set the cable to a high pulley and attach a straight bar or rope.",
+  "Sit on a bench facing the machine with your feet flat on the floor.",
+  "Grasp the attachment with an underhand grip, hands about shoulder-width apart.",
+  "Raise your arms overhead with your elbows close to your head and upper arms still.",
+  "Curl the attachment toward your shoulders by bending at the elbows, squeezing the biceps at the top.",
+  "Pause briefly, then slowly lower the attachment back to the overhead start with control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your upper arms still and close to your head",
+  "Curl only at the elbows",
+  "Lower slowly, resisting the weight on the way down",
+  "Keep your back against the bench"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to move the weight",
+  "Letting the elbows drift forward or away from the head",
+  "Using a load too heavy to control on the lowering phase",
+  "Rushing the reps instead of pausing at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "brachialis, a muscle under the biceps that bends the elbow",
+   "forearms"
+  ],
+  "stabilizers": [
+   "shoulders, which hold the upper arms in place"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable attachment (straight bar or rope)"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and slower tempo. Seated position lowers the cost slightly compared with standing curls. Rest between sets adds time but not reps.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.441,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.4,
+   "per_minute": 6.16
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear",
+   "Current elbow or shoulder pain, or shoulder impingement",
+   "Anyone with a history of elbow or shoulder surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your upper arms still and elbows close to your sides. Do not swing or lean back to lift the weight.",
+   "Choose a load you can control on the way down, with no jerking at the bottom.",
+   "Keep wrists straight and do not let the cable pull them into extension.",
+   "Check that the seat and cable stack are set correctly before you start."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a 2 second squeeze at the top of each rep",
+  "Try a single-arm version to train each side on its own"
+ ],
+ "regressions": [
+  "Use a lighter cable load with full range of motion",
+  "Use a resistance band anchored above you in the same position",
+  "Do the movement with a shorter range until the elbows feel comfortable"
+ ],
+ "alternatives": [
+  "Seated dumbbell incline curl",
+  "Standing cable curl with low attachment",
+  "Preacher curl",
+  "Hammer curl with dumbbells"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "cable",
+  "seated",
+  "curl",
+  "overhead",
+  "arms",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

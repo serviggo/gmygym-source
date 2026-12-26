@@ -1,0 +1,193 @@
+{
+ "id": "1265",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_incline_press_1265",
+ "name": "Cable one arm incline press",
+ "aliases": [
+  "Single arm incline cable press",
+  "One arm incline cable chest press"
+ ],
+ "summary": "A single-arm pressing movement done on an incline bench against a low cable that trains the upper chest, with the front shoulder and triceps assisting.",
+ "description": "You press a cable handle up and forward with one arm while seated on an incline bench, which emphasises the upper part of the chest. The cable keeps tension on the muscle through the whole range, and working one side at a time lets you correct strength imbalances. It suits lifters who want a controlled upper chest exercise without a heavy barbell.",
+ "instructions": [
+  "Set the cable to its lowest pulley position and attach a single handle.",
+  "Sit on an incline bench with your back to the cable machine and the handle in one hand.",
+  "Bring the handle up to shoulder height with your elbow bent and close to your side.",
+  "Brace your core and plant both feet firmly on the floor.",
+  "Press the handle forward and up until your arm is fully extended, without locking the elbow hard.",
+  "Pause briefly at the top, then lower the handle slowly back to the starting position.",
+  "Complete your set on this side, then switch arms and repeat."
+ ],
+ "cues": [
+  "Keep your shoulder blade pulled back and down against the bench.",
+  "Press up and slightly forward along the line of your upper chest.",
+  "Lower slowly over about three seconds and feel the stretch across the chest."
+ ],
+ "common_mistakes": [
+  "Letting the shoulder roll forward or the torso twist toward the working side.",
+  "Using momentum from the hips or leaning back to push the weight.",
+  "Letting the elbow flare out wide instead of keeping the upper arm in a controlled line.",
+  "Locking the elbow hard at the top and losing tension."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "upper_chest",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Upper part of the chest",
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front of the shoulder",
+   "Back of the upper arm"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Side abdominal muscles",
+   "Muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or machines",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "One arm at a time, so each side is counted separately. Heavier loads, slower lowering and pauses at the top raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.372,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.357,
+   "per_minute": 5.94
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder pain, impingement or a recent rotator cuff injury, so ask a professional first",
+   "Shoulder instability or a history of dislocation",
+   "Recent elbow or wrist injury when gripping the handle"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the bench set so your back stays supported and your torso does not twist during the press.",
+   "Press the handle forward and up without shrugging the shoulder toward your ear.",
+   "Keep the wrist straight and do not let the handle pull your arm across your body.",
+   "Choose a weight you can lower under control, since the cable keeps tension and a sudden release can jerk the shoulder.",
+   "Keep your feet planted on the floor throughout."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of each rep",
+  "Increase the cable weight in small steps",
+  "Move to the two-arm version of the incline cable press"
+ ],
+ "regressions": [
+  "Use a lighter cable weight and a shorter range of motion",
+  "Use a light dumbbell incline press with the free hand supported on the bench",
+  "Do the press with a resistance band anchored at the same angle"
+ ],
+ "alternatives": [
+  "incline dumbbell press",
+  "incline barbell bench press",
+  "incline chest press machine",
+  "cable one arm chest press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "incline",
+  "cable",
+  "one arm",
+  "unilateral",
+  "shoulders",
+  "triceps",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

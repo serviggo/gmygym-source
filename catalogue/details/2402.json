@@ -1,0 +1,187 @@
+{
+ "id": "2402",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_hammer_curls_with_arm_blaster_2402",
+ "name": "Dumbbell hammer curls (with arm blaster)",
+ "aliases": [
+  "Hammer curl",
+  "Neutral grip dumbbell curl",
+  "Arm blaster hammer curl"
+ ],
+ "summary": "A standing elbow curl with the palms facing each other that trains the biceps and brachialis, with an arm blaster keeping the upper arms still.",
+ "description": "The hammer curl bends the elbow while the thumbs point up, which places more load on the brachialis and forearm muscles than a palms-up curl. The arm blaster rests the upper arms against a fixed surface so the work stays at the elbow instead of swinging the torso. It suits lifters who want direct arm training with controlled, strict form.",
+ "instructions": [
+  "Stand tall and hold a dumbbell in each hand with your palms facing your torso and your upper arms against the arm blaster.",
+  "Keep your elbows pinned and rotate your palms until they face each other with the thumbs pointing up.",
+  "Hold this neutral position as your starting point.",
+  "Exhale and curl both dumbbells up by bending at the elbows while your upper arms stay still.",
+  "Raise the dumbbells until your biceps are fully contracted and the weights are at about shoulder height.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and lower the dumbbells slowly until your arms are fully extended.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Pin the elbows and upper arms against the blaster",
+  "Keep the thumbs pointing up throughout",
+  "Lower slower than you lift",
+  "Avoid leaning back to finish the rep"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weights",
+  "Letting the elbows drift forward away from the body",
+  "Rotating the wrists so the palms turn up during the curl",
+  "Cutting the lowering phase short and not reaching full extension"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The front upper arm muscle that bends the elbow",
+   "The muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "The muscle along the outer forearm that helps bend the elbow",
+   "The forearm muscles that grip the dumbbell"
+  ],
+  "stabilizers": [
+   "The muscles around the shoulder joint that keep the upper arm steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "arm_blaster"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, hand weights, or kettlebells), local muscle conditioning",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. The arm blaster supports the upper arm and adds little to the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.497,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.323,
+   "per_minute": 5.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent distal biceps tendon injury or tear",
+   "Elbow or wrist pain, or a history of tendinopathy at the elbow, until cleared by a physiotherapist or doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can lower slowly under control. Swinging the weights defeats the purpose and strains the elbow.",
+   "Keep the wrists straight and the palms facing each other throughout, and do not bend the wrists to lift.",
+   "Keep the upper arms pinned in the arm blaster and do not let the shoulders roll forward.",
+   "Stop if you feel sharp pain at the elbow or front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells while keeping strict form",
+  "Slower lowering phase, for example 4 to 5 seconds",
+  "Single-arm hammer curls with the arm blaster",
+  "Hammer curls with a brief isometric hold at the top"
+ ],
+ "regressions": [
+  "Lighter dumbbells with more repetitions",
+  "Seated hammer curl with the back supported",
+  "Resistance band hammer curl, with the band under the feet"
+ ],
+ "alternatives": [
+  "Rope hammer curl on a cable machine",
+  "Cross-body hammer curl",
+  "Reverse curl with an ez bar",
+  "Standing dumbbell curl with the palms up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "hammer curl",
+  "arm blaster",
+  "isolation",
+  "beginner",
+  "dumbbell",
+  "arms"
+ ],
+ "source": "exercise-library"
+}

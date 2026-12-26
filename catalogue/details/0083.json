@@ -1,0 +1,194 @@
+{
+ "id": "0083",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_rollerout_from_bench_0083",
+ "name": "Barbell rollout from bench",
+ "aliases": [
+  "barbell ab rollout",
+  "kneeling barbell rollout",
+  "barbell roll-out"
+ ],
+ "summary": "A kneeling anti-extension core exercise where you roll a barbell forward and back to train the abs while resisting the back arching.",
+ "description": "You kneel in front of a bench with a barbell resting on it, grip the bar, and roll it forward so your arms extend, then pull it back under control. The movement tests how well your abs keep the spine braced as the load pulls it into extension. It suits lifters with a solid base of core strength, and beginners should start with a shorter range or an ab wheel.",
+ "instructions": [
+  "Kneel on a mat in front of a sturdy bench with the barbell resting on it.",
+  "Grip the bar with an overhand grip slightly wider than shoulder-width.",
+  "Brace your abs and squeeze your glutes so your ribs stay down and your back stays flat.",
+  "Roll the bar forward slowly, extending your arms, only as far as you can keep the back flat.",
+  "Pause briefly at the furthest point, then pull the bar back toward the bench under control.",
+  "Repeat for the set, returning to the start position each time."
+ ],
+ "cues": [
+  "Ribs down, glutes tight",
+  "Move the bar slowly, no momentum",
+  "Stop the roll before your back sags",
+  "Exhale as you pull back in"
+ ],
+ "common_mistakes": [
+  "Letting the lower back sag or arch at the far point",
+  "Rolling out too far beyond your strength",
+  "Using the hips or bouncing to return the bar",
+  "Holding the breath through the whole rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "anti_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "kneeling"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "abs (front stomach muscles)",
+   "rectus abdominis (the six-pack muscle)"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps (back of the upper arm)"
+  ],
+  "stabilizers": [
+   "transversus abdominis (deep core wrap muscle)",
+   "erectors (muscles along the spine)"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5.5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Resistance (weight) training, free weight, vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Cost rises with the load the barbell adds and with a slower, longer roll-out. Light loads and short ranges sit near the low end.",
+  "met_base": 3.8,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.249,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.393,
+   "per_minute": 6.74
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with low back pain or a history of disc problems",
+   "Anyone with shoulder instability or a recent shoulder injury",
+   "Anyone with wrist or elbow pain under load",
+   "Beginners who cannot brace the core through a full range"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use collars and a bench that will not slide, so the barbell cannot roll off or the bench tip.",
+   "Keep the back flat and the core braced. Stop the roll-out before the lower back sags or arches.",
+   "Only roll as far as you can control, and return with the same control.",
+   "Do not hold the barbell heavy at the far end; the range shortens as strength builds."
+  ]
+ },
+ "progressions": [
+  "Roll out further while keeping the same brace",
+  "Add weight plates to the barbell",
+  "Progress to a standing barbell roll-out with a longer lever",
+  "Hold the extended position for a short pause"
+ ],
+ "regressions": [
+  "Ab wheel roll-out from the knees with a short range",
+  "Roll-out from a bench with the barbell lightly loaded",
+  "Plank hold on the forearms",
+  "Partial roll-out to a short distance and back"
+ ],
+ "alternatives": [
+  "Ab wheel rollout",
+  "Stability ball rollout",
+  "Plank",
+  "Dragon flag (regression to bent knee variation)"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "core",
+  "abs",
+  "anti-extension",
+  "barbell",
+  "bench",
+  "kneeling",
+  "strength",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

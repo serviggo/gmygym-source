@@ -1,0 +1,179 @@
+{
+ "id": "3193",
+ "schema": "afitapp.movement/1",
+ "slug": "glute_ham_raise_3193",
+ "name": "Glute-ham raise",
+ "aliases": [
+  "GHR",
+  "glute ham raise",
+  "glute-ham developer raise"
+ ],
+ "summary": "A bodyweight hamstring and glute exercise in which you raise your torso from face down on a glute-ham bench, training the back of the legs and hips.",
+ "description": "You lie face down on a glute-ham raise machine with your knees on the pad and your ankles secured, then lift your upper body by bending at the knees and extending at the hips until your body is roughly level. It builds hamstring strength and supports the glutes and lower back, and suits people who already have a solid base of back and leg strength. Beginners can start with a partial range or use a hyperextension bench.",
+ "instructions": [
+  "Set the pad so your knees sit just behind the edge and your hips rest on the pad.",
+  "Lie face down with your ankles secured under the rollers and your body straight from head to knees.",
+  "Cross your arms over your chest or place your hands on your chest.",
+  "Squeeze your hamstrings and glutes to lift your upper body until it is roughly level with the floor.",
+  "Pause briefly at the top with your body in a straight line.",
+  "Lower slowly under control back to the starting position without letting your hips collapse."
+ ],
+ "cues": [
+  "Keep your hips on the pad and move from the hamstrings and glutes.",
+  "Lift only as far as you can keep your back flat.",
+  "Lower slowly over about three seconds."
+ ],
+ "common_mistakes": [
+  "Arching the lower back to lift higher.",
+  "Dropping quickly on the way down.",
+  "Letting the hips slide off the pad.",
+  "Using momentum or swinging the upper body."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "biceps_femoris"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "erectors",
+   "adductor_magnus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the thighs (hamstrings)",
+   "outer hamstring muscle"
+  ],
+  "secondary": [
+   "buttock muscles (glutes)",
+   "lower back"
+  ],
+  "stabilizers": [
+   "muscles along the spine",
+   "inner thigh muscle"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "glute_ham_raise"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort (e.g., push ups, sit ups, pull ups, jumping jacks)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Holding a plate or weight vest on the chest adds load and raises the energy cost. Slow lowering increases time under tension.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "lower_back",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent hamstring strain or tear",
+   "Current lower back pain or disc problems",
+   "Knee or hip problems that make kneeling on a pad uncomfortable",
+   "Anyone new to the exercise should ask a coach or physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Stop at a straight line from head to heels. Do not arch or hyperextend the lower back at the top.",
+   "Set the pad so the hips sit at its edge and the ankles are locked in firmly before starting.",
+   "Lower slowly under control. The eccentric phase is demanding and can cause next-day hamstring soreness.",
+   "Build up gradually, as the lowering phase is where most strain happens."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or weight vest on the chest",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a pause at the bottom of the lowering phase",
+  "Progress toward the full Nordic hamstring curl"
+ ],
+ "regressions": [
+  "Perform partial range reps and stop short of full extension",
+  "Use a hyperextension bench for hip extension",
+  "Use a lying leg curl with light load",
+  "Perform supine glute bridges on the floor"
+ ],
+ "alternatives": [
+  "Lying leg curl",
+  "Romanian deadlift",
+  "Hyperextension",
+  "Nordic hamstring curl",
+  "Stability ball leg curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "lower back",
+  "posterior chain",
+  "body weight",
+  "bodyweight machine",
+  "hip extension",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,192 @@
+{
+ "id": "1637",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_overhead_curl_on_exercise_ball_1637",
+ "name": "Cable overhead curl on exercise ball",
+ "aliases": [
+  "Seated overhead cable curl on ball",
+  "Overhead cable curl on stability ball"
+ ],
+ "summary": "A seated cable curl started with the arms overhead, done on an exercise ball, that trains the biceps through the full elbow range while the core works to keep you balanced.",
+ "description": "You sit on an exercise ball and curl a cable handle from overhead down toward the forehead, keeping the upper arms still and moving only at the elbow. Starting overhead stretches the biceps at the start of each rep, which many lifters find useful for building the muscle. The ball adds balance demands that work the trunk, so the exercise suits people who already handle basic curls well and want more challenge. Use a light weight to keep control.",
+ "instructions": [
+  "Set the cable to a light weight at the low pulley and sit tall on the exercise ball with feet flat and knees about level with hips.",
+  "Hold the handle with an underhand grip, one hand at a time if the setup uses a single handle.",
+  "Raise your arm straight overhead with the elbow close to your ear and the upper arm still.",
+  "Curl the handle slowly down toward your forehead by bending only at the elbow.",
+  "Pause briefly when the forearm is near your forehead, keeping the upper arm fixed.",
+  "Return slowly to the overhead start position without letting the stack drop.",
+  "Complete the set, then repeat on the other side if you trained one arm at a time."
+ ],
+ "cues": [
+  "Keep your upper arm pinned near your ear",
+  "Move only at the elbow",
+  "Lower slowly against the cable",
+  "Keep your ribs stacked over your hips"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arm forward to lift the weight",
+  "Arching the lower back to balance on the ball",
+  "Letting the cable pull the arm up quickly at the top",
+  "Using a load too heavy to control on the ball"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearm_flexors",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "shoulders",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow",
+   "the muscles of the forearm that grip and flex the wrist"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the spine",
+   "the shoulder muscles",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight curls",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and tempo. Balancing on the ball adds some core effort, so the value sits toward the middle of the range.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.31,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.322,
+   "per_minute": 5.68
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or impingement when the arms are raised overhead",
+   "Elbow tendon pain such as tennis or golfer's elbow",
+   "Balance problems or a history of falls, since the ball is unstable",
+   "Recent back injury, because sitting on an unstable ball can strain the lower back"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light cable weight and a stable ball, and get comfortable balancing before adding load.",
+   "Keep the feet flat and the lower back neutral. Do not arch or lean back to lift the weight.",
+   "Keep the upper arms still and close to the ears. Do not let the shoulders swing the weight.",
+   "Do not lock the elbows hard at the top. Keep a slight bend.",
+   "Stop if you feel sharp elbow or shoulder pain."
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight in small steps while keeping strict form",
+  "Perform the curl one arm at a time for more core demand",
+  "Lengthen the pause at the bottom of the curl"
+ ],
+ "regressions": [
+  "Perform the same curl seated on a flat bench instead of a ball",
+  "Perform the curl standing with the cable at a low position",
+  "Use a lighter cable weight and shorter range of motion"
+ ],
+ "alternatives": [
+  "Standing cable curl with a straight bar",
+  "Seated dumbbell curl",
+  "Incline dumbbell curl",
+  "Hammer curl with dumbbells"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "cable",
+  "stability ball",
+  "overhead curl",
+  "core",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

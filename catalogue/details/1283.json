@@ -1,0 +1,192 @@
+{
+ "id": "1283",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_press_on_exercise_ball_1283",
+ "name": "Dumbbell incline press on exercise ball",
+ "aliases": [
+  "Dumbbell press on stability ball",
+  "Stability ball dumbbell press",
+  "Ball dumbbell chest press"
+ ],
+ "summary": "A dumbbell press performed with the upper back supported on an exercise ball, training the chest, front shoulders and triceps.",
+ "description": "You press two dumbbells up from shoulder height while your upper back rests on a stability ball, so your body is reclined and the press angles toward the upper chest. It builds chest and shoulder strength and asks the core to keep you steady. It suits people with some pressing experience who can control light to moderate loads, and it is a useful change from bench pressing.",
+ "instructions": [
+  "Sit on the exercise ball holding a dumbbell in each hand with palms facing forward.",
+  "Walk your feet forward and roll down the ball until your head, neck and upper back are supported.",
+  "Bring the dumbbells to shoulder level with elbows bent and pointing out to the sides.",
+  "Press the dumbbells up until your arms are fully extended.",
+  "Pause briefly at the top.",
+  "Lower the dumbbells slowly back to shoulder level and repeat for the set."
+ ],
+ "cues": [
+  "Keep your hips level and your core braced.",
+  "Move the dumbbells in a smooth, controlled arc.",
+  "Keep your feet firm on the floor for balance."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or rotate, which strains the lower back.",
+  "Starting with too heavy a weight and losing balance on the ball.",
+  "Flaring the elbows too far or letting the dumbbells drift toward each other at the top."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Upper chest"
+  ],
+  "secondary": [
+   "Front shoulder muscles",
+   "Back of the upper arm"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, multiple types",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with dumbbell weight and with the extra balancing work the core does on the ball. Lower loads and slower tempo keep it near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.566,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.359,
+   "per_minute": 5.98
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "neck"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury",
+   "Neck or cervical spine problems",
+   "Uncontrolled high blood pressure",
+   "Anyone who is new to balance work on an unstable surface should start with a bench instead"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a ball that is the right size for your height so your hips stay level with your knees and body.",
+   "Keep your neck long and your head supported, not pushed into the ball or tipped back.",
+   "Set your feet firmly and keep the ball still before you press; if it rolls, stop and reposition.",
+   "Start with light dumbbells to learn the balance before adding load.",
+   "Lower the dumbbells slowly and stop short of letting the elbows drop below the shoulder line.",
+   "Return to sitting upright with the dumbbells under control before getting off the ball."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping the tempo controlled",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Pause for 2 seconds at the bottom",
+  "Perform single-arm presses while keeping the hips level"
+ ],
+ "regressions": [
+  "Incline dumbbell press on a flat adjustable bench",
+  "Seated dumbbell press with back support",
+  "Floor dumbbell press with back on the floor"
+ ],
+ "alternatives": [
+  "Incline dumbbell press on an adjustable bench",
+  "Dumbbell floor press",
+  "Push-up",
+  "Cable crossover"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "shoulders",
+  "triceps",
+  "dumbbell",
+  "stability ball",
+  "incline press",
+  "core stability",
+  "intermediate"
+ ],
+ "source": "exercise-library"
+}

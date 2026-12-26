@@ -1,0 +1,176 @@
+{
+ "id": "0243",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_twist_0243",
+ "name": "Cable twist",
+ "aliases": [
+  "Standing cable twist",
+  "Standing cable woodchop twist",
+  "Cable rotation"
+ ],
+ "summary": "A standing rotation of the torso against a cable that trains the obliques and deep abdominal wall.",
+ "description": "You stand facing a cable stack with the handle held at chest height and rotate your torso away from the machine, then resist the cable as it pulls you back to centre. It builds rotational strength and control through the trunk, which helps with turning, throwing and carrying loads. It suits people who want to train the waist in a controlled, adjustable way, and the load can be kept light for beginners.",
+ "instructions": [
+  "Stand side-on or square to a cable machine with the pulley set at chest height, and feet about shoulder-width apart.",
+  "Hold the handle with both hands in front of your chest with a slight bend in the elbows.",
+  "Brace your core and keep your hips facing forward while you rotate your torso away from the machine.",
+  "Pause briefly at the end of the turn, keeping your arms in the same position relative to your chest.",
+  "Slowly rotate back to the start, resisting the pull of the cable.",
+  "Complete the set on one side, then turn around and repeat on the other side."
+ ],
+ "cues": [
+  "Turn from the ribcage, not the arms",
+  "Keep hips square and knees soft",
+  "Control the return as much as the turn",
+  "Exhale as you rotate"
+ ],
+ "common_mistakes": [
+  "Swinging the arms and using momentum instead of the trunk",
+  "Letting the hips rotate with the torso",
+  "Using too much weight and losing control of the return",
+  "Rounding the lower back during the turn"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "quadratus_lumborum"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side abdominal muscles (obliques)"
+  ],
+  "secondary": [
+   "Front abdominal muscles"
+  ],
+  "stabilizers": [
+   "Deep abdominal wall muscle (transversus abdominis)",
+   "Side lower back muscle (quadratus lumborum)"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort, general",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and shorter rest. Each side counts as one rep, so an alternating set doubles the total movements.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.183,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.251,
+   "per_minute": 5.01
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent back injury, disc problems or sciatica: ask a professional first",
+   "Shoulder or elbow pain: use a lighter load or skip the exercise"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Rotate from the torso and keep hips and knees facing forward; do not twist through the lower back.",
+   "Use a light load and control the cable back to the start rather than letting it snap.",
+   "Keep a stable stance and step back from the stack so the cable pulls without jerking your balance."
+  ]
+ },
+ "progressions": [
+  "Heavier cable load",
+  "Kneeling cable woodchop",
+  "Pause for two seconds at the end of each twist"
+ ],
+ "regressions": [
+  "Lighter cable load",
+  "Seated cable twist",
+  "Shorter range of rotation"
+ ],
+ "alternatives": [
+  "Seated cable woodchop",
+  "Russian twist",
+  "Landmine rotation"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "cable",
+  "obliques",
+  "abs",
+  "core",
+  "rotation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

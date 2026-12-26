@@ -1,0 +1,198 @@
+{
+ "id": "0541",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_one_arm_row_0541",
+ "name": "Kettlebell one arm row",
+ "aliases": [
+  "One arm kettlebell row",
+  "Single arm kettlebell row",
+  "Single arm kettlebell bent over row"
+ ],
+ "summary": "A one arm hinged row that pulls a kettlebell to the hip and trains the upper back and lats while the core resists rotation.",
+ "description": "You hinge forward at the hips and pull a kettlebell up to your side with one arm, then lower it under control. It builds back strength and posture and helps balance out one sided strength. It suits anyone who can hold a hip hinge with a flat back, and it is a practical choice for home or small gyms.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a kettlebell in one hand, with the other hand resting on your thigh or a bench for support.",
+  "Bend your knees slightly and hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat.",
+  "Let the kettlebell hang straight down from your shoulder with your arm fully extended.",
+  "Pull the kettlebell up toward your hip, keeping your elbow close to your body and squeezing your shoulder blade back.",
+  "Pause briefly at the top, then lower the kettlebell slowly to the starting position.",
+  "Complete the set on this side, then switch hands and repeat on the other side."
+ ],
+ "cues": [
+  "Keep your back flat and your chest tall",
+  "Pull with your elbow, not your hand",
+  "Squeeze the shoulder blade back at the top",
+  "Let the arm fully stretch at the bottom"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to lift the weight",
+  "Turning the torso to swing the kettlebell up",
+  "Pulling the elbow out wide instead of close to the body",
+  "Using too much load and losing control on the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "obliques",
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Broad muscles of the back that pull the arm down and back",
+   "Muscles between the shoulder blades that pull them together",
+   "Muscles at the back of the shoulder"
+  ],
+  "secondary": [
+   "Front upper arm muscle that bends the elbow",
+   "Muscle under the biceps that bends the elbow",
+   "Forearm muscles that help hold the grip"
+  ],
+  "stabilizers": [
+   "Muscles along the spine that keep the back straight",
+   "Deep stomach muscles that brace the trunk",
+   "Side trunk muscles that resist twisting",
+   "Forearm muscles that keep the wrist and grip steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), light or moderate effort to vigorous effort",
+  "rep_seconds": 3.1,
+  "basis": "per_rep",
+  "notes": "Counted per rep on each arm. Heavier bells, faster reps and shorter rests raise the cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.269,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.261,
+   "per_minute": 5.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute low back pain or a recent back injury",
+   "Shoulder injury that limits pulling or reaching",
+   "Anyone with a hernia or high blood pressure who strains hard under load should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and do not let the back round or the torso twist to lift the bell.",
+   "Pull with the elbow, not by jerking the bell up with momentum.",
+   "Choose a weight you can control on the way down.",
+   "Keep the non-working hand on a bench or your thigh for support and to limit rotation."
+  ]
+ },
+ "progressions": [
+  "Use a heavier kettlebell",
+  "Add a longer pause at the top of each rep",
+  "Slow the lowering phase to three or four seconds",
+  "Perform the row with the chest supported on a bench"
+ ],
+ "regressions": [
+  "Use a lighter kettlebell or dumbbell",
+  "Support the free hand and chest on a bench",
+  "Reduce the range of motion while keeping the back flat"
+ ],
+ "alternatives": [
+  "Dumbbell one arm row",
+  "Chest supported dumbbell row",
+  "One arm cable row",
+  "Seated cable row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "upper back",
+  "row",
+  "kettlebell",
+  "unilateral",
+  "pull",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,195 @@
+{
+ "id": "0352",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_neutral_grip_bench_press_0352",
+ "name": "Dumbbell neutral grip bench press",
+ "aliases": [
+  "Neutral grip dumbbell press",
+  "Dumbbell hammer grip bench press",
+  "Neutral grip dumbbell chest press"
+ ],
+ "summary": "A flat bench pressing movement with two dumbbells held palms facing, which trains the chest, front shoulders and triceps.",
+ "description": "You lie on a flat bench and press a dumbbell in each hand up from the chest with palms facing each other. The neutral grip is often easier on the shoulder joints than a straight bar or palms-forward grip, which makes it a useful option for lifters with shoulder discomfort. It builds pressing strength and chest size and suits anyone who can control dumbbells on a bench.",
+ "instructions": [
+  "Sit at one end of a flat bench with a dumbbell on each thigh, then lie back holding them.",
+  "Set your feet flat on the floor and press your upper back firmly into the bench.",
+  "Hold the dumbbells with palms facing each other and arms extended over your chest.",
+  "Lower the dumbbells slowly toward the sides of your chest, keeping your elbows at about a 45 degree angle to your body.",
+  "Pause briefly when the dumbbells are level with your chest.",
+  "Press the dumbbells back up until your arms are straight, without locking the elbows hard.",
+  "Repeat for the set, then lower the dumbbells to your thighs and sit up."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down on the bench",
+  "Lower under control for about three seconds",
+  "Drive the dumbbells up and slightly together",
+  "Keep wrists stacked over elbows"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide, which stresses the shoulders",
+  "Bouncing the dumbbells off the chest",
+  "Lifting the hips or back off the bench to push the weight",
+  "Uneven pressing, where one arm lags behind the other"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "shoulder cuff muscles",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weights (barbell, dumbbell), light or moderate effort, nearest match to a dumbbell bench press",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Heavier dumbbells, a shorter rest or a slower lowering tempo raise the cost toward the high MET. Calories rise with body weight and total reps.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.395,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.346,
+   "per_minute": 5.94
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder, elbow or wrist injury or pain",
+   "Shoulder impingement or a recent rotator cuff problem",
+   "Uncontrolled high blood pressure",
+   "Recent chest or shoulder surgery until cleared by a doctor or physiotherapist"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the dumbbells on your thighs, then kick them up one at a time to start, and lower them the same way to finish.",
+   "Keep your feet flat and your back pressed into the bench throughout.",
+   "Lower the dumbbells under control and do not bounce them off your chest.",
+   "Stop well short of lockout if you feel shoulder pinching, and never work to failure without a spotter.",
+   "Use a weight you can control on every rep, especially with a neutral grip that can feel awkward at first."
+  ]
+ },
+ "progressions": [
+  "Incline dumbbell bench press with a neutral grip",
+  "Heavier dumbbells for the same rep range",
+  "Longer lowering tempo, such as 4 seconds down with a 2 second pause",
+  "Single arm dumbbell bench press for more core and stability demand"
+ ],
+ "regressions": [
+  "Floor dumbbell press, which limits the range of motion and protects the shoulders",
+  "Lighter dumbbells with controlled reps",
+  "Neutral grip push-up",
+  "Seated dumbbell press with a neutral grip, keeping the back supported"
+ ],
+ "alternatives": [
+  "Dumbbell bench press with a standard grip",
+  "Barbell bench press",
+  "Push-up",
+  "Chest press machine",
+  "Pec deck"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "triceps",
+  "front shoulders",
+  "dumbbell",
+  "bench",
+  "neutral grip",
+  "push",
+  "strength",
+  "shoulder friendly"
+ ],
+ "source": "exercise-library"
+}

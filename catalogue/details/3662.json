@@ -1,0 +1,187 @@
+{
+ "id": "3662",
+ "schema": "afitapp.movement/1",
+ "slug": "pike_to_cobra_push_up_3662",
+ "name": "Pike-to-cobra push-up",
+ "aliases": [
+  "Pike to cobra push-up",
+  "Pike push-up to cobra",
+  "Pike to cobra flow",
+  "Pike-cobra push-up"
+ ],
+ "summary": "A bodyweight push-up flow that moves from a pike position through to a cobra, training the chest, shoulders and triceps while taking the spine through extension.",
+ "description": "This is a flowing push-up that starts in an inverted V (pike), lowers the head and shoulders towards the floor, then moves into a cobra with the arms straight and the chest lifted. It builds pressing strength in the shoulders, chest and triceps and adds spinal extension and shoulder range. It suits people who can already do a basic push-up and have comfortable wrists and lower back, and it should be progressed slowly.",
+ "instructions": [
+  "Start in a push-up position with hands slightly wider than shoulder width and feet together.",
+  "Lift your hips up towards the ceiling to form an inverted V, with your core braced.",
+  "Bend your elbows and lower your head and upper body towards the floor, keeping the elbows close to your body.",
+  "Shift your weight forward and straighten your arms to lift your chest into a cobra, keeping the hips on the floor.",
+  "Bend your elbows to lower your chest back down, then push through your hands to return to the inverted V.",
+  "Lower your hips back to the floor to finish in the starting push-up position before the next rep."
+ ],
+ "cues": [
+  "Brace the core before you lift the hips",
+  "Keep the elbows close to the body on the way down",
+  "Lift the chest through the arms, not by squeezing the lower back",
+  "Move slowly and control each transition"
+ ],
+ "common_mistakes": [
+  "Dropping into the cobra with a sagging lower back",
+  "Flaring the elbows wide and stressing the shoulders",
+  "Rushing the transitions so the movement becomes a bounce",
+  "Letting the hips drop too early on the way back to the start"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "core",
+   "glutes",
+   "serratus"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "deep core muscles",
+   "buttocks",
+   "muscles along the ribs that move the shoulder blades"
+  ],
+  "stabilizers": [
+   "abdominal wall",
+   "muscles along the spine",
+   "small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous (push-ups)",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so load is set by body weight. A slower lowering phase or a longer flow through each rep raises the energy cost; counting by reps is approximate.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.459
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current wrist, elbow or shoulder injury",
+   "Lower back pain or a recent spinal injury",
+   "Limited spinal extension or shoulder mobility that makes the cobra painful",
+   "Anyone who has not yet managed standard push-ups with good form should ask a coach or physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Warm up the wrists, shoulders and spine before starting.",
+   "Keep the core braced so the lower back does not sag or over-arch in the cobra.",
+   "Only lower into the cobra as far as the shoulders and lower back allow without pain.",
+   "Move slowly through the transitions; do not bounce or flick between positions.",
+   "Stop if you feel sharp pain in the wrists, shoulders or lower back."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Perform the movement with hands on raised blocks for a deeper range",
+  "Elevate the feet on a low box to increase load on the shoulders",
+  "Add a pause at the cobra position"
+ ],
+ "regressions": [
+  "Pike push-up without the cobra transition",
+  "Cobra hold or cobra stretch on the floor",
+  "Incline push-up with hands on a bench or wall",
+  "Wall-supported pike hold"
+ ],
+ "alternatives": [
+  "Pike push-up",
+  "Standard push-up",
+  "Cobra stretch",
+  "Incline push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calisthenics",
+  "bodyweight",
+  "push-up",
+  "chest",
+  "shoulders",
+  "spine mobility",
+  "flow",
+  "no equipment"
+ ],
+ "source": "exercise-library"
+}

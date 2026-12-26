@@ -1,0 +1,182 @@
+{
+ "id": "0387",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_alternate_front_raise_0387",
+ "name": "Dumbbell seated alternate front raise",
+ "aliases": [
+  "Seated alternating dumbbell front raise",
+  "Seated one arm front raise"
+ ],
+ "summary": "A seated isolation raise that lifts one dumbbell at a time in front of the body to train the front of the shoulders.",
+ "description": "You sit on a bench and raise one dumbbell forward to shoulder height, then lower it before raising the other. Working one arm at a time limits body swing and keeps tension on the front delts. It suits lifters who want to build the front of the shoulders with a controlled, moderate load.",
+ "instructions": [
+  "Sit on a bench with your back straight and feet flat on the floor.",
+  "Hold a dumbbell in each hand with palms facing your thighs and arms straight down by your sides.",
+  "Raise one arm straight in front of you until the dumbbell is level with the floor.",
+  "Pause briefly at the top, then lower the dumbbell slowly to the starting position.",
+  "Repeat with the other arm, alternating until you finish the set."
+ ],
+ "cues": [
+  "Keep elbows nearly straight",
+  "Lift to shoulder height, no higher",
+  "Lower slowly for two to three seconds",
+  "Keep your torso still against the bench back"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to get the weight up",
+  "Raising the dumbbell above shoulder height",
+  "Lowering the weight too fast and losing control",
+  "Bending the elbows so the arm becomes a press"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "biceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles"
+  ],
+  "secondary": [
+   "upper back trapezius muscles",
+   "biceps"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, bar bells, hand weights, and weight machines)",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Counted per rep with each arm. Heavier dumbbells or a slower lowering raise the cost slightly. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.737,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.449,
+   "per_minute": 6.13
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Recent shoulder or elbow surgery",
+   "Anyone with shoulder pain when lifting the arm forward"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control on every rep. Swinging the body to lift the weight adds risk and means the shoulder is doing less of the work.",
+   "Keep your back against the bench and your feet flat throughout.",
+   "Raise the dumbbell only to about shoulder height, parallel to the floor. Going higher often pinches the shoulder.",
+   "Keep a slight bend in the elbows rather than locking them to protect the joint.",
+   "Stop the set if you feel sharp pain or pinching in the front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Standing dumbbell front raise",
+  "Heavier dumbbells with the same controlled tempo",
+  "Add a 1 to 2 second pause at the top of each rep",
+  "Raise both arms together for a harder load on the front delts"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Smaller range, raising only to about 45 degrees",
+  "Raise the dumbbell with a loose, bent elbow and no pause"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Cable front raise",
+  "Standing dumbbell front raise",
+  "Seated dumbbell lateral raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dumbbell",
+  "front raise",
+  "shoulders",
+  "delts",
+  "seated",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

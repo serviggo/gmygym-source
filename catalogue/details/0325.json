@@ -1,0 +1,190 @@
+{
+ "id": "0325",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_raise_0325",
+ "name": "Dumbbell incline raise",
+ "aliases": [
+  "Incline dumbbell shoulder press",
+  "Seated incline dumbbell press"
+ ],
+ "summary": "A seated dumbbell press done on a reclined bench that presses the weights overhead to work the shoulders and triceps.",
+ "description": "You sit on an inclined bench with a dumbbell in each hand, raise the weights to shoulder height, then press them straight overhead. The bench angle keeps the torso supported and puts the shoulders in a position that loads the delts through a full range. It suits lifters who want a controlled shoulder press with back support, though the lean-back angle should stay moderate for anyone with shoulder or lower back issues.",
+ "instructions": [
+  "Set an adjustable bench to a moderate incline and sit with your back against the pad.",
+  "Hold a dumbbell in each hand, resting the weights on your thighs.",
+  "Lean back against the bench and raise the dumbbells to shoulder height with palms facing forward.",
+  "Exhale and press the dumbbells straight up until your arms are fully extended overhead.",
+  "Pause briefly at the top.",
+  "Inhale and lower the dumbbells slowly back to shoulder height.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your back flat against the pad throughout.",
+  "Press the weights up in a straight line over your shoulders.",
+  "Lower under control rather than letting the weights drop."
+ ],
+ "common_mistakes": [
+  "Arching the lower back off the bench to finish the press.",
+  "Letting the elbows flare out wide instead of tracking in line with the dumbbells.",
+  "Using momentum from the legs or a jerking motion to start the press.",
+  "Bench set too steep, which loads the shoulders and neck more than needed."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles",
+   "front shoulder muscles",
+   "side shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper trapezius at the top of the back"
+  ],
+  "stabilizers": [
+   "deep shoulder rotator muscles",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Load and tempo change the cost. Heavier dumbbells or a slow lowering raise the effort. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.61,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.418,
+   "per_minute": 5.7
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back flat against the bench. Do not arch your lower back to lift the weight.",
+   "Start with light dumbbells to learn the path and control.",
+   "Do not bounce the weights at the top or lock your elbows with a jolt.",
+   "Lower the dumbbells under control to shoulder height, and stop if you feel pinching in the shoulder.",
+   "Keep your neck relaxed and your head against the bench."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Lift one arm at a time to add stability demand",
+  "Add a longer pause at the top"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Do the movement seated on a bench set more upright to reduce the load on the shoulders",
+  "Perform the lift with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Dumbbell arnold press",
+  "Dumbbell lateral raise",
+  "Barbell overhead press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "triceps",
+  "dumbbell",
+  "incline bench",
+  "overhead raise",
+  "strength",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

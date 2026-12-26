@@ -1,0 +1,184 @@
+{
+ "id": "1417",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_one_legged_diagonal_kick_hamstring_curl_1417",
+ "name": "Exercise ball one legged diagonal kick hamstring curl",
+ "aliases": [
+  "Stability ball diagonal kick hamstring curl",
+  "One leg diagonal ball kick",
+  "Stability ball single leg hamstring curl with diagonal kick"
+ ],
+ "summary": "A bridging exercise where you lie on your back, heels on a stability ball, and curl and kick one leg diagonally to train the hamstrings.",
+ "description": "You lie on your back with your heels on a stability ball and lift your hips into a bridge. From there you bend one knee toward your chest, then kick that leg out diagonally across your body, working the hamstrings while the glutes and core keep the hips level. It suits people who want hamstring and hip control work without machines, but it is demanding on balance, so beginners should start with slow, short sets.",
+ "instructions": [
+  "Lie on your back with your legs straight and your heels resting on top of a stability ball.",
+  "Rest your arms flat on the floor by your sides.",
+  "Squeeze your glutes and brace your core to lift your hips until your shoulders, hips and heels form a straight line.",
+  "Bend one knee and roll the ball toward your chest, keeping the other leg straight and the foot flexed.",
+  "Kick the bent leg out diagonally across your body, straightening the knee fully.",
+  "Return the leg slowly to the starting position while keeping the hips high and steady.",
+  "Repeat on the other leg, alternating sides for the set."
+ ],
+ "cues": [
+  "Keep hips level and high throughout",
+  "Move the ball slowly and under control",
+  "Drive through the heel as the leg straightens",
+  "Keep the working leg in line with the hips on the kick"
+ ],
+ "common_mistakes": [
+  "Letting the hips drop toward the floor during the kick",
+  "Rotating the pelvis so the kick swings out too far to one side",
+  "Rushing the movement and losing control of the ball",
+  "Pushing through the neck or arms instead of the glutes and core"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "knee_flexion",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "calves"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the thigh muscles"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push-ups, sit-ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Counted per leg rep. Bodyweight only, so the cost rises with slower reps and higher bridge holds. Adding a load to the hips would raise the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.295
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Lower back pain or a recent back injury, unless cleared by a professional",
+   "Recent hamstring or glute strain",
+   "Hip or knee problems that make bridging or kicking painful",
+   "Anyone with poor balance or who cannot hold a bridge safely"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ball still and under your heels. Stop if it rolls away.",
+   "Do not let the hips drop between reps. Keep a straight line from shoulders to heels.",
+   "Move slowly. Do not swing the leg or jerk the hips.",
+   "Keep the neck relaxed and the shoulders on the floor.",
+   "Start with a low number of reps to check your balance before adding sets."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Hold the top bridge position for 2 to 3 seconds before each curl",
+  "Single-leg bridge with the ball, then add a pause at the top",
+  "Add more sets or reps once the form stays steady"
+ ],
+ "regressions": [
+  "Double-leg stability ball hamstring curl",
+  "Glute bridge on a mat with no ball",
+  "Heels on a low, stable box instead of a ball",
+  "Single-leg glute bridge on the floor"
+ ],
+ "alternatives": [
+  "Stability ball hamstring curl",
+  "Lying leg curl",
+  "Glute bridge",
+  "Nordic hamstring curl with support",
+  "Glute ham raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "core",
+  "calves",
+  "stability ball",
+  "bridge",
+  "hip extension",
+  "body weight",
+  "single leg",
+  "home"
+ ],
+ "source": "exercise-library"
+}

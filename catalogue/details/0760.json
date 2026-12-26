@@ -1,0 +1,177 @@
+{
+ "id": "0760",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_leg_press_0760",
+ "name": "Smith leg press",
+ "aliases": [
+  "Seated leg press",
+  "Leg press machine"
+ ],
+ "summary": "A seated machine press where you push a footplate away with both legs to build the thighs and glutes along a guided path.",
+ "description": "You sit against a backrest and push a footplate away by straightening your legs, then control it back. The guided path makes it a stable way to load the quadriceps and glutes without balancing a bar. It suits lifters who want heavy leg work with less demand on the lower back, though the knees and hips still need a controlled range.",
+ "instructions": [
+  "Set the seat and footplate so your knees bend comfortably at the start.",
+  "Sit with your back flat against the backrest and place your feet shoulder-width apart on the footplate.",
+  "Release the safety catches and grip the handles or sides for stability.",
+  "Push the footplate away by straightening your legs, keeping your back against the backrest.",
+  "Pause briefly when your legs are nearly straight without locking the knees hard.",
+  "Bend your knees and lower the footplate back towards you under control.",
+  "Repeat for the set number of repetitions, then return the safety catches."
+ ],
+ "cues": [
+  "Keep your lower back and hips pressed into the pad",
+  "Push through the whole foot, not just the toes",
+  "Stop short of locking your knees at the top",
+  "Lower the weight slowly over about three seconds"
+ ],
+ "common_mistakes": [
+  "Lifting the hips or lower back off the backrest at the bottom",
+  "Locking the knees hard at the top of each rep",
+  "Letting the knees cave inward as you push",
+  "Lowering the platform too far so the pelvis tucks under"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "back thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal and trunk muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "leg_press"
+  ],
+  "optional": [],
+  "other": [
+   "smith machine frame, as named in the catalogue"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting (free weight, bar bell, or universal machine), vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load pushed and with slower lowering. Lighter loads at a quick pace sit near the low MET; heavy sets with rest between them sit near the high MET.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.357
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee surgery, ask a professional first",
+   "Recent hip or lower back injury, ask a professional first",
+   "Uncontrolled high blood pressure, ask a doctor before heavy loading"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not lock the knees hard at the top of the press; stop just short of full extension.",
+   "Keep the lower back and hips pressed into the backrest and do not let the pelvis lift or tuck off the seat.",
+   "Keep the whole foot on the footplate, with heels down and knees tracking over the toes.",
+   "Lower only to a depth you control and where the lower back stays flat, then press back up.",
+   "Set the safety stops before loading the machine and check that the footplate is clear of your path."
+  ]
+ },
+ "progressions": [
+  "Heavier load for the same reps",
+  "Single-leg leg press",
+  "Slower lowering with a two second pause at the bottom",
+  "Partial reps through the strongest range followed by full reps"
+ ],
+ "regressions": [
+  "Lighter load with higher reps",
+  "Shorter range of motion within a comfortable pain-free depth",
+  "Bodyweight box squat to a fixed height"
+ ],
+ "alternatives": [
+  "goblet squat",
+  "barbell back squat",
+  "hack squat",
+  "leg extension",
+  "step-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "legs",
+  "quads",
+  "glutes",
+  "hamstrings",
+  "machine",
+  "lower body",
+  "leg press",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

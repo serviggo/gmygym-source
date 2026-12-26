@@ -1,0 +1,186 @@
+{
+ "id": "1677",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_bicep_curl_1677",
+ "name": "Dumbbell seated bicep curl",
+ "aliases": [
+  "Seated dumbbell curl",
+  "Seated dumbbell biceps curl"
+ ],
+ "summary": "A seated curl with a dumbbell in each hand that bends the elbows to train the front of the upper arm.",
+ "description": "This is a standard arm exercise done sitting on a bench, which keeps the legs and hips still so the work stays in the arms. It builds the biceps and supports elbow strength for pulling movements. It suits beginners and intermediate lifters, and anyone who wants to isolate the arms with control.",
+ "instructions": [
+  "Sit on the end of a bench with your feet flat on the floor and a dumbbell in each hand, arms straight down and palms facing forward.",
+  "Sit tall with your back straight and your upper arms against your torso.",
+  "Curl both dumbbells up toward your shoulders by bending at the elbows, keeping the upper arms still.",
+  "Pause briefly when the biceps are fully contracted at the top.",
+  "Lower the dumbbells slowly back to the starting position with control until the arms are almost straight.",
+  "Repeat for the set, then rest and return the dumbbells to the floor."
+ ],
+ "cues": [
+  "Keep the elbows pinned to your sides",
+  "Squeeze the biceps at the top",
+  "Lower slowly over about three seconds",
+  "Keep the back tall and avoid rocking"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the elbows drift forward or out from the sides",
+  "Dropping the weights on the way down instead of lowering with control",
+  "Using weights so heavy that the form breaks down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm",
+   "the brachialis, a muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "the brachioradialis, a muscle in the forearm that helps bend the elbow",
+   "the forearm muscles that grip the dumbbells"
+  ],
+  "stabilizers": [
+   "the deep abdominal and back muscles that keep the torso upright"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, hand weights, Nautilus or Universal-type)",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Rest between sets adds little cost, so count only the working reps and sets.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.506,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.307,
+   "per_minute": 6.14
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy, unless cleared by a physiotherapist or doctor",
+   "Painful elbow or wrist conditions, such as tennis or golfer's elbow, until assessed"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still and do not swing the weights up with the back or shoulders.",
+   "Keep the back upright and do not lean back to lift heavier weights.",
+   "Keep the wrists straight and avoid bending them back at the top.",
+   "Lower the weights slowly, and stop the set if you feel sharp pain in the elbow or front of the shoulder.",
+   "Choose a weight you can control through the full range on every rep."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight gradually while keeping good form.",
+  "Slow the lowering phase to 4 or more seconds.",
+  "Use a pause of 1 to 2 seconds at the top of each rep.",
+  "Perform the curl on an incline bench to stretch the biceps at the bottom.",
+  "Alternate arms or use single-arm curls with a heavier dumbbell."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a set of lighter dumbbells.",
+  "Perform the curl with a resistance band anchored under the feet.",
+  "Reduce the range of motion slightly while keeping control."
+ ],
+ "alternatives": [
+  "Seated hammer curl with dumbbells",
+  "Barbell curl",
+  "Cable curl",
+  "Preacher curl",
+  "Concentration curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "dumbbell",
+  "curl",
+  "arms",
+  "seated",
+  "isolation",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

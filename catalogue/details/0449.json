@@ -1,0 +1,182 @@
+{
+ "id": "0449",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_incline_triceps_extension_0449",
+ "name": "EZ barbell incline triceps extension",
+ "aliases": [
+  "Incline EZ bar skull crusher",
+  "Seated incline overhead triceps extension",
+  "Incline EZ bar triceps extension behind head"
+ ],
+ "summary": "A seated overhead elbow extension with an EZ bar that trains the triceps through a deep stretch.",
+ "description": "Sit on an incline bench set to about 45 degrees and hold an EZ bar overhead. Lower it behind your head by bending the elbows, then straighten the arms back up. It is an isolation movement for the triceps that also gives a strong stretch at the bottom, and it suits lifters who want extra triceps size after pressing work.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and sit with your back flat against the pad.",
+  "Hold the EZ bar with an overhand grip and press it straight overhead with arms extended.",
+  "Keep your upper arms close to your head and still throughout the set.",
+  "Bend your elbows to lower the bar slowly behind your head until you feel a stretch in the triceps.",
+  "Pause briefly at the bottom without letting your elbows flare out.",
+  "Straighten your arms to return the bar to the starting position overhead.",
+  "Repeat for the target number of repetitions, then rack the bar safely."
+ ],
+ "cues": [
+  "Keep your elbows pointed up and pinned near your head",
+  "Move only your forearms, not your upper arms",
+  "Lower slowly and control the bar on the way down",
+  "Squeeze the triceps hard at the top"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift forward",
+  "Swinging the upper arms, which turns it into a shoulder movement",
+  "Lowering the bar too far and straining the shoulders",
+  "Using a weight too heavy to control, which causes the head to hit the bar"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the back of the upper arm"
+  ],
+  "secondary": [
+   "The shoulder muscles"
+  ],
+  "stabilizers": [
+   "The muscles of the trunk that keep you upright on the bench"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the EZ bar load and a slower lowering phase. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.411,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.37,
+   "per_minute": 5.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain, tendinopathy or a recent elbow injury",
+   "Shoulder impingement or shoulder pain when the arms are raised overhead",
+   "Unstable or painful neck when the head is tilted back",
+   "Anyone who cannot control a loaded bar overhead without arching the lower back"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light load until the movement feels controlled, then add weight gradually.",
+   "Lower the bar slowly and stop short of the head if the elbows or shoulders feel strain.",
+   "Keep the elbows pointing up and close to the head rather than flaring them out.",
+   "Do not bounce the bar off the head or lock the elbows hard at the top.",
+   "Keep the lower back pressed to the pad and avoid arching it to get the bar up.",
+   "Set the bench at a safe angle and use a spotter or safety bars when working heavy."
+  ]
+ },
+ "progressions": [
+  "Increase the EZ bar load while keeping strict form",
+  "Slow the lowering phase to a 4 to 5 second tempo",
+  "Switch to a single arm dumbbell overhead extension for more load on one side at a time"
+ ],
+ "regressions": [
+  "Use a lighter EZ bar or an empty bar",
+  "Perform the movement seated upright with a lower incline",
+  "Use a cable overhead triceps extension with a rope attachment"
+ ],
+ "alternatives": [
+  "Overhead cable triceps extension",
+  "Dumbbell overhead triceps extension",
+  "Lying triceps extension with an EZ bar",
+  "Close grip bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "overhead extension",
+  "EZ bar",
+  "incline bench",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

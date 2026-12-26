@@ -1,0 +1,182 @@
+{
+ "id": "1772",
+ "schema": "afitapp.movement/1",
+ "slug": "elbow_lift_reverse_push_up_1772",
+ "name": "Elbow lift - reverse push-up",
+ "aliases": [
+  "prone press-up",
+  "cobra press-up",
+  "floor elbow lift"
+ ],
+ "summary": "A floor exercise where you lie face down and press up through your palms with elbows tucked, training the upper back and posture muscles.",
+ "description": "You lie face down and press your upper body off the floor with your elbows kept close to your sides, which is the reverse of a push-up. It builds endurance and control in the upper back and muscles that hold good posture, and it suits beginners and anyone doing desk-heavy work. Keep the lift moderate and controlled, and stop if it strains the lower back or neck.",
+ "instructions": [
+  "Lie face down on a mat or the floor with your legs extended and your hands placed under your shoulders.",
+  "Brace your core and keep your hips on the floor.",
+  "Press through your palms to lift your chest off the floor, keeping your elbows close to your sides.",
+  "Pause at the top for a moment while squeezing your upper back.",
+  "Lower slowly back to the starting position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Lift from the upper back, not by arching the lower back",
+  "Keep elbows tucked close to your sides",
+  "Keep your neck long and look at the floor",
+  "Lower with control"
+ ],
+ "common_mistakes": [
+  "Throwing the chest up and arching the lower back",
+  "Letting the elbows flare out wide",
+  "Lifting the hips off the floor or swinging the legs",
+  "Holding the neck up and straining it"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "mid_traps",
+   "rhomboids",
+   "erectors"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the muscles that pull the shoulder blades together",
+   "the long muscles along the spine"
+  ],
+  "secondary": [
+   "the back of the upper arm",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 2.8,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), light or moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Energy cost rises a little with a slower pause at the top, a longer hold, or a weight vest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-2-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recent lower back injury or disc problems",
+   "Shoulder injury or pain when lifting the arms or chest off the floor",
+   "Wrist pain or injury",
+   "Late pregnancy or abdominal discomfort lying face down"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only as high as is comfortable, keeping hips and legs relaxed on the floor so the lower back does not arch hard.",
+   "Keep the neck long and gaze down or slightly forward; do not crane the head up.",
+   "Do not shrug the shoulders toward the ears; keep them down and back.",
+   "Stop if you feel sharp pain in the lower back, shoulders or wrists.",
+   "Lower slowly and under control rather than dropping back to the floor."
+  ]
+ },
+ "progressions": [
+  "Hold the top position longer, building up to 5 to 10 seconds.",
+  "Lift with the arms straight and the chest higher (prone cobra with arms extended).",
+  "Add a weight vest or hold a light plate on the upper back.",
+  "Perform as a slow tempo set with a longer lowering phase."
+ ],
+ "regressions": [
+  "Lift only a small distance, focusing on squeezing the shoulder blades together.",
+  "Perform the prone Y raise with arms moving slowly overhead on the floor.",
+  "Do fewer reps with a longer rest between sets."
+ ],
+ "alternatives": [
+  "prone Y raise",
+  "prone cobra",
+  "reverse fly with dumbbells",
+  "band pull apart",
+  "face pull"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "prone",
+  "upper back",
+  "posture",
+  "beginner",
+  "calisthenics",
+  "floor exercise",
+  "back extension"
+ ],
+ "source": "exercise-library"
+}

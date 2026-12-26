@@ -1,0 +1,186 @@
+{
+ "id": "0322",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_inner_biceps_curl_0322",
+ "name": "Dumbbell incline inner biceps curl",
+ "aliases": [
+  "Incline dumbbell curl",
+  "Incline inner biceps curl",
+  "Incline dumbbell biceps curl"
+ ],
+ "summary": "A seated incline dumbbell curl that isolates the biceps with the arms behind the body, loading the muscle at a long stretch.",
+ "description": "Sit on an incline bench and let your arms hang behind your body so your biceps start fully stretched. Curl both dumbbells up toward your shoulders while your upper arms stay still against the bench. It builds biceps size and strength, and suits lifters who want a strict, isolated arm exercise.",
+ "instructions": [
+  "Set an incline bench to a moderate angle, sit back against it, and hold a dumbbell in each hand with your arms hanging down behind your body.",
+  "Rest your upper arms against the bench with your palms facing forward or slightly out.",
+  "Keeping your upper arms still, exhale and curl both dumbbells up toward your shoulders.",
+  "Stop when your biceps are fully contracted and the dumbbells are near shoulder height, and pause briefly.",
+  "Inhale and lower the dumbbells slowly back to the full stretch at the start.",
+  "Repeat for the set without swinging your body or letting your elbows drift forward."
+ ],
+ "cues": [
+  "Keep your upper arms glued to the bench",
+  "Lower slowly for a full stretch",
+  "Squeeze the biceps at the top",
+  "Keep your back against the pad"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning forward to lift the weights",
+  "Letting the elbows drift forward or up off the bench",
+  "Cutting the stretch short at the bottom of each rep",
+  "Using a bench angle so steep or flat that the arms cannot hang freely"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "Brachialis, the muscle under the biceps",
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Shoulders"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal machine)",
+  "rep_seconds": 4.1,
+  "basis": "per_rep",
+  "notes": "Load is the main driver of cost. Heavier dumbbells and a slower lowering phase raise the effort. Rest between sets does not change the per-rep figure.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.529,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.38,
+   "per_minute": 5.56
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Biceps tendon injury or recent tendon repair, ask a professional first",
+   "Shoulder pain or limited shoulder mobility, since the deep stretch loads the front of the shoulder",
+   "Elbow pain or tendinopathy, start very light or avoid until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your upper arms pressed on the bench throughout and do not let the elbows drift forward or back.",
+   "Do not swing or use body momentum to lift the weights.",
+   "Lower slowly into the deep stretch and stop short of any sharp pain at the elbow or shoulder.",
+   "Keep your back against the incline pad and avoid arching the lower back.",
+   "Choose a weight you can control through the full range before adding load."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping strict form",
+  "Lengthen the lowering phase to 4 to 5 seconds",
+  "Use a single arm at a time for more focus on each side",
+  "Add a longer pause at the top to squeeze the biceps"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Reduce the incline so the stretch is less deep",
+  "Perform the curl seated on a flat bench with the upper arms supported"
+ ],
+ "alternatives": [
+  "Seated dumbbell curl",
+  "Incline dumbbell curl with palms forward",
+  "Preacher curl",
+  "Cable curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "curl",
+  "incline",
+  "dumbbell",
+  "isolation",
+  "strength",
+  "inner biceps",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

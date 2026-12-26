@@ -1,0 +1,178 @@
+{
+ "id": "3294",
+ "schema": "afitapp.movement/1",
+ "slug": "archer_push_up_3294",
+ "name": "Archer push up",
+ "aliases": [
+  "Archer push-up",
+  "Archer pushup"
+ ],
+ "summary": "A wide push-up where one arm bends while the other stays straight out to the side, training the chest and triceps unilaterally.",
+ "description": "The archer push-up shifts most of the load onto one arm at a time while the other arm stays straight and reaches out to the side. It builds chest and triceps strength and is a common step toward one-arm push-ups. It suits people who can already do a solid set of standard push-ups with good form.",
+ "instructions": [
+  "Start in a push-up position with your hands wider than shoulder-width apart and your body in a straight line.",
+  "Lower your chest by bending the elbow of one arm while the other arm stays straight and extended out to the side.",
+  "Keep your back flat and core braced as you lower until your bent-arm side is near the floor.",
+  "Press through the bent-arm hand to push back up to the starting position.",
+  "Lower and press again, this time shifting the load to the opposite arm.",
+  "Keep alternating sides for the set."
+ ],
+ "cues": [
+  "Keep the straight arm locked but not hyperextended",
+  "Move the hips and chest together as one unit",
+  "Push the floor away with the working hand",
+  "Keep elbows at a moderate angle, not flared wide"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike during the shift",
+  "Bending the straight arm so the movement becomes a regular wide push-up",
+  "Dropping the chest too quickly without control",
+  "Hands placed too close together, which strains the wrists and shoulders"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "serratus"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arm"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Muscles along the side of the ribs"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Side core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort (e.g., push ups)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Counted per rep. Load shifts to one arm at a time, so the effort per rep is higher than a standard push-up. Lower MET applies to slow, controlled reps with rests.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.523
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current shoulder, elbow or wrist injury, or pain in these joints",
+   "Cannot yet do a standard push-up with straight-line form",
+   "Recent shoulder surgery or rotator cuff problems, without a professional's clearance"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips level and the back straight throughout; do not let the hips sag or pike.",
+   "Stop if you feel sharp pain in the wrist, elbow or shoulder.",
+   "Use a short range of motion at first and increase depth only as control improves.",
+   "Place the extended arm lightly; do not lock the elbow hard.",
+   "Warm up the shoulders and wrists before working sets."
+  ]
+ },
+ "progressions": [
+  "Archer push-up with feet raised on a bench",
+  "Archer push-up with a slower lowering tempo, such as 4 seconds down",
+  "One-arm push-up",
+  "Archer push-up with hands on push-up handles or gymnastic rings for a deeper range"
+ ],
+ "regressions": [
+  "Standard wide push-up",
+  "Incline archer push-up with hands on a bench",
+  "Incline push-up with hands on a bench or wall",
+  "Standard push-up from the knees"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Decline push-up",
+  "Dumbbell bench press",
+  "Cable crossover",
+  "Chest press machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "triceps",
+  "bodyweight",
+  "calisthenics",
+  "unilateral",
+  "push",
+  "progression to one arm push-up"
+ ],
+ "source": "exercise-library"
+}

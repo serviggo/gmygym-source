@@ -1,0 +1,180 @@
+{
+ "id": "0285",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_alternate_biceps_curl_0285",
+ "name": "Dumbbell alternate biceps curl",
+ "aliases": [
+  "Alternating dumbbell curl",
+  "Alternate dumbbell curl",
+  "Standing alternating dumbbell curl"
+ ],
+ "summary": "A standing curl where you lift one dumbbell at a time to bend the elbow and train the biceps.",
+ "description": "You stand holding a dumbbell in each hand and curl one weight up toward your shoulder while the other arm stays low, then alternate sides. The upper arm stays still so the elbow bends and the biceps does most of the work. It suits lifters at most levels who want to build arm size and strength with a simple, controlled movement.",
+ "instructions": [
+  "Stand tall with a dumbbell in each hand, palms facing forward and arms straight down by your sides.",
+  "Keep your upper arms still and curl one dumbbell up toward your shoulder.",
+  "Stop when the biceps is fully contracted and the dumbbell is near shoulder height.",
+  "Pause briefly and squeeze the biceps.",
+  "Lower the dumbbell slowly back to the starting position.",
+  "Repeat on the other arm and keep alternating for the set."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Turn the palm up as you lift",
+  "Lower slower than you lift",
+  "Stay tall and avoid swinging"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the elbow drift forward or away from the body",
+  "Dropping the weight quickly on the way down",
+  "Cutting the range short at the bottom or top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the muscle on the front of the upper arm that bends the elbow"
+  ],
+  "secondary": [
+   "the brachialis, a muscle under the biceps that also bends the elbow",
+   "the forearms, which grip the handle"
+  ],
+  "stabilizers": [
+   "the muscles on the inside of the forearm that keep the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Each arm's curl counts as one rep, so a set of 10 alternating reps is 10 curls per arm. Energy cost rises with dumbbell weight, slower tempo and shorter rest.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.537,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.4,
+   "per_minute": 5.46
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Biceps tendon injury or tendinopathy",
+   "Elbow pain or recent elbow surgery (ask a physiotherapist first)",
+   "Wrist pain when holding weight in the curl position"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep upper arms still and do not swing the body to lift the weights.",
+   "Lower each dumbbell slowly rather than letting it drop.",
+   "Start with a light weight to learn the movement and protect the elbows.",
+   "Stop if you feel sharp pain in the elbow or front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells while keeping strict form",
+  "Incline alternating dumbbell curl for a deeper stretch at the bottom",
+  "Slower lowering phase, such as a 3 to 4 second descent",
+  "Alternating curl with a supinated hold at the top for a longer squeeze"
+ ],
+ "regressions": [
+  "Seated alternating dumbbell curl with back supported",
+  "Lighter dumbbells or resistance band curl",
+  "Two-arm dumbbell curl with a lighter load"
+ ],
+ "alternatives": [
+  "Hammer curl",
+  "Barbell curl",
+  "Cable curl",
+  "Preacher curl",
+  "Concentration curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "curl",
+  "dumbbell",
+  "arms",
+  "isolation",
+  "beginner",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

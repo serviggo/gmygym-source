@@ -1,0 +1,176 @@
+{
+ "id": "0350",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_supine_curl_0350",
+ "name": "Dumbbell lying supine curl",
+ "aliases": [
+  "Lying dumbbell curl",
+  "Supine dumbbell curl",
+  "Bench dumbbell curl"
+ ],
+ "summary": "A bench-supported dumbbell curl with palms up that isolates the elbow flexors, mainly the biceps.",
+ "description": "You lie face up on a flat bench and curl a dumbbell in each hand while the upper arms stay still. Lying down removes the body's momentum and keeps the biceps working under steady tension through the full range. It suits lifters who want strict, controlled elbow curls and a cleaner biceps stimulus than a standing curl.",
+ "instructions": [
+  "Lie flat on a bench with a dumbbell in each hand, palms facing up and arms straight, with the dumbbells hanging beside the bench.",
+  "Pin your upper arms against your sides or keep them still so only the forearms move.",
+  "Exhale and curl both dumbbells toward your shoulders by bending at the elbows.",
+  "Pause briefly when the biceps are fully contracted, without lifting the shoulders off the bench.",
+  "Inhale and lower the dumbbells slowly until the arms are straight again.",
+  "Repeat for the set, keeping the wrists neutral and the elbows in the same place."
+ ],
+ "cues": [
+  "Keep your elbows fixed",
+  "Squeeze the biceps at the top",
+  "Lower slowly for two to three seconds"
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift forward or away from the body",
+  "Lifting the shoulders off the bench to swing the weights",
+  "Dropping the weights quickly instead of controlling the lowering"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "The biceps on the front of the upper arm, which bend the elbow"
+  ],
+  "secondary": [
+   "The brachialis under the biceps, which also bends the elbow",
+   "The forearm muscles, which help hold the wrist steady"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with dumbbell weight and slower lowering. Lighter loads at a quick pace sit near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.45,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.33,
+   "per_minute": 5.5
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Biceps tendon or elbow injury, ask a professional first",
+   "Shoulder pain or instability when the arms are overhead or lowered past the body",
+   "Recent bicep tendon rupture or surgery until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep upper arms still and do not swing the weights up with the back or shoulders.",
+   "Lower slowly under control, especially at the bottom where the elbows are straight.",
+   "Use a weight you can control through the full range to avoid straining the biceps tendon.",
+   "Sit up carefully and place the dumbbells down safely when finished, keeping them away from the face and head."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled tempo",
+  "Slower lowering phase, for example 4 to 5 seconds",
+  "Longer pause at the top with the biceps fully contracted"
+ ],
+ "regressions": [
+  "Lighter dumbbells with full range of motion",
+  "Seated dumbbell curl with palms up",
+  "Single-arm supine curl to reduce load"
+ ],
+ "alternatives": [
+  "Incline dumbbell curl",
+  "Seated dumbbell curl",
+  "Dumbbell hammer curl",
+  "Barbell curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "dumbbell",
+  "bench",
+  "supine curl",
+  "isolation",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

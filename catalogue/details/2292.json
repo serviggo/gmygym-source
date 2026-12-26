@@ -1,0 +1,182 @@
+{
+ "id": "2292",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_rear_delt_raise_2292",
+ "name": "Dumbbell rear delt raise",
+ "aliases": [
+  "Bent-over rear delt raise",
+  "Bent-over lateral raise",
+  "Reverse dumbbell fly"
+ ],
+ "summary": "A hinged-over dumbbell raise that lifts the arms out to the sides to train the rear shoulders and upper back.",
+ "description": "You bend forward at the hips and raise two dumbbells out to the sides with a slight elbow bend, until the arms are roughly level with the floor. The movement mainly works the rear deltoids, with the upper back muscles helping to pull the shoulder blades together. It suits anyone building shoulder balance and posture, and it is usually done with light to moderate weight.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand, palms facing each other.",
+  "Bend your knees slightly and hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat.",
+  "Let the arms hang straight down under the shoulders with a slight bend in the elbows.",
+  "Raise both arms out to the sides, leading with the elbows, until they are about level with the floor.",
+  "Pause briefly at the top while keeping the shoulder blades gently squeezed.",
+  "Lower the dumbbells slowly back to the starting position under control.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep a slight, fixed bend in the elbows",
+  "Think of pushing the weights out wide rather than swinging them up",
+  "Keep the neck long and gaze at the floor"
+ ],
+ "common_mistakes": [
+  "Using momentum or swinging the body to lift the weights",
+  "Raising the arms above shoulder height, which shifts work to the upper traps",
+  "Rounding the lower back during the hinge",
+  "Using weights so heavy that the torso rises and the movement becomes a row"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "spinal_erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the shoulders (rear deltoids)"
+  ],
+  "secondary": [
+   "The muscles between the shoulder blades (middle trapezius and rhomboids)"
+  ],
+  "stabilizers": [
+   "The muscles along the spine that keep the back flat"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the cost near the low end. Heavier loads or faster sets raise it. Rest between sets is not counted in the per-rep estimate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.534,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.338,
+   "per_minute": 5.97
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder or rotator cuff injury, especially with pain when lifting the arms",
+   "Lower back pain or a history of back injury, since the bent-over position loads the spine",
+   "Anyone with dizziness or low blood pressure when bending forward"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and hinge from the hips rather than rounding the spine.",
+   "Use light weight. Swinging the dumbbells or using momentum cuts the work to the rear delts.",
+   "Stop at shoulder height. Raising the arms higher shifts stress onto the shoulder joint.",
+   "Keep the elbows slightly bent and avoid locking them."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping strict form",
+  "Perform the raise with a slower lowering phase, such as 3 to 4 seconds",
+  "Use a chest-supported incline bench to remove lower back stress and allow heavier loads",
+  "Combine with a face pull or band pull apart in the same session"
+ ],
+ "regressions": [
+  "Use very light dumbbells or no weight",
+  "Perform the raise seated on the edge of a bench to reduce the hinge",
+  "Use a resistance band in place of dumbbells"
+ ],
+ "alternatives": [
+  "Reverse pec deck",
+  "Cable rear delt fly",
+  "Face pull",
+  "Resistance band pull apart",
+  "Chest-supported rear delt raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "rear delts",
+  "upper back",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "posterior deltoid",
+  "hinge"
+ ],
+ "source": "exercise-library"
+}

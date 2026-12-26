@@ -1,0 +1,182 @@
+{
+ "id": "0778",
+ "schema": "afitapp.movement/1",
+ "slug": "spider_crawl_push_up_0778",
+ "name": "Spider crawl push-up",
+ "aliases": [
+  "Spider push-up",
+  "Spiderman push-up",
+  "Knee to elbow push-up"
+ ],
+ "summary": "A push-up with a knee drive toward the elbow on each rep, which trains the chest, triceps and core while adding a hip-flexing challenge.",
+ "description": "The spider crawl push-up combines a standard push-up with a knee drive. You lower into a push-up, then bring one knee up toward the same side elbow as you press back up, alternating sides. It builds chest, shoulder and arm strength and asks the core to resist twisting and sagging. It suits people who can already do push-ups with good form and want more core and hip work from a bodyweight exercise.",
+ "instructions": [
+  "Start in a high plank with hands slightly wider than shoulder width and feet together.",
+  "Brace your core and keep your body in a straight line from head to heels.",
+  "Lower your chest toward the floor by bending your elbows, keeping them at about 45 degrees from your body.",
+  "As you press back up, bring your right knee up and toward your right elbow, keeping the foot off the floor.",
+  "Lower your right foot back to the start position and press up to a straight-arm plank.",
+  "Repeat the push-up, this time driving your left knee toward your left elbow.",
+  "Keep alternating sides for the set."
+ ],
+ "cues": [
+  "Keep your hips level and avoid rising or sinking.",
+  "Drive the knee toward the elbow, not straight forward.",
+  "Keep your shoulders away from your ears.",
+  "Breathe out as you press up."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up during the knee drive.",
+  "Flaring the elbows wide, which strains the shoulders.",
+  "Rushing the reps and skipping the controlled lowering.",
+  "Bringing the knee too high so the hips rotate and the back arches."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "rectus_abdominis",
+   "obliques",
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "core",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "stomach muscles",
+   "side waist muscles",
+   "hip front muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "muscles along the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Counted per knee drive, alternating sides. Slower tempo or a pause at the bottom raises the cost. Easier variants drop the MET toward the low end.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.523
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 4,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injury",
+   "Wrist pain when bearing weight on the hands",
+   "Lower back pain or a recent back injury",
+   "Pregnancy or late-stage pregnancy, ask a professional first",
+   "Unable to hold a solid push-up position"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips level and the core braced so the lower back does not sag or rise during the knee drive.",
+   "Keep the knee off the floor and bring it only as far as stays controlled.",
+   "Place the hands under or just outside the shoulders, not wide, to protect the shoulders.",
+   "Slow the lowering phase and stop the set if form breaks down.",
+   "Warm up the wrists and shoulders before starting."
+  ]
+ },
+ "progressions": [
+  "Spider crawl push-up with a slower tempo or pause at the bottom",
+  "Spider crawl push-up with the feet elevated on a bench",
+  "Spider crawl push-up wearing a weight vest"
+ ],
+ "regressions": [
+  "Incline spider crawl push-up with the hands on a bench",
+  "Spider crawl push-up with the knee drive done from the knees on the floor",
+  "Standing knee-to-elbow crawl with a push-up hold on a wall"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Mountain climber",
+  "Plank knee tuck"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "push-up",
+  "core",
+  "chest",
+  "calisthenics",
+  "knee drive",
+  "crawl"
+ ],
+ "source": "exercise-library"
+}

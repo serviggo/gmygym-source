@@ -1,0 +1,188 @@
+{
+ "id": "1267",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_press_on_exercise_ball_1267",
+ "name": "Cable one arm press on exercise ball",
+ "aliases": [
+  "One arm cable chest press on stability ball",
+  "Seated one arm cable press on ball"
+ ],
+ "summary": "A one-arm cable press performed seated on an exercise ball that trains the chest while the core works to keep you steady.",
+ "description": "You sit on an exercise ball and press a cable handle straight forward with one arm, then return it under control to the chest. The unstable ball makes the trunk work harder to hold position, so the press also builds core control. It suits lifters who want unilateral chest work and balance challenge, but it is less suited to heavy loading than a supported bench press.",
+ "instructions": [
+  "Sit tall on the exercise ball with your feet flat on the floor and your back straight.",
+  "Set the cable handle at about chest height and hold it in one hand with the elbow bent.",
+  "Place your other hand on your hip for stability.",
+  "Press the handle forward until the arm is fully extended, keeping the elbow in line with the shoulder.",
+  "Pause briefly, then return the handle slowly to the starting position.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep your ribs stacked over your hips",
+  "Press the handle forward, not out to the side",
+  "Control the return and do not let the cable pull your shoulder forward",
+  "Keep your hips level and avoid rocking on the ball"
+ ],
+ "common_mistakes": [
+  "Leaning or twisting the torso to move the weight",
+  "Letting the shoulder roll forward at the bottom of the rep",
+  "Using a load too heavy to control on an unstable ball",
+  "Holding breath through the whole set"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "abs",
+   "side abdominal muscles",
+   "muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and with the effort needed to hold balance on the ball. Count reps, not time, for this exercise.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.366,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.33,
+   "per_minute": 6.19
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or elbow injury without clearance from a physiotherapist",
+   "Poor balance or dizziness, since the ball adds instability",
+   "Anyone with uncontrolled high blood pressure should check with a doctor before heavy pressing"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the cable at about chest height so the press starts with the elbow bent and no jerking start.",
+   "Keep the hips level and the spine upright. Do not let the ball roll or the torso twist toward the working arm.",
+   "Press in a controlled line and do not lock the elbow hard at the end of each rep.",
+   "Start with a light load until balance and trunk control are steady, then add weight gradually."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping form.",
+  "Move to a standing one-arm cable press to add more trunk demand.",
+  "Add a one-second pause with the arm fully extended.",
+  "Use a slower lowering phase of three to four seconds."
+ ],
+ "regressions": [
+  "Do the same press seated on a flat bench for a stable base.",
+  "Use a two-arm cable press on the ball to reduce the balance demand.",
+  "Use a lighter cable load and fewer reps until the movement feels controlled."
+ ],
+ "alternatives": [
+  "Dumbbell chest press on a stability ball",
+  "Seated chest press machine",
+  "Dumbbell floor press",
+  "Push-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "cable",
+  "one arm",
+  "stability ball",
+  "core",
+  "pressing",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

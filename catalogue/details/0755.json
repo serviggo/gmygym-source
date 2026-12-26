@@ -1,0 +1,193 @@
+{
+ "id": "0755",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_hack_squat_0755",
+ "name": "Smith hack squat",
+ "aliases": [
+  "Smith machine squat with feet forward",
+  "Smith machine hack-style squat"
+ ],
+ "summary": "A squat performed on a smith machine with the feet placed forward of the bar, which emphasises the quadriceps.",
+ "description": "You squat with the barbell resting across your upper back on a smith machine, with your feet set forward so your torso stays more upright and the quads take more of the load. The fixed bar path makes it easier to balance the weight, so it suits people building leg strength or practising squat depth in a controlled way. Keep the movement smooth and within a range you can control.",
+ "instructions": [
+  "Set the smith machine bar at about upper chest height and set the safety stops just below your lowest planned depth.",
+  "Stand with your back to the bar, rest it on your upper traps and shoulders, and grip it slightly wider than shoulder width.",
+  "Unrack the bar by straightening your legs, then take one or two steps forward so your feet sit slightly wider than shoulder width.",
+  "Brace your core and keep your chest up as you bend your knees and lower your body.",
+  "Descend until your thighs are at or just below parallel to the floor, keeping your heels down.",
+  "Pause briefly at the bottom, then drive through your midfoot and heels to stand back up.",
+  "Rack the bar on the stops once the set is finished."
+ ],
+ "cues": [
+  "Feet forward, heels down",
+  "Chest up and tall through the torso",
+  "Brace before you descend",
+  "Drive the floor away through the whole foot"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward as you stand up",
+  "Rounding the lower back at the bottom of the squat",
+  "Lifting the heels off the floor",
+  "Setting the stops too low, so you cannot reach depth safely"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "calves"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Buttock muscles"
+  ],
+  "secondary": [
+   "Back of thigh muscles",
+   "Inner thigh muscles",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Lower back muscles",
+   "Core muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, power lifting or bodybuilding, vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and shorter rest. The fixed bar path makes the set feel steadier, so the energy cost is similar to a free-bar squat at the same weight.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.409,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.4,
+   "per_minute": 6.85
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee surgery, since feet placed forward load the knees heavily",
+   "Current lower back injury or disc problems",
+   "Hip impingement or hip pain under deep flexion",
+   "Anyone new to squatting should ask a qualified coach or physiotherapist first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below the bottom of your squat so the bar can be caught if you fail",
+   "Set the bar at about mid-chest height so the unrack is short and controlled",
+   "Keep the bar path vertical and do not let the hips shoot up first on the way out of the bottom",
+   "Do not rely on the machine alone; stay under control and stop the set if form breaks",
+   "Use a stable foot position and avoid rolling onto the toes or heels"
+  ]
+ },
+ "progressions": [
+  "Increase the load in small steps while keeping the tempo",
+  "Add a 2-second pause at the bottom",
+  "Move to a single-leg smith squat variation",
+  "Use a slower lowering phase of 4 seconds"
+ ],
+ "regressions": [
+  "Use a box or bench at a set depth to limit range",
+  "Do the movement bodyweight only",
+  "Switch to a goblet squat with a dumbbell or kettlebell held at the chest"
+ ],
+ "alternatives": [
+  "Hack squat machine",
+  "Leg press",
+  "Goblet squat",
+  "Front squat",
+  "Bulgarian split squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "legs",
+  "smith machine",
+  "strength",
+  "lower body",
+  "hack squat"
+ ],
+ "source": "exercise-library"
+}

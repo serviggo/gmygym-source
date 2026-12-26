@@ -1,0 +1,177 @@
+{
+ "id": "0220",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_shrug_0220",
+ "name": "Cable shrug",
+ "aliases": [
+  "Standing cable shrug",
+  "Cable trap shrug"
+ ],
+ "summary": "A standing cable exercise where you lift the shoulders toward the ears to train the upper traps.",
+ "description": "You hold a cable handle in each hand with the arms hanging in front of the body, then raise the shoulders straight up and lower them under control. It builds the upper traps and helps with shoulder strength and posture. It suits anyone who wants direct upper back work without bending the elbows, though the load should stay moderate.",
+ "instructions": [
+  "Stand facing the cable machine with your feet shoulder-width apart.",
+  "Grasp a cable handle in each hand with an overhand grip and let your arms hang straight down in front of you.",
+  "Keep your arms straight and your elbows locked without bending them.",
+  "Shrug your shoulders straight up towards your ears.",
+  "Hold the top position for a moment.",
+  "Slowly lower your shoulders back to the starting position under control."
+ ],
+ "cues": [
+  "Lift straight up, not forward or back",
+  "Keep the arms long and relaxed",
+  "Pause briefly at the top",
+  "Lower slowly for control"
+ ],
+ "common_mistakes": [
+  "Rolling the shoulders backward or forward instead of moving straight up",
+  "Bending the elbows and turning it into a row",
+  "Using momentum or jerking the weight up",
+  "Choosing a load too heavy to control the lowering"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shrug",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "upper_traps"
+  ],
+  "secondary": [
+   "levator_scapulae"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the upper trapezius, the muscles on top of the shoulders and upper back"
+  ],
+  "secondary": [
+   "the levator scapulae, a muscle running from the neck to the top of the shoulder blade"
+  ],
+  "stabilizers": [
+   "the forearms, which grip the handles"
+  ]
+ },
+ "body_parts": [
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Resistance (weight) training, multiple exercises, 8-15 repetitions at varied rest intervals, light to moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and rest is short. Light loads with long rests cost little more than standing.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.054,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.216,
+   "per_minute": 4.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "neck"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Neck pain or recent neck injury",
+   "Shoulder pain when lifting the arms in front of the body"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift straight up toward the ears only. Do not roll the shoulders or circle them.",
+   "Keep the neck relaxed and avoid craning the head forward.",
+   "Use a load you can control through the full range. Avoid jerking or bouncing the weight.",
+   "Stop if you feel sharp pain in the shoulder or neck."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping control",
+  "Pause for 2 seconds at the top of each rep",
+  "Single-arm cable shrug",
+  "Hold a light weight at the top of the movement for longer sets"
+ ],
+ "regressions": [
+  "Lower the cable weight",
+  "Dumbbell shrug with light dumbbells",
+  "Bodyweight shrug with arms hanging at the sides"
+ ],
+ "alternatives": [
+  "Dumbbell shrug",
+  "Barbell shrug",
+  "Trap bar shrug",
+  "Smith machine shrug",
+  "Upright row with light load"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "traps",
+  "upper back",
+  "shrug",
+  "cable",
+  "beginner",
+  "isolation",
+  "neck and shoulders"
+ ],
+ "source": "exercise-library"
+}

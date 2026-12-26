@@ -1,0 +1,181 @@
+{
+ "id": "0182",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_lying_close_grip_curl_0182",
+ "name": "Cable lying close-grip curl",
+ "aliases": [
+  "Lying cable curl",
+  "Lying close-grip cable curl",
+  "Supine cable curl"
+ ],
+ "summary": "A lying elbow-flexion curl done against a low cable, which trains the biceps with constant tension through the full range.",
+ "description": "You lie face up on a flat bench and curl a straight bar attached to a low cable pulley, with your palms facing up and hands close together. Lying back with your arms behind your body keeps the biceps stretched at the bottom and loaded through the whole movement. It suits anyone building the biceps who wants steady resistance without swinging the body, and it can be made lighter or heavier by changing the weight stack.",
+ "instructions": [
+  "Attach a straight bar to a low pulley on a cable machine and set a suitable weight.",
+  "Lie face up on a flat bench with your feet flat on the floor and your head on the bench.",
+  "Grip the bar with an underhand grip, hands about shoulder-width apart, and let your arms extend fully so the bar is near the bench.",
+  "Keep your upper arms still and close to your sides while you curl the bar toward your chest.",
+  "Pause briefly at the top while squeezing the biceps.",
+  "Lower the bar slowly until your arms are fully extended again, then repeat for the set."
+ ],
+ "cues": [
+  "Keep your upper arms still and pinned near your head.",
+  "Curl with the biceps, not by lifting the shoulders off the bench.",
+  "Lower the bar slowly, taking about three seconds."
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift forward or out, which shifts work to the shoulders.",
+  "Lifting the back or hips off the bench to swing the weight up.",
+  "Stopping the lowering phase short of full elbow extension."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The front upper-arm muscle that bends the elbow",
+   "The muscle beneath the biceps that also bends the elbow"
+  ],
+  "secondary": [
+   "The forearm muscles that help hold the grip"
+  ],
+  "stabilizers": [
+   "The deep trunk muscles that keep the body still on the bench"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Straight bar attachment for the cable"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell, bar)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Cable tension stays on through the curl. Load and slower lowering raise the cost. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.046,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.231,
+   "per_minute": 3.96
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Biceps tendon or elbow tendon injury",
+   "Recent elbow or wrist surgery",
+   "Elbow pain under load (ask a physiotherapist first)"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep upper arms still and elbows close to your sides; do not swing the bar up with your body.",
+   "Keep wrists straight and do not let the bar roll into your fingers.",
+   "Use a load you can control on the way down.",
+   "Keep your lower back flat on the bench and feet planted; do not arch to lift the bar.",
+   "Stop if you feel sharp pain at the elbow or front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase the load in small steps while keeping strict form",
+  "Single-arm version on a low pulley",
+  "Slow the lowering phase to 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Lighter load on the cable",
+  "Seated or standing cable curl with support",
+  "Lying dumbbell curl with a light weight"
+ ],
+ "alternatives": [
+  "Standing cable curl with a straight bar",
+  "Dumbbell curl",
+  "Preacher curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "curl",
+  "cable",
+  "lying",
+  "isolation",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

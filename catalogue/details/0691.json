@@ -1,0 +1,171 @@
+{
+ "id": "0691",
+ "schema": "afitapp.movement/1",
+ "slug": "seated_side_crunch_wall_0691",
+ "name": "Seated side crunch (wall)",
+ "aliases": [
+  "Wall side crunch",
+  "Seated wall side bend",
+  "Wall-supported side crunch"
+ ],
+ "summary": "A seated floor exercise where you crunch sideways against a wall to train the obliques.",
+ "description": "You sit against a wall with your legs out and knees bent, then curl your upper body toward one side and back to the start. The wall supports your back so the obliques can work through a controlled side bend. It suits beginners and anyone building core strength who wants a low-impact side-bending movement.",
+ "instructions": [
+  "Sit on the floor with your back against a wall and your legs extended in front of you.",
+  "Bend your knees and place your feet flat on the floor, about hip-width apart.",
+  "Place your hands lightly behind your head with your elbows pointing out to the sides.",
+  "Brace your abs and crunch sideways, bringing one elbow toward the same hip.",
+  "Pause briefly, then return slowly to the start.",
+  "Repeat on the other side.",
+  "Alternate sides for the set."
+ ],
+ "cues": [
+  "Keep your back against the wall throughout",
+  "Move from the waist, not the neck",
+  "Bring the elbow toward the hip, not the head toward the knee",
+  "Exhale as you crunch to the side"
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands",
+  "Rocking forward off the wall to gain range",
+  "Moving too fast and using momentum",
+  "Letting the hips slide along the floor"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side abdominal muscles (obliques)"
+  ],
+  "secondary": [
+   "Front abdominal wall (six-pack muscle)"
+  ],
+  "stabilizers": [
+   "Deep abdominal corset muscle",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 2.9,
+  "met_high": 4.5,
+  "compendium_activity": "calisthenics, moderate effort (e.g., sit-ups, push-ups)",
+  "rep_seconds": 4.8,
+  "basis": "per_rep",
+  "notes": "Body weight only. Count one rep per side. Slow, controlled movement lowers the energy cost; faster reps or added load raise it.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.372
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent neck or back injury until cleared by a professional",
+   "Pain when bending the spine sideways",
+   "Anyone with a condition that makes floor work unsafe"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hands light behind the head and do not pull on the neck.",
+   "Keep elbows wide and lean sideways, not forward.",
+   "Move slowly and stop if you feel pinching or sharp pain in the lower back.",
+   "Keep the back against the wall for support throughout."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate or dumbbell against the chest",
+  "Remove wall support and sit unsupported",
+  "Cable side crunch",
+  "Ab wheel side rollout"
+ ],
+ "regressions": [
+  "Cross arms over the chest instead of behind the head",
+  "Reduce the range of the crunch",
+  "Lie on the floor and do a side-lying oblique crunch"
+ ],
+ "alternatives": [
+  "Standing dumbbell side bend",
+  "Side plank",
+  "Cable woodchop",
+  "Suitcase carry"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "abs",
+  "core",
+  "body weight",
+  "wall",
+  "seated",
+  "beginner",
+  "floor"
+ ],
+ "source": "exercise-library"
+}

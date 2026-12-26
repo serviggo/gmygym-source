@@ -1,0 +1,191 @@
+{
+ "id": "0150",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_bar_lateral_pulldown_0150",
+ "name": "Cable bar lateral pulldown",
+ "aliases": [
+  "Straight bar lat pulldown",
+  "Cable lat pulldown",
+  "Straight arm lat pulldown"
+ ],
+ "summary": "A seated cable pull that brings a straight bar down to the chest to train the lats.",
+ "description": "This is a vertical pulling movement done on a cable machine with a straight bar attachment. You sit facing the stack, pull the bar down to your upper chest, and let it return under control. It builds back width and strength and suits anyone who wants a controlled alternative to pull-ups or a base exercise for the lats.",
+ "instructions": [
+  "Set the cable pulley to a high position and attach a straight bar.",
+  "Sit facing the machine with your feet flat on the floor and knees slightly bent.",
+  "Grip the bar overhand, slightly wider than shoulder width.",
+  "Lean back slightly, keep your chest up and maintain a slight arch in your lower back.",
+  "Pull the bar down towards your upper chest, leading with your elbows and squeezing your shoulder blades together.",
+  "Pause briefly at the bottom, then slowly return the bar to the start until your arms are fully extended."
+ ],
+ "cues": [
+  "Lead with the elbows",
+  "Drive the elbows down towards the hips",
+  "Keep the chest up",
+  "Control the bar on the way back up"
+ ],
+ "common_mistakes": [
+  "Leaning too far back and turning it into a row with body swing",
+  "Pulling the bar behind the neck",
+  "Using momentum instead of the back muscles",
+  "Shrugging the shoulders up towards the ears",
+  "Letting the weight stack slam down between reps"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Broad muscles of the upper back that pull the arms down and in"
+  ],
+  "secondary": [
+   "Front upper arm muscles",
+   "Muscles between the shoulder blades",
+   "Back of the shoulder"
+  ],
+  "stabilizers": [
+   "Deep core muscles that keep the torso steady",
+   "Small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Straight bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and with faster reps. Rest between sets lowers the average MET over a full session.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "lat_pulldown",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.501,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.426,
+   "per_minute": 7.52
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Recent shoulder or elbow injury",
+   "Acute lower back pain, since the cue to arch the lower back may aggravate it",
+   "Anyone who cannot control the bar on the way up should choose a lighter load first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pull the bar to the upper chest, not behind the neck.",
+   "Keep the lean small and the chest up. Do not swing the torso to move the load.",
+   "Keep the shoulders down and away from the ears throughout.",
+   "Return the bar slowly and let the weight stack settle between reps without letting it slam.",
+   "Choose a load that lets you finish every rep with good form."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually over weeks",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Use a single-arm version with a handle",
+  "Work toward pull-ups"
+ ],
+ "regressions": [
+  "Use a lighter load with a full range of motion",
+  "Use a band-assisted or assisted machine pull-up",
+  "Use a straight-arm cable pulldown to learn the lat pattern"
+ ],
+ "alternatives": [
+  "Wide grip lat pulldown",
+  "Close grip lat pulldown",
+  "Pull-up",
+  "Straight-arm cable pulldown",
+  "Seated cable row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "pulldown",
+  "cable",
+  "strength",
+  "beginner",
+  "upper body",
+  "machine"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,178 @@
+{
+ "id": "2407",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_biceps_curl_with_arm_blaster_2407",
+ "name": "Barbell biceps curl (with arm blaster)",
+ "aliases": [
+  "Arm blaster barbell curl",
+  "Barbell curl with arm blaster",
+  "Preacher-style barbell curl"
+ ],
+ "summary": "A barbell curl performed with the upper arms braced against an arm blaster, which isolates the elbow bend and trains the biceps.",
+ "description": "The arm blaster fixes your upper arms in place so the elbows cannot drift forward or swing, and the biceps do nearly all of the lifting. It suits anyone who wants a strict, controlled arm builder or who tends to cheat curls with the back and shoulders. Keep the load moderate so the movement stays slow and fully controlled.",
+ "instructions": [
+  "Stand upright with your feet shoulder-width apart and hold a barbell with an underhand grip, palms facing up.",
+  "Rest your upper arms against the arm blaster with your elbows close to your torso.",
+  "Exhale and curl the bar up by bending your elbows, keeping your upper arms still against the blaster.",
+  "Raise the bar until your biceps are fully contracted and the bar reaches about shoulder height.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and lower the bar slowly back to the starting position with control.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your upper arms glued to the blaster",
+  "Curl with the biceps, not the back",
+  "Squeeze hard at the top",
+  "Lower the bar slowly over about three seconds"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the arm blaster to swing the weight up",
+  "Leaning back or rocking the torso to get the bar moving",
+  "Dropping the bar fast on the way down instead of controlling it",
+  "Using a load so heavy that the range of motion is cut short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the muscle on the front of the upper arm that bends the elbow"
+  ],
+  "secondary": [
+   "the brachialis, a deeper arm muscle under the biceps that also bends the elbow",
+   "the forearms, which grip the bar"
+  ],
+  "stabilizers": [
+   "the forearm flexors, which keep the wrist steady and hold the bar"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell",
+   "arm_blaster"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight, bicep curls",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and slower tempo. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.522,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.463,
+   "per_minute": 8.17
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent elbow or biceps tendon injury, ask a professional first",
+   "Wrist pain when bending the wrists under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a weight you can control through the full range without swinging the torso",
+   "Keep wrists straight and do not let them bend back under load",
+   "Let the arm blaster hold the upper arms still rather than rocking the shoulders",
+   "Stop and seek advice if you feel sharp elbow or biceps tendon pain"
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping strict form",
+  "Slow the lowering phase to 4 seconds",
+  "Add a longer pause at the top of the curl"
+ ],
+ "regressions": [
+  "Use a lighter barbell or an EZ bar",
+  "Use a cable curl with a light weight"
+ ],
+ "alternatives": [
+  "dumbbell hammer curl",
+  "cable biceps curl",
+  "preacher curl",
+  "dumbbell curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arm",
+  "curl",
+  "barbell",
+  "arm blaster",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

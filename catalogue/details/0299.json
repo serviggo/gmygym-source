@@ -1,0 +1,194 @@
+{
+ "id": "0299",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_cuban_press_0299",
+ "name": "Dumbbell cuban press",
+ "aliases": [
+  "Cuban press",
+  "Dumbbell Cuban rotation",
+  "Cuban rotation press"
+ ],
+ "summary": "A standing dumbbell movement that combines an upright row, an external rotation and an overhead press to train the shoulders.",
+ "description": "The Cuban press starts with the dumbbells hanging in front of the thighs and lifts them into an upright row until the elbows are about shoulder height. The wrists then rotate so the palms face forward, and the dumbbells are pressed overhead before reversing the path. It builds shoulder strength and control through the rotation, and it suits lifters who want shoulder work with light loads and good technique.",
+ "instructions": [
+  "Stand tall with feet about hip-width apart and hold a light dumbbell in each hand, palms facing your thighs.",
+  "Brace your core and pull the dumbbells up in front of you until your elbows are at about shoulder height, keeping the weights close to your body.",
+  "Rotate your forearms outward so your palms face forward, keeping the elbows at shoulder height.",
+  "Press the dumbbells overhead until your arms are straight, without arching your lower back.",
+  "Lower the dumbbells back to shoulder height, rotating the palms back toward you as you go.",
+  "Return the dumbbells to the starting position in front of your thighs to complete one rep."
+ ],
+ "cues": [
+  "Keep elbows high and out to the sides during the row",
+  "Rotate the palms slowly rather than jerking the wrists",
+  "Press straight up over the shoulders, not forward",
+  "Keep the ribs down and the core braced"
+ ],
+ "common_mistakes": [
+  "Using too much weight and swinging the torso to get the dumbbells up",
+  "Letting the elbows drop below shoulder height during the upright row",
+  "Arching the lower back when pressing overhead",
+  "Rotating the wrists too early or too late, which strains the shoulder"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles",
+   "rotator cuff muscles around the shoulder joint"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper back muscles at the top of the shoulders"
+  ],
+  "stabilizers": [
+   "core muscles around the trunk",
+   "deep shoulder rotator muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep it near the low MET. Heavier loads, faster reps or longer sets push it toward the high MET. Each rep is one full cycle: row, rotate, press, then lower.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 1.035,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.51,
+   "per_minute": 7.28
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or recent rotator cuff injury, unless cleared by a physiotherapist",
+   "Shoulder pain on overhead pressing",
+   "Uncontrolled high blood pressure, since heavy overhead work raises it sharply",
+   "Recent elbow or wrist injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells until the upright row, rotation and press feel smooth and controlled.",
+   "Keep the ribs down and avoid arching the lower back when pressing overhead.",
+   "Do the wrist rotation slowly. Do not swing the weights or use momentum.",
+   "Stop if you feel sharp pain in the shoulder, especially when the arm passes shoulder height.",
+   "Lower the weights under control rather than dropping them."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled tempo",
+  "Slower lowering phase, such as a 3-second descent",
+  "Single-arm version with the free hand held for balance",
+  "Add a short pause at the top of each press"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Seated version with back support to reduce balance demands",
+  "Drop the rotation and do a standard upright row into a press",
+  "Shallower range, pressing only to shoulder height"
+ ],
+ "alternatives": [
+  "Dumbbell shoulder press",
+  "Dumbbell lateral raise",
+  "Landmine press",
+  "Arnold press",
+  "Dumbbell upright row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "dumbbell",
+  "overhead press",
+  "upright row",
+  "rotation",
+  "rotator cuff",
+  "strength",
+  "compound",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

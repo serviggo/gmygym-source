@@ -1,0 +1,192 @@
+{
+ "id": "0861",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_seated_row_0861",
+ "name": "Cable seated row",
+ "aliases": [
+  "Seated cable row",
+  "Seated cable rows",
+  "Cable row",
+  "Seated row"
+ ],
+ "summary": "A seated pulling exercise where you draw a cable handle toward your torso to train the upper and middle back.",
+ "description": "You sit at a cable row station and pull the handle toward your lower ribs while keeping the torso steady. It builds the muscles that pull the shoulder blades back and the lats, and it suits anyone learning to row or building back strength. Keep the load controlled so the back, not momentum, moves the weight.",
+ "instructions": [
+  "Sit on the seated row bench with your feet flat on the footrests and your knees slightly bent.",
+  "Grip the handle with both hands and sit tall with your chest up and your arms straight.",
+  "Pull the handle toward your lower ribs while keeping your elbows close to your body.",
+  "Squeeze your shoulder blades together at the end of the pull and hold for a moment.",
+  "Slowly return the handle until your arms are straight and your shoulder blades are gently stretched forward.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Pull the elbows back, not the hands.",
+  "Lead with the shoulder blades, then the arms.",
+  "Keep the chest tall and the back still.",
+  "Let the arms straighten fully on the return."
+ ],
+ "common_mistakes": [
+  "Rocking the torso back and forth to move the weight.",
+  "Shrugging the shoulders up toward the ears.",
+  "Letting the lower back round at the end of the pull.",
+  "Using a load too heavy to control on the way back."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the wide back muscles under the armpits",
+   "the muscles between the shoulder blades",
+   "the middle upper back muscles",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the front upper arm muscles",
+   "the muscles of the inner forearm"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the deep belly and trunk muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Heavier loads and faster sets raise the cost toward the high MET. Rest between sets is not counted as work.",
+  "met_base": 3,
+  "load": {
+   "equipment": "seated_row",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.52,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.398,
+   "per_minute": 7.03
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain without clearance from a professional",
+   "Recent shoulder or rotator cuff injury",
+   "Uncontrolled high blood pressure should check with a doctor before heavy pulling"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back neutral and do not rock or lean back to move the load.",
+   "Let the shoulder blades protract fully at the start of each rep, then squeeze them back at the finish.",
+   "Do not shrug the shoulders up toward the ears.",
+   "Use a load you can control on the way back; do not let the stack slam.",
+   "Sit tall with knees slightly bent and feet secure on the footrests."
+  ]
+ },
+ "progressions": [
+  "Single-arm cable seated row",
+  "Increase load while keeping the same controlled tempo",
+  "Longer pause at the peak of each rep",
+  "Chest-supported row with dumbbells"
+ ],
+ "regressions": [
+  "Lighter load with a slower tempo",
+  "Resistance band seated row",
+  "Seated row with a towel looped around the feet"
+ ],
+ "alternatives": [
+  "Seated row machine",
+  "Dumbbell row",
+  "Lat pulldown",
+  "Resistance band row",
+  "Inverted row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "row",
+  "cable",
+  "seated",
+  "upper back",
+  "strength",
+  "pull"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,187 @@
+{
+ "id": "3295",
+ "schema": "afitapp.movement/1",
+ "slug": "front_lever_reps_3295",
+ "name": "Front lever reps",
+ "aliases": [
+  "Front lever",
+  "Front lever hold",
+  "Tuck front lever raise"
+ ],
+ "summary": "A hanging pull where the straight body is held horizontal beneath a bar, training the lats, upper back and core.",
+ "description": "The front lever is a advanced bar skill in which you hang from a pull-up bar and raise your straight body until it is parallel to the floor. Each rep is a short hold at the top followed by a slow lowering back to the hang. It builds strength in the lats, upper back and abdominals, and suits experienced lifters with strong pulling strength. Beginners should build up with easier progressions such as tuck or advanced tuck levers first.",
+ "instructions": [
+  "Hang from a pull-up bar with an overhand grip, arms straight and palms facing away from you.",
+  "Brace your core and pull your shoulder blades down and back.",
+  "Keeping your arms straight and body rigid, raise your legs and hips until your body is parallel to the floor.",
+  "Hold the horizontal position for a few seconds, staying in control.",
+  "Slowly lower your body back to the hang without swinging.",
+  "Rest fully, then repeat for the planned number of reps."
+ ],
+ "cues": [
+  "Keep your arms locked and body straight",
+  "Pull shoulder blades down and back before you lift",
+  "Squeeze your abs and glutes to keep a hollow shape",
+  "Lower slowly rather than dropping"
+ ],
+ "common_mistakes": [
+  "Bending the arms or hips to cheat the lift",
+  "Swinging or using momentum to get into position",
+  "Arching the lower back instead of keeping the body straight",
+  "Attempting holds too long before building the strength base",
+  "Lowering too fast and losing shoulder control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "abs"
+  ],
+  "secondary": [
+   "lower_traps",
+   "rhomboids",
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "forearms",
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles of the back that pull the arms down",
+   "The abdominal muscles that hold the body straight and lift the legs"
+  ],
+  "secondary": [
+   "The lower trapezius and rhomboids that squeeze the shoulder blades together",
+   "The hip flexors that lift the legs"
+  ],
+  "stabilizers": [
+   "The forearm muscles that grip the bar",
+   "The back of the shoulders that keep the arms steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Each rep includes a 10 to 20 second hold at the top plus a slow lowering, so cost rises with hold time. Energy cost is mostly in the lats, core and forearms, and the body is held nearly still, so the MET is high but the work per second is lower than a fast set of pull-ups.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.719
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 3,
+  "reps_high": 6,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injury or pain, especially in the front of the shoulder or the biceps tendon",
+   "Lower back pain or a history of disc problems",
+   "Anyone who cannot yet do a hanging straight leg raise or a tuck front lever with control",
+   "Beginners without solid pull-up strength",
+   "Anyone with uncontrolled blood pressure or heart problems, since breath holding under strain is common"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build up gradually through tuck and advanced tuck holds over months, not weeks.",
+   "Keep the ribs down and the hips level. Arching the lower back to hold the position puts strain on the lumbar spine.",
+   "Keep the arms straight and the shoulders pulled down. Bent arms or shrugged shoulders strain the shoulders and elbows.",
+   "Do not swing or kip into the position. Lift with control and lower slowly.",
+   "Stop if you feel sharp pain in the shoulder, elbow or wrist.",
+   "Do not hold your breath for long. Breathe steadily during each hold."
+  ]
+ },
+ "progressions": [
+  "Full front lever hold for longer periods",
+  "Front lever pull-ups or front lever rows",
+  "One-arm front lever progressions",
+  "Weighted front lever once the full position is solid"
+ ],
+ "regressions": [
+  "Tuck front lever hold",
+  "Advanced tuck front lever hold",
+  "Hanging knee raise",
+  "Hanging straight leg raise",
+  "Scapular pull-ups on a bar"
+ ],
+ "alternatives": [
+  "Hanging leg raise",
+  "Hanging straight leg raise",
+  "Tuck front lever",
+  "Straight arm lat pulldown on a cable machine",
+  "Ab wheel rollout"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calisthenics",
+  "bodyweight",
+  "back",
+  "lats",
+  "core",
+  "advanced",
+  "pull-up bar",
+  "front lever",
+  "isometric hold",
+  "upper back"
+ ],
+ "source": "exercise-library"
+}

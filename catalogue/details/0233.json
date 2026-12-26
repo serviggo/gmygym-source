@@ -1,0 +1,190 @@
+{
+ "id": "0233",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_rear_delt_row_with_rope_0233",
+ "name": "Cable standing rear delt row (with rope)",
+ "aliases": [
+  "Standing cable rear delt row",
+  "Cable rope rear delt row",
+  "Standing cable reverse fly"
+ ],
+ "summary": "A standing cable pull that draws a rope toward the body to train the rear shoulders and upper back.",
+ "description": "This is a standing cable row with a rope attachment, pulled from in front of the body toward the chest or upper abdomen with the elbows bent and held wide. It trains the rear delts and the muscles between the shoulder blades, and it suits lifters who want more upper back and posture work with controlled loading. Keep the weight moderate so the shoulder blades, not the lower back, do the work.",
+ "instructions": [
+  "Stand facing a cable machine set at about chest height with your feet hip to shoulder width apart.",
+  "Grip the rope with both hands, palms facing each other, and step back until the cable has light tension.",
+  "Brace your core and keep a slight bend in the knees and a neutral spine.",
+  "Pull the rope toward your face or upper chest, spreading the ends of the rope apart and squeezing the shoulder blades together.",
+  "Pause briefly when the hands are beside the head or chest.",
+  "Return the rope slowly to the starting position while keeping tension on the cable."
+ ],
+ "cues": [
+  "Pull the rope apart as you row",
+  "Lead with the elbows",
+  "Keep the torso still",
+  "Squeeze the shoulder blades back"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to move the weight",
+  "Shrugging the shoulders up toward the ears",
+  "Using too much weight and losing control on the return",
+  "Rounding the lower back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts",
+   "delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids",
+   "biceps"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the shoulders"
+  ],
+  "secondary": [
+   "The muscles between the shoulder blades",
+   "The front of the upper arm"
+  ],
+  "stabilizers": [
+   "The muscles along the spine",
+   "The abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable stack weight and slower tempo. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.364,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.341,
+   "per_minute": 6.02
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Acute low back pain",
+   "Anyone with a recent shoulder or elbow injury should ask a professional before loading the movement"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight first and build up slowly.",
+   "Do not lean back or swing the torso to move the load; the work should come from the upper back.",
+   "Keep the shoulders down and avoid shrugging toward the ears.",
+   "Keep the spine neutral and the chest up throughout.",
+   "Let the shoulder blades move fully forward at the end of each rep under control."
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack in small steps while keeping strict form",
+  "Single-arm standing cable rear delt row",
+  "Slow the lowering phase and add a longer pause at the peak",
+  "Split stance for more trunk stability"
+ ],
+ "regressions": [
+  "Lighter cable stack",
+  "Seated rear delt row with chest support",
+  "Band pull apart with a resistance band"
+ ],
+ "alternatives": [
+  "Face pull",
+  "Reverse pec deck",
+  "Dumbbell rear delt fly",
+  "Band pull apart"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "rear delts",
+  "upper back",
+  "cable",
+  "rope",
+  "pulling",
+  "posture",
+  "shoulders",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

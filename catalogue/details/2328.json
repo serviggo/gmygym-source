@@ -1,0 +1,179 @@
+{
+ "id": "2328",
+ "schema": "afitapp.movement/1",
+ "slug": "narrow_push_up_on_exercise_ball_2328",
+ "name": "Narrow push-up on exercise ball",
+ "aliases": [
+  "Close-grip push-up on stability ball",
+  "Stability ball narrow push-up"
+ ],
+ "summary": "A push-up with the hands on an exercise ball set slightly narrower than shoulder width, which mainly trains the triceps and chest while the unstable ball adds a balance challenge.",
+ "description": "This is a bodyweight push-up performed with the hands resting on a stability ball rather than the floor. The narrower hand spacing shifts more of the work onto the triceps, while the chest and shoulders assist. The ball adds a small balance demand that asks the trunk and shoulders to stay steady. It suits people who can already do a basic push-up with good form and want a varied pressing exercise for the arms and chest.",
+ "instructions": [
+  "Place the stability ball on the floor and kneel or stand in a push-up position with your hands on top of the ball, slightly narrower than shoulder width.",
+  "Extend your legs behind you so your body forms a straight line from head to heels, with your feet together or slightly apart.",
+  "Brace your core and squeeze your glutes to keep your hips from sagging or lifting.",
+  "Bend your elbows and lower your chest towards the ball, keeping your elbows close to your sides.",
+  "Pause briefly when your chest is near the ball without letting your hips drop.",
+  "Press through your palms to straighten your arms and return to the starting position.",
+  "Repeat for the set, keeping the ball steady under your hands throughout."
+ ],
+ "cues": [
+  "Keep elbows tucked, not flared out to the sides.",
+  "Hold a straight line from head to heels.",
+  "Press the floor away and push the ball down with your palms, keeping hands steady.",
+  "Lower under control, about three seconds down."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up, which breaks the body line.",
+  "Flaring the elbows wide, which shifts stress onto the shoulders.",
+  "Rolling the ball or letting the hands slide, which makes the movement unsafe.",
+  "Dropping the chest too fast and bouncing off the ball."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "triceps",
+   "pecs"
+  ],
+  "secondary": [
+   "chest",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arms (triceps)",
+   "the chest muscles (pecs)"
+  ],
+  "secondary": [
+   "the chest",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the abdominals",
+   "the muscles along the side of the ribs (serratus)",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, moderate, push-ups (nearest match; vigorous push-ups are about 8.0)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight only, no added load. The unstable ball adds balance demand and can slightly raise effort. Slower tempo raises the cost per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.327
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current shoulder, elbow or wrist injury or pain",
+   "Recent wrist or shoulder surgery",
+   "Anyone with poor balance or who has not yet mastered a standard push-up",
+   "Late pregnancy or a history of pregnancy complications, unless cleared by a clinician"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a ball that is fully inflated and sits firmly on the floor, and place it on a flat, non-slip surface.",
+   "Keep hands centred on the ball and do not let it roll forward or sideways; stop if it moves.",
+   "Keep the body in a straight line, with no sagging hips or arched lower back.",
+   "Lower under control and stop short of pain in the shoulders or elbows.",
+   "Start on a flat floor with a standard push-up before adding the ball if you are new to this movement."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Raise the feet on a bench to make the movement harder",
+  "Add a pause of 2 to 3 seconds at the bottom",
+  "Move to a standard narrow push-up on the floor without the ball"
+ ],
+ "regressions": [
+  "Perform on a flat floor with the hands on a stable bench or box",
+  "Perform with knees on the floor",
+  "Use a wall push-up with the hands on the wall at a steeper angle"
+ ],
+ "alternatives": [
+  "Close-grip push-up on the floor",
+  "Bench dip",
+  "Cable triceps pushdown",
+  "Diamond push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "chest",
+  "push-up",
+  "bodyweight",
+  "stability ball",
+  "upper body",
+  "balance"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,192 @@
+{
+ "id": "1619",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_one_arm_hammer_press_1619",
+ "name": "Dumbbell incline one arm hammer press",
+ "aliases": [
+  "Incline one arm neutral grip dumbbell press",
+  "One arm incline hammer press"
+ ],
+ "summary": "A single-arm neutral-grip dumbbell press performed on an incline bench, training the upper chest, triceps and front shoulder one side at a time.",
+ "description": "Lie back on an incline bench holding one dumbbell with a neutral grip, palm facing your body, and press it up over the upper chest until the arm is straight. Working one arm at a time lets you match the load to each side and keep the trunk steady. It suits lifters who want to build upper chest and triceps strength and balance out side-to-side differences.",
+ "instructions": [
+  "Set an incline bench to a low to moderate angle and sit on it with a dumbbell in one hand.",
+  "Hold the dumbbell with a neutral grip, palm facing your body, and bring it up to shoulder height using your other hand to help.",
+  "Lie back against the bench with your feet flat on the floor and your free hand resting on your thigh or the bench.",
+  "Press the dumbbell up and slightly inward over your upper chest until your elbow is straight.",
+  "Pause briefly at the top without locking out hard.",
+  "Lower the dumbbell slowly under control to the starting position beside your shoulder.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep the wrist stacked over the elbow",
+  "Press up and slightly in, not straight back",
+  "Keep your shoulder blade pinned to the bench",
+  "Lower for about two to three seconds"
+ ],
+ "common_mistakes": [
+  "Using the thigh or hip to swing the dumbbell up",
+  "Letting the back arch off the bench to finish the rep",
+  "Flaring the elbow out wide and stressing the shoulder",
+  "Letting the dumbbell drop quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Upper part of the chest"
+  ],
+  "secondary": [
+   "Back of the upper arm",
+   "Front of the shoulder"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, free weight (dumbbell, barbell), light or moderate effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Counted per rep, one arm at a time, so each arm's reps are logged separately. A heavier dumbbell raises effort more than energy cost. Rest between sets is not counted as work.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.467,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.271,
+   "per_minute": 4.65
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with shoulder pain, shoulder impingement or a rotator cuff injury should ask a professional first.",
+   "Anyone recovering from a recent chest, shoulder or elbow injury or surgery should get clearance first."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until the movement feels controlled.",
+   "Keep your back and shoulders pressed into the bench throughout the set.",
+   "Do not swing the weight up with your thigh; lift it with your arm and shoulder.",
+   "Keep the elbow under the wrist and avoid locking out hard at the top.",
+   "Set the incline so you can sit upright with your feet flat on the floor, and keep the free hand off the bench rail."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell with the same controlled tempo.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Move to the two-arm incline dumbbell press.",
+  "Add a longer pause at the top of each rep."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell.",
+  "Do the press on a flat bench with the dumbbell started from the shoulder.",
+  "Use a cable chest press with one arm to control the load.",
+  "Reduce the range of motion while keeping the elbow path comfortable."
+ ],
+ "alternatives": [
+  "dumbbell incline press",
+  "dumbbell hammer press",
+  "cable chest press",
+  "close grip push-up",
+  "dumbbell floor press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dumbbell",
+  "incline",
+  "one arm",
+  "chest",
+  "triceps",
+  "neutral grip",
+  "unilateral",
+  "press",
+  "upper chest"
+ ],
+ "source": "exercise-library"
+}

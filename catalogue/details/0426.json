@@ -1,0 +1,193 @@
+{
+ "id": "0426",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_overhead_press_0426",
+ "name": "Dumbbell standing overhead press",
+ "aliases": [
+  "Dumbbell shoulder press",
+  "Standing dumbbell press",
+  "Standing dumbbell shoulder press"
+ ],
+ "summary": "A standing press that drives two dumbbells from shoulder height to overhead, training the shoulders and triceps while the trunk braces.",
+ "description": "You stand and press a dumbbell in each hand from shoulder height until the arms are straight overhead, then lower them under control. It builds shoulder strength and size, with the triceps helping at the top. Standing also asks the core and back to keep the body steady, which makes it useful for general strength. It suits anyone comfortable holding weights overhead, though people with shoulder pain should check their range first.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand at shoulder height, palms facing forward.",
+  "Brace your abs and squeeze your glutes to keep your ribs down and your trunk stable.",
+  "Press both dumbbells up together until your arms are fully extended overhead.",
+  "Pause briefly at the top with the weights stacked over your shoulders.",
+  "Lower the dumbbells slowly back to shoulder height.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Brace before you press",
+  "Move the dumbbells in a straight line over your shoulders",
+  "Keep your ribs down and avoid arching the lower back",
+  "Lock out fully at the top without shrugging"
+ ],
+ "common_mistakes": [
+  "Leaning back to start the press instead of pressing straight up",
+  "Flaring the elbows out too wide and losing shoulder control",
+  "Letting the lower back arch hard under heavy loads",
+  "Dropping the weights quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front and side shoulder muscles",
+   "Shoulder muscles that lift the arm"
+  ],
+  "secondary": [
+   "Back of the upper arm (triceps)",
+   "Upper part of the trapezius"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Muscles along the spine",
+   "Deep shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower tempo. Longer rest between sets lowers the total burn per session.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.506,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.359,
+   "per_minute": 6.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, until cleared by a physiotherapist or doctor",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Existing lower back pain that worsens when standing and pressing overhead"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Brace your trunk and squeeze the glutes so the lower back does not arch as the weights go up.",
+   "Keep wrists straight and stacked over the elbows.",
+   "Press in a slight arc around the head, keeping the head back, rather than pressing behind the neck.",
+   "Lower the dumbbells under control to shoulder level rather than letting them drop.",
+   "Choose a weight you can press with clean form, and lower it when form breaks down."
+  ]
+ },
+ "progressions": [
+  "Seated dumbbell overhead press with a back support",
+  "Single-arm standing dumbbell overhead press",
+  "Arnold press",
+  "Standing dumbbell overhead press with a slow 3-second lowering phase"
+ ],
+ "regressions": [
+  "Seated dumbbell overhead press with a back support",
+  "Landmine press",
+  "Half-kneeling dumbbell overhead press"
+ ],
+ "alternatives": [
+  "Barbell overhead press",
+  "Kettlebell overhead press",
+  "Shoulder press machine",
+  "Landmine press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "overhead press",
+  "dumbbell",
+  "delts",
+  "triceps",
+  "strength",
+  "standing",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

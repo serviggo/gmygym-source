@@ -1,0 +1,181 @@
+{
+ "id": "0176",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_kneeling_triceps_extension_0176",
+ "name": "Cable kneeling triceps extension",
+ "aliases": [
+  "Kneeling rope triceps extension",
+  "Kneeling cable overhead triceps extension"
+ ],
+ "summary": "A kneeling cable movement where you straighten the forearms against a rope to train the triceps.",
+ "description": "You kneel facing a high cable pulley and hold a rope by your head, then extend your forearms until the arms are straight. Keeping the upper arms still keeps the work on the triceps. It suits anyone building arm size and elbow strength, and it can be loaded gradually with the cable stack.",
+ "instructions": [
+  "Attach a rope handle to a high pulley on the cable machine.",
+  "Kneel facing the machine with the rope in front of you at head height.",
+  "Grip the rope with a neutral grip, palms facing each other, and bring your hands to the sides of your head.",
+  "Keep your elbows close to your head and your upper arms still.",
+  "Extend your forearms by squeezing your triceps until your arms are fully straight.",
+  "Pause briefly, then slowly bend your elbows to return to the start."
+ ],
+ "cues": [
+  "Keep the elbows pointed forward and close to the head",
+  "Move only the forearms",
+  "Finish with a firm squeeze at full extension",
+  "Lower slowly and under control"
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift outward or swing forward and back",
+  "Using the shoulders or torso to push the weight",
+  "Rushing the lowering phase",
+  "Arching the lower back to get more weight moving"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "kneeling"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the core"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": [
+   "rope handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and slower lowering. Light loads and rest between sets bring the cost closer to the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.264,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.293,
+   "per_minute": 5.49
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow tendon pain such as tennis or golfer's elbow, until cleared by a professional",
+   "Recent elbow or shoulder injury or surgery, until cleared by a professional",
+   "Wrist or knee pain that makes kneeling or gripping uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows pinned beside the head and do not let the upper arms drift forward or flare out.",
+   "Use a light load and control the return; do not let the weight stack slam.",
+   "Avoid leaning the torso forward or swinging to get the rope down.",
+   "Do not lock out hard at the bottom of the extension; stop just short of full lockout.",
+   "Use a kneeling pad or mat to protect the knees and keep the back upright."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Use a single-arm rope or straight bar version for more control",
+  "Add a 1 to 2 second hold at full extension"
+ ],
+ "regressions": [
+  "Reduce the load and focus on a full, controlled range",
+  "Perform the exercise standing with a lighter cable and a shorter range",
+  "Use a resistance band anchored high to replace the cable"
+ ],
+ "alternatives": [
+  "cable overhead triceps extension",
+  "triceps pushdown with straight bar",
+  "lying triceps extension with dumbbell",
+  "bench dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "cable",
+  "isolation",
+  "elbow extension",
+  "kneeling",
+  "rope",
+  "arms"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "0815",
+ "schema": "afitapp.movement/1",
+ "slug": "triceps_dips_floor_0815",
+ "name": "Triceps dips floor",
+ "aliases": [
+  "Chair dips",
+  "Bench dips",
+  "Floor triceps dips"
+ ],
+ "summary": "A bodyweight triceps exercise where you lower and raise your body with your hands on a chair behind you, mainly training the triceps and shoulders.",
+ "description": "You support your body on your hands at the edge of a chair while your legs stay extended in front of you. You bend the elbows to lower your body toward the floor, then press back up to the start. It suits people building triceps and shoulder strength who can control their own bodyweight, and it can be made harder by bending the knees or lowering further only as far as the shoulders stay comfortable.",
+ "instructions": [
+  "Sit on the edge of a sturdy chair or bench with your hands beside your hips, fingers pointing forward.",
+  "Slide your hips off the front of the chair so your weight rests on your hands, with your legs extended in front of you.",
+  "Straighten your arms, keeping a slight bend in the elbows.",
+  "Slowly bend your elbows to lower your body toward the floor until the elbows reach about 90 degrees.",
+  "Press down through your hands to straighten your elbows and return to the start.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your elbows pointing back, not flaring out to the sides.",
+  "Keep your shoulders down and away from your ears.",
+  "Lower with control and press up smoothly.",
+  "Keep your back close to the chair."
+ ],
+ "common_mistakes": [
+  "Letting the shoulders shrug up toward the ears.",
+  "Lowering too far and stressing the shoulder joints.",
+  "Locking the elbows hard at the top of each rep.",
+  "Letting the elbows flare wide instead of tracking back.",
+  "Using momentum to bounce out of the bottom position."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm, which straightens the elbow"
+  ],
+  "secondary": [
+   "The chest muscles",
+   "The shoulder muscles"
+  ],
+  "stabilizers": [
+   "The deep muscles around the shoulder joint that keep it steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate, push-ups or sit-ups",
+  "rep_seconds": 3.1,
+  "basis": "per_rep",
+  "notes": "Body weight only, so cost rises with the share of body weight lifted: extended legs and feet elevated increase load, bent knees and feet flat reduce it. Slower lowering adds time and cost per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.241
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder or elbow pain or instability",
+   "Recent shoulder, elbow or wrist injury or surgery",
+   "Wrist problems that make weight bearing painful",
+   "Anyone with a history of shoulder impingement should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a sturdy chair or bench that cannot slide or tip; avoid chairs with wheels or armrests that may shift",
+   "Keep your butt close to the chair edge throughout the set so the shoulders do not drift forward",
+   "Lower only as far as is comfortable, about 90 degrees at the elbow, and never force depth",
+   "Keep a slight bend in the elbows at the top to protect the elbow joints",
+   "Keep the shoulders down and away from the ears; stop if you feel sharp pain in the front of the shoulder or elbow"
+  ]
+ },
+ "progressions": [
+  "Place the heels on a second chair to raise the legs and increase the load",
+  "Rest a weight plate or backpack on the lap while performing the dip",
+  "Use a longer tempo such as a 3 second lowering phase with a 2 second pause at the bottom",
+  "Move to a bench dip with a loaded lap or to dip bars"
+ ],
+ "regressions": [
+  "Bend the knees and keep the feet flat on the floor to reduce the load",
+  "Shorten the range of motion by lowering only halfway",
+  "Keep the hips closer to the chair with a shorter lever"
+ ],
+ "alternatives": [
+  "Bench dip",
+  "Dip bar triceps dip",
+  "Close grip push-up",
+  "Cable triceps pushdown",
+  "Dumbbell overhead triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bodyweight",
+  "chair dip",
+  "calisthenics",
+  "home workout",
+  "arm training",
+  "beginner strength"
+ ],
+ "source": "exercise-library"
+}

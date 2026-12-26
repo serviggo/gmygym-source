@@ -1,0 +1,179 @@
+{
+ "id": "0467",
+ "schema": "afitapp.movement/1",
+ "slug": "gorilla_chin_0467",
+ "name": "Gorilla chin",
+ "aliases": [
+  "Chin-up with crunch"
+ ],
+ "summary": "A chin-up variation that adds a crunch at the top, training the back, arms and abs together.",
+ "description": "You hang from a pull-up bar and pull your body up until your chin clears the bar, then draw your knees toward your chest to crunch the abs. It builds pulling strength in the lats and biceps while adding core work, and suits people who can already do controlled pull-ups.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with both hands, a little wider than shoulder-width.",
+  "Hang with your arms fully extended and your body still.",
+  "Brace your core and pull your body up until your chin is above the bar.",
+  "As you reach the top, draw your knees up toward your chest and crunch your abs.",
+  "Pause briefly at the top, then lower your legs and body slowly back to the full hang.",
+  "Repeat for the target number of reps without swinging."
+ ],
+ "cues": [
+  "Pull your elbows down toward your ribs",
+  "Keep your ribs down and brace the abs",
+  "Control the lowering phase",
+  "Move slowly, no kipping"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking to generate momentum",
+  "Stopping short of chin height",
+  "Letting the shoulders shrug up toward the ears at the bottom",
+  "Dropping quickly on the way down instead of lowering with control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "biceps",
+   "abs"
+  ],
+  "secondary": [
+   "forearms",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back muscles that pull the arms down",
+   "upper arm front muscles",
+   "stomach muscles"
+  ],
+  "secondary": [
+   "forearm muscles",
+   "muscles between the shoulder blades"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, pull-ups, chin-ups",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Cost rises with a slower lowering, a pause at the top, or added load on a dip belt. A slow controlled set is closer to the low end.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.686
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent or current shoulder, elbow or wrist injury",
+   "Lower back pain or disc problems, since the crunch loads the spine",
+   "Rotator cuff or biceps tendon problems",
+   "Anyone new to pull-ups who cannot yet do a controlled chin-up"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing or kip; start each rep from a dead hang with control.",
+   "Lower slowly over about three seconds to protect the shoulders and elbows.",
+   "Keep the crunch small and controlled and avoid jerking the torso.",
+   "Stop if you feel sharp pain in the shoulder, elbow or lower back.",
+   "Check the pull-up bar is secure and rated for your bodyweight."
+  ]
+ },
+ "progressions": [
+  "Add load with a dip belt or weight vest",
+  "Slow the lowering to four or five seconds",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use an assisted machine or a resistance band for help at the bottom",
+  "Use a lower bar or a box to start the lift",
+  "Do negative chin-ups by stepping up and lowering slowly",
+  "Replace the crunch with a seated or hanging knee raise"
+ ],
+ "alternatives": [
+  "Chin-up",
+  "Hanging knee raise",
+  "Lat pulldown",
+  "Hanging leg raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calisthenics",
+  "back",
+  "lats",
+  "abs",
+  "chin-up",
+  "pull-up bar",
+  "bodyweight",
+  "core"
+ ],
+ "source": "exercise-library"
+}

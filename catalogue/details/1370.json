@@ -1,0 +1,179 @@
+{
+ "id": "1370",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_floor_calf_raise_1370",
+ "name": "Barbell floor calf raise",
+ "aliases": [
+  "Barbell calf raise from floor",
+  "Floor calf raise",
+  "Standing barbell calf raise"
+ ],
+ "summary": "A standing calf raise where you rise onto your toes with a barbell on the floor, training the calf muscles.",
+ "description": "You stand with the balls of your feet on a barbell lying on the floor, so your heels hang off the edge, and raise up onto your toes. The movement is a plantar flexion of the ankle that loads the calves. Starting from the floor gives a deeper stretch at the bottom than a flat-footed raise, which suits people building calf strength and range.",
+ "instructions": [
+  "Place a barbell on the floor in front of you.",
+  "Stand with the balls of your feet on the edge of the barbell, with your heels hanging off.",
+  "Hold a stable object for balance if needed.",
+  "Raise your heels as high as possible by lifting through your calves.",
+  "Pause briefly at the top.",
+  "Slowly lower your heels back to the starting position under control.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lower until you feel a full stretch in the calves",
+  "Push through the balls of the feet",
+  "Pause at the top without bouncing",
+  "Keep knees straight but not locked"
+ ],
+ "common_mistakes": [
+  "Bouncing off the bottom instead of controlling the stretch",
+  "Rolling the ankles inward or outward",
+  "Losing balance and grabbing for support too often",
+  "Using too much load and cutting the range short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "shins"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calf muscles",
+   "the large calf muscle",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "the front of the shin"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "calves"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, bar bells, hand weights)",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Load and pauses change the cost. Heavier loads and longer top holds push toward the high end of the MET range.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.056,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.254,
+   "per_minute": 4.12
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent Achilles tendon or calf injury",
+   "Ankle instability or recent ankle sprain",
+   "Balance problems that make standing on a bar edge unsafe",
+   "Anyone with pain in the calf or ankle should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the barbell on a flat, non-slip floor so it cannot roll.",
+   "Hold a stable support such as a wall or rack for balance.",
+   "Raise and lower slowly; avoid bouncing at the bottom of the stretch.",
+   "Add load gradually, since the calves tolerate heavy work well but the ankles and balance do not."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps",
+  "Slow the lowering phase to 3 or 4 seconds",
+  "Pause longer at the top",
+  "Single leg barbell calf raise"
+ ],
+ "regressions": [
+  "Bodyweight calf raise on the floor",
+  "Bodyweight calf raise with a hand on a wall",
+  "Lighter barbell load"
+ ],
+ "alternatives": [
+  "Standing calf raise machine",
+  "Seated calf raise machine",
+  "Smith machine calf raise",
+  "Single leg calf raise on a step"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "barbell",
+  "strength",
+  "lower legs",
+  "floor"
+ ],
+ "source": "exercise-library"
+}

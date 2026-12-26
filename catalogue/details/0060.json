@@ -1,0 +1,185 @@
+{
+ "id": "0060",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_lying_triceps_extension_skull_crusher_0060",
+ "name": "Barbell lying triceps extension skull crusher",
+ "aliases": [
+  "Skull crusher",
+  "Lying triceps extension",
+  "Lying barbell triceps extension",
+  "French press"
+ ],
+ "summary": "A lying elbow extension with a barbell that lowers the bar toward the forehead and straightens the arms, mainly training the triceps.",
+ "description": "The skull crusher is a classic isolation exercise for the back of the upper arm. You lie on a bench, hold a barbell over your chest, bend the elbows to lower the bar toward your forehead, and extend the arms back up. It builds triceps size and strength and suits lifters who already know how to control a loaded bar near the head. Keep the load moderate and the upper arms still, since the elbows and shoulders carry the stress.",
+ "instructions": [
+  "Lie flat on a bench with your feet flat on the floor and your head at the end of the bench.",
+  "Hold the barbell with an overhand grip, hands about shoulder-width apart.",
+  "Extend your arms straight up over your chest, keeping the bar above your shoulders.",
+  "Keeping your upper arms still, bend your elbows to lower the bar slowly toward your forehead.",
+  "Pause briefly when the bar is just above your forehead.",
+  "Extend your elbows to press the bar back up to the starting position.",
+  "Repeat for the desired number of repetitions, then rack the bar safely."
+ ],
+ "cues": [
+  "Keep the upper arms fixed and move only at the elbows",
+  "Lower the bar slowly, taking about two to three seconds",
+  "Stop the bar just above the forehead, not on it",
+  "Squeeze the triceps hard at the top"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift back over the head",
+  "Lowering the bar too far, onto the forehead or head",
+  "Using too much weight and swinging the bar with momentum",
+  "Bringing the upper arms forward and turning the movement into a press"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the triceps at the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the rotator cuff around the shoulder",
+   "the forearms holding the grip"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell), light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier load, faster tempo and shorter rest. Light loads with controlled reps sit near the low end, heavy sets near the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.402,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.417,
+   "per_minute": 6.94
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain or a history of elbow tendon problems",
+   "Shoulder impingement or rotator cuff injury",
+   "Anyone who cannot control the bar overhead safely",
+   "Anyone with recent elbow or wrist surgery should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a spotter or safety bars when working with heavy weight, since the bar travels close to the face and head.",
+   "Lower the bar slowly toward the forehead or just behind the head, not onto the face, and stop short if the elbows feel strain.",
+   "Keep the upper arms fixed and pointing toward the ceiling, without letting the elbows flare wide.",
+   "Do not bounce the bar off the forehead or chest. Use a lighter load or an EZ bar if the wrists feel uncomfortable."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell load with the same rep range",
+  "Decline bench version to change the angle of resistance",
+  "Slower lowering tempo such as 3 to 4 seconds down",
+  "Pause at the bottom for 2 seconds before extending"
+ ],
+ "regressions": [
+  "Lying dumbbell triceps extension",
+  "Cable overhead triceps extension",
+  "Lighter EZ bar version",
+  "Floor skull crusher with light dumbbells"
+ ],
+ "alternatives": [
+  "Triceps pushdown on cable machine",
+  "Close grip bench press",
+  "Overhead dumbbell triceps extension",
+  "Dips on dip bars"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "barbell",
+  "bench",
+  "strength",
+  "upper arms",
+  "skull crusher"
+ ],
+ "source": "exercise-library"
+}

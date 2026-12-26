@@ -1,0 +1,179 @@
+{
+ "id": "0717",
+ "schema": "afitapp.movement/1",
+ "slug": "side_push_up_0717",
+ "name": "Side push-up",
+ "aliases": [
+  "Side push up",
+  "One-arm side push-up",
+  "Side press-up"
+ ],
+ "summary": "A bodyweight press from a side-lying position that trains the chest, triceps and shoulders on one side at a time while the core resists rotation.",
+ "description": "You lie on your side and press your body up off the floor using the bottom arm, then lower under control. It builds pressing strength and shoulder stability, and it suits people who want a loading option that is gentler on the wrists and shoulders than a standard push-up. It is a good progression for building one-sided control before harder unilateral pressing.",
+ "instructions": [
+  "Lie on your side with your legs straight and stacked, and rest your head on your bottom arm or support it with your free hand.",
+  "Place your bottom hand flat on the floor directly under your shoulder, fingers pointing forward.",
+  "Press through your bottom hand to lift your body off the floor, keeping your legs straight and your core braced.",
+  "Raise your top arm straight up toward the ceiling so your head, body and heels form one line.",
+  "Lower your body back to the floor under control, then complete the set and switch sides."
+ ],
+ "cues": [
+  "Stack your shoulder over your wrist",
+  "Keep your hips up and in line with your body",
+  "Brace your core as if guarding a punch",
+  "Lower slowly for a count of two or three"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag toward the floor",
+  "Pressing with the shoulder shrugged up near the ear",
+  "Rolling forward or backward instead of staying on the side",
+  "Bouncing off the floor at the bottom of each rep"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "side_lying"
+ },
+ "muscles": {
+  "primary": [
+   "triceps",
+   "pecs",
+   "shoulders"
+  ],
+  "secondary": [
+   "front_delts",
+   "obliques"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the upper arm",
+   "chest muscles",
+   "shoulder muscles"
+  ],
+  "secondary": [
+   "front of the shoulder",
+   "side of the waist"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "abdominal wall",
+   "rotator cuff muscles of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort to vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the load is a fraction of body weight on one arm. Effort rises with slower lowering, a raised foot or a longer hold at the top. Count sets by reps and rest between sides.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.347
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or current shoulder injury or pain",
+   "Wrist pain or wrist injury that makes weight bearing uncomfortable",
+   "Elbow injury affecting pressing"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels and do not let the hips sag.",
+   "Lower under control and stop if the shoulder or elbow pinches.",
+   "Work both sides evenly and do not push through sharp pain.",
+   "Use a mat or padded surface for comfort on the hip and elbow."
+  ]
+ },
+ "progressions": [
+  "Raise the top foot onto a bench or box to lift the load",
+  "Slow the lowering phase to a 3 to 4 second count",
+  "Hold the top position for 2 to 3 seconds each rep",
+  "Add a weight vest"
+ ],
+ "regressions": [
+  "Work with the bottom knee bent on the floor",
+  "Place the bottom hand on a raised surface such as a bench",
+  "Use a shorter range, pressing up only part way",
+  "Do a side plank hold to build the side body first"
+ ],
+ "alternatives": [
+  "Close-grip push-up",
+  "Dip bench triceps dip",
+  "Cable triceps pushdown",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "side body",
+  "bodyweight",
+  "calisthenics",
+  "upper body",
+  "shoulder stability",
+  "core"
+ ],
+ "source": "exercise-library"
+}

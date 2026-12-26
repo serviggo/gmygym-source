@@ -1,0 +1,183 @@
+{
+ "id": "2406",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_reverse_grip_triceps_pushdown_sz_bar_with_arm_blaster_2406",
+ "name": "Cable reverse grip triceps pushdown (SZ-bar) (with arm blaster)",
+ "aliases": [
+  "Reverse grip cable pushdown",
+  "Reverse grip triceps pressdown",
+  "Supinated cable triceps pushdown",
+  "Cable pushdown with arm blaster"
+ ],
+ "summary": "A cable exercise where you push a bar down with an underhand grip and an arm blaster to isolate the triceps.",
+ "description": "This is a cable pushdown performed with an underhand grip on an SZ-bar, with the upper arm held still by an arm blaster. The palms-up grip shifts some effort toward the forearms and changes the feel from a standard overhand pushdown. It suits lifters who want focused triceps work with the elbows fixed in place, and it is a useful accessory for building elbow extension strength.",
+ "instructions": [
+  "Attach the SZ-bar to the cable machine at the highest setting.",
+  "Stand facing the machine with feet shoulder-width apart and place the arm blaster on your upper arm.",
+  "Grip the bar with an underhand grip, palms facing up, hands shoulder-width apart.",
+  "Keep your elbows close to your sides and your upper arms still throughout the set.",
+  "Push the bar down by straightening your elbows until your arms are fully extended.",
+  "Pause briefly at the bottom, then slowly let the bar return to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep elbows pinned to your sides",
+  "Move only from the elbow",
+  "Squeeze the triceps at lockout",
+  "Control the bar on the way up"
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift forward or flare out",
+  "Swinging the torso to move the weight",
+  "Using a load too heavy to control",
+  "Cutting the range short before full lockout"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the triceps at the back of the upper arm"
+  ],
+  "secondary": [
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "arm_blaster"
+  ],
+  "other": [
+   "SZ-bar attached to the cable"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, body building",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and slower tempo. Rest between sets adds little, so count reps and sets, not rest time.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.44,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.33,
+   "per_minute": 6.19
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow or wrist pain, including tendon problems such as tennis or golfer's elbow",
+   "Recent wrist or elbow injury",
+   "Shoulder problems that make the arms-at-sides position uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light load and build up slowly, since the underhand grip can irritate the elbows and wrists.",
+   "Keep the elbows pinned at your sides and do not let the shoulders drive the bar down.",
+   "Keep the wrists straight and do not bend them back under load.",
+   "Do not lean forward to add weight or swing the bar; let the triceps do the work.",
+   "Control the bar on the way up so the weight stack does not slam."
+  ]
+ },
+ "progressions": [
+  "Single-arm reverse grip cable pushdown",
+  "Heavier load for lower reps",
+  "Reverse grip cable pushdown with a rope attachment for a deeper stretch"
+ ],
+ "regressions": [
+  "Standard overhand grip cable pushdown with a lighter load",
+  "Reduce the range of motion while keeping the elbows still"
+ ],
+ "alternatives": [
+  "Cable rope triceps pushdown",
+  "Overhead cable triceps extension",
+  "Close grip bench press",
+  "Bench dips"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "cable",
+  "pushdown",
+  "reverse grip",
+  "isolation",
+  "arm blaster",
+  "upper arms",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

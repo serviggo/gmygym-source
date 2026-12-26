@@ -1,0 +1,183 @@
+{
+ "id": "0416",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_biceps_curl_0416",
+ "name": "Dumbbell standing biceps curl",
+ "aliases": [
+  "Standing dumbbell curl",
+  "Dumbbell curl",
+  "Standing bicep curl"
+ ],
+ "summary": "A standing elbow-bending exercise done with a dumbbell in each hand that trains the front of the upper arm.",
+ "description": "You stand tall and curl a dumbbell in each hand up toward your shoulders, keeping the upper arms still so the elbows do the work. It is a classic way to build the biceps and is suitable for most lifters, from beginners learning the movement to experienced trainees adding arm volume. Choose a weight you can control through the full range on both the lift and the lower.",
+ "instructions": [
+  "Stand upright with a dumbbell in each hand, palms facing forward and arms straight down by your sides.",
+  "Keep your upper arms still against your torso and your core braced.",
+  "Breathe out and curl both dumbbells up toward your shoulders by bending at the elbows.",
+  "Pause briefly when the biceps are fully contracted and the dumbbells are near shoulder height.",
+  "Breathe in and slowly lower the dumbbells back to the starting position with control.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Lift with the biceps, not by swinging your back",
+  "Squeeze at the top for a brief moment",
+  "Lower slowly, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the elbows drift forward or away from the body",
+  "Dropping the weights quickly on the way down",
+  "Using a load too heavy to control through the full range"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm",
+   "the brachialis under the biceps"
+  ],
+  "secondary": [
+   "the forearm muscle that helps bend the elbow",
+   "the forearm muscles that grip the weight"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight curls",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Heavier dumbbells, slower lowering and longer rest between sets raise the total cost. Light weights with quick reps and short rests lower it.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.472,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.299,
+   "per_minute": 5.98
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or elbow surgery, ask a physiotherapist or doctor first",
+   "Elbow or wrist pain during pressing or gripping movements, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your upper arms still against your sides and do not swing your torso to lift the weight.",
+   "Keep wrists straight and avoid bending them backward under load.",
+   "Lower the weights under control rather than letting them drop.",
+   "Choose a weight you can control through the full range for every rep."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping good form",
+  "Slow the lowering phase to three or four seconds",
+  "Perform the curl seated on an incline bench to stretch the biceps at the bottom",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform the curl with a resistance band",
+  "Perform the curl one arm at a time while supporting yourself with the other hand on a surface",
+  "Reduce the range of motion while building control"
+ ],
+ "alternatives": [
+  "Hammer curl with dumbbells",
+  "Barbell curl",
+  "Cable curl",
+  "Preacher curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "curl",
+  "dumbbell",
+  "arms",
+  "strength",
+  "beginner",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

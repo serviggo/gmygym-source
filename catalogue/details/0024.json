@@ -1,0 +1,192 @@
+{
+ "id": "0024",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_bench_front_squat_0024",
+ "name": "Barbell bench front squat",
+ "aliases": [
+  "Front squat",
+  "Barbell front squat"
+ ],
+ "summary": "A squat with the barbell resting across the front of the shoulders, which trains the quads hard while keeping the torso upright.",
+ "description": "The barbell sits on the front of the upper chest and shoulders while you squat down and stand back up. Because the load is in front of the body, the quads work harder than in a back squat and the torso stays more upright. It suits lifters who want strong quads, good upright posture, and a squat that is easier on the lower back.",
+ "instructions": [
+  "Set the barbell on a squat rack at about chest height, then step under it and rest it across the front of your shoulders, just below the collarbone.",
+  "Hold the bar with an overhand grip or with the fingertips under it, keeping your elbows high and your upper arms close to parallel with the floor.",
+  "Brace your core, then bend at the knees and hips to lower your body until your thighs are at or just below parallel.",
+  "Keep your chest up and your torso as upright as you can while you descend.",
+  "Pause briefly at the bottom, then drive through your whole foot, mainly the heels, to stand back up.",
+  "Rack the bar again once you finish your set."
+ ],
+ "cues": [
+  "Keep elbows up and high throughout",
+  "Chest up, torso tall",
+  "Drive through the whole foot",
+  "Brace before you descend"
+ ],
+ "common_mistakes": [
+  "Elbows dropping so the bar rolls forward",
+  "Chest collapsing and torso leaning too far forward",
+  "Heels lifting off the floor",
+  "Knees caving inward as you stand up",
+  "Bouncing out of the bottom instead of controlling the pause"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "upper_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Buttock muscles"
+  ],
+  "secondary": [
+   "Back thigh muscles",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Abdominal muscles",
+   "Upper back and shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells) or nautilus or universal-type, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and shorter rest between sets. Light, high-rep work sits nearer the low MET, heavy sets nearer the high MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.502,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.502,
+   "per_minute": 8.37
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows",
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Limited wrist, elbow or shoulder mobility that prevents holding the bar in the front rack position",
+   "Recent knee or lower back injury, until cleared by a professional",
+   "Anyone unsure about loading the spine with a barbell should ask a qualified coach or physiotherapist first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the bar at about upper chest height in the rack so you can unrack it with a small step back.",
+   "Keep elbows high and the upper arms level with the floor, so the bar does not roll forward or drop.",
+   "Keep the torso upright and the chest up, and do not let the knees cave inward.",
+   "Use safety bars set just below the bottom of the squat when working heavy, and do not descend below your control.",
+   "Do not bounce out of the bottom; pause briefly, then drive up through the heels."
+  ]
+ },
+ "progressions": [
+  "Add a longer pause at the bottom of each rep",
+  "Increase the load while keeping the same rep range and form",
+  "Front squat with heels on small plates or a raised surface to increase quad demand"
+ ],
+ "regressions": [
+  "Goblet squat holding a dumbbell or kettlebell at the chest",
+  "Front squat to a box or bench to set the depth",
+  "Front squat with an empty barbell while learning the rack position"
+ ],
+ "alternatives": [
+  "Back squat with a barbell",
+  "Goblet squat with a dumbbell or kettlebell",
+  "Hack squat",
+  "Leg press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "legs",
+  "barbell",
+  "front squat",
+  "strength",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

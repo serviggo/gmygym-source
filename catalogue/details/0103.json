@@ -1,0 +1,186 @@
+{
+ "id": "0103",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_ab_rollerout_0103",
+ "name": "Barbell standing ab rollout",
+ "aliases": [
+  "Standing barbell rollout",
+  "Standing barbell ab wheel roll-out"
+ ],
+ "summary": "A standing anti-extension core exercise where you roll a loaded barbell forward and back to train the abs while resisting the back arching.",
+ "description": "You hold a barbell at thigh height and roll it forward on the floor, letting your torso extend, then pull it back by bracing your abs. It builds core strength and teaches you to keep the spine from arching under load. It suits experienced lifters with a solid core and healthy lower back, and beginners should use a much shorter range or the kneeling version first.",
+ "instructions": [
+  "Stand upright with feet about shoulder-width apart and hold the barbell with both hands at thigh height, arms straight.",
+  "Brace your abs and squeeze your glutes so your ribs stay down and your spine stays neutral.",
+  "Slowly roll the barbell forward and down, keeping your arms straight and your back flat.",
+  "Stop as soon as your lower back starts to arch or your hips sag, well before your hands reach overhead.",
+  "Pause briefly at the furthest point you can control.",
+  "Pull the barbell back toward your thighs by bracing your abs, keeping the same flat back.",
+  "Repeat for the set, keeping every rep controlled."
+ ],
+ "cues": [
+  "Brace your abs before the bar moves",
+  "Keep your ribs down and back flat",
+  "Roll out only as far as you can hold a neutral spine",
+  "Pull back with your abs, not your hips"
+ ],
+ "common_mistakes": [
+  "Letting the lower back arch or sag at the bottom of the roll",
+  "Rolling out too far beyond what the core can control",
+  "Bending the elbows and turning the movement into a shoulder press",
+  "Using momentum or bouncing at the end of each rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "anti_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "transversus_abdominis"
+  ],
+  "secondary": [
+   "shoulders",
+   "front_delts",
+   "lower_back",
+   "spinal_erectors"
+  ],
+  "stabilizers": [
+   "obliques",
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall, the six-pack muscle",
+   "the deep belly wrap muscle that braces the trunk"
+  ],
+  "secondary": [
+   "the shoulders",
+   "the front of the shoulders",
+   "the lower back",
+   "the long muscles along the spine"
+  ],
+  "stabilizers": [
+   "the side belly muscles",
+   "the core as a whole",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push-ups, sit-ups, pull-ups, jumping jacks, abdominal crunches), vigorous effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Slow controlled roll-out with a pause at full extension. Heavier plates or a longer roll-out raise the cost. Lighter loads and shorter range lower it toward the moderate end.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 7.35,
+   "per_rep": 0.539
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Low back pain or a history of back injury",
+   "Shoulder injury or instability overhead",
+   "Wrist pain",
+   "Anyone new to ab training who cannot hold a firm plank",
+   "Pregnancy or recent abdominal surgery, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with an empty bar or light plates and only extend as far as you can keep your back flat and ribs down.",
+   "Stop the set if your lower back sags or arches, or if the bar pulls you forward faster than you can control.",
+   "Keep the bar close to the body and avoid rolling so far that you cannot pull back out with the abs.",
+   "Use a clear space and keep plates locked on so they do not slide off during the roll-out.",
+   "Do not let the bar drop to the floor under load."
+  ]
+ },
+ "progressions": [
+  "Add weight plates in small steps while keeping form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Increase the roll-out distance while keeping a flat back",
+  "Add a longer pause at full extension"
+ ],
+ "regressions": [
+  "Kneeling barbell roll-out with a short range",
+  "Kneeling ab wheel roll-out with a short range",
+  "Plank hold from knees",
+  "Cable crunch with light load"
+ ],
+ "alternatives": [
+  "Ab wheel rollout",
+  "Kneeling ab wheel rollout",
+  "Cable crunch",
+  "Plank with shoulder taps",
+  "Dragon flag"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "rollout",
+  "barbell",
+  "standing",
+  "anti-extension",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

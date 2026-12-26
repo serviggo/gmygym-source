@@ -1,0 +1,170 @@
+{
+ "id": "0259",
+ "schema": "afitapp.movement/1",
+ "slug": "close_grip_push_up_0259",
+ "name": "Close-grip push-up",
+ "aliases": [
+  "Narrow push-up",
+  "Triceps push-up"
+ ],
+ "summary": "A push-up performed with the hands close together under the chest, which shifts more of the work onto the triceps.",
+ "description": "This is a bodyweight pressing movement done from a high plank with the hands set close together beneath the chest. Bringing the hands in shortens the leverage on the chest and shoulders and asks the triceps to do more of the work as the elbows straighten. It suits people who have the strength for a standard push-up and want to build elbow extension strength, though it is demanding on the wrists and elbows and is best approached gradually.",
+ "instructions": [
+  "Set up in a high plank with your hands placed close together directly under your chest or shoulders, fingers forward.",
+  "Squeeze your glutes and brace your core so your body forms a straight line from head to heels.",
+  "Bend your elbows and lower your chest toward the floor while keeping your elbows close to your sides.",
+  "Pause briefly when your chest is just above the floor, keeping your hips level with your shoulders.",
+  "Press through your palms to straighten your arms and return to the starting position.",
+  "Complete the set of repetitions, keeping the same controlled pace on every rep."
+ ],
+ "cues": [
+  "Hands close, elbows tucked in along the ribs",
+  "Push the floor away through your palms",
+  "Keep the body in one straight line"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out to the sides, which loads the shoulders",
+  "Letting the hips sag or pike up out of line",
+  "Stopping with the hands too far apart, which turns it into a standard push-up",
+  "Dropping the chest quickly instead of lowering under control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm, which straightens the elbow"
+  ],
+  "secondary": [
+   "The chest muscles",
+   "The front of the shoulders"
+  ],
+  "stabilizers": [
+   "The deep abdominal and trunk muscles",
+   "The muscles along the side of the ribs that hold the shoulder blade against the chest wall"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, push-ups, pull-ups, sit-ups",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Close hand placement loads the triceps harder than a standard push-up, so the effort per rep is a little higher. Slower tempo or pauses raise the cost. Calories rise with body weight.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.523
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Current wrist, elbow or shoulder pain or injury, until cleared by a professional",
+   "Recent elbow tendon problems such as triceps tendinopathy",
+   "Pregnancy in later stages or any condition where lying prone or floor work is not advised"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows tucked toward the sides rather than flaring out, to protect the shoulders.",
+   "Keep the wrists stacked under the hands and the body in a straight line from head to heels.",
+   "Stop if you feel sharp pain in the elbow or wrist.",
+   "Hands placed too close can strain the wrists and elbows, so keep them just under the chest rather than touching."
+  ]
+ },
+ "progressions": [
+  "Feet elevated close-grip push-up",
+  "Weighted vest close-grip push-up",
+  "Close-grip push-up with a pause at the bottom",
+  "Close-grip push-up on the floor with slower eccentric tempo"
+ ],
+ "regressions": [
+  "Incline close-grip push-up with hands on a bench",
+  "Incline close-grip push-up with hands on a wall",
+  "Knee close-grip push-up"
+ ],
+ "alternatives": [
+  "Bench dip",
+  "Triceps pushdown on cable machine",
+  "Close-grip bench press",
+  "Dip on dip bars"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bodyweight",
+  "push",
+  "calisthenics",
+  "upper body",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

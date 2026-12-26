@@ -1,0 +1,172 @@
+{
+ "id": "0805",
+ "schema": "afitapp.movement/1",
+ "slug": "suspended_abdominal_fallout_0805",
+ "name": "Suspended abdominal fallout",
+ "aliases": [
+  "Suspension trainer fallout",
+  "TRX fallout",
+  "Suspended ab fallout"
+ ],
+ "summary": "A bodyweight core exercise where you lean forward on suspension straps and lower the body under control, training the abs to resist extension and flex the trunk.",
+ "description": "You hold the handles of a suspension trainer anchored high and lean forward while keeping the body straight, then lower as far as control allows and return. It builds core strength and control through the front of the trunk and suits people who have a solid base of basic core work. Start with a shorter range and easier leaning angle if your lower back or shoulders are not yet ready for the load.",
+ "instructions": [
+  "Attach the suspension trainer to a high anchor point and set the straps to about waist height.",
+  "Stand facing away from the anchor point and take a handle in each hand with your arms extended in front of you.",
+  "Set your feet so your body leans at a controlled angle with the straps held taut.",
+  "Brace your abs and keep your body in one straight line from head to heels.",
+  "Lower your body forward as far as you can while keeping tension in your abs and your lower back steady.",
+  "Pause briefly at the bottom, then slowly raise your body back to the starting position."
+ ],
+ "cues": [
+  "Brace the abs before you start to move",
+  "Keep the body in one straight line",
+  "Move slowly on the way down and on the way up",
+  "Stop the range where your lower back starts to arch"
+ ],
+ "common_mistakes": [
+  "Letting the lower back sag or arch as you lower",
+  "Leaning too far too soon, beyond what the core can control",
+  "Bending at the hips instead of keeping a straight line",
+  "Using momentum to bounce back up instead of pulling with the abs"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "obliques",
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the abs, the front stomach muscles"
+  ],
+  "secondary": [
+   "the side waist muscles",
+   "the hip front muscles"
+  ],
+  "stabilizers": [
+   "the deep core muscle that wraps the waist",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "suspension_trainer"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "high overhead anchor point"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate to vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Slow lowering and raising under body weight; the energy cost rises with a longer range, a slower tempo or a lower anchor that makes the lever longer.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with a shoulder, wrist, elbow or lower back injury should ask a physiotherapist or doctor first.",
+   "Beginners without solid core control and a neutral spine in a plank.",
+   "People with an abdominal hernia or who are pregnant should ask a professional first."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check that the anchor point is rated for body weight and that the straps are secure before each set.",
+   "Keep the body in one straight line from head to heels; stop the range where the lower back starts to sag or arch.",
+   "Lower only as far as you can control, and avoid dropping into the bottom position.",
+   "Keep the hips from pushing back or the shoulders from shrugging up toward the ears."
+  ]
+ },
+ "progressions": [
+  "Lower the anchor or lengthen the lever so the body leans further forward.",
+  "Add a longer pause at the bottom and a slower lowering tempo.",
+  "Move to a single-arm variation with the free hand kept still in front of the chest."
+ ],
+ "regressions": [
+  "Stand closer to the anchor point so the lean and the range are shorter.",
+  "Use a shorter range and stop the lean before the lower back starts to sag.",
+  "Perform the same movement from the knees with a wall or bench for support."
+ ],
+ "alternatives": [
+  "ab wheel rollout",
+  "barbell rollout",
+  "cable crunch",
+  "hanging knee raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "suspension",
+  "fallout",
+  "calisthenics",
+  "anti-extension"
+ ],
+ "source": "exercise-library"
+}

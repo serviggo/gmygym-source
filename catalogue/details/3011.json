@@ -1,0 +1,187 @@
+{
+ "id": "3011",
+ "schema": "afitapp.movement/1",
+ "slug": "incline_scapula_push_up_3011",
+ "name": "Incline scapula push up",
+ "aliases": [
+  "Scapular push up on bench",
+  "Incline serratus push up",
+  "Scap push up on bench"
+ ],
+ "summary": "A push up with hands on an incline bench that trains the serratus anterior, the muscle that holds the shoulder blade against the ribs, along with the chest and triceps.",
+ "description": "This is a body weight push up with the hands raised on a bench, which makes it easier than a floor push up. The shoulder blades move on purpose: they pull together as you lower and spread apart as you press up, so the serratus anterior does the most work at the top. It suits beginners, people building push up strength, and anyone wanting more control of the shoulder blade.",
+ "instructions": [
+  "Set an incline bench at about 45 degrees and place your hands on the edge slightly wider than shoulder width.",
+  "Step your feet back so your body forms a straight line from head to heels, with feet about hip width apart.",
+  "Brace your core and keep your arms straight with your shoulder blades high and relaxed.",
+  "Bend your elbows and lower your chest toward the bench while keeping the elbows tucked at about 45 degrees to your body.",
+  "As you lower, let the shoulder blades draw together and down toward the spine.",
+  "Push through your palms and let the shoulder blades spread apart around the ribs, then straighten your arms to finish the rep.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Push the floor away at the top to spread the shoulder blades",
+  "Keep the body in one straight line",
+  "Elbows tucked, not flared",
+  "Move slowly on the way down"
+ ],
+ "common_mistakes": [
+  "Sagging through the hips or flaring the ribs",
+  "Shrugging the shoulders toward the ears",
+  "Only bending the elbows and never moving the shoulder blades",
+  "Flaring the elbows out wide",
+  "Rushing the reps and losing control on the lowering phase"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "serratus",
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rhomboids",
+   "mid_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the serratus, the side of the ribs that moves the shoulder blade forward",
+   "the chest muscles"
+  ],
+  "secondary": [
+   "the back of the upper arms",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep abdominal and trunk muscles",
+   "the muscles between the shoulder blades",
+   "the middle of the upper back"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Incline lowers the load compared with a floor push-up, so the MET sits toward the lower end of the calisthenics range. Slow lowering and the scapular squeeze add a little cost. Body weight is the load, so calories rise with effort, not added weight.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury or surgery",
+   "Shoulder pain on pressing or overhead movement",
+   "Wrist pain when weight-bearing through the hands",
+   "Anyone who cannot keep a straight plank line on the bench"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Make sure the bench is stable and cannot slide or tip before you start.",
+   "Keep the body in one straight line from head to heels, with no sagging hips.",
+   "Retract the shoulder blades gently. Do not shrug the shoulders up towards the ears.",
+   "Stop and check with a professional if you feel sharp pain in the shoulder, elbow or wrist.",
+   "Keep the elbows at a comfortable angle rather than flaring them wide."
+  ]
+ },
+ "progressions": [
+  "Lower the bench incline so the body angle becomes shallower, using a lower bench or a stair.",
+  "Move the feet further back to make the angle more like a floor push-up.",
+  "Progress to a floor push-up with the same scapular retraction.",
+  "Add a slow 3 to 5 second lowering phase.",
+  "Add a pause at the bottom with the serratus engaged."
+ ],
+ "regressions": [
+  "Use a higher bench or a wall for a steeper angle.",
+  "Use a stable table or countertop instead of a bench.",
+  "Practise scapular push-ups (arms straight, moving only the shoulder blades) before the full movement.",
+  "Reduce the range of motion and lower only part of the way down."
+ ],
+ "alternatives": [
+  "Push-up plus",
+  "Wall push-up with scapular protraction",
+  "Serratus wall slide",
+  "Scapular push-up on the floor",
+  "Incline push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "serratus anterior",
+  "chest",
+  "push-up variation",
+  "scapular control",
+  "beginner",
+  "bodyweight",
+  "upper body",
+  "shoulder stability"
+ ],
+ "source": "exercise-library"
+}

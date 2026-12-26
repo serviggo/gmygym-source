@@ -1,0 +1,177 @@
+{
+ "id": "0326",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_rear_lateral_raise_0326",
+ "name": "Dumbbell incline rear lateral raise",
+ "aliases": [
+  "Chest-supported rear lateral raise",
+  "Incline rear delt raise",
+  "Incline bench rear delt fly"
+ ],
+ "summary": "A chest-supported isolation raise that works the rear shoulders and upper back by lifting dumbbells out to the sides while lying face down on an incline bench.",
+ "description": "You sit on an incline bench with your chest against the pad and raise two dumbbells out to the sides until your arms are level with the floor. The chest support takes the lower back and momentum out of the movement, so the rear delts and upper back do the work. It suits lifters who want to build rear shoulder strength and posture-supporting back muscle with a controlled, low-risk load.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees.",
+  "Sit on the bench with your chest resting against the backrest and hold a dumbbell in each hand.",
+  "Let your arms hang straight down with your palms facing each other.",
+  "Keeping a slight bend in your elbows, raise your arms out to the sides until they are level with the floor.",
+  "Pause briefly at the top.",
+  "Lower the dumbbells slowly back to the starting position."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep your chest on the pad throughout",
+  "Think of spreading the dumbbells wide",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Swinging the weights up with momentum",
+  "Lifting the chest off the bench to gain height",
+  "Bending the elbows too much so the movement becomes a press",
+  "Raising the arms above shoulder height"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "transverse",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the shoulders"
+  ],
+  "secondary": [
+   "The muscles between the shoulder blades and the upper back"
+  ],
+  "stabilizers": [
+   "The deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, bar bells)",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Light dumbbells make this a small energy cost; the load changes calories very little, and rest periods between sets are not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.58,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.38,
+   "per_minute": 5.85
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury: ask a professional first",
+   "Recent shoulder or neck surgery: ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight; swinging or heavy loads turn this into a momentum lift and strain the shoulders",
+   "Keep the chest on the pad and do not shrug the shoulders up toward the ears",
+   "Stop if you feel pinching at the front or top of the shoulder"
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled tempo",
+  "Longer pause at the top or slower lowering phase",
+  "Single-arm version on the incline bench"
+ ],
+ "regressions": [
+  "Lighter dumbbells or no weight at all",
+  "Shorter range, stopping below shoulder height"
+ ],
+ "alternatives": [
+  "cable reverse fly",
+  "reverse pec deck",
+  "prone rear lateral raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rear delts",
+  "shoulders",
+  "isolation",
+  "upper back",
+  "posture",
+  "incline bench",
+  "dumbbell"
+ ],
+ "source": "exercise-library"
+}

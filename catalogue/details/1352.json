@@ -1,0 +1,173 @@
+{
+ "id": "1352",
+ "schema": "afitapp.movement/1",
+ "slug": "lower_back_curl_1352",
+ "name": "Lower back curl",
+ "aliases": [
+  "Prone back extension",
+  "Superman lower back raise",
+  "Prone spinal extension"
+ ],
+ "summary": "A face-down bodyweight movement that lifts the chest off the floor to train the lower back extensors.",
+ "description": "You lie face down on the floor and lift your upper body by bending the spine backwards, then lower it under control. It is a gentle way to build lower back strength and endurance without load, and it suits beginners or anyone building back tolerance before heavier hinge work. Keep the lift moderate and the neck relaxed.",
+ "instructions": [
+  "Lie face down on a mat with your legs straight and your arms resting by your sides or forward on the floor.",
+  "Squeeze your glutes and hamstrings to stabilise the pelvis.",
+  "Slowly lift your chest and arms off the floor by extending through the lower back, keeping the neck in line with the spine.",
+  "Pause briefly at the top without pushing the hips up or straining the neck.",
+  "Lower your upper body slowly back to the starting position.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Lift from the lower back, not the neck",
+  "Keep the movement small and controlled",
+  "Squeeze the glutes throughout"
+ ],
+ "common_mistakes": [
+  "Jerking the upper body up using momentum",
+  "Craning the neck to look forward",
+  "Lifting the chest too high and compressing the lower back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "erectors",
+   "spinal_erectors",
+   "lower_back"
+  ],
+  "secondary": [
+   "glutes",
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "core",
+   "transversus_abdominis",
+   "rhomboids"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Muscles running up either side of the spine that straighten the back",
+   "Lower back muscles"
+  ],
+  "secondary": [
+   "Buttock muscles",
+   "Back of the thigh muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscles around the belly",
+   "Muscles between the shoulder blades"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3,
+  "met_low": 2.5,
+  "met_high": 3.8,
+  "compendium_activity": "Calisthenics (light or moderate effort, general)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the load is just the upper body. Slow, controlled reps with a short pause cost slightly more energy than fast ones.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 3.67,
+   "per_rep": 0.208
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current or recent low back pain or a disc injury, until cleared by a doctor or physiotherapist",
+   "Recent spinal surgery or spinal fracture",
+   "Pregnancy, unless approved by a healthcare provider"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only as far as is comfortable. The range should stay pain-free.",
+   "Keep the neck long and look at the floor, so the neck does not crank backwards.",
+   "Stop and get advice if you feel sharp pain, pain running down a leg, or numbness or tingling.",
+   "Do not swing or jerk up. Rise slowly with the glutes and back muscles."
+  ]
+ },
+ "progressions": [
+  "Hold the top position for 3 to 5 seconds",
+  "Extend the arms overhead, or lift the arms and legs together (superman)",
+  "Hold a light weight plate or weight vest on the upper back",
+  "Increase reps and sets, then add the extended-arm version"
+ ],
+ "regressions": [
+  "Reduce the range of lift, keeping the chest only slightly off the floor",
+  "Place a folded towel under the hips for comfort",
+  "Do fewer reps with longer rest between sets"
+ ],
+ "alternatives": [
+  "Hyperextension on a hyperextension bench",
+  "Prone hip extension",
+  "Bird dog",
+  "Superman"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "back",
+  "lower back",
+  "prone",
+  "beginner",
+  "spinal erectors",
+  "posterior chain",
+  "floor"
+ ],
+ "source": "exercise-library"
+}

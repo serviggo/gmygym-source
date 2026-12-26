@@ -1,0 +1,182 @@
+{
+ "id": "1675",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_reverse_spider_curl_1675",
+ "name": "Dumbbell reverse spider curl",
+ "aliases": [
+  "Reverse grip spider curl",
+  "Chest supported reverse curl"
+ ],
+ "summary": "A chest-supported curl with a reverse (palms down) grip that trains the elbow flexors and forearm muscles.",
+ "description": "This is a curl performed lying chest down on an incline bench with both dumbbells held palms down. Lying face down removes swing and keeps the upper arms fixed, so the work stays on the elbow. It suits lifters who want strict arm work and a stable position for forearm and brachialis development.",
+ "instructions": [
+  "Set an incline bench to a low angle and lie chest down on it with your arms hanging straight down beside the bench.",
+  "Hold a dumbbell in each hand with your palms facing down.",
+  "Keep your upper arms still against the bench and your chest in contact with it.",
+  "Exhale and curl both dumbbells up toward your shoulders by bending at the elbows.",
+  "Pause briefly at the top while squeezing the arms.",
+  "Inhale and lower the dumbbells slowly until the arms are fully straight again.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep the upper arms pinned to the bench",
+  "Lower slowly for a count of three",
+  "Keep the wrists straight"
+ ],
+ "common_mistakes": [
+  "Lifting the chest off the bench to swing the weight",
+  "Letting the elbows drift forward or flare out",
+  "Cutting the lowering phase short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearm_extensors"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The biceps on the front of the upper arm",
+   "The brachialis, a muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "The brachioradialis, a forearm muscle near the thumb side",
+   "The forearm muscles on the back of the forearm"
+  ],
+  "stabilizers": [
+   "The rotator cuff muscles that keep the shoulder joint steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, or bar bell), light or moderate effort",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Counts both arms together per rep. Heavier dumbbells, slower lowering, and longer rest raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.522,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.311,
+   "per_minute": 6.22
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a recent biceps tendon injury or elbow tendon pain should ask a professional first",
+   "Anyone with shoulder pain when the arms are raised should skip or use very light weight"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the chest flat on the bench and the upper arms still.",
+   "Use a weight you can control. Do not swing the dumbbells up.",
+   "Keep the wrists straight and avoid bending them back at the top.",
+   "Do not hang the weight at the bottom with locked elbows and jerk it up.",
+   "Stop if the elbow or wrist pinches or aches sharply."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Lengthen the lowering phase to three or four seconds",
+  "Do the move one arm at a time",
+  "Add a longer pause at the top"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Do the curl seated with the back supported",
+  "Use a shorter range of motion"
+ ],
+ "alternatives": [
+  "Incline dumbbell curl",
+  "Hammer curl",
+  "Preacher curl",
+  "Concentration curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "curl",
+  "dumbbell",
+  "bench",
+  "forearms",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

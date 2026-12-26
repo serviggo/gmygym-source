@@ -1,0 +1,179 @@
+{
+ "id": "0720",
+ "schema": "afitapp.movement/1",
+ "slug": "side_to_side_chin_0720",
+ "name": "Side-to-side chin",
+ "aliases": [
+  "Side chin",
+  "Lateral pull-up",
+  "Side-to-side pull-up"
+ ],
+ "summary": "A bodyweight pull-up done with the chin pulled up to one side of the bar and then moved across to the other side, training the lats, arms and grip.",
+ "description": "You hang from a pull-up bar with an overhand grip, pull up so your chin rises above the bar on one side, then slide across to the other side while staying in the pull-up position. It builds back width, pulling strength and grip, and it is a harder variation of the standard pull-up. It suits people who can already do several strict pull-ups with control.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with an overhand grip, hands slightly wider than shoulder-width apart.",
+  "Hang with your arms fully extended and your body relaxed, feet off the floor.",
+  "Pull yourself up by bending your elbows until your chin is level with or above the bar, shifted towards one side.",
+  "Keep your body under control and slide across the bar to bring your chin over the other side.",
+  "Lower yourself back down to a full hang, keeping your arms extended at the bottom.",
+  "Repeat the pull and slide for the desired number of repetitions."
+ ],
+ "cues": [
+  "Pull your elbows down towards your ribs",
+  "Keep your body still rather than swinging",
+  "Slide across the bar with your back muscles, not by shrugging",
+  "Finish each rep with a full, controlled lowering"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking the legs to get the chin over the bar",
+  "Shrugging the shoulders up towards the ears during the slide",
+  "Stopping short of a full hang at the bottom of each rep",
+  "Letting the head drop forward or the chin fall short of the bar height"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "lower_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles along the sides of the back"
+  ],
+  "secondary": [
+   "The front of the upper arms",
+   "The forearms"
+  ],
+  "stabilizers": [
+   "The deep abdominal muscles",
+   "The lower muscles between the shoulder blades"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Each rep is one pull-up plus a sideways slide along the bar, so the lateral travel adds a little cost. Adding a dip belt raises the cost in proportion to the added load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 3,
+  "reps_high": 6,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or recent shoulder surgery",
+   "Elbow or wrist tendon problems",
+   "Anyone who cannot yet do several strict pull-ups",
+   "Recent back injury, as the hanging and sliding loads the lower back and lats"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check that the bar is secure and rated for your body weight before hanging.",
+   "Keep the shoulders pulled down and away from the ears; do not hang fully on the joints at the bottom.",
+   "Slide across slowly and under control; do not swing or jerk into the next side.",
+   "Keep the body straight and avoid kicking or swinging the legs to get the chin over the bar.",
+   "Lower with control and do not drop from the top, especially when the grip starts to fail.",
+   "Stop the set when form breaks down, as tired grip and shoulders raise the injury risk."
+  ]
+ },
+ "progressions": [
+  "Add a dip belt with light weight once 6 controlled reps are easy",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Increase the slide distance along the bar between reps",
+  "Use a narrower or wider grip to change the muscle emphasis"
+ ],
+ "regressions": [
+  "Use a resistance band looped under the feet to assist the pull",
+  "Do lat pulldowns on a cable machine to build the pulling strength first",
+  "Do negative pull-ups, stepping up to the top position and lowering slowly",
+  "Perform the pull with feet on a box and only partial range of motion"
+ ],
+ "alternatives": [
+  "Pull-up",
+  "Chin-up",
+  "Lat pulldown",
+  "Assisted pull-up",
+  "Wide-grip pull-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "calisthenics",
+  "pull-up bar",
+  "bodyweight",
+  "grip",
+  "lateral movement",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

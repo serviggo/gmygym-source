@@ -1,0 +1,176 @@
+{
+ "id": "0688",
+ "schema": "afitapp.movement/1",
+ "slug": "scapular_pull_up_0688",
+ "name": "Scapular pull-up",
+ "aliases": [
+  "Scap pull-up",
+  "Scapular pull up",
+  "Shoulder blade pull-up",
+  "Scap pull"
+ ],
+ "summary": "A hanging shoulder blade movement that pulls the shoulder blades down and back while the arms stay straight, training scapular control and the lower back muscles around the shoulder blade.",
+ "description": "You hang from a pull-up bar with straight arms and move only your shoulder blades, pulling them down and back so your body rises a few centimetres. Because the elbows do not bend, the arms act as fixed levers and the shoulder blade muscles do the work. It suits anyone building the control needed for pull-ups and is a useful starting point for people who cannot yet do a full pull-up.",
+ "instructions": [
+  "Grip the pull-up bar with palms facing away from you, hands slightly wider than shoulder width.",
+  "Hang with your arms fully straight and let your shoulders rise up toward your ears.",
+  "Pull your shoulder blades down and back without bending your elbows, so your body rises a few centimetres.",
+  "Pause briefly at the top while keeping your arms straight.",
+  "Slowly let your shoulder blades rise back up to the starting hang.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your arms straight throughout",
+  "Think of pushing your shoulders down away from your ears",
+  "Move slowly, with no swinging",
+  "Stay in control on the way down"
+ ],
+ "common_mistakes": [
+  "Bending the elbows, which turns it into a regular pull-up",
+  "Swinging or kipping to create momentum",
+  "Shrugging the shoulders up instead of pulling them down",
+  "Letting the shoulder blades fully relax at the bottom without control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lower_traps",
+   "lats"
+  ],
+  "secondary": [
+   "rhomboids",
+   "mid_traps"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Lower trapezius, the lower part of the upper back muscle that pulls the shoulder blades down",
+   "Latissimus dorsi, the broad back muscle"
+  ],
+  "secondary": [
+   "Rhomboids, the muscles between the shoulder blades",
+   "Middle trapezius, the middle part of the upper back muscle"
+  ],
+  "stabilizers": [
+   "Forearm muscles that grip the bar",
+   "Core muscles that keep the body still",
+   "Rotator cuff muscles that keep the shoulder joint steady"
+  ]
+ },
+ "body_parts": [
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so load is the client's body weight. Effort rises with a slower tempo, a top pause, or a dip belt. Calorie estimates are rough.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.429
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Pain when hanging from the arms",
+   "Unable to hang from a bar with control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows straight and move only the shoulder blades; do not bend the arms to pull up.",
+   "Do not shrug the shoulders toward the ears.",
+   "Avoid swinging or kipping.",
+   "Lower slowly and fully under control.",
+   "Check the bar is secure and the grip is firm before hanging."
+  ]
+ },
+ "progressions": [
+  "Scapular pull-up with a dip belt or added weight",
+  "Slower tempo with longer top pause",
+  "Full pull-up",
+  "Scapular pull-up on a single arm"
+ ],
+ "regressions": [
+  "Scapular pull-up with feet on the floor or a bench for partial body weight",
+  "Band-assisted scapular pull-up",
+  "Scapular pull-up in a lower hanging position, such as a low bar or rings"
+ ],
+ "alternatives": [
+  "Lat pulldown",
+  "Seated row",
+  "Band pull-apart",
+  "Prone Y raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "scapular pull-up",
+  "back",
+  "lower traps",
+  "shoulder control",
+  "bodyweight",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

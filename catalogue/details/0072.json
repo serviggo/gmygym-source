@@ -1,0 +1,188 @@
+{
+ "id": "0072",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_prone_incline_curl_0072",
+ "name": "Barbell prone incline curl",
+ "aliases": [
+  "Prone incline barbell curl",
+  "Face down incline barbell curl",
+  "Incline bench barbell curl"
+ ],
+ "summary": "A strict barbell curl performed lying face down on an incline bench that trains the biceps through a full stretch.",
+ "description": "You lie chest down on a bench set at about 45 degrees, let a barbell hang with straight arms, then curl it up while the upper arms stay still. Because the shoulders are stretched back and the arms hang behind the body, the biceps work from a long starting position, which many lifters find more demanding than a standing curl. It suits people who want to build the biceps with strict form and controlled loading.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and lie face down with your chest and stomach against the pad.",
+  "Hold a barbell with an underhand grip, hands about shoulder-width apart, and let your arms hang straight down.",
+  "Keep your upper arms still and curl the bar up by bending the elbows.",
+  "Raise the bar until your biceps are fully contracted and the bar reaches about shoulder level.",
+  "Pause briefly at the top while you squeeze the biceps.",
+  "Lower the bar slowly back to the full stretch at the bottom, then repeat for the set."
+ ],
+ "cues": [
+  "Keep your upper arms pinned to the bench",
+  "Lower slowly and feel the stretch at the bottom",
+  "Squeeze the biceps at the top",
+  "Keep your wrists straight"
+ ],
+ "common_mistakes": [
+  "Lifting the upper arms off the bench to swing the weight up",
+  "Using too much load and cutting the range of motion short",
+  "Dropping the bar quickly instead of controlling the lowering phase",
+  "Letting the wrists bend back under the weight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Biceps (front of the upper arm)"
+  ],
+  "secondary": [
+   "Brachialis (muscle under the biceps)",
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Rear shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load and tempo change the cost. A heavy barbell with a slow lowering phase pushes effort toward the high end, while light loads with quick reps stay near the low end. Rest between sets is not counted in the per-rep figure.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.484,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.457,
+   "per_minute": 7.61
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy",
+   "Elbow pain or prior elbow surgery",
+   "Shoulder impingement or rotator cuff injury",
+   "Anyone with neck or upper back problems who cannot lie face down comfortably on an incline bench"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight at first, since the fully stretched bottom position loads the biceps and elbows hard.",
+   "Keep the upper arms still and do not swing the bar or lift with the shoulders.",
+   "Lower under control for about three seconds rather than letting the bar drop.",
+   "Do not lock the elbows hard at the bottom; stop the descent just short of full extension.",
+   "Keep the chest pressed on the bench and the neck neutral throughout.",
+   "Set the bench angle and the bar height before loading to avoid awkward lifts."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping strict form",
+  "Slow the lowering phase to four or five seconds",
+  "Use a longer pause at the top to squeeze the biceps",
+  "Switch to a single-arm dumbbell version on the incline bench for unilateral work"
+ ],
+ "regressions": [
+  "Use an EZ bar or lighter barbell",
+  "Use light dumbbells in place of the barbell",
+  "Use a shallower bench angle to reduce the stretch",
+  "Shorten the range of motion to the upper half of the curl"
+ ],
+ "alternatives": [
+  "Incline dumbbell curl",
+  "Preacher curl",
+  "Seated dumbbell curl",
+  "Hammer curl",
+  "Cable curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "strength",
+  "incline",
+  "prone",
+  "barbell",
+  "isolation",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

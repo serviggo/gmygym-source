@@ -1,0 +1,183 @@
+{
+ "id": "1725",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_rope_incline_tricep_extension_1725",
+ "name": "Cable rope incline tricep extension",
+ "aliases": [
+  "Incline rope tricep extension",
+  "Overhead cable rope tricep extension",
+  "Cable overhead tricep extension"
+ ],
+ "summary": "A cable triceps exercise done at an incline where you extend the elbows against a rope to train the triceps.",
+ "description": "You lie back on an inclined bench facing away from a high cable pulley, hold a rope overhead, and straighten the elbows to work the back of the upper arm. The incline stretches the triceps at the bottom of the movement, which makes it useful for building arm size and strength. It suits lifters who have a cable station and want a controlled triceps isolation exercise with steady tension.",
+ "instructions": [
+  "Attach a rope to the high pulley of a cable machine and set the bench to a comfortable incline.",
+  "Sit on the bench with your back against the pad and turn so you face away from the pulley.",
+  "Grasp the rope with an overhand grip and bring your hands up so your arms are straight overhead.",
+  "Keep your elbows close to your head and your upper arms still while you bend the elbows to lower the rope behind your head.",
+  "Lower until your forearms are close to your upper arms and the triceps feel a stretch.",
+  "Pause briefly, then straighten the elbows to return the rope to the starting position."
+ ],
+ "cues": [
+  "Keep your upper arms still and move only at the elbows",
+  "Pull the elbows in toward your ears, not out to the sides",
+  "Control the rope on the way down, do not let the weight drop",
+  "Finish each rep with a full straightening of the arms"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide, which shifts work to the shoulders",
+  "Swinging the upper arms or moving the torso to lift the weight",
+  "Using too much weight and cutting the range of motion short",
+  "Lowering the rope too fast and losing control at the stretched position"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the core muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort, free weights or weight machines",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Load is light to moderate on a cable stack, so MET stays near the lower end. Slow lowering and a short pause at the stretch raise the cost a little. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.37,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.38,
+   "per_minute": 5.7
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow tendinopathy or recent elbow injury (ask a physiotherapist or doctor first)",
+   "Shoulder impingement or recent shoulder injury, especially with overhead work",
+   "Anyone with limited shoulder flexibility who cannot raise the arms overhead comfortably"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still and close to the head; letting the elbows flare out shifts load onto the shoulders.",
+   "Lower the rope slowly and stop before the elbows lose control or the shoulders start to hurt.",
+   "Choose a light weight at first; the stretched position under load is where elbows are most strained.",
+   "Do not jerk the rope up with momentum; extend the arms with the triceps, not the back.",
+   "Check the bench angle and pulley height so the cable line stays steady throughout."
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight in small steps while keeping strict form.",
+  "Lengthen the pause at the bottom stretch to two or three seconds.",
+  "Switch to a single-arm version to address side-to-side strength differences.",
+  "Use a straight bar or EZ bar attachment for a heavier, more stable load."
+ ],
+ "regressions": [
+  "Lower the cable weight and focus on a full, controlled range.",
+  "Shorten the range slightly by stopping before the forearms fully touch the biceps.",
+  "Perform the exercise standing with a lighter load if the incline bench is uncomfortable."
+ ],
+ "alternatives": [
+  "Overhead dumbbell triceps extension",
+  "Lying EZ bar triceps extension (skull crusher)",
+  "Cable rope triceps pushdown",
+  "Close-grip bench press",
+  "Dip bar triceps dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "incline",
+  "upper arms",
+  "strength",
+  "hypertrophy"
+ ],
+ "source": "exercise-library"
+}

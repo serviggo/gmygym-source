@@ -1,0 +1,198 @@
+{
+ "id": "0127",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_zercher_squat_0127",
+ "name": "Barbell Zercher squat",
+ "aliases": [
+  "Zercher squat",
+  "Zercher barbell squat"
+ ],
+ "summary": "A squat performed with a barbell held in the crooks of the elbows, which trains the quadriceps and glutes while the upper body and core work hard to keep the bar in place.",
+ "description": "The Zercher squat holds the barbell in the bend of the elbows instead of on the shoulders or back, so the load sits in front of the body. This shifts demand toward the quads, glutes and upper back and core, and it suits lifters who want a squat variation that is easier on the shoulders and wrists. It is an advanced lift that needs good thoracic mobility and a solid bracing habit, so it suits intermediate lifters and up.",
+ "instructions": [
+  "Set the barbell in a squat rack at about mid-chest height, step under it and cradle it in the crooks of your elbows.",
+  "Grip the bar with your hands, keep your elbows down and your upper back tight, then stand up to unrack it.",
+  "Stand with your feet about shoulder-width apart and toes slightly turned out.",
+  "Brace your core, keep your chest up and lower your hips back and down until your thighs are at least parallel to the floor.",
+  "Keep your knees tracking over your toes and your weight across the middle of your feet, pressing through your heels.",
+  "Pause briefly at the bottom, then drive up through your heels to return to standing.",
+  "Return the bar to the rack once the set is finished."
+ ],
+ "cues": [
+  "Keep the bar tight in the elbow crease and the elbows pointing down.",
+  "Brace the core before you descend.",
+  "Sit the hips back and down while keeping the chest up.",
+  "Drive through the heels to stand."
+ ],
+ "common_mistakes": [
+  "Letting the elbows drop or the bar roll down the arms, which strains the wrists and shifts the bar forward.",
+  "Rounding the upper back or lower back under load.",
+  "Letting the chest drop forward so the hips shoot back.",
+  "Letting the knees cave inward as you stand up."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "erectors"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "traps",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "inner thigh muscles",
+   "lower back muscles"
+  ],
+  "stabilizers": [
+   "stomach muscles",
+   "side belly muscles",
+   "upper back and shoulder muscles",
+   "forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell and dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with bar load and with the pause at the bottom. Lighter loads with controlled reps sit near the low end, heavy sets near the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.557,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.529,
+   "per_minute": 8.81
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or current knee, hip or lower back injury without clearance from a professional",
+   "Elbow or wrist pain that makes holding the bar in the crook of the elbows uncomfortable",
+   "Shoulder or upper back problems that make the bar position painful",
+   "Anyone new to squatting should first learn the basic back or goblet squat"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety pins in a squat rack just below the bottom position and use them for every heavy set.",
+   "Start with an empty bar or light load to learn how the bar sits in the elbow crooks before adding weight.",
+   "Keep the chest up and the torso upright. Leaning forward shifts load onto the lower back.",
+   "Keep knees tracking over the toes and weight through the heels, and do not let the knees cave inward.",
+   "Do not go below the depth you can control. Stop the set if the lower back rounds."
+  ]
+ },
+ "progressions": [
+  "Heavier bar loads over the same rep ranges",
+  "Longer pause at the bottom of each rep",
+  "Pausing lower with a slower descent tempo"
+ ],
+ "regressions": [
+  "Goblet squat with a dumbbell or kettlebell held at the chest",
+  "Zercher squat with a light barbell or an empty bar",
+  "Box squat to a bench at a set depth"
+ ],
+ "alternatives": [
+  "Front squat",
+  "Goblet squat",
+  "Barbell back squat",
+  "Leg press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "legs",
+  "quads",
+  "glutes",
+  "core",
+  "barbell",
+  "strength",
+  "lower body",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

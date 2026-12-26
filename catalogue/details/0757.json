@@ -1,0 +1,190 @@
+{
+ "id": "0757",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_incline_bench_press_0757",
+ "name": "Smith incline bench press",
+ "aliases": [
+  "Incline Smith press",
+  "Smith machine incline press"
+ ],
+ "summary": "A pressing movement done on an incline bench with the bar guided by a Smith machine, training the upper chest, front shoulders and triceps.",
+ "description": "You lie on an incline bench under a Smith machine bar and press it up from the upper chest. The fixed bar path makes it easier to control than a free barbell, so it suits people learning the press or those who want a steady, supported upper chest exercise. Keep the load within control and stop short of failure if you are new to it.",
+ "instructions": [
+  "Set the bench to a 30 to 45 degree incline and position it under the Smith bar.",
+  "Sit on the bench with your back flat against the pad and your feet firmly on the floor.",
+  "Grip the bar with an overhand grip slightly wider than shoulder width.",
+  "Unrack the bar by rotating it, then hold it above your upper chest with arms extended.",
+  "Lower the bar slowly to the upper chest while keeping your elbows slightly tucked.",
+  "Pause briefly at the bottom, then press the bar back up until your arms are fully extended.",
+  "Rack the bar at the end of your set."
+ ],
+ "cues": [
+  "Keep your back and shoulder blades pressed into the bench",
+  "Lower the bar with control to the upper chest",
+  "Drive the bar up along the same path",
+  "Keep your elbows at roughly 45 degrees from your torso"
+ ],
+ "common_mistakes": [
+  "Bouncing the bar off the chest",
+  "Flaring the elbows out wide, stressing the shoulders",
+  "Lifting the hips or arching excessively off the bench",
+  "Setting the incline too steep, which shifts work to the front shoulders"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles, especially the upper part of the chest"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, bench press, light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest between sets change the energy cost. The guided bar path of the smith machine makes it slightly easier to control than a free barbell. Heavier sets with longer rests cost more per minute.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.19,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.327,
+   "per_minute": 5.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a current rotator cuff injury",
+   "Recent chest, shoulder or elbow surgery without medical clearance",
+   "Uncontrolled high blood pressure",
+   "Anyone who cannot safely get the bar on and off the hooks or set the bench"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below the bottom of the bar path before you load the bar.",
+   "Keep your back and head on the pad and your feet flat on the floor throughout.",
+   "Lower the bar under control to your upper chest, not to your neck or throat.",
+   "Do not bounce the bar off your chest or lock your elbows hard at the top.",
+   "Use a lighter load and a lower incline if your shoulders feel pinched or sore.",
+   "Stop and get advice if you feel chest, shoulder or arm pain that is not ordinary muscle fatigue."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping the same tempo and range",
+  "Add a 1 second pause at the chest before pressing",
+  "Move to an incline dumbbell bench press to train each arm on its own",
+  "Use a slightly steeper incline within the 30 to 45 degree range"
+ ],
+ "regressions": [
+  "Reduce the incline toward 15 to 30 degrees",
+  "Lower the load and focus on a smooth, controlled path",
+  "Use a chest press machine with a fixed path",
+  "Use incline push-ups on a raised surface"
+ ],
+ "alternatives": [
+  "Incline dumbbell bench press",
+  "Incline barbell bench press",
+  "Chest press machine",
+  "Incline push-up",
+  "Low cable incline press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "incline press",
+  "smith machine",
+  "triceps",
+  "shoulders",
+  "strength",
+  "beginner friendly"
+ ],
+ "source": "exercise-library"
+}

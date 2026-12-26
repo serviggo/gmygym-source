@@ -1,0 +1,183 @@
+{
+ "id": "1276",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_decline_one_arm_fly_1276",
+ "name": "Dumbbell decline one arm fly",
+ "aliases": [
+  "Single arm decline dumbbell fly",
+  "Decline dumbbell flye"
+ ],
+ "summary": "A one-arm isolation fly on a decline bench that stretches and works the chest one side at a time.",
+ "description": "Lie on a decline bench holding one dumbbell over the chest, then open the arm out to the side in a wide arc and bring it back up over the chest. The decline angle shifts the load toward the lower part of the pecs. It suits lifters who want to build chest width and control, though the stretch at the bottom should stay comfortable for the shoulder.",
+ "instructions": [
+  "Lie back on a decline bench with a dumbbell in one hand, resting it on your thigh.",
+  "Use your thigh to help lift the dumbbell up to shoulder width with your palm facing your torso.",
+  "Rotate your wrist so your palm faces forward.",
+  "Breathe in and slowly lower the dumbbell out to the side until you feel a stretch across your chest.",
+  "Breathe out and use your chest to bring the dumbbell back up over your chest to the start.",
+  "Repeat for the set, then switch arms."
+ ],
+ "cues": [
+  "Keep a slight bend in the elbow throughout",
+  "Move the arm in a wide arc, not a press",
+  "Stop the lowering where the stretch is comfortable"
+ ],
+ "common_mistakes": [
+  "Letting the elbow bend more and turning the lift into a press",
+  "Lowering too far and straining the shoulder",
+  "Rushing the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Lower part of the chest"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "decline bench"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "One light dumbbell, one arm at a time, so energy cost is low. A heavier load or slower lowering raises the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.512,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.295,
+   "per_minute": 4.66
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with a current or recent shoulder, rotator cuff or pectoral injury should ask a professional first.",
+   "Anyone with shoulder instability or pain during pressing or flying movements should avoid this exercise until cleared."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and a stable, locked decline bench.",
+   "Raise and lower the dumbbell with your thigh rather than swinging it up from the floor.",
+   "Keep a slight bend in the elbow and stop the lowering at a comfortable stretch, not at pain or a pinch at the front of the shoulder.",
+   "Do not let the dumbbell drop or sink quickly toward the bench."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same controlled tempo",
+  "Slower lowering with a one second pause at the stretched position",
+  "Decline cable one arm fly",
+  "Decline dumbbell fly with both arms, then move to one arm"
+ ],
+ "regressions": [
+  "Flat bench one arm dumbbell fly",
+  "Two arm decline dumbbell fly with light weights",
+  "Lower the decline angle to reduce the stretch"
+ ],
+ "alternatives": [
+  "Decline dumbbell press",
+  "Cable crossover",
+  "Pec deck fly",
+  "Flat dumbbell fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "lower chest",
+  "unilateral",
+  "fly",
+  "dumbbell",
+  "decline",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

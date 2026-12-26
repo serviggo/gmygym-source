@@ -1,0 +1,188 @@
+{
+ "id": "0520",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_alternating_press_0520",
+ "name": "Kettlebell alternating press",
+ "aliases": [
+  "Alternating kettlebell overhead press",
+  "Alternating KB press",
+  "Single arm alternating kettlebell press"
+ ],
+ "summary": "A standing overhead press where you press one kettlebell at a time from shoulder height, trains the shoulders and triceps while the core keeps the torso steady.",
+ "description": "You hold a kettlebell in each hand at shoulder height and press one overhead, then lower it and press the other. Working one arm at a time makes each side handle the load alone and asks the core to resist leaning. It suits anyone building shoulder and arm strength or preparing for heavier overhead pressing, once the basic press is comfortable.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a kettlebell in each hand at shoulder height, palms facing forward.",
+  "Brace your core and squeeze your glutes to keep your torso upright.",
+  "Press one kettlebell straight overhead until the arm is fully extended.",
+  "Lower that kettlebell under control back to shoulder height.",
+  "Press the other kettlebell overhead in the same way.",
+  "Keep alternating arms for the set, pausing briefly at shoulder height between reps."
+ ],
+ "cues": [
+  "Brace before you press",
+  "Press straight up, not forward",
+  "Keep the wrist stacked over the elbow",
+  "Lower with control"
+ ],
+ "common_mistakes": [
+  "Leaning back to get the weight up",
+  "Letting the wrist bend under the kettlebell",
+  "Letting the kettlebell drop instead of lowering it",
+  "Rushing the reps and losing core control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "triceps"
+  ],
+  "secondary": [
+   "upper_traps",
+   "serratus"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the shoulders",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "upper back and top of the shoulders",
+   "side ribs near the shoulder blade"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "small muscles around the shoulder joint",
+   "side of the waist"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, nautilus or universal-type), light or moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Each rep moves one bell, so counts are per arm. Energy cost rises with bell weight and with faster, heavier sets. Rest periods lower the average MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 12,
+   "travel_m": 0.712,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.523,
+   "per_minute": 7.13
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Uncontrolled high blood pressure",
+   "Pain when pressing overhead, until a professional has checked it",
+   "Recent wrist or elbow injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start each rep from shoulder height with the wrist straight and the bell over the forearm.",
+   "Do not arch the lower back to finish the press. Brace the core and keep the ribs down.",
+   "Lower the bell under control to shoulder height rather than letting it drop.",
+   "Choose a weight you can press for the full range with good form before going heavier.",
+   "Keep the bell path close to the body and avoid swinging it to make the rep easier."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebells with the same controlled tempo",
+  "Half kneeling alternating kettlebell press, which adds core demand",
+  "Alternating press with a short pause at the top of each rep"
+ ],
+ "regressions": [
+  "Lighter kettlebells with the same range of motion",
+  "Seated alternating kettlebell press with back support",
+  "Alternating dumbbell shoulder press with a neutral grip"
+ ],
+ "alternatives": [
+  "Alternating dumbbell shoulder press",
+  "Dumbbell shoulder press",
+  "Landmine press",
+  "Seated barbell overhead press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "shoulders",
+  "delts",
+  "triceps",
+  "overhead press",
+  "unilateral",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,187 @@
+{
+ "id": "0342",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_one_arm_press_v_2_0342",
+ "name": "Dumbbell lying one arm press v. 2",
+ "aliases": [
+  "One arm dumbbell bench press",
+  "Single arm lying dumbbell press"
+ ],
+ "summary": "A single-arm press done lying on a bench that trains the chest, with support from the triceps and front shoulder.",
+ "description": "You lie on a bench and press one dumbbell up from the side of your chest, working one side of the body at a time. It builds pressing strength and lets each side work on its own, which helps balance differences between the arms. It suits people who already know the basic bench press and want more control over the chest and triceps.",
+ "instructions": [
+  "Lie flat on a bench with your back supported and feet flat on the floor.",
+  "Hold a dumbbell in one hand with your palm facing your feet.",
+  "Press the dumbbell straight up over your chest with your elbow slightly bent.",
+  "Lower the dumbbell slowly towards the side of your chest, keeping your elbow close to your body.",
+  "Pause briefly at the bottom, then press back up to the start.",
+  "Complete the set on one arm, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep your shoulder blade pressed into the bench.",
+  "Lower under control, taking about three seconds.",
+  "Keep your elbow tucked in, not flared out wide.",
+  "Press the weight up over your chest, not over your face."
+ ],
+ "common_mistakes": [
+  "Letting the back arch or the hips lift off the bench.",
+  "Flaring the elbow out to the side, which strains the shoulder.",
+  "Dropping the dumbbell quickly instead of lowering it under control.",
+  "Using a weight that is too heavy and losing control of the path."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "front of the shoulder"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell, hand weights)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load is one dumbbell at a time, so energy cost per rep is modest. Heavier loads and short rest raise the cost toward the high MET. Rest periods between sets are not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.292,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.286,
+   "per_minute": 4.9
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff or shoulder injury",
+   "Recent elbow or wrist injury",
+   "Uncontrolled high blood pressure",
+   "Anyone with a history of shoulder instability should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the wrist stacked over the elbow and the forearm close to vertical at the top.",
+   "Lower the dumbbell under control and do not let it drop toward the chest.",
+   "Do not bounce the dumbbell off the chest.",
+   "Keep the feet flat and the back supported on the bench throughout.",
+   "Pick a weight you can control on every rep, since the free arm gives little help for balance.",
+   "Set the dumbbell down on the floor, not on your body, when finished."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping the same rep range",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the bottom",
+  "Switch to a two-arm lying dumbbell press"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Perform the movement as a one-arm dumbbell floor press",
+  "Use a two-arm dumbbell floor press to build control first"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Dumbbell floor press",
+  "Push-up",
+  "Cable chest press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "triceps",
+  "dumbbell",
+  "unilateral",
+  "bench press",
+  "pressing",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,173 @@
+{
+ "id": "0006",
+ "schema": "afitapp.movement/1",
+ "slug": "alternate_heel_touchers_0006",
+ "name": "Alternate heel touchers",
+ "aliases": [
+  "Alternating heel touches",
+  "Heel touches",
+  "Side crunch heel touches"
+ ],
+ "summary": "A lying side crunch where you lift the shoulders and reach each hand to the heel on the same side in turn, training the abs and obliques.",
+ "description": "You lie on your back and alternate crunching to each side to reach a hand toward the heel on that side. The movement works the front abdominal wall and the side waist muscles, and it is a simple bodyweight option for building trunk strength. It suits beginners and anyone building core control, as long as the neck and lower back stay comfortable.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Extend your arms out to the sides at shoulder height, parallel to the floor.",
+  "Brace your abs and lift your shoulders off the floor while reaching your right hand toward your right heel.",
+  "Lower back to the starting position with control.",
+  "Repeat on the left side, reaching your left hand toward your left heel.",
+  "Keep alternating sides for the set number of repetitions."
+ ],
+ "cues": [
+  "Lift with your abs, not your neck.",
+  "Keep your arms long and reach only as far as your shoulder blades allow.",
+  "Exhale as you crunch up.",
+  "Move slowly and keep the lower back in contact with the floor."
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands.",
+  "Rushing the reps and using momentum instead of the abs.",
+  "Letting the lower back arch off the floor on each rep.",
+  "Reaching far past the heel and losing shoulder control."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis",
+   "obliques"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "stomach muscles",
+   "side waist muscles"
+  ],
+  "secondary": [
+   "hip front muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal wall muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general (e.g., push ups, sit ups, pull ups, jumping jacks, lunges, calisthenics, rapid movement)",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Counted per single heel touch, so each side alternates. Body weight only; faster pace raises the cost, and holding a light plate on the chest adds a little more.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.326
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 16,
+  "reps_high": 30,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Neck pain or recent neck injury",
+   "Lower back pain or disc problems unless cleared by a professional",
+   "Recent abdominal or hernia surgery",
+   "Pregnancy, where abdominal work should be checked with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only the shoulders and upper back, not the whole torso, and keep the chin tucked slightly.",
+   "Do not pull on the neck with the hands behind the head; the arms stay out to the sides.",
+   "Keep the lower back in gentle contact with the floor and stop if it arches or pinches.",
+   "Move slowly and breathe out as you crunch; avoid bouncing."
+  ]
+ },
+ "progressions": [
+  "Hold a light plate or medicine ball on the chest while reaching",
+  "Slow the tempo to a 3-second lift and lower",
+  "Perform on a decline bench with light resistance",
+  "Add a pause at the top of each touch"
+ ],
+ "regressions": [
+  "Reduce the range and lift only the shoulder blades a few centimetres",
+  "Keep the hands on the floor and slide them toward the heels",
+  "Perform with feet flat and fewer reps per set",
+  "Rest the head on a folded towel to ease neck strain"
+ ],
+ "alternatives": [
+  "Dead bug",
+  "Side plank",
+  "Bicycle crunch",
+  "Standing cable oblique crunch",
+  "Russian twist"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "crunch",
+  "bodyweight",
+  "floor exercise",
+  "beginner",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

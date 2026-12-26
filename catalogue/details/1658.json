@@ -1,0 +1,201 @@
+{
+ "id": "1658",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lunge_with_bicep_curl_1658",
+ "name": "Dumbbell lunge with bicep curl",
+ "aliases": [
+  "Lunge with bicep curl",
+  "Walking lunge curl",
+  "Lunge and curl"
+ ],
+ "summary": "A lunge combined with a dumbbell curl that trains the legs and biceps together in one movement.",
+ "description": "You step forward into a lunge while curling a dumbbell in each hand, so the legs and arms work at the same time. It builds leg strength and elbow flexor strength together, and suits people who already lunge with control and want a time-efficient full-body set. Keep the load light at first, because balance and grip add demand.",
+ "instructions": [
+  "Stand tall with your feet hip-width apart and hold a dumbbell in each hand, arms straight at your sides, palms facing forward.",
+  "Step forward with your right foot and lower your body until both knees are bent to about 90 degrees, with your left knee hovering just above the floor.",
+  "As you lower into the lunge, curl both dumbbells up toward your shoulders while keeping your elbows close to your torso.",
+  "Pause briefly at the bottom, then press through your right heel to return to standing while lowering the dumbbells back to your sides.",
+  "Repeat the movement stepping forward with your left foot.",
+  "Continue alternating legs for the set."
+ ],
+ "cues": [
+  "Keep your front knee tracking over your middle toes",
+  "Pin your elbows to your ribs throughout the curl",
+  "Keep your torso upright and chest tall",
+  "Drive through the front heel to stand"
+ ],
+ "common_mistakes": [
+  "Letting the front knee cave inward",
+  "Swinging the torso or using momentum for the curls",
+  "Stepping too short so the front knee travels far past the toes",
+  "Losing balance because the load is too heavy"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus",
+   "biceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "adductors",
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "main buttock muscle",
+   "front upper arm muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "muscle under the biceps"
+  ],
+  "stabilizers": [
+   "outer hip muscle",
+   "inner thigh muscles",
+   "abdominal muscles",
+   "side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weight, vigorous effort",
+  "rep_seconds": 7.2,
+  "basis": "per_rep",
+  "notes": "One rep is one lunge with one curl on a single side. Cost rises with dumbbell load, faster pace and longer rest cuts. Lighter loads and slower tempo lower it.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.252,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.576,
+   "per_minute": 4.8
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Knee or hip pain or recent injury to either joint",
+   "Recent knee or hip surgery until cleared by a professional",
+   "Poor balance or dizziness when standing on one leg",
+   "Elbow or wrist tendon problems when curling loaded dumbbells"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the front knee tracking over the middle of the foot and do not let it collapse inward.",
+   "Keep the torso upright and the core braced throughout.",
+   "Step far enough that the front shin stays close to vertical at the bottom.",
+   "Use a weight you can control on the way down, and avoid swinging the dumbbells.",
+   "Hold onto something stable or use lighter weights if balance is shaky."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same rep range",
+  "Walking lunge with bicep curl",
+  "Reverse lunge with bicep curl",
+  "Deficit lunge with bicep curl standing on a low step",
+  "Lunge with bicep curl into an overhead press"
+ ],
+ "regressions": [
+  "Stationary split squat with bicep curl",
+  "Bodyweight lunge with bicep curl and light dumbbells",
+  "Split squat hold with dumbbells at the sides",
+  "Lunge with a chair or wall for balance"
+ ],
+ "alternatives": [
+  "Dumbbell walking lunge",
+  "Dumbbell split squat",
+  "Dumbbell hammer curl",
+  "Dumbbell reverse lunge"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lunge",
+  "bicep curl",
+  "dumbbell",
+  "legs",
+  "arms",
+  "unilateral",
+  "combination",
+  "quads",
+  "glutes",
+  "biceps"
+ ],
+ "source": "exercise-library"
+}

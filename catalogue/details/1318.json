@@ -1,0 +1,195 @@
+{
+ "id": "1318",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_incline_bench_row_1318",
+ "name": "Cable incline bench row",
+ "aliases": [
+  "Incline cable row",
+  "Chest supported cable row",
+  "Cable bench row"
+ ],
+ "summary": "A seated cable row performed on an incline bench, training the upper back while the bench supports the torso.",
+ "description": "You lie chest-down on a 45-degree incline bench and pull a cable handle toward your ribs, driving the movement with your shoulder blades and elbows. The bench takes load off your lower back, so the work stays in the upper back and arms. It suits people who want a controlled back exercise, or who struggle with bent-over rows because of lower back strain.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and attach a single handle to the low pulley of the cable machine.",
+  "Sit on the bench facing the cable machine with your feet flat on the floor and your knees slightly bent.",
+  "Grasp the handle with an overhand grip and extend your arms fully in front of you.",
+  "Keep your chest against the pad and your core braced, then pull the handle toward your chest by squeezing your shoulder blades back and bending your elbows.",
+  "Hold the squeeze briefly at the top of the movement.",
+  "Slowly extend your arms back to the starting position without letting the weight stack touch down.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lead with your elbows, not your hands.",
+  "Pull your shoulder blades together and down.",
+  "Keep your chest on the pad and avoid rocking.",
+  "Control the return for a full stretch."
+ ],
+ "common_mistakes": [
+  "Rocking the torso to swing the weight instead of pulling with the back.",
+  "Shrugging the shoulders up toward the ears.",
+  "Letting the weight stack crash at the start of each rep.",
+  "Using too much load, which shortens the range of motion."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "lats",
+   "lower_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the front of the upper arms",
+   "the broad muscles of the back",
+   "the lower part of the shoulder blade muscles"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint",
+   "the deep muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench",
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "resistance training, moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.375,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.345,
+   "per_minute": 6.1
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or a rotator cuff injury, until a physiotherapist or doctor has cleared it",
+   "Recent biceps tendon injury or elbow pain",
+   "Lower back problems that make a supported torso uncomfortable, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back flat and your chest against the pad, do not row with a rounded upper back",
+   "Pull with your back muscles, not by jerking the weight with your arms or swinging your torso",
+   "Do not let your shoulders shrug up toward your ears at the top",
+   "Lower the handle under control and do not let the stack slam",
+   "Choose a load you can control through the full range, and keep your neck relaxed and in line with your spine"
+  ]
+ },
+ "progressions": [
+  "Increase the cable load while keeping strict form",
+  "Add a one-second pause with the handle pulled to the chest",
+  "Switch to a single-arm version with a neutral grip handle",
+  "Use a slower lowering phase of three to four seconds"
+ ],
+ "regressions": [
+  "Reduce the cable load and focus on a full stretch at the start",
+  "Shorten the range slightly while keeping the back flat",
+  "Use a lighter bench angle with the torso more upright and supported"
+ ],
+ "alternatives": [
+  "Chest-supported dumbbell row",
+  "Seated cable row",
+  "Incline dumbbell row",
+  "Lat pulldown with a neutral grip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "cable",
+  "incline bench",
+  "rear delts",
+  "biceps",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "0340",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_hammer_press_0340",
+ "name": "Dumbbell lying hammer press",
+ "aliases": [
+  "Neutral grip dumbbell press",
+  "Dumbbell hammer press",
+  "Neutral grip dumbbell bench press"
+ ],
+ "summary": "A lying dumbbell press done with palms facing each other, which trains the chest and triceps with a shoulder-friendly grip.",
+ "description": "You lie on a flat bench and press a dumbbell in each hand straight up from the chest, with palms facing each other. The neutral grip often feels easier on the shoulders and elbows than a standard palms-forward press. It builds pressing strength and chest size and suits lifters who want a variation that is gentler on the shoulder joint.",
+ "instructions": [
+  "Lie flat on a bench with your feet planted on the floor and a dumbbell in each hand.",
+  "Hold the dumbbells over your chest with your arms straight and your palms facing each other.",
+  "Lower the dumbbells slowly toward the sides of your chest, keeping your elbows at about 90 degrees.",
+  "Pause briefly when the dumbbells are level with your chest.",
+  "Press the dumbbells back up in a smooth arc until your arms are fully extended.",
+  "Repeat for the desired number of repetitions, keeping the shoulder blades pulled back and down on the bench."
+ ],
+ "cues": [
+  "Keep the shoulder blades pulled back and down",
+  "Lower under control, around three seconds",
+  "Press the dumbbells up and slightly inward",
+  "Keep the wrists stacked over the elbows"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide to the sides",
+  "Bouncing the dumbbells off the chest",
+  "Lifting the hips or arching the lower back off the bench",
+  "Lowering the dumbbells so far that the shoulders roll forward or feel strained"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "shoulder cuff muscles",
+   "forearms"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), bench press, vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell load and slower lowering. Rest between sets is not counted in the per-rep estimate.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.347,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.335,
+   "per_minute": 5.74
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent pectoral or biceps tendon injury",
+   "Uncontrolled high blood pressure",
+   "Elbow pain when bending the arms under load"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with light dumbbells to learn the path and control.",
+   "Lower the dumbbells under control to the sides of the chest, keeping elbows near 90 degrees and not flaring them wide.",
+   "Do not bounce the dumbbells off the chest or let them drop.",
+   "Keep feet flat on the floor and the lower back gently in contact with the bench.",
+   "Stop if you feel sharp shoulder or elbow pain.",
+   "Use a stable bench and get the dumbbells into position with control before starting."
+  ]
+ },
+ "progressions": [
+  "Incline dumbbell hammer press",
+  "Heavier dumbbells with the same controlled tempo",
+  "Slower three-second lowering phase",
+  "Single-arm dumbbell hammer press"
+ ],
+ "regressions": [
+  "Dumbbell hammer press on the floor",
+  "Lighter dumbbells with a shorter range of motion",
+  "Seated dumbbell hammer press with back support"
+ ],
+ "alternatives": [
+  "Neutral-grip dumbbell bench press",
+  "Dumbbell floor press",
+  "Push-up",
+  "Close-grip barbell bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "triceps",
+  "hammer grip",
+  "dumbbell",
+  "bench press",
+  "shoulder friendly",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,179 @@
+{
+ "id": "0137",
+ "schema": "afitapp.movement/1",
+ "slug": "body_up_0137",
+ "name": "Body-up",
+ "aliases": [
+  "Bench dip",
+  "Triceps dip",
+  "Parallel bar dip",
+  "Press-up"
+ ],
+ "summary": "A bodyweight pressing movement where you lower and lift your body using your arms, mainly training the triceps.",
+ "description": "Body-up is a bodyweight exercise done with your hands on a raised surface behind you while your legs stay extended in front. You bend the elbows to lower your body until your upper arms are about parallel to the floor, then press through your palms to straighten your arms. It builds triceps strength and supports pressing strength for the chest and shoulders. It suits people who can already control their body weight through the arms, and it can be made easier by bending the knees or harder by raising the feet.",
+ "instructions": [
+  "Sit on the edge of a sturdy bench or place your hands on parallel bars with your palms down and fingers pointing forward.",
+  "Slide your hips off the surface and extend your legs out in front with your heels on the floor and your body straight.",
+  "Bend your elbows and lower your body, keeping your elbows close to your sides, until your upper arms are about parallel to the floor.",
+  "Pause briefly at the bottom while keeping your shoulders down and away from your ears.",
+  "Push through your palms to straighten your arms and lift your body back to the starting position.",
+  "Repeat for the target number of repetitions while keeping the movement controlled."
+ ],
+ "cues": [
+  "Keep your elbows pointing back, not flaring out to the sides",
+  "Keep your shoulders down and away from your ears",
+  "Keep your back close to the surface and your body straight",
+  "Push the floor away with your palms to finish the rep"
+ ],
+ "common_mistakes": [
+  "Letting the shoulders shrug up toward the ears",
+  "Lowering too far and straining the shoulder joint",
+  "Flaring the elbows wide instead of keeping them close",
+  "Bouncing out of the bottom instead of controlling the lift"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "triceps (back of the upper arm)"
+  ],
+  "secondary": [
+   "chest muscles",
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench",
+   "dip_bars"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, light or moderate intensity",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Body weight only. Energy cost rises with a lap load, slower lowering, or feet raised onto a second surface. Calories are roughly the same whether the bench is high or low, but a deeper range costs slightly more.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.233
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Elbow or wrist pain",
+   "Recent shoulder or elbow surgery",
+   "Ask a professional first if you have any shoulder or elbow condition"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a stable bench or sturdy surface that cannot slide or tip.",
+   "Keep elbows close to the body, not flaring wide, to protect the shoulders.",
+   "Lower only as far as you can control, stopping when upper arms are near parallel to the floor or sooner if shoulders pinch.",
+   "Keep hips close to the bench and do not let the shoulders drop forward.",
+   "Stop if you feel sharp pain in the elbows or wrists."
+  ]
+ },
+ "progressions": [
+  "Raise the feet onto a second bench or box to increase load",
+  "Place a weight plate or backpack on the lap",
+  "Slow the lowering phase to a 3 to 4 second descent",
+  "Move to parallel dip bars for a full dip"
+ ],
+ "regressions": [
+  "Bend the knees and keep feet flat on the floor to reduce load",
+  "Shorten the range by lowering only partway down",
+  "Use a lower bench or a stair step"
+ ],
+ "alternatives": [
+  "Triceps dip on dip bars",
+  "Close-grip push-up",
+  "Cable triceps pushdown",
+  "Overhead dumbbell triceps extension",
+  "Dumbbell skull crusher"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bench dip",
+  "bodyweight",
+  "calisthenics",
+  "upper arms",
+  "beginner",
+  "home"
+ ],
+ "source": "exercise-library"
+}

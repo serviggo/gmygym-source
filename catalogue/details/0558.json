@@ -1,0 +1,179 @@
+{
+ "id": "0558",
+ "schema": "afitapp.movement/1",
+ "slug": "kipping_muscle_up_0558",
+ "name": "Kipping muscle up",
+ "aliases": [
+  "Kip muscle-up",
+  "Kipping bar muscle-up"
+ ],
+ "summary": "A dynamic pull-up bar move that uses a kip to rise above the bar and press out, training the lats, arms and chest.",
+ "description": "The kipping muscle up starts from a hang and uses a swing of the legs and hips to build momentum. You pull the chest toward the bar, then turn over the top and press down into a dip. It suits people who already have strong pull-ups and good shoulder control, and it is an advanced skill that takes time to learn safely.",
+ "instructions": [
+  "Hang from a pull-up bar with an overhand grip, hands slightly wider than shoulder-width apart.",
+  "Brace the core and swing the body forward and back to build momentum.",
+  "As the swing carries you forward, pull the chest toward the bar using the lats and biceps.",
+  "Continue upward until the chest reaches the bar, then turn the wrists over and press down to straighten the arms into a dip.",
+  "Lower back to the hang under control by bending the arms.",
+  "Repeat for the set number of reps, resting fully between attempts."
+ ],
+ "cues": [
+  "Keep the arms close to the body during the pull",
+  "Swing from the hips and legs, not from the shoulders",
+  "Lead with the chest toward the bar",
+  "Lower slowly under control"
+ ],
+ "common_mistakes": [
+  "Shrugging the shoulders up at the top of the pull",
+  "Swinging too wildly and losing control of the body",
+  "Letting the elbows flare out wide during the pull",
+  "Dropping quickly back into the hang without control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "biceps",
+   "triceps",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "core"
+  ],
+  "stabilizers": [
+   "forearms",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back muscles that pull the body up",
+   "Upper arm front muscles that bend the elbows",
+   "Upper arm back muscles that straighten the elbows",
+   "Chest muscles that press down at the top"
+  ],
+  "secondary": [
+   "Front shoulder muscles",
+   "Core muscles of the abdomen and trunk"
+  ],
+  "stabilizers": [
+   "Forearm muscles that grip the bar",
+   "Small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the swing height and the number of attempts. Missed attempts and rest between reps add little work, so count completed reps only.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.686
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain, rotator cuff injury or shoulder instability",
+   "Elbow or wrist tendon problems",
+   "Beginners who cannot yet do strict pull-ups and bar dips with control",
+   "Anyone with a recent injury to the upper body or back"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build strict pull-ups and straight bar dips first; the kip only adds momentum to these skills.",
+   "Keep the swing controlled and do not force the transition over the bar.",
+   "Use an overhand grip with the bar firmly in the palms and check the bar and the wall or floor below are clear.",
+   "Stop if the shoulders or elbows hurt during the transition or the dip; sharp pain means stop."
+  ]
+ },
+ "progressions": [
+  "Strict bar muscle-up",
+  "Ring muscle-up",
+  "Weighted kipping muscle-up with a dip belt"
+ ],
+ "regressions": [
+  "Negative muscle-up, lowering slowly from the top",
+  "Banded muscle-up with a resistance band under the feet for assistance",
+  "Chest-to-bar kipping pull-up",
+  "Jumping pull-up with a controlled dip"
+ ],
+ "alternatives": [
+  "Chest-to-bar pull-up",
+  "Strict pull-up",
+  "Straight bar dip",
+  "Ring dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "muscle up",
+  "kipping",
+  "calisthenics",
+  "pull-up bar",
+  "lats",
+  "gymnastics",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

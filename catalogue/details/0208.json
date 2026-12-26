@@ -1,0 +1,188 @@
+{
+ "id": "0208",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_reverse_grip_straight_back_seated_high_row_0208",
+ "name": "Cable reverse-grip straight back seated high row",
+ "aliases": [
+  "Reverse-grip seated cable row",
+  "Underhand grip high cable row",
+  "Supinated grip seated cable row"
+ ],
+ "summary": "A seated cable row, pulled from a high pulley with an underhand grip, that trains the muscles of the upper back and lats.",
+ "description": "This is a vertical-cable seated row performed with a reverse (underhand) grip and a straight bar attachment, pulling the handle toward the torso while the back stays straight. It mainly works the lats and the muscles between the shoulder blades, with the biceps and forearms assisting. It suits anyone building back strength and posture, and the controlled pull is a good option for lifters who want a back-focused row with a steady load.",
+ "instructions": [
+  "Sit on the seat facing the cable machine with your feet flat on the floor and your knees slightly bent.",
+  "Grasp the straight bar attachment with an underhand grip, palms facing up, hands about shoulder-width apart.",
+  "Sit tall with your chest up and lean slightly forward from the hips, keeping your back straight.",
+  "Pull the bar toward your lower chest or upper abdomen by drawing your shoulder blades back and down.",
+  "Pause briefly when the bar reaches the torso and squeeze your back muscles.",
+  "Slowly return the bar to the starting position with control until your arms are extended, then repeat."
+ ],
+ "cues": [
+  "Pull the elbows back along the sides of the body",
+  "Keep the chest up and the spine long",
+  "Squeeze the shoulder blades together at the end of the pull",
+  "Let the shoulder blades move forward fully on the return"
+ ],
+ "common_mistakes": [
+  "Rocking the torso back and forth to move the weight",
+  "Shrugging the shoulders toward the ears during the pull",
+  "Rounding the lower back at the start of the movement",
+  "Letting the weight snap back without control on the return"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "rear_delts",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Lats (the broad muscles along the sides of the back)",
+   "Middle upper back muscles between the shoulder blades"
+  ],
+  "secondary": [
+   "Biceps (front of the upper arm)",
+   "Forearms",
+   "Brachialis (muscle under the biceps that bends the elbow)"
+  ],
+  "stabilizers": [
+   "Rear shoulder muscles",
+   "Muscles along the spine that keep the back upright"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost depends on the stack weight and tempo. Slower lowering and longer pauses add time and raise the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "lat_pulldown",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.071,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.234,
+   "per_minute": 4.13
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Anyone with a recent shoulder, rotator cuff or elbow injury should ask a professional first.",
+   "People with current lower back pain should check with a qualified professional before loading this movement."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back straight and avoid rounding the lower back.",
+   "Do not lean back or swing the torso to move the weight.",
+   "Control the cable on the way back so the shoulders do not pull forward.",
+   "Start with a light stack to learn the grip and the shoulder blade movement."
+  ]
+ },
+ "progressions": [
+  "Increase the stack weight in small steps while keeping strict form.",
+  "Use a slower lowering phase or a longer pause at the peak.",
+  "Move to single-arm cable rows for extra core and anti-rotation demand."
+ ],
+ "regressions": [
+  "Reduce the stack weight and focus on the shoulder blade squeeze.",
+  "Use a resistance band anchored at chest height instead of the cable."
+ ],
+ "alternatives": [
+  "Seated cable row with a neutral grip",
+  "Lat pulldown with an underhand grip",
+  "Single-arm dumbbell row",
+  "Chest-supported dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "row",
+  "cable",
+  "underhand grip",
+  "seated",
+  "pulling",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "0046",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_hack_squat_0046",
+ "name": "Barbell hack squat",
+ "aliases": [
+  "Barbell behind-the-legs squat",
+  "Hack squat with barbell"
+ ],
+ "summary": "A squat with the barbell held behind the thighs that mainly trains the quadriceps, with the glutes and hamstrings helping.",
+ "description": "The barbell hack squat is a squat where the bar rests against the back of the upper thighs, which shifts more of the load onto the front of the legs. It builds leg strength and muscle, especially in the quads, and suits lifters who want extra quad work with a more upright torso. Keep loads moderate at first and work within a comfortable range of motion.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and toes turned out slightly.",
+  "Hold the barbell behind your legs and rest it against the upper thighs.",
+  "Bend at the knees and hips to lower your body, keeping your back straight and chest up.",
+  "Lower until your thighs are parallel to the floor, or only as deep as you can control comfortably.",
+  "Pause briefly at the bottom.",
+  "Push through your heels to return to the starting position and repeat."
+ ],
+ "cues": [
+  "Keep your chest up and back flat",
+  "Drive through the whole foot, with weight over the heels and mid-foot",
+  "Keep the bar snug against the thighs",
+  "Control the descent"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back at the bottom",
+  "Letting the knees cave inward",
+  "Rising onto the toes",
+  "Dropping the hips too fast"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "vastus_lateralis",
+   "vastus_medialis"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "outer thigh muscle",
+   "inner thigh teardrop muscle"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "back of thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "stomach muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with barbell load and shorter rest. Light sets with long rests sit near the low end, heavy sets with short rests near the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.373,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.425,
+   "per_minute": 7.5
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Current knee, hip or lower back pain or injury, until cleared by a physiotherapist or doctor",
+   "Limited ankle mobility that stops the heels staying down, unless a heel lift is used",
+   "Recent surgery on the knee, hip or spine"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the bar at a height you can lift out without stepping back far, and keep it secure on the thighs.",
+   "Keep the heels down and the torso braced, and stop before the lower back rounds.",
+   "Lower only to a depth you can control, and use light weight while learning the bar position.",
+   "Use safety bars or a spotter when working heavy."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same depth and tempo",
+  "Add a one-second pause at the bottom",
+  "Slow the lowering phase to four or five seconds",
+  "Use a heel lift if ankle mobility limits depth"
+ ],
+ "regressions": [
+  "Bodyweight hack squat holding a light plate against the thighs",
+  "Goblet squat with a dumbbell or kettlebell held at the chest",
+  "Box squat to a bench at a comfortable depth"
+ ],
+ "alternatives": [
+  "Hack squat machine",
+  "Goblet squat",
+  "Front squat",
+  "Leg press",
+  "Barbell back squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "legs",
+  "barbell",
+  "strength",
+  "hack squat",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

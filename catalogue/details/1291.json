@@ -1,0 +1,193 @@
+{
+ "id": "1291",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_pullover_on_exercise_ball_1291",
+ "name": "Dumbbell one arm pullover on exercise ball",
+ "aliases": [
+  "One arm dumbbell pullover on stability ball",
+  "Stability ball dumbbell pullover"
+ ],
+ "summary": "A one-arm dumbbell pullover performed with the upper back supported on a stability ball, which stretches and works the chest and lats while the core stays braced.",
+ "description": "You lie with your upper back resting on an exercise ball and your hips lifted, holding one dumbbell straight above your chest. You lower the weight in an arc behind your head with a nearly straight arm, then pull it back over your chest. It suits lifters who want to stretch and load the chest and lats through a long range of motion, and it builds core stability as the ball moves under you. Start light, since the unstable support makes the weight feel heavier.",
+ "instructions": [
+  "Sit with the exercise ball behind you, then walk your feet forward and roll back until your upper back rests on the ball with your hips lower than your shoulders.",
+  "Lift your hips so your body forms a straight line from knees to shoulders, with feet flat on the floor and knees bent.",
+  "Hold one dumbbell in both hands above your chest with your arms straight, then switch to one arm holding the weight.",
+  "Keep the working arm straight and lower the dumbbell in an arc behind your head until you feel a stretch in your chest and lats.",
+  "Pause briefly at the bottom without letting your hips sag.",
+  "Pull the dumbbell back over your chest to the starting position, then complete the set and switch arms."
+ ],
+ "cues": [
+  "Keep a slight bend in the elbow and hold it there.",
+  "Think of pulling the weight with your chest and lats, not your arms.",
+  "Keep your hips level and your core tight throughout.",
+  "Move slowly and let the ball stay still under your upper back."
+ ],
+ "common_mistakes": [
+  "Sitting on the ball instead of resting the upper back on it, which changes the stretch and loads the lower back.",
+  "Letting the hips drop or the body twist as the arm moves overhead.",
+  "Bending the elbow too much so the triceps take over.",
+  "Lowering the weight too far and forcing the shoulder into a painful stretch."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "serratus"
+  ],
+  "stabilizers": [
+   "abs",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back muscles along the sides"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "muscles along the ribs"
+  ],
+  "stabilizers": [
+   "abs",
+   "shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "back",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, hand weights, or Nautilus-type)",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "A light dumbbell keeps the cost near the low end. Balancing on the ball and a slow lowering tempo raise it slightly. Rest between sets lowers the average.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.448,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.33,
+   "per_minute": 4.4
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or recent shoulder surgery; ask a physiotherapist first",
+   "Neck or cervical spine problems",
+   "Lower back pain or disc problems",
+   "Poor balance or any history of falls from a ball or bench",
+   "Pregnancy in later stages, when lying on the back is unsafe"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light dumbbell and add weight only when the form stays steady.",
+   "Keep your hips level and your body supported by the ball; do not let the ball roll under you.",
+   "Lower the weight only as far as you can keep your ribs down and your lower back neutral.",
+   "Keep the arm straight but not locked, and control the weight on the way down.",
+   "Stop if you feel sharp pain in the shoulder or neck, or numbness or tingling in the arm.",
+   "Use a firm, correctly sized ball and check that it is stable before starting."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping the same controlled tempo.",
+  "Slow the lowering phase to 4 to 5 seconds.",
+  "Move to a flat bench with the upper back supported for a more stable version under heavier load.",
+  "Use two dumbbells held together for a heavier total load, once the single-arm version is controlled."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a light resistance band.",
+  "Perform the movement lying on a flat bench, which is more stable than the ball.",
+  "Lower the weight only partway through the range while the shoulder is still comfortable."
+ ],
+ "alternatives": [
+  "Dumbbell pullover on a flat bench",
+  "Cable straight arm pulldown",
+  "Lat pulldown with a straight arm focus",
+  "Bent over dumbbell pullover with light weight"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dumbbell pullover",
+  "stability ball",
+  "chest",
+  "lats",
+  "core",
+  "upper body",
+  "single arm",
+  "pullover"
+ ],
+ "source": "exercise-library"
+}

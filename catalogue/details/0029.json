@@ -1,0 +1,200 @@
+{
+ "id": "0029",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_clean_grip_front_squat_0029",
+ "name": "Barbell clean-grip front squat",
+ "aliases": [
+  "front squat",
+  "clean grip front squat",
+  "barbell front squat"
+ ],
+ "summary": "A squat with the barbell racked across the front of the shoulders, which trains the quads and glutes while keeping the torso upright.",
+ "description": "The bar sits on the front of the shoulders with a clean grip, and you squat down and stand back up. The upright torso shifts more load onto the quads than a back squat does, and it demands good mobility and core bracing. It suits lifters who want strong, upright squat mechanics, though anyone with wrist or shoulder mobility limits should use straps or a lighter load.",
+ "instructions": [
+  "Set the bar in a rack at about mid-chest height, step under it, and rest it on the front of your shoulders with a clean grip.",
+  "Lift your elbows high so they point forward and the bar stays on your shoulders, then step back and set your feet about shoulder-width apart.",
+  "Brace your core and take a breath, keeping your chest up and your torso as upright as you can.",
+  "Bend your knees and hips to lower straight down until your thighs are at or near parallel to the floor, or as low as you can keep a neutral back.",
+  "Pause briefly at the bottom, then drive through your whole foot, especially the heels, to stand back up.",
+  "Complete the set, then step forward and rack the bar carefully."
+ ],
+ "cues": [
+  "Elbows up and forward",
+  "Chest tall throughout",
+  "Sit straight down between your heels",
+  "Drive the floor away"
+ ],
+ "common_mistakes": [
+  "Elbows dropping so the bar rolls forward",
+  "Torso leaning forward and the chest collapsing",
+  "Heels lifting off the floor",
+  "Knees caving inward on the way up",
+  "Rushing the descent without bracing"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "upper_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "main buttock muscle"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "inner thigh muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "stomach muscles",
+   "upper back and neck muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load, rest between sets and the number of sets change the total cost. Heavier sets with longer rest raise the total energy used per session.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.502,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.502,
+   "per_minute": 8.37
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "wrists"
+  ],
+  "contraindications": [
+   "Limited wrist, elbow or shoulder mobility that prevents holding the bar in a clean grip without pain",
+   "Current knee, hip or lower back injury until cleared by a professional",
+   "Recent shoulder or elbow surgery or injury",
+   "Anyone new to squatting should first learn bodyweight and goblet squats with a coach"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety bars or rack pins just below the bottom of the squat when working near your limit.",
+   "Keep the bar resting on the front of the shoulders and keep elbows high throughout.",
+   "Keep the chest up and the spine neutral. Stop the set if the lower back rounds.",
+   "Keep the knees tracking over the toes and do not let them cave inward.",
+   "Keep the whole foot, especially the heels, planted on the floor.",
+   "Lower to a depth you can control. Do not bounce out of the bottom.",
+   "Re-rack the bar carefully and never rush a set when fatigued."
+  ]
+ },
+ "progressions": [
+  "Add a pause of 2 to 3 seconds at the bottom",
+  "Slower lowering tempo such as 4 seconds down",
+  "Increase load gradually over weeks",
+  "Front squat with a box to set a consistent depth"
+ ],
+ "regressions": [
+  "Goblet squat holding a dumbbell or kettlebell at the chest",
+  "Front squat to a box at a light load",
+  "Front squat with a lighter bar and shorter range of motion",
+  "Front squat with arms crossed over the chest if the clean grip is uncomfortable"
+ ],
+ "alternatives": [
+  "Barbell back squat",
+  "Goblet squat",
+  "Safety bar squat",
+  "Leg press",
+  "Hack squat",
+  "Bulgarian split squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "legs",
+  "quads",
+  "glutes",
+  "barbell",
+  "strength",
+  "front squat",
+  "clean grip",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

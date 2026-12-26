@@ -1,0 +1,150 @@
+{
+ "id": "1387",
+ "schema": "afitapp.movement/1",
+ "slug": "one_leg_floor_calf_raise_1387",
+ "name": "One leg floor calf raise",
+ "aliases": [
+  "single leg calf raise",
+  "single leg standing calf raise",
+  "one leg calf raise"
+ ],
+ "summary": "A single-leg standing heel raise done on the floor, using a wall for balance, that trains the calf muscles and ankle stability.",
+ "description": "You stand on one foot and rise up onto the ball of that foot, then lower slowly. Holding a wall keeps you steady so the calf can do the work. It suits anyone building calf strength and balance, and it is a useful step up from two-leg calf raises.",
+ "instructions": [
+  "Stand with your feet hip-width apart and place your hands on a wall or sturdy object for balance.",
+  "Lift one foot off the ground and balance on the other foot.",
+  "Slowly raise your heel off the ground, lifting your body up onto the ball of your foot.",
+  "Pause for a moment at the top, then slowly lower your heel back down to the starting position.",
+  "Repeat for the desired number of repetitions, then switch legs and repeat."
+ ],
+ "cues": [],
+ "common_mistakes": [],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "tibialis_anterior"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calf muscles"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "front of the shin"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the energy cost rises with a dumbbell or weight vest, a deeper stretch on a step edge, or slower tempo. Rest between sets adds little.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury, or any ankle instability, until cleared by a physiotherapist or doctor",
+   "Pain in the Achilles tendon or behind the ankle during or after raises"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a light hand on the wall for balance only, not to push your weight through it.",
+   "Raise and lower slowly, keeping the ankle steady and the knee soft rather than locked.",
+   "Stop if you feel sharp pain in the calf or heel; mild muscle burn is expected.",
+   "Do the same reps on both legs, since one side is often weaker."
+  ]
+ },
+ "progressions": [
+  "Raise the heel from the edge of a step so it can drop below the level of the foot for a full stretch",
+  "Hold a dumbbell in the free hand or wear a weight vest",
+  "Add a longer pause at the top, or a slower lowering phase of 4 to 5 seconds",
+  "Perform the raise on a single leg with no wall support"
+ ],
+ "regressions": [
+  "Do the two-leg standing calf raise with both hands on the wall",
+  "Hold a chair or wall firmly with both hands while raising and lowering slowly",
+  "Use a shorter range of motion, raising only partway"
+ ],
+ "alternatives": [
+  "calf raise on a standing calf machine",
+  "seated calf raise",
+  "two leg standing calf raise on a step"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "single leg",
+  "ankle stability",
+  "bodyweight",
+  "beginner",
+  "home"
+ ],
+ "source": "exercise-library"
+}

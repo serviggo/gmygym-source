@@ -1,0 +1,171 @@
+{
+ "id": "1423",
+ "schema": "afitapp.movement/1",
+ "slug": "reverse_hyper_on_flat_bench_1423",
+ "name": "Reverse hyper on flat bench",
+ "aliases": [
+  "Bench reverse hyper",
+  "Prone leg raise on bench",
+  "Bench hip extension"
+ ],
+ "summary": "A bodyweight hip extension done lying face down over the end of a flat bench, training the glutes and lower back.",
+ "description": "You lie face down on a flat bench with your hips at the edge and your legs hanging off, then raise straight legs behind you using your glutes and lower back. It builds glute and posterior chain strength and suits people who want a controlled hip extension without loading the spine. Start with light control and avoid swinging the legs.",
+ "instructions": [
+  "Lie face down on a flat bench with your hips at the edge and your legs hanging off the back.",
+  "Hold the sides of the bench with your hands for stability.",
+  "Keep your legs straight and raise them toward the ceiling by squeezing your glutes and lower back.",
+  "Pause briefly at the top, where your legs are in line with or only slightly above your body.",
+  "Lower your legs slowly back to the starting position without letting them swing.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lead with the glutes, not the lower back.",
+  "Keep the legs straight and the movement controlled.",
+  "Stop the lift when the legs are in line with the body."
+ ],
+ "common_mistakes": [
+  "Swinging the legs up with momentum instead of controlled effort.",
+  "Lifting the legs far above the body and arching the lower back.",
+  "Letting the hips slide off the edge of the bench or twisting the torso."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "spinal_erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Big muscles of the buttocks"
+  ],
+  "secondary": [
+   "Back of the thighs",
+   "Lower back"
+  ],
+  "stabilizers": [
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Body weight only. Adding ankle weights raises the cost. Slower lowering and pauses at the top raise the effort per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or injury",
+   "Disc problems or sciatica",
+   "Recent hamstring or hip injury",
+   "Pregnancy or late pregnancy without medical advice",
+   "Anyone who finds the movement painful in the lower back should ask a physiotherapist or doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips at the very edge of the bench and hold the bench firmly with both hands.",
+   "Lift only to the point where the body is in a straight line or slightly above. Do not arch the lower back to force the legs higher.",
+   "Move with control. Do not swing the legs or use momentum.",
+   "Keep the neck relaxed and look down at the bench, not up.",
+   "Stop if you feel sharp or pinching pain in the lower back."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights",
+  "Slow the lowering phase and add a short pause at the top",
+  "Single leg reverse hyper",
+  "Reverse hyper on a machine with added load"
+ ],
+ "regressions": [
+  "Glute bridge on the floor",
+  "Prone hip extension on the floor with a small range",
+  "Reverse hyper with the bench lowered to a smaller range of motion"
+ ],
+ "alternatives": [
+  "Glute bridge",
+  "Hip thrust",
+  "Back extension",
+  "Cable pull through",
+  "Prone hip extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "lower back",
+  "hamstrings",
+  "posterior chain",
+  "bench",
+  "body weight",
+  "hip extension",
+  "reverse hyper"
+ ],
+ "source": "exercise-library"
+}

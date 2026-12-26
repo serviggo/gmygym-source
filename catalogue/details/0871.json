@@ -1,0 +1,166 @@
+{
+ "id": "0871",
+ "schema": "afitapp.movement/1",
+ "slug": "tuck_crunch_0871",
+ "name": "Tuck crunch",
+ "aliases": [
+  "Knee tuck crunch"
+ ],
+ "summary": "A floor crunch where the knees are drawn toward the chest as the upper body curls up, training the abs.",
+ "description": "Lie on your back, then curl your shoulders off the floor while bringing your knees toward your chest. It builds abdominal strength and control of spinal flexion, and it suits beginners and intermediate trainees who want a basic core exercise. Keep the movement slow and controlled, and stop if the lower back strains.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Place your hands lightly behind your head with your elbows pointing out to the sides.",
+  "Brace your abs and lift your shoulder blades off the floor while drawing your knees toward your chest.",
+  "Pause briefly at the top with your abs tight.",
+  "Slowly lower your shoulder blades and extend your legs back to the starting position.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Curl the ribcage toward the hips, not just the head toward the knees.",
+  "Keep the neck relaxed and let the abs do the lifting.",
+  "Exhale as you curl up and lower with control."
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands.",
+  "Rocking the body up with momentum instead of using the abs.",
+  "Letting the lower back arch hard off the floor on the way down.",
+  "Lifting the feet or pushing through the heels to speed up the rep."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Abdominal muscles (six-pack muscle)",
+   "Front wall of the stomach muscle"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "Deep core muscle wrapping the waist",
+   "Side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so load is the trunk and legs. Faster reps or holding weight on the chest raise the cost somewhat.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Recent abdominal or hernia surgery, or an abdominal hernia, until cleared by a doctor",
+   "Current lower back or disc pain, unless a physiotherapist has approved it",
+   "Neck problems, as the hands behind the head can pull on the neck",
+   "Late pregnancy or diastasis recti, where a professional should advise on abdominal work"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back in contact with the floor if it lifts, and shorten the range instead.",
+   "Do not pull on the head or neck with the hands; let the abs lift the upper body.",
+   "Breathe out as you curl up and in as you lower.",
+   "Keep the feet flat and the movement slow; avoid swinging the legs or using momentum."
+  ]
+ },
+ "progressions": [
+  "Weighted tuck crunch holding a light plate or dumbbell on the chest",
+  "Decline crunch on a bench with the knees bent",
+  "Cable crunch kneeling at a cable machine"
+ ],
+ "regressions": [
+  "Crunch with hands resting on the thighs instead of behind the head",
+  "Heel slide crunch with a shorter range",
+  "Crunch with the feet on a raised surface to reduce the effort"
+ ],
+ "alternatives": [
+  "Reverse crunch",
+  "Dead bug",
+  "Bicycle crunch",
+  "Cable crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "crunch",
+  "bodyweight",
+  "beginner",
+  "floor exercise",
+  "hip flexors"
+ ],
+ "source": "exercise-library"
+}

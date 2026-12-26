@@ -1,0 +1,182 @@
+{
+ "id": "0070",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_preacher_curl_0070",
+ "name": "Barbell preacher curl",
+ "aliases": [
+  "preacher curl",
+  "Scott curl",
+  "barbell Scott curl"
+ ],
+ "summary": "A seated elbow-flexion curl with the upper arms supported on a pad, which isolates the biceps.",
+ "description": "You sit at a preacher bench with your upper arms resting on the angled pad and curl a barbell up toward your shoulders. The pad fixes the upper arms in place, so the elbow joint does most of the work and the biceps carry the load with little help from the shoulders or back. It suits anyone building arm size and strength, and it is a useful way to load the biceps through a controlled range.",
+ "instructions": [
+  "Sit on a preacher bench with your chest against the pad and your upper arms resting flat on it.",
+  "Grasp the barbell with an underhand grip, slightly wider than shoulder-width apart, with arms fully extended.",
+  "Keeping your upper arms on the pad, exhale and curl the barbell up toward your shoulders.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Inhale and lower the barbell slowly until your arms are nearly straight.",
+  "Repeat for the planned number of repetitions, then return the barbell to the rack."
+ ],
+ "cues": [
+  "Keep your upper arms glued to the pad.",
+  "Lower the bar slowly, taking about three seconds.",
+  "Squeeze the biceps at the top without swinging.",
+  "Keep your wrists straight and your grip firm."
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the pad to swing the weight up.",
+  "Lowering the bar too fast or letting it drop at the bottom.",
+  "Stopping short of full extension at the bottom of each rep.",
+  "Using a load so heavy that the lower back or shoulders take over."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the front muscle of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis under the biceps",
+   "the brachioradialis in the forearm",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the muscles that flex the wrist and fingers"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal weight machine, or Nautilus)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Cost rises with barbell load and with a slower lowering phase. Rest between sets does not add to the per-rep count.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.235,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.347,
+   "per_minute": 5.48
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a past distal biceps tendon injury or tear, who should check with a professional first",
+   "Anyone with current elbow or wrist pain",
+   "Anyone recovering from a recent biceps or elbow injury, who should get clearance before loading the arm"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms pinned to the pad and do not swing or lift with the back to move the weight.",
+   "Lower the bar under control. Dropping it or fully straightening the elbows under load strains the biceps tendon and elbow.",
+   "Stop the set short of full extension at the bottom if you feel elbow discomfort.",
+   "Use a lighter load or an EZ bar if the wrists feel strained with the straight bar.",
+   "Set the bench height so you can reach the bar without leaning forward off the pad."
+  ]
+ },
+ "progressions": [
+  "Increase the barbell load in small steps while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Switch to single-arm dumbbell preacher curls"
+ ],
+ "regressions": [
+  "Dumbbell preacher curl with lighter weight",
+  "Use an EZ bar in place of the straight barbell to ease the wrists",
+  "Reduce the range of motion and stop short of full extension"
+ ],
+ "alternatives": [
+  "Incline dumbbell curl",
+  "EZ bar curl",
+  "Cable curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "preacher curl",
+  "arms",
+  "isolation",
+  "barbell",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,180 @@
+{
+ "id": "0670",
+ "schema": "afitapp.movement/1",
+ "slug": "rear_pull_up_0670",
+ "name": "Rear pull-up",
+ "aliases": [
+  "Behind-the-neck pull-up",
+  "Behind-the-neck chin-up"
+ ],
+ "summary": "A pull-up done with the bar lowered behind the head, pulling it toward the upper back, which mainly trains the lats.",
+ "description": "You hang from a bar with a wide overhand grip and pull your body up until the bar reaches the back of your neck and upper back. It works the lats and upper back, but it puts the shoulders in a deep, stressful position, so many coaches avoid it. Only use it if you have good shoulder mobility and pain-free shoulders, and keep the range controlled.",
+ "instructions": [
+  "Grip the bar overhand, a little wider than shoulder-width.",
+  "Hang with arms straight and the body held steady, without swinging.",
+  "Pull the elbows down and back to lift the body, bringing the bar toward the back of the neck without forcing the shoulders past a comfortable range.",
+  "Pause briefly when the bar is at its highest comfortable point.",
+  "Lower slowly under control until the arms are fully extended.",
+  "Repeat for the planned number of reps."
+ ],
+ "cues": [
+  "Pull the elbows down and back",
+  "Keep the ribs down and the chest tall",
+  "Stop at a range your shoulders can handle",
+  "Lower slowly for the full count"
+ ],
+ "common_mistakes": [
+  "Forcing the bar down behind the neck past comfortable shoulder range",
+  "Swinging or kicking to create momentum",
+  "Shrugging the shoulders up toward the ears at the bottom",
+  "Dropping quickly on the way down instead of lowering under control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "teres_major",
+   "rear_delts",
+   "rhomboids",
+   "biceps"
+  ],
+  "stabilizers": [
+   "forearms",
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles of the back, under the armpits"
+  ],
+  "secondary": [
+   "The round muscle on the shoulder blade",
+   "The muscles at the back of the shoulder",
+   "The muscles between the shoulder blades",
+   "The front of the upper arm"
+  ],
+  "stabilizers": [
+   "The muscles of the forearm",
+   "The small muscles around the shoulder joint",
+   "The deep muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so load is body weight. Pulling behind the neck asks more of the shoulders and needs more control than a standard pull-up, so effort per rep is higher at the same pace. Rest between sets changes the total.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "neck"
+  ],
+  "contraindications": [
+   "Shoulder pain, impingement or rotator cuff injury",
+   "Recent shoulder, elbow or neck surgery or injury",
+   "Limited shoulder mobility, especially rotation of the arms overhead",
+   "Neck problems or pain on neck flexion",
+   "Beginners without solid standard pull-up strength"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pulling behind the neck places the shoulders in a vulnerable position; keep the range small and controlled, and stop at the first sign of pain.",
+   "Do not bounce or swing; use a slow lowering phase.",
+   "Keep the neck neutral and avoid craning forward to reach the bar.",
+   "Build up with standard pull-ups and confirm shoulder mobility before trying this version.",
+   "Stop if you feel sharp or pinching pain in the front or top of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Weighted rear pull-up using a dip belt",
+  "Slower tempo with a longer pause at the top",
+  "Single-arm assisted rear pull-up"
+ ],
+ "regressions": [
+  "Band-assisted rear pull-up with a resistance band",
+  "Assisted rear pull-up on an assisted machine",
+  "Negative rear pull-up, lowering slowly from the top"
+ ],
+ "alternatives": [
+  "Wide-grip pull-up",
+  "Chin-up",
+  "Lat pulldown to the front of the chest",
+  "Straight-arm pulldown"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "pull-up",
+  "bodyweight",
+  "calisthenics",
+  "upper back",
+  "advanced",
+  "shoulders"
+ ],
+ "source": "exercise-library"
+}

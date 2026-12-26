@@ -1,0 +1,173 @@
+{
+ "id": "0310",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_front_raise_0310",
+ "name": "Dumbbell front raise",
+ "aliases": [
+  "Standing dumbbell front raise",
+  "Front dumbbell raise"
+ ],
+ "summary": "A standing shoulder exercise where you raise dumbbells in front of you to shoulder height, mainly training the front of the shoulders.",
+ "description": "The front raise lifts a dumbbell in each hand forward and up until the arms reach shoulder height, with the elbows kept nearly straight. It isolates the front deltoids and is often used to build shoulder strength and definition. It suits lifters who want targeted shoulder work, and beginners can use light weights to learn the movement before adding load.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a dumbbell in each hand with your palms facing your thighs.",
+  "Keep your arms straight and brace your core.",
+  "Exhale and raise both dumbbells in front of you until they reach shoulder height.",
+  "Pause briefly at the top without leaning back.",
+  "Inhale and slowly lower the dumbbells to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lead with the thumbs or knuckles, not the elbows",
+  "Keep the chest up and the ribs down",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the body or leaning back to lift the weight",
+  "Raising the arms above shoulder height",
+  "Bending the elbows so the arms turn into a press",
+  "Using weights too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles"
+  ],
+  "secondary": [
+   "biceps at the front of the upper arm",
+   "upper traps at the top of the shoulders"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles around the shoulder joint",
+   "core muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the energy cost low. Heavier weights or longer rest between sets raise the total only slightly.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.687,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.376,
+   "per_minute": 6.63
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury: check with a physiotherapist first",
+   "Recent shoulder surgery: check with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light weights and keep the torso still rather than swinging the body to get the weights up",
+   "Stop at shoulder height; lifting higher pushes the shoulder into a cramped position",
+   "Keep a slight bend in the elbows to protect the joints"
+  ]
+ },
+ "progressions": [
+  "Alternating dumbbell front raise",
+  "Heavier dumbbell front raise",
+  "Weight plate front raise"
+ ],
+ "regressions": [
+  "Seated dumbbell front raise",
+  "Front raise with light dumbbells or no weight"
+ ],
+ "alternatives": [
+  "Cable front raise",
+  "Barbell front raise",
+  "Dumbbell lateral raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "front delts",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "raise"
+ ],
+ "source": "exercise-library"
+}

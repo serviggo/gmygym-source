@@ -1,0 +1,180 @@
+{
+ "id": "0464",
+ "schema": "afitapp.movement/1",
+ "slug": "front_plank_with_twist_0464",
+ "name": "Front plank with twist",
+ "aliases": [
+  "Plank with trunk twist",
+  "Plank twist",
+  "Rotational plank"
+ ],
+ "summary": "A front plank where you rotate the torso to reach one arm toward the ceiling, training the trunk's anti-movement and rotation muscles.",
+ "description": "You hold a high plank and rotate your upper body to one side, lifting the arm on that side toward the ceiling before returning to the plank and repeating on the other side. It builds control of the midsection while the trunk turns and the hips stay still, which helps with everyday twisting and bracing. It suits people who can already hold a solid plank and want to add rotation, and it can be scaled by slowing the twist or shortening the range.",
+ "instructions": [
+  "Set your hands directly under your shoulders in a high plank with your body in a straight line from head to heels.",
+  "Brace your core and squeeze your glutes to hold a stable position.",
+  "Rotate your torso to one side and lift the arm on that side toward the ceiling.",
+  "Keep your hips and legs still while you twist.",
+  "Pause briefly, then return to the starting plank.",
+  "Repeat the twist on the other side.",
+  "Alternate sides for the set."
+ ],
+ "cues": [
+  "Keep hips level, not rocking",
+  "Turn from the ribs, not the lower back",
+  "Breathe slowly through the set",
+  "Move the arm only as far as the hips stay still"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or rise during the twist",
+  "Twisting through the lower back instead of the torso",
+  "Holding the breath and losing bracing",
+  "Rushing the reps and using momentum"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse",
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "shoulders",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "glutes",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side belly muscles",
+   "the six-pack muscles"
+  ],
+  "secondary": [
+   "the shoulder muscles",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep core",
+   "the buttock muscles",
+   "the deepest belly wrap muscle"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 4,
+  "basis": "per_minute",
+  "notes": "Counted by time under tension. Energy cost rises with a faster twist tempo and with longer holds. Body weight is the only load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 45,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder injury or pain when bearing weight through the arms",
+   "Wrist pain or wrist injury",
+   "Recent low back injury or pain",
+   "Pregnancy or abdominal surgery, ask a doctor or physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips level and do not let them sag or rise while you twist.",
+   "Rotate from the upper back and ribs, not by swinging the hips.",
+   "Keep the neck in line with the spine and look at the floor.",
+   "Stop if you feel sharp pain in the lower back or shoulders.",
+   "Breathe steadily during the hold and do not hold your breath."
+  ]
+ },
+ "progressions": [
+  "Front plank with a slow hip rotation",
+  "Front plank with twist on sliders",
+  "Front plank with reach on a stability ball",
+  "Front plank with a longer hold and slower twist"
+ ],
+ "regressions": [
+  "Front plank on the knees with twist",
+  "Incline front plank with hands on a bench",
+  "Front plank on forearms with a short hold and no twist"
+ ],
+ "alternatives": [
+  "Front plank",
+  "Side plank with reach",
+  "Pallof press on cable machine",
+  "Dead bug",
+  "Bird dog"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "obliques",
+  "plank",
+  "isometric",
+  "anti-rotation",
+  "bodyweight",
+  "abs"
+ ],
+ "source": "exercise-library"
+}

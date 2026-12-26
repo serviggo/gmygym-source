@@ -1,0 +1,172 @@
+{
+ "id": "1468",
+ "schema": "afitapp.movement/1",
+ "slug": "crab_twist_toe_touch_1468",
+ "name": "Crab twist toe touch",
+ "aliases": [
+  "Crab toe touch",
+  "Reverse crab twist toe touch"
+ ],
+ "summary": "A floor movement where you hold a crab position and twist to touch the opposite foot, training the obliques and abs with shoulder and hip work.",
+ "description": "You start seated on the floor, lift your hips into a crab position supported by your hands and feet, then extend one leg and reach the opposite hand toward the foot. It builds trunk rotation and anti-rotation control while the arms and shoulders hold the body up. It suits people who want a bodyweight core and shoulder challenge, though those with wrist or shoulder pain should go slowly or skip it.",
+ "instructions": [
+  "Sit on the floor with knees bent and feet flat, then place your hands behind you with fingers pointing toward your feet.",
+  "Press through your hands and feet to lift your hips off the floor so your body forms a straight line.",
+  "Extend one leg straight out in front of you.",
+  "Reach your opposite hand toward the toes of the extended foot, twisting your trunk as you go.",
+  "Return to the crab position with control.",
+  "Repeat on the other side.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Keep your hips high and level",
+  "Reach with the twist from your ribs, not just the arm",
+  "Move slowly and keep the hold steady"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag toward the floor",
+  "Rushing the reach and losing balance",
+  "Locking the elbows or pushing through painful wrists"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse",
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "rectus_abdominis",
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "triceps",
+   "delts",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The side abdominal muscles that twist the trunk"
+  ],
+  "secondary": [
+   "The front abdominal wall and the muscles at the front of the hip"
+  ],
+  "stabilizers": [
+   "The back of the upper arm, the shoulder muscles and the buttocks, which hold the body up"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "arms",
+  "shoulders",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 6,
+  "basis": "per_rep",
+  "notes": "Counted per reach, so each side is one rep. Energy cost rises with faster tempo and more reps. No external load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.465
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 16,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Wrist or shoulder pain or injury, since the hands and arms bear body weight in a reversed position",
+   "Recent lower back injury or pain",
+   "Anyone who finds the crab position uncomfortable or who cannot hold it with control should ask a physiotherapist or coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips lifted and the body in a straight line from shoulders to knees, without sagging or dropping the hips",
+   "Reach only as far as you can control, and do not twist the spine quickly or with a jerk",
+   "Keep the fingers pointing towards the feet and the wrists stacked under the shoulders to reduce wrist strain",
+   "Stop if you feel sharp pain in the wrists, shoulders, or lower back"
+  ]
+ },
+ "progressions": [
+  "Slow the tempo and hold the reach for one to two seconds",
+  "Add a light weight plate or medicine ball on the hips or belly for extra load",
+  "Perform the reach with a short pause at the top of each rep"
+ ],
+ "regressions": [
+  "Keep one foot flat on the floor and reach with only the hand",
+  "Lower the hips slightly so the body is closer to the floor",
+  "Do the movement seated with the hands on the floor beside the hips"
+ ],
+ "alternatives": [
+  "bicycle crunch",
+  "side plank with reach-under",
+  "russian twist",
+  "dead bug",
+  "cable woodchop"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "obliques",
+  "abs",
+  "bodyweight",
+  "calisthenics",
+  "crab position",
+  "rotation",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,189 @@
+{
+ "id": "0547",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_seesaw_press_0547",
+ "name": "Kettlebell seesaw press",
+ "aliases": [
+  "Alternating kettlebell press",
+  "Seesaw kettlebell press"
+ ],
+ "summary": "A standing alternating overhead press with two kettlebells that trains the shoulders and triceps while the core resists side bending and rotation.",
+ "description": "You press one kettlebell overhead while the other is lowered to shoulder height, then switch sides in a rhythmic seesaw pattern. It builds shoulder and triceps strength and endurance and challenges the core to keep the torso upright. It suits people who already control a single-arm or two-arm overhead press with light to moderate kettlebells.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and hold a kettlebell in each hand at shoulder height, palms facing forward.",
+  "Brace your core and squeeze your glutes to keep the torso tall.",
+  "Press the right kettlebell overhead until the arm is straight while the left stays at shoulder height.",
+  "Lower the right kettlebell back to shoulder height as you press the left kettlebell overhead.",
+  "Keep alternating sides in a steady rhythm for the set.",
+  "Lower both kettlebells to shoulder height and set them down under control."
+ ],
+ "cues": [
+  "Keep the ribs down and do not lean away from the pressing arm.",
+  "Move the kettlebells in a smooth, steady rhythm rather than rushing.",
+  "Press the kettlebell in a straight line over the shoulder."
+ ],
+ "common_mistakes": [
+  "Leaning the torso to one side to get the kettlebell up.",
+  "Letting the lowering kettlebell drop instead of controlling it back to shoulder height.",
+  "Using weights too heavy, which forces arching in the lower back."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts",
+   "triceps"
+  ],
+  "secondary": [
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "core",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the shoulders",
+   "side of the shoulders",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "upper chest"
+  ],
+  "stabilizers": [
+   "deep abdominal muscles",
+   "side abdominal muscles",
+   "rotator cuff muscles around the shoulder"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weights, vigorous effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Count each press of one bell as one rep. Energy cost rises with kettlebell weight, speed and the number of reps; a lighter bell at a controlled pace sits near the low end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 12,
+   "travel_m": 0.486,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.371,
+   "per_minute": 6.95
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder impingement, rotator cuff injury or recent shoulder surgery; ask a physiotherapist or doctor first",
+   "Recent elbow or wrist injury",
+   "Uncontrolled high blood pressure",
+   "Unable to press a single bell overhead with good control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light pair of bells and only increase weight once every rep is smooth and controlled.",
+   "Keep ribs down and avoid arching the lower back as the bell goes overhead.",
+   "Keep wrists straight and stacked over the forearm, with the bell path close to the head.",
+   "Lower each bell under control to shoulder height rather than letting it drop onto the shoulder.",
+   "Stop the set if you feel sharp shoulder pain or your form breaks down."
+  ]
+ },
+ "progressions": [
+  "Use heavier kettlebells while keeping strict form",
+  "Slow the lowering phase to a 3 second count",
+  "Perform the press from a half kneeling position to add core demand",
+  "Pause for one second at the top of each press"
+ ],
+ "regressions": [
+  "Use lighter kettlebells or dumbbells",
+  "Perform the press seated on a bench with back support",
+  "Press one bell at a time with the other arm resting at the shoulder"
+ ],
+ "alternatives": [
+  "Dumbbell alternating overhead press",
+  "Single arm kettlebell press",
+  "Seated dumbbell shoulder press",
+  "Landmine press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "shoulders",
+  "delts",
+  "triceps",
+  "alternating press",
+  "overhead press",
+  "seesaw",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

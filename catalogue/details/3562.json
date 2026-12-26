@@ -1,0 +1,193 @@
+{
+ "id": "3562",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_glute_bridge_two_legs_on_bench_male_3562",
+ "name": "Barbell glute bridge two legs on bench",
+ "aliases": [
+  "barbell hip thrust",
+  "bench hip thrust",
+  "barbell glute bridge"
+ ],
+ "summary": "A hip extension where you drive a barbell upward from a bench-supported position to train the glutes.",
+ "description": "You sit on the floor with your upper back against a bench, a barbell across your hips, and both feet flat on the ground. You press through your heels to lift the hips until the body forms a straight line from knees to shoulders, then lower under control. It is a strong option for building glute strength and size, with the hamstrings and core assisting. Beginners should start light to learn the position before adding load.",
+ "instructions": [
+  "Sit on the floor with your upper back resting against the edge of a bench.",
+  "Roll the barbell over your hips, padded if needed, and hold it with both hands.",
+  "Plant both feet flat on the floor, about hip-width apart, with knees bent.",
+  "Brace your core and press through your heels to lift the hips until the body forms a straight line from knees to shoulders.",
+  "Pause briefly at the top while squeezing the glutes.",
+  "Lower the hips under control back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Drive through the heels",
+  "Squeeze the glutes at the top",
+  "Keep the ribs down and avoid overarching the lower back",
+  "Keep chin tucked and gaze forward"
+ ],
+ "common_mistakes": [
+  "Overextending the lower back at the top instead of stopping at hip extension",
+  "Pushing through the toes rather than the heels",
+  "Letting the bar roll off the hips or sliding the bench",
+  "Dropping the hips quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The large buttock muscle that extends the hip"
+  ],
+  "secondary": [
+   "The back of the thigh muscles that help extend the hip and bend the knee"
+  ],
+  "stabilizers": [
+   "The deep abdominal muscles and lower back muscles that keep the trunk steady"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": [
+   "padding for the hips"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, bench), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the hips and with shorter rest. Light loads sit nearer the low MET value, heavy sets nearer the high one.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.438,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.457,
+   "per_minute": 8.06
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent hip, hamstring or lower back injury until cleared by a professional",
+   "Late pregnancy, ask a doctor before loading the hips with a barbell",
+   "Anyone with uncontrolled high blood pressure should avoid heavy loading"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a bar pad so the bar does not dig into the hip bones.",
+   "Keep the bar centred over the hips and roll it on and off the bench with care.",
+   "Drive through the heels and stop the lift when the hips are level with the torso; do not arch the lower back to force extra height.",
+   "Keep the upper back on the bench edge and the feet planted, and make sure the bench does not slide.",
+   "Start with light weight to learn the bar path before adding load."
+  ]
+ },
+ "progressions": [
+  "Single-leg barbell glute bridge",
+  "Longer pause at the top of each rep",
+  "Heavier load with the same rep range",
+  "Raised feet on a low platform for a bigger range"
+ ],
+ "regressions": [
+  "Bodyweight glute bridge on the floor",
+  "Dumbbell glute bridge with the weight across the hips",
+  "Glute bridge with a resistance band above the knees"
+ ],
+ "alternatives": [
+  "Barbell hip thrust",
+  "Dumbbell glute bridge",
+  "Single-leg glute bridge",
+  "Romanian deadlift",
+  "Cable pull-through"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "glutes",
+  "hamstrings",
+  "hips",
+  "bridge",
+  "barbell",
+  "bench",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

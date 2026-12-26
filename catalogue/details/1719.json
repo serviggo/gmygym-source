@@ -1,0 +1,196 @@
+{
+ "id": "1719",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_incline_close_grip_bench_press_1719",
+ "name": "Barbell incline close grip bench press",
+ "aliases": [
+  "Close grip incline bench press",
+  "Incline close grip barbell press",
+  "Incline close grip bench press"
+ ],
+ "summary": "A pressing movement on an inclined bench with a narrow grip that mainly works the triceps, with the upper chest and front shoulders assisting.",
+ "description": "The barbell is lowered to the upper chest on an incline bench, then pressed back up with a grip slightly narrower than shoulder width. The narrow grip shifts more of the work onto the triceps, while the incline keeps more load on the upper chest than a flat bench would. It suits lifters who want extra triceps and upper chest work and who can already handle a barbell press safely.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees inside a squat rack with the safety pins set just below chest height.",
+  "Lie back on the bench with your eyes under the bar and your feet flat on the floor.",
+  "Grip the barbell slightly narrower than shoulder width with your hands.",
+  "Unrack the bar and hold it straight above your upper chest with your arms fully extended.",
+  "Lower the bar slowly to the upper chest while keeping your elbows tucked close to your sides.",
+  "Pause briefly when the bar touches your chest.",
+  "Press the bar back up until your arms are fully extended, then rack it safely."
+ ],
+ "cues": [
+  "Keep elbows tucked, not flared out to the sides",
+  "Lower the bar with control to the upper chest",
+  "Drive the bar up by straightening the elbows",
+  "Keep your wrists stacked straight over your elbows"
+ ],
+ "common_mistakes": [
+  "Gripping too narrow, which strains the wrists and elbows",
+  "Flaring the elbows wide, which shifts load to the shoulders",
+  "Bouncing the bar off the chest instead of pausing",
+  "Letting the hips lift off the bench during the press",
+  "Using a bench angle so steep that the press becomes mostly a shoulder press"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "upper_chest",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "forearms",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the upper part of the chest",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the forearms",
+   "the rotator cuff muscles around the shoulder"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench",
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell curl, bench press), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load lifted and with longer rest periods between sets. Heavier sets at low reps are mostly anaerobic, so calorie counts from this estimate are rough.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.646,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.572,
+   "per_minute": 9.54
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Elbow or wrist pain, especially tendinitis",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone new to barbell pressing should learn with a light load first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use safety pins or bars set just below chest height, or have a spotter, whenever the load is heavy enough that you could not finish a rep alone.",
+   "Keep wrists stacked over the elbows and forearms vertical, so the bar does not bend the wrists back under load.",
+   "Lower the bar under control to the lower chest and do not bounce it off the chest.",
+   "Keep the elbows tucked and avoid flaring them out wide, which strains the shoulders.",
+   "Lock out the elbows gently at the top without snapping or hyperextending them.",
+   "Set the incline at a moderate angle (around 30 to 45 degrees), since steeper angles put more load on the shoulders.",
+   "Keep your feet flat and your back in a stable position on the bench throughout the set."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping clean form",
+  "Add a 1 to 2 second pause on the chest before each press",
+  "Slow the lowering phase to 4 seconds",
+  "Use a heavier load for fewer reps (4 to 6) once technique is solid"
+ ],
+ "regressions": [
+  "Dumbbell close grip incline press",
+  "Smith machine close grip incline press",
+  "Machine chest press with a narrow grip",
+  "Close grip push-up on the floor"
+ ],
+ "alternatives": [
+  "Close grip bench press (flat)",
+  "Lying triceps extension (skull crusher)",
+  "Triceps pushdown on a cable machine",
+  "Dips on dip bars with an upright torso"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "upper chest",
+  "compound press",
+  "barbell",
+  "strength",
+  "incline",
+  "close grip",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

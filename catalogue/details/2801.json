@@ -1,0 +1,170 @@
+{
+ "id": "2801",
+ "schema": "afitapp.movement/1",
+ "slug": "twisted_leg_raise_female_2801",
+ "name": "Twisted leg raise (female)",
+ "aliases": [
+  "Twisted lying leg raise",
+  "Lying leg raise with hip twist"
+ ],
+ "summary": "A lying leg raise where the hips twist from side to side, training the abs and obliques through trunk flexion and rotation.",
+ "description": "Lie on your back and lift your bent legs toward your chest while rotating your hips so each knee travels toward the opposite shoulder. Alternate sides with control. It builds trunk strength and rotational control and suits people who already manage basic leg raises without strain in the lower back.",
+ "instructions": [
+  "1. Lie flat on your back on a mat with your legs extended and your arms by your sides.",
+  "2. Bend your knees and lift your legs off the floor toward your chest.",
+  "3. As the legs rise, twist your hips to one side, bringing that knee toward the opposite shoulder.",
+  "4. Pause briefly at the top while keeping your upper back on the floor.",
+  "5. Slowly lower your legs and hips back to the starting position.",
+  "6. Repeat the movement twisting to the other side.",
+  "7. Continue alternating sides for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep your lower back gently pressed into the floor",
+  "Lift with your abs, not by swinging your legs",
+  "Rotate from the hips and ribs together",
+  "Lower slowly, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Letting the lower back arch off the floor",
+  "Swinging the legs up with momentum",
+  "Twisting so far that the hips or lower back strain",
+  "Holding the breath through the whole set"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles (obliques)",
+   "the front abdominal muscles (abs)"
+  ],
+  "secondary": [
+   "the hip flexor muscles at the front of the hips",
+   "the deep hip flexor muscle (iliopsoas)"
+  ],
+  "stabilizers": [
+   "the deep corset-like abdominal muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate, general",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Body weight only. Each rep is one leg raise with a twist, counted per side, and effort rises with slower lowering and longer sets.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.326
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems",
+   "Abdominal or inguinal hernia",
+   "Recent hip flexor or abdominal strain or surgery",
+   "Pregnancy without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Press the lower back gently into the floor and keep it there, stopping the leg lift before the back arches.",
+   "Lift and lower the legs under control, never swinging or dropping them.",
+   "Keep the twist moderate so the knees travel only as far as the hips allow.",
+   "Stop if you feel sharp pain in the lower back, hip or groin."
+  ]
+ },
+ "progressions": [
+  "Hanging leg raise with a hip twist",
+  "Slower lowering with a longer pause at the top",
+  "Ankle weights or a weight vest for added load"
+ ],
+ "regressions": [
+  "Bent-knee twisting raise with a shorter range",
+  "Lower the legs only as far as you can keep the back flat",
+  "Alternate single-leg lifts with the other leg on the floor"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Russian twist",
+  "Bicycle crunch",
+  "Reverse crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "calisthenics",
+  "body weight",
+  "floor",
+  "hip flexors"
+ ],
+ "source": "exercise-library"
+}

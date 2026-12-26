@@ -1,0 +1,188 @@
+{
+ "id": "1751",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_pin_presses_1751",
+ "name": "Barbell pin presses",
+ "aliases": [
+  "pin press",
+  "rack pin press",
+  "dead stop pin press"
+ ],
+ "summary": "A press started from a dead stop on pins in a power rack that trains the triceps and chest.",
+ "description": "You lift a barbell from pins set at chest height, lower it to the chest with the elbows tucked, pause, and press it back to full arm extension. Starting from a dead stop removes the leg drive and stretch of a bench press, so the work falls mainly on the triceps and chest. It suits lifters who want to build pressing strength and lockout without the bounce of a full bench press.",
+ "instructions": [
+  "Set the pins in a power rack at about chest height and load the barbell.",
+  "Stand facing the bar with your feet shoulder-width apart, directly under it.",
+  "Grip the bar with an overhand grip slightly wider than shoulder width.",
+  "Unrack the bar and hold it over your chest with your arms fully extended.",
+  "Lower the bar to your chest while keeping your elbows tucked close to your body.",
+  "Pause briefly when the bar touches your chest.",
+  "Press the bar back up until your arms are fully extended.",
+  "Repeat for the set, then return the bar to the pins."
+ ],
+ "cues": [
+  "Tuck the elbows toward the ribs",
+  "Brace the core before you unrack",
+  "Press the bar in a straight line over the chest",
+  "Keep the wrists stacked over the elbows"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows wide, which loads the shoulders",
+  "Bouncing the bar off the chest",
+  "Setting the pins too high or low so the unrack is awkward",
+  "Letting the hips lift or the lower back arch excessively"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)",
+   "the chest (pecs)"
+  ],
+  "secondary": [
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the core muscles around the midsection"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 5,
+  "met_high": 6.5,
+  "compendium_activity": "Weight lifting, free weight, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Heavier loads and full rest between sets raise the cost per minute only slightly; the count is driven by reps done. Lighter loads at a faster pace fall toward the low end.",
+  "met_base": 5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.325,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.506,
+   "per_minute": 8.92
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Elbow tendinopathy or triceps tendon injury",
+   "Recent chest or shoulder surgery",
+   "Anyone who cannot press the bar safely from a dead stop without a spotter"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety pins just below chest height so the bar can be dropped onto them if you fail the press.",
+   "Lower under control to the chest and pause briefly; do not bounce the bar off your chest.",
+   "Keep wrists stacked over the elbows and the bar path over the mid chest.",
+   "Lift the bar off the pins with a clean, level start and rack it straight back after the set.",
+   "Use lighter loads when learning the path, and never train to failure without a spotter or safety pins in place."
+  ]
+ },
+ "progressions": [
+  "Increase load while keeping five to eight clean reps",
+  "Add a longer pause at the chest",
+  "Use a slightly narrower grip to shift more load onto the triceps",
+  "Add a mini band around the bar for accommodating resistance"
+ ],
+ "regressions": [
+  "Dumbbell floor press",
+  "Smith machine press with a lighter load",
+  "Barbell press from pins with a lighter weight and fewer reps"
+ ],
+ "alternatives": [
+  "Close grip bench press",
+  "Dips",
+  "Triceps pushdown",
+  "Overhead triceps extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "chest",
+  "barbell",
+  "power rack",
+  "pin press",
+  "pressing",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,187 @@
+{
+ "id": "0808",
+ "schema": "afitapp.movement/1",
+ "slug": "suspended_row_0808",
+ "name": "Suspended row",
+ "aliases": [
+  "TRX row",
+  "Suspension trainer row",
+  "Inverted row"
+ ],
+ "summary": "A bodyweight pulling exercise done on suspension straps, where you lean back and draw your chest to the handles to train the upper back and biceps.",
+ "description": "You hang from suspension handles, keep your body straight and pull your chest toward your hands. The more upright you stand, the harder the set, so the lean controls the load. It suits people building pulling strength before pull-ups, or anyone who wants a back exercise without a machine.",
+ "instructions": [
+  "Anchor the suspension trainer at about waist to chest height and check the straps are secure.",
+  "Stand facing the anchor with your feet shoulder-width apart and your arms straight.",
+  "Hold the handles with an overhand grip, palms facing each other.",
+  "Lean back until your arms are straight and your body forms a straight line from head to heels.",
+  "Pull your chest toward the handles, squeezing your shoulder blades together.",
+  "Pause briefly at the top, then slowly lower yourself back to the start.",
+  "Repeat for the set, then release the handles and step back under the anchor."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels.",
+  "Drive your elbows back and down toward your hips.",
+  "Squeeze your shoulder blades together at the top.",
+  "Lower slowly and keep your arms in control."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or the lower back arch.",
+  "Shrugging the shoulders up toward the ears.",
+  "Pulling the head forward instead of moving the chest to the handles.",
+  "Leaning so far back that the set becomes too hard to control."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the upper back",
+   "the muscles between the shoulder blades",
+   "the middle of the upper back"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the back of the shoulder"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "suspension_trainer"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "overhead anchor point such as a beam, door frame or wall mount"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight is the load. A more horizontal body angle makes it harder, and the energy cost rises with it. Slow lowering and pauses add time and cost per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury until cleared by a professional",
+   "Rotator cuff problems or shoulder pain when reaching overhead",
+   "Acute or recent lower back injury",
+   "Anyone unable to hold a straight plank-like body position"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check that the anchor point and suspension trainer are secure before every set.",
+   "Keep the body in one straight line from head to heels. Do not let the hips sag or pike.",
+   "Keep the heels on the ground and the feet planted; do not swing or kick.",
+   "Lower under control and avoid letting the shoulders shrug up toward the ears.",
+   "Lean back only as far as you can keep the body straight, and stop if the lower back arches."
+  ]
+ },
+ "progressions": [
+  "Lower the body angle so the body is more horizontal",
+  "Add a longer pause at the top of each rep",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Move to a single-arm suspended row",
+  "Raise the feet onto a plyo box to make the body more horizontal"
+ ],
+ "regressions": [
+  "Stand more upright so the body angle is steeper",
+  "Bend the knees slightly to shorten the lever",
+  "Use a shorter range of motion while building control",
+  "Hold the handles higher on the anchor to reduce the load"
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "Dumbbell row",
+  "Lat pulldown",
+  "Inverted row on a barbell in a squat rack",
+  "Chest-supported row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "biceps",
+  "rowing",
+  "bodyweight",
+  "suspension",
+  "calisthenics",
+  "pulling"
+ ],
+ "source": "exercise-library"
+}

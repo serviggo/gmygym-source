@@ -1,0 +1,192 @@
+{
+ "id": "0405",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_shoulder_press_0405",
+ "name": "Dumbbell seated shoulder press",
+ "aliases": [
+  "Seated dumbbell overhead press",
+  "Seated dumbbell shoulder press",
+  "Seated DB shoulder press"
+ ],
+ "summary": "A seated pressing movement that drives two dumbbells from shoulder height to overhead, training the shoulders and triceps.",
+ "description": "You sit on a bench with back support and press a dumbbell in each hand from shoulder height to full arm extension overhead. It builds the shoulder muscles and the triceps and is a common choice for developing upper body pressing strength. The back support keeps the torso steady so the load goes into the shoulders and arms.",
+ "instructions": [
+  "Sit on a bench with your back supported and set your feet flat on the floor.",
+  "Hold a dumbbell in each hand and rest them on your thighs.",
+  "Raise the dumbbells to shoulder height with your palms facing forward.",
+  "Press the dumbbells upward until your arms are fully extended overhead.",
+  "Pause briefly at the top.",
+  "Slowly lower the dumbbells back to shoulder height.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your back against the pad",
+  "Press in a smooth arc, bringing the dumbbells slightly together at the top",
+  "Brace your core and keep your ribs down",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Arching the lower back away from the bench to push the weight up",
+  "Letting the elbows flare too wide or drop below shoulder height at the bottom",
+  "Locking out with a jerk rather than pressing smoothly",
+  "Rushing the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front and side shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "upper back muscles"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles around the shoulder"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Heavier dumbbells, longer rest and slower lowering raise the cost. Light weights with quick reps lower it toward the low end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.464,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.356,
+   "per_minute": 6.28
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a rotator cuff injury, unless cleared by a professional",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone with neck or shoulder pain when pressing overhead should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back flat against the support and do not arch the lower back to lift the weight.",
+   "Do not lock the elbows hard at the top; stop just short of full lockout.",
+   "Lower the dumbbells slowly to shoulder height rather than letting them drop.",
+   "Keep the wrists stacked over the elbows and the palms facing forward at the start.",
+   "Use a weight you can press with control; if the bench is unstable, move to a sturdier one before adding load.",
+   "Stop if you feel sharp pain in the shoulder or neck."
+  ]
+ },
+ "progressions": [
+  "Standing dumbbell overhead press",
+  "Arnold press",
+  "Single-arm dumbbell seated press",
+  "Heavier dumbbells with fewer reps",
+  "Seated press with a pause at the bottom"
+ ],
+ "regressions": [
+  "Seated press with lighter dumbbells",
+  "Seated press with a shorter range of motion",
+  "Half-kneeling landmine press",
+  "Seated press with the back supported at a steeper angle"
+ ],
+ "alternatives": [
+  "Seated barbell overhead press",
+  "Seated shoulder press machine",
+  "Arnold press",
+  "Landmine press",
+  "Standing dumbbell overhead press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "triceps",
+  "dumbbell",
+  "bench",
+  "overhead press",
+  "strength",
+  "seated"
+ ],
+ "source": "exercise-library"
+}

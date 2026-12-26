@@ -1,0 +1,165 @@
+{
+ "id": "0274",
+ "schema": "afitapp.movement/1",
+ "slug": "crunch_floor_0274",
+ "name": "Crunch floor",
+ "aliases": [
+  "Floor crunch",
+  "Abdominal crunch",
+  "Ab crunch"
+ ],
+ "summary": "A short-range floor exercise that curls the upper torso toward the hips to train the upper abdominals.",
+ "description": "The crunch is a basic bodyweight abdominal exercise done lying on the floor. You curl the shoulders off the ground by flexing the spine, which mainly works the rectus abdominis. It suits beginners and anyone building core strength, and it needs no equipment beyond an optional mat.",
+ "instructions": [
+  "Lie flat on your back on the floor or a mat with your knees bent and feet flat on the ground.",
+  "Place your hands lightly behind your head or across your chest, with your elbows pointing outwards.",
+  "Brace your abs and lift your shoulder blades off the ground by curling your upper back towards your knees.",
+  "Pause briefly at the top while keeping your lower back in contact with the floor.",
+  "Lower your shoulders slowly back down to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Think of bringing the ribs toward the hips, not lifting the head toward the ceiling.",
+  "Keep the neck relaxed and the chin slightly tucked.",
+  "Exhale as you curl up and lower with control."
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands, which strains the neck.",
+  "Lifting too far off the floor and turning the movement into a sit-up.",
+  "Rushing the reps and relying on momentum instead of the abs."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the upper stomach muscles"
+  ],
+  "secondary": [
+   "the muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "the deep muscle wrapping the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so energy cost rises slightly with a weight plate held on the chest, a slower tempo or shorter rest. Count reps, not minutes.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent abdominal or hernia surgery, or an abdominal hernia, until cleared by a doctor",
+   "Neck or lower back pain, or a history of disc problems, ask a professional first",
+   "Pregnancy or diastasis recti, ask a professional first for a suitable core program"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not pull on the head or neck with the hands. Keep the hands light beside the head or across the chest.",
+   "Lift only the shoulders off the floor, not the whole back, and keep the chin slightly tucked.",
+   "Breathe out as you curl up and in as you lower slowly.",
+   "Keep the feet flat and the lower back gently in contact with the floor."
+  ]
+ },
+ "progressions": [
+  "Crunch holding a weight plate or dumbbell on the chest",
+  "Decline crunch on a decline bench",
+  "Cable crunch kneeling at a cable machine",
+  "Crunch with a slow three-second lowering and a pause at the top"
+ ],
+ "regressions": [
+  "Crunch with the hands crossed on the chest",
+  "Half crunch with a shorter range of motion",
+  "Crunch with the feet on a chair or stability ball for support"
+ ],
+ "alternatives": [
+  "Reverse crunch",
+  "Dead bug",
+  "Bicycle crunch",
+  "Plank"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "crunch",
+  "upper abs",
+  "bodyweight",
+  "beginner",
+  "floor exercise",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

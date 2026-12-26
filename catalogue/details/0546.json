@@ -1,0 +1,189 @@
+{
+ "id": "0546",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_seated_press_0546",
+ "name": "Kettlebell seated press",
+ "aliases": [
+  "Seated kettlebell overhead press",
+  "Seated kettlebell shoulder press"
+ ],
+ "summary": "A seated overhead press using a kettlebell in each hand that builds the shoulders and triceps.",
+ "description": "You sit on a bench and press a kettlebell in each hand from shoulder height up overhead. Sitting removes leg drive, so the shoulders and triceps do most of the work. It suits lifters who want to build pressing strength and shoulder stability with controlled, balanced loading.",
+ "instructions": [
+  "Sit on a bench with your back upright and feet flat on the floor.",
+  "Hold a kettlebell in each hand at shoulder height with palms facing forward.",
+  "Brace your core and press both kettlebells straight overhead until your arms are fully extended.",
+  "Lower the kettlebells under control back to shoulder height.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your ribs down and back against the bench",
+  "Press in a straight line over your shoulders",
+  "Lower slowly for about three seconds"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to push the weights up",
+  "Letting the elbows flare too wide",
+  "Using momentum instead of controlled reps"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "anterior_deltoid"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff",
+   "traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper chest"
+  ],
+  "stabilizers": [
+   "core",
+   "shoulder rotator cuff",
+   "upper back and trap muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with kettlebell weight and rest is short. Using two bells raises the load over a single bell. Counting by reps is the best fit for this strength work.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 12,
+   "travel_m": 0.416,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.365,
+   "per_minute": 6.44
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone with a history of shoulder instability should ask a physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Sit upright with your back fully supported against a bench set close to vertical.",
+   "Keep wrists straight and stacked over the elbows so the bells do not tilt.",
+   "Do not arch the lower back to push the bells up; if you must, the weight is too heavy.",
+   "Lower the bells under control to shoulder height rather than letting them drop.",
+   "Stop if you feel sharp pain in the shoulder or pinching at the top of the press."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebells",
+  "Single-arm seated kettlebell press",
+  "Seated kettlebell press with a 2-second pause at the top",
+  "Seated kettlebell press with slower lowering"
+ ],
+ "regressions": [
+  "Lighter kettlebells",
+  "Seated dumbbell press with a neutral grip",
+  "Seated press with one kettlebell held in both hands at the chest"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Standing dumbbell overhead press",
+  "Landmine press",
+  "Seated shoulder press machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "triceps",
+  "kettlebell",
+  "seated",
+  "overhead press",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

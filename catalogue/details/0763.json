@@ -1,0 +1,165 @@
+{
+ "id": "0763",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_reverse_calf_raises_0763",
+ "name": "Smith reverse calf raises",
+ "aliases": [
+  "Smith machine calf raise",
+  "Smith calf raise",
+  "Smith machine standing calf raise"
+ ],
+ "summary": "A standing calf raise performed on a Smith machine bar that trains the calf muscles through a full range of motion.",
+ "description": "You stand on the edge of a step with the balls of your feet and lift your heels by bending at the ankles, using the Smith machine bar for balance. It builds calf size and strength and suits anyone who wants to train the lower leg with a controlled, fixed bar path. The Smith machine lets you focus on the calves without balancing the load yourself.",
+ "instructions": [
+  "Set the Smith machine bar at a height just below your shoulders.",
+  "Stand facing the bar with feet hip-width apart, toes pointing forward, and the balls of your feet on the edge of a step or platform.",
+  "Let your heels drop below the level of the step to stretch the calves.",
+  "Hold the bar for support, keeping your back straight and your core braced.",
+  "Raise your heels as high as possible by pushing up through the balls of your feet.",
+  "Pause briefly at the top, then slowly lower your heels back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Pause at the top and at the bottom",
+  "Drive up through the big toe",
+  "Keep knees soft, not locked",
+  "Lower slowly for a full stretch"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the lowering phase",
+  "Only moving a short range of motion",
+  "Leaning heavily on the bar and loading the arms instead of the calves",
+  "Bending the knees and letting the hips shift"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large calf muscle (gastrocnemius)",
+   "the deeper calf muscle under it (soleus)"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "the core muscles around the belly and lower back"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "step or platform"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training, free weight or machine, light to moderate effort",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the bar and with slower lowering. Bodyweight-only effort is lower. The bar supports balance, so little load is carried by the arms.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.319
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury without clearance from a clinician or physiotherapist",
+   "Balance problems that make standing on an edge with load unsafe"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use the bar for balance only, not to pull your body up, and keep most of the weight in the calves.",
+   "Lower the heels fully under control to a stretch before each rep, and do not bounce at the bottom.",
+   "Stand on a stable step edge with a solid grip before loading the bar, and keep the bar at a height you can step away from safely.",
+   "Start light, since the ankles and Achilles tendon adapt more slowly than muscle."
+  ]
+ },
+ "progressions": [
+  "Add load to the bar in small steps while keeping full range and a pause at the top",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Move to single leg smith calf raises",
+  "Add a longer pause at the stretched bottom position"
+ ],
+ "regressions": [
+  "Reduce the load or use bodyweight only",
+  "Perform the raise on the floor without the step",
+  "Hold a wall or rack for balance with lighter weight"
+ ],
+ "alternatives": [
+  "standing calf raise machine",
+  "seated calf raise",
+  "leg press calf raise",
+  "single leg calf raise with dumbbell"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "smith machine",
+  "lower legs",
+  "strength",
+  "isolation",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

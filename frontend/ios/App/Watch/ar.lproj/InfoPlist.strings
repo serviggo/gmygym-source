@@ -1,0 +1,4 @@
+/* gmygym on the Apple Watch, ar: Info.plist. Written by ios/ci/watch-strings.mjs. */
+
+"NSHealthShareUsageDescription" = "يعرض gmygym نبضك أثناء التمرين وبجانب كل مجموعة.";
+"NSHealthUpdateUsageDescription" = "يحفظ gmygym تمارينك في Apple صحتي إذا فعّلت ذلك.";

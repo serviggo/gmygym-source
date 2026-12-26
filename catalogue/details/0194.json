@@ -1,0 +1,178 @@
+{
+ "id": "0194",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_overhead_triceps_extension_rope_attachment_0194",
+ "name": "Cable overhead triceps extension (rope attachment)",
+ "aliases": [
+  "Overhead rope triceps extension",
+  "Cable overhead triceps extension",
+  "Rope overhead triceps extension",
+  "Cable triceps extension behind head"
+ ],
+ "summary": "A cable exercise where you straighten the elbows overhead against a rope to train the back of the upper arm.",
+ "description": "You face away from a high cable pulley, hold a rope above your head, and lower it behind your head by bending the elbows, then straighten the arms back up. The cable keeps tension on the triceps through a long range of motion, and the overhead position stretches the muscle at the bottom. It suits anyone building upper arm size and elbow strength, and it can be scaled easily with the weight.",
+ "instructions": [
+  "Attach a rope to a high pulley on a cable machine.",
+  "Stand facing away from the machine with feet shoulder-width apart and one foot slightly forward.",
+  "Grasp the rope with both hands, palms facing each other, and bring the hands above your head.",
+  "Keep the upper arms close to your head and the elbows pointing forward.",
+  "Slowly bend the elbows to lower the rope behind your head.",
+  "Pause briefly at the bottom, then straighten the arms back up to the start.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep elbows tucked and pointing forward",
+  "Move only the forearms",
+  "Lower under control, then squeeze at the top"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide",
+  "Swinging the torso or leaning forward to move the weight",
+  "Lowering the rope too fast and losing control",
+  "Using a weight that is too heavy and cutting the range short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "anconeus"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Triceps (back of the upper arm), the main elbow straightener"
+  ],
+  "secondary": [
+   "Shoulders, which help hold the arms overhead"
+  ],
+  "stabilizers": [
+   "Core, which keeps the torso still"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Rope attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or machine (general)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost depends mostly on the load and the speed of the lowering. Light cable loads sit near the low end, heavier controlled sets near the high end. Rest periods between sets add little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.132,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.293,
+   "per_minute": 4.4
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Existing elbow or shoulder pain or instability",
+   "Recent triceps tendon injury or surgery",
+   "Shoulder impingement or limited overhead mobility; check with a physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms close to the head and do not let the elbows flare out to the sides.",
+   "Lower the rope slowly behind the head and stop before the shoulders feel stretched or painful.",
+   "Do not arch the lower back to make the movement easier; brace the core and use a lighter load instead.",
+   "Return the weight stack gently rather than letting it drop, and keep tension on the cable throughout."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping the same controlled tempo",
+  "Switch to a single-arm cable overhead extension to address imbalances",
+  "Use a longer pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Reduce the load and focus on a full, smooth range of motion",
+  "Perform the movement seated on a bench with back support to limit body sway",
+  "Use a straight bar attachment for a more stable grip"
+ ],
+ "alternatives": [
+  "Dumbbell overhead triceps extension",
+  "EZ bar overhead triceps extension",
+  "Lying triceps extension with an EZ bar",
+  "Cable straight bar overhead triceps extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "overhead extension",
+  "upper arms",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

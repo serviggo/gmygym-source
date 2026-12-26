@@ -1,0 +1,186 @@
+{
+ "id": "1401",
+ "schema": "afitapp.movement/1",
+ "slug": "muscle_up_on_vertical_bar_1401",
+ "name": "Muscle-up (on vertical bar)",
+ "aliases": [
+  "Bar muscle-up",
+  "Pole muscle-up",
+  "Muscle up"
+ ],
+ "summary": "A bodyweight pull that transitions from a hang over the bar into a dip, training the back, chest and triceps together.",
+ "description": "The muscle-up pulls the body from a hang to above the bar, then turns the wrists over and presses up to a support position. It builds pulling strength, the transition between pulling and pushing, and triceps lockout. It suits people who can already do strict pull-ups and dips with control, and it puts high demands on the shoulders and elbows, so it is best learned gradually.",
+ "instructions": [
+  "Grip the vertical bar with palms facing away from you, hands about shoulder width apart, and hang with arms fully extended.",
+  "Engage your core, then pull your chest towards the bar while keeping your elbows close to your sides.",
+  "As your chest nears the bar, lean your torso slightly forward and turn your wrists so your palms face the bar.",
+  "Push your body up and over the bar until your arms are straight and your hands are above it.",
+  "Lower yourself back down under control to the starting hang.",
+  "Repeat for the desired number of repetitions, resting fully between reps."
+ ],
+ "cues": [
+  "Pull your chest to the bar, not your chin",
+  "Keep the bar close to your body throughout",
+  "Turn the wrists over as you rise",
+  "Finish with straight arms over the bar",
+  "Lower slowly in control"
+ ],
+ "common_mistakes": [
+  "Swinging or kipping to get up instead of controlled pulling",
+  "Letting the elbows flare wide during the pull",
+  "Stopping short of full lockout over the bar",
+  "Dropping quickly on the way down, which stresses the shoulders and elbows",
+  "Attempting many reps before strict pull-ups and dips are solid"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "abs",
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back wing muscles",
+   "Chest muscles",
+   "Back of the upper arm"
+  ],
+  "secondary": [
+   "Front of the upper arm",
+   "Forearms",
+   "Muscles between the shoulder blades"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Deep core muscles",
+   "Shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "chest",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "vertical_pole"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous",
+  "rep_seconds": 5,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so cost rises with the number of reps and with any added load from a dip belt. Strict form at a slow pace costs more per rep than a kipping swing. Rest periods lower the total per session.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.817
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 1,
+  "reps_high": 5,
+  "hold_seconds": 0,
+  "rest_seconds": 150,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with shoulder impingement or a rotator cuff injury",
+   "Anyone with elbow tendinopathy or wrist pain",
+   "Beginners who cannot yet do several strict pull-ups and dips",
+   "Anyone with a history of shoulder dislocation"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build strict pull-ups and dips first; the transition needs strength as well as technique",
+   "Keep the grip secure and avoid a false grip, which strains the wrists",
+   "Warm up the shoulders and elbows thoroughly before attempting reps",
+   "Keep the area under the bar clear and use a mat if you may fall",
+   "Do not swing or kip hard when learning, as this raises the risk of losing grip or hitting the bar",
+   "Stop if you feel sharp pain in the shoulder or elbow"
+  ]
+ },
+ "progressions": [
+  "Weighted muscle-up using a dip belt",
+  "Strict muscle-up with a pause at the top",
+  "Muscle-up on gymnastic rings"
+ ],
+ "regressions": [
+  "Band-assisted muscle-up using a resistance band looped over the bar",
+  "Chest-to-bar pull-up followed by a dip-style press-out",
+  "Jumping or kipping high pull-up to build the transition"
+ ],
+ "alternatives": [
+  "Pull-up",
+  "Chest-to-bar pull-up",
+  "Weighted pull-up",
+  "Bar dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "muscle-up",
+  "calisthenics",
+  "bodyweight",
+  "upper body",
+  "pull",
+  "advanced",
+  "lats",
+  "triceps"
+ ],
+ "source": "exercise-library"
+}

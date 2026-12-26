@@ -1,0 +1,187 @@
+{
+ "id": "2808",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_sumo_pull_through_2808",
+ "name": "Dumbbell sumo pull through",
+ "aliases": [
+  "Sumo pull through",
+  "Dumbbell pull through",
+  "Sumo dumbbell pull-through"
+ ],
+ "summary": "A sumo-stance hip hinge where you pass a dumbbell between your legs and drive it forward, training the glutes and hamstrings.",
+ "description": "You stand in a wide sumo stance and hold one dumbbell with both hands. You lower it between your legs while hinging at the hips, then drive through the heels to extend the hips and bring the dumbbell forward to chest height. It builds glute and hamstring strength and suits people learning to hinge with a neutral back. Start light to master the pattern.",
+ "instructions": [
+  "Stand with feet wider than shoulder-width, toes turned out, holding one dumbbell in both hands in front of your thighs.",
+  "Bend your knees and push your hips back into a sumo squat, keeping your chest up and back straight.",
+  "Lower the dumbbell down between your legs by hinging further at the hips while keeping your arms straight.",
+  "Drive through your heels and extend your hips to stand tall, pulling the dumbbell up and forward in front of your body.",
+  "Squeeze your glutes at the top, then return the dumbbell back between your legs under control.",
+  "Repeat for the set, keeping the same stance and path each rep."
+ ],
+ "cues": [
+  "Push the hips back, not the knees forward",
+  "Keep the dumbbell close to the body",
+  "Drive through the heels",
+  "Squeeze the glutes at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back as the dumbbell goes down",
+  "Bending the arms so the weight becomes a curl",
+  "Standing up with the knees instead of the hips",
+  "Letting the dumbbell swing away from the body"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "quadriceps",
+   "adductors",
+   "core"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Back of the thighs"
+  ],
+  "secondary": [
+   "Front of the thighs",
+   "Inner thighs",
+   "Core"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Abdominal wall"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells, bar bells, and bar bells)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "A heavier dumbbell or a pause at the bottom raises the energy cost. Slow lowering adds time per rep.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.423,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.309,
+   "per_minute": 5.15
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "lower_back",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute low back pain",
+   "Recent hamstring, groin or hip injury, until cleared by a professional",
+   "Anyone unsure how to hinge at the hips should learn the movement with a light weight first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back flat and chest proud. Do not round the lower back when the dumbbell passes between the legs.",
+   "Keep the dumbbell close to the body and the arms straight. Do not let it swing or pull with the arms.",
+   "Drive through the heels and move the hips, not the knees, to start each rep.",
+   "Start light to learn the hip hinge before adding load."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell",
+  "Slower lowering tempo or a pause at the bottom",
+  "Kettlebell in place of the dumbbell"
+ ],
+ "regressions": [
+  "Lighter dumbbell",
+  "Bodyweight sumo squat with a hip hinge",
+  "Hand on a wall or post for balance while learning the hinge"
+ ],
+ "alternatives": [
+  "Dumbbell sumo deadlift",
+  "Kettlebell sumo deadlift",
+  "Cable pull through",
+  "Romanian deadlift with dumbbells"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "hamstrings",
+  "hip hinge",
+  "sumo",
+  "dumbbell",
+  "posterior chain",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

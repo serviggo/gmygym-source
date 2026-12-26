@@ -1,0 +1,175 @@
+{
+ "id": "1467",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_on_lower_arms_1467",
+ "name": "Push-up on lower arms",
+ "aliases": [
+  "Forearm push-up",
+  "Elbow push-up"
+ ],
+ "summary": "A push-up performed with the forearms on the floor instead of the hands, which mainly trains the triceps and core.",
+ "description": "You lower and raise your body from a forearm plank, keeping the elbows under the shoulders and the body in a straight line. It is a bodyweight press that is harder on the triceps and core than a standard push-up, and it suits people who want a challenging pressing variation or who have wrist discomfort. It needs no equipment, only a floor and a mat if you want extra cushioning.",
+ "instructions": [
+  "Kneel or lie face down, then place your forearms flat on the floor with your elbows directly under your shoulders.",
+  "Extend your legs behind you onto your toes so your body forms a straight line from head to heels.",
+  "Brace your core and squeeze your glutes to keep your hips from sagging or lifting.",
+  "Bend your elbows and lower your chest toward the floor while keeping your elbows close to your body.",
+  "Pause briefly when your chest is just above the floor.",
+  "Press through your forearms to push your body back up to the starting position.",
+  "Repeat for the set number of repetitions while keeping the body rigid throughout."
+ ],
+ "cues": [
+  "Keep elbows under shoulders",
+  "Hold a straight line from head to heels",
+  "Brace the core as if bracing for a punch",
+  "Press the floor away with your forearms"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag toward the floor",
+  "Piking the hips up to make the set easier",
+  "Flaring the elbows wide and loading the shoulders",
+  "Dropping the chest quickly without control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "rectus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the chest",
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the deep core muscles",
+   "the front abdominal wall"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "push-ups (calisthenics, vigorous); the nearest Compendium value to a forearm push-up",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Counted per repetition. Holding the forearm plank position and slow lowering add cost. Lower effort if done from the knees or on an incline.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.523
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent or current shoulder or elbow injury",
+   "Lower back pain that worsens with plank or push-up positions",
+   "Wrist or elbow pain that makes forearm weight-bearing uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips level with the shoulders; do not let them sag or pike up.",
+   "Keep elbows tucked toward the body to protect the shoulders.",
+   "Stop if you feel sharp pain in the elbows or shoulders.",
+   "Breathe steadily and do not hold your breath through the reps."
+  ]
+ },
+ "progressions": [
+  "Raise the feet on a bench or box to increase load",
+  "Add a weight vest or a plate on the upper back",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a pause of 3 to 5 seconds at the bottom"
+ ],
+ "regressions": [
+  "Perform with knees on the floor",
+  "Perform with forearms on a raised bench or box to reduce load",
+  "Perform a standard push-up on the hands",
+  "Shorten the hold time and reduce the number of reps per set"
+ ],
+ "alternatives": [
+  "Standard push-up",
+  "Close-grip push-up",
+  "Bench dip",
+  "Triceps pushdown on a cable machine",
+  "Plank with shoulder taps"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "core",
+  "bodyweight",
+  "calisthenics",
+  "push-up variation",
+  "forearm push-up",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

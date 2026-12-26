@@ -1,0 +1,183 @@
+{
+ "id": "3237",
+ "schema": "afitapp.movement/1",
+ "slug": "landmine_lateral_raise_3237",
+ "name": "Landmine lateral raise",
+ "aliases": [
+  "Single-arm landmine raise",
+  "Landmine side raise"
+ ],
+ "summary": "A standing one-arm raise that lifts the working arm out to the side using a barbell anchored in a landmine, training the side of the shoulder.",
+ "description": "The end of a barbell is anchored in a landmine, and you hold the free end with one hand and raise it out to the side until the arm reaches about shoulder height. The landmine gives a fixed arc and steady resistance that suits controlled shoulder work. It suits lifters who want a shoulder-focused exercise with a smooth path and can keep the torso still.",
+ "instructions": [
+  "Stand side-on to the landmine with feet shoulder-width apart and knees slightly bent.",
+  "Hold the free end of the barbell with one hand, palm facing your body, with your arm straight down by your side.",
+  "Brace your core and keep your torso upright and still.",
+  "Raise the arm out to the side in a smooth arc until the bar reaches about shoulder height.",
+  "Pause briefly at the top.",
+  "Lower the arm slowly back to the starting position.",
+  "Complete the set on one side, then switch hands and repeat."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep the torso still and avoid leaning away",
+  "Stop at shoulder height",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning away to lift the weight",
+  "Raising the arm above shoulder height, which shifts load to the traps",
+  "Using a weight too heavy to control the arc",
+  "Shrugging the shoulder up toward the ear"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts",
+   "lateral_deltoid"
+  ],
+  "secondary": [
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side of the shoulder muscles that lift the arm out to the side"
+  ],
+  "secondary": [
+   "the upper back muscles that help lift and steady the shoulder blade"
+  ],
+  "stabilizers": [
+   "the deep core muscles that keep the torso still",
+   "the small muscles around the shoulder joint that hold it in place"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "landmine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Light landmine load, so energy cost is low. Cost rises a little with heavier load, faster pace or more sets with short rest.",
+  "met_base": 3,
+  "load": {
+   "equipment": "landmine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.545,
+   "measured": "held",
+   "note": "the pivot carries part of the bar: count the plates and about half the bar"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.411,
+   "per_minute": 6.17
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder injury, rotator cuff tear or shoulder impingement without clearance from a physiotherapist or doctor",
+   "Shoulder pain on raising the arm to the side"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light load and control the lift; swinging or using body momentum takes stress off the delts and loads the shoulder joint.",
+   "Raise only to shoulder height, not above it, and keep the shoulder down rather than shrugging toward the ears.",
+   "Keep the wrist neutral and the elbow slightly bent throughout.",
+   "Keep the back straight and the core braced; do not lean away from the landmine to lift the weight."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of each rep",
+  "Move to a single-arm version with the working arm only"
+ ],
+ "regressions": [
+  "Lateral raise with light dumbbells",
+  "Seated lateral raise with dumbbells",
+  "Lateral raise with a light cable at low resistance"
+ ],
+ "alternatives": [
+  "dumbbell lateral raise",
+  "cable lateral raise",
+  "lateral raise on leverage machine",
+  "upright row with a light load"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "lateral raise",
+  "landmine",
+  "isolation",
+  "strength",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

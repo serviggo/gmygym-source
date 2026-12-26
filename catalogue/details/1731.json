@@ -1,0 +1,191 @@
+{
+ "id": "1731",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_close_grip_press_1731",
+ "name": "Dumbbell close grip press",
+ "aliases": [
+  "Seated close grip dumbbell press",
+  "Close grip dumbbell bench press",
+  "Dumbbell triceps press"
+ ],
+ "summary": "A seated pressing movement with the dumbbells held close together that mainly trains the triceps, with the chest and front shoulders helping.",
+ "description": "You press two dumbbells held close together at shoulder width from a seated position on a flat bench. Lowering the weights toward the chest and pressing them back up keeps the elbows close to the body and loads the triceps more than a wide grip press would. It suits lifters who want extra triceps work after a pressing day, and it can be done with moderate loads.",
+ "instructions": [
+  "Sit on a flat bench with a dumbbell in each hand, resting the weights on your thighs.",
+  "Lift the dumbbells one at a time to shoulder width in front of you, with your palms facing each other or facing forward.",
+  "Brace your core and keep your back against the bench as you lower the dumbbells slowly toward the middle of your chest.",
+  "Pause briefly when the dumbbells are about level with your chest, keeping your elbows tucked close to your sides.",
+  "Press the dumbbells back up in a smooth arc until your elbows are nearly straight, squeezing the triceps at the top.",
+  "Lower with control and repeat for the prescribed number of repetitions, then return the dumbbells to your thighs."
+ ],
+ "cues": [
+  "Keep elbows tucked close to the body",
+  "Lower slowly over about three seconds",
+  "Squeeze the triceps at the top",
+  "Keep the wrists straight and stacked over the elbows"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out wide, which shifts the work to the chest and shoulders",
+  "Using the thighs to swing the dumbbells up instead of lifting them with the arms",
+  "Letting the wrists bend back under load",
+  "Arching the lower back off the bench to push the weight up"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The chest muscles (pecs)",
+   "The front of the shoulders (front delts)"
+  ],
+  "stabilizers": [
+   "The muscles around the shoulder joint (rotator cuff)",
+   "The forearms"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and shorter rest. Counting by reps is approximate for a light load.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.566,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.346,
+   "per_minute": 6.11
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow tendon pain such as tennis or golfer's elbow",
+   "Shoulder impingement or rotator cuff problems",
+   "Recent wrist or elbow injury",
+   "Anyone who has not yet built up to pressing with dumbbells"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light pair of dumbbells and add weight only when every rep is controlled.",
+   "Keep the elbows tucked close to the sides and do not let them flare out.",
+   "Lower the dumbbells slowly and stop when the upper arms are about level with the chest.",
+   "Use the thighs to get the dumbbells into position, not the lower back or shoulders.",
+   "Do not bounce the weights off the chest or lock the elbows hard at the top.",
+   "Stop if you feel sharp pain in the elbow, wrist or shoulder."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Lengthen the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the bottom of each rep",
+  "Move to a close grip press on a barbell or with a stability ball setup for more balance demand"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Press with the back fully supported on a bench set upright",
+  "Do the movement with a resistance band anchored behind you"
+ ],
+ "alternatives": [
+  "Close grip push-up",
+  "Bench dip",
+  "Lying triceps extension",
+  "Cable triceps pushdown",
+  "Dumbbell floor press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "chest",
+  "dumbbell",
+  "bench",
+  "close grip",
+  "push",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

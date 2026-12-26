@@ -1,0 +1,202 @@
+{
+ "id": "1545",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_full_zercher_squat_1545",
+ "name": "Barbell full zercher squat",
+ "aliases": [
+  "Zercher squat",
+  "Zercher barbell squat"
+ ],
+ "summary": "A squat with the barbell cradled in the crooks of the elbows that trains the quads and glutes while the upper back holds the bar.",
+ "description": "The bar sits in the crook of your elbows in front of your body, and you squat down to full depth while keeping your chest up. The position makes the upper back and core work hard to hold the bar in place, so the movement builds leg strength alongside upper back and trunk stability. It suits lifters who want a squat variation that is easier on the shoulders and wrists than a back squat, but it needs good hip and thoracic mobility and is best kept to lighter loads.",
+ "instructions": [
+  "Set a barbell in a squat rack at about mid-chest height and step under it.",
+  "Lift the bar into the crooks of your elbows with your hands gripping it for stability.",
+  "Stand with your feet about shoulder-width apart and toes turned out slightly.",
+  "Brace your core, lift your chest, and squat down by pushing your hips back and down.",
+  "Keep your knees in line with your toes and your weight over your heels, going down until your thighs are parallel to the floor or as low as you can comfortably go.",
+  "Drive through your heels to stand back up, squeezing your glutes at the top.",
+  "Repeat for the set, then rack the bar safely."
+ ],
+ "cues": [
+  "Keep the bar tight in the elbow crooks",
+  "Chest up and eyes forward",
+  "Sit the hips down and back",
+  "Push the floor away through your heels"
+ ],
+ "common_mistakes": [
+  "Letting the chest drop and the torso fold forward",
+  "Knees caving inward as you stand up",
+  "Lifting the heels off the floor",
+  "Going too heavy and losing control of the bar"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "calves"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "upper_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Buttock muscles"
+  ],
+  "secondary": [
+   "Back of the thigh",
+   "Inner thigh muscles",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Lower back muscles",
+   "Upper back and shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight, power lifting or bodybuilding, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load, depth and rest between sets change the cost. Heavier loads and full depth push the effort toward the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.562,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.531,
+   "per_minute": 8.86
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "knees",
+   "elbows",
+   "wrists",
+   "hips"
+  ],
+  "contraindications": [
+   "Anyone with a current lower back injury or disc problem",
+   "Anyone with knee pain or recent knee surgery",
+   "Anyone with limited hip or ankle mobility for a deep squat",
+   "Anyone with elbow or wrist pain, since the bar sits on the arms",
+   "Beginners should learn the squat pattern first and ask a qualified coach before loading the bar"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety pins or bars just below the bottom of the squat and use a spotter when working heavy.",
+   "Start with an empty bar or a light load to learn the bar position in the crooks of the elbows.",
+   "Keep the elbows up and the bar high on the arms so it does not roll down the forearms.",
+   "Brace the core before each descent and keep the chest up throughout.",
+   "Stop and rack the bar if the lower back rounds or the knees cave in."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping full depth and good form",
+  "Add a pause of 1 to 2 seconds at the bottom",
+  "Use a slower lowering tempo such as 4 seconds down",
+  "Perform the squat with a safety squat bar or a trap bar for a more upright torso"
+ ],
+ "regressions": [
+  "Goblet squat holding a dumbbell or kettlebell at the chest",
+  "Zercher squat with a light barbell or an empty bar",
+  "Zercher squat to a box at a controlled depth",
+  "Front squat with light dumbbells at the shoulders"
+ ],
+ "alternatives": [
+  "Front squat",
+  "Goblet squat",
+  "Safety squat bar squat",
+  "Barbell back squat",
+  "Hack squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "zercher",
+  "legs",
+  "quads",
+  "glutes",
+  "barbell",
+  "strength",
+  "lower body",
+  "full depth"
+ ],
+ "source": "exercise-library"
+}

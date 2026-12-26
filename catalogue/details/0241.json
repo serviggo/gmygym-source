@@ -1,0 +1,179 @@
+{
+ "id": "0241",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_triceps_pushdown_v_bar_0241",
+ "name": "Cable triceps pushdown (v-bar)",
+ "aliases": [
+  "V-bar triceps pushdown",
+  "Rope-free cable pushdown",
+  "Cable triceps extension"
+ ],
+ "summary": "A cable pushdown done with a V-bar attachment that trains the triceps by extending the elbow.",
+ "description": "Standing at a high cable pulley, you push a V-bar attachment down until the arms are straight, then let it return under control. The angled grip suits many lifters and keeps the triceps working through the full press. It suits beginners and experienced lifters as a controlled isolation exercise for the back of the upper arm.",
+ "instructions": [
+  "Attach a V-bar to the cable machine at the highest setting.",
+  "Stand facing the machine with your feet shoulder-width apart and a slight bend in the knees.",
+  "Grasp the V-bar with an overhand grip, palms facing down, hands about shoulder-width apart.",
+  "Keep your elbows close to your sides and your upper arms still.",
+  "Push the bar down until your arms are fully straight, breathing out as you press.",
+  "Pause briefly at the bottom while squeezing the triceps.",
+  "Let the bar return up slowly until your forearms are near parallel to the floor, breathing in."
+ ],
+ "cues": [
+  "Pin the elbows to the ribs",
+  "Move only the forearms",
+  "Finish with a hard squeeze at lockout"
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift forward or flare out",
+  "Leaning the torso into the press to move the weight",
+  "Letting the weight slam back up instead of controlling the return"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core",
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles at the back of the upper arm that straighten the elbow"
+  ],
+  "secondary": [
+   "The forearm muscles that grip the bar"
+  ],
+  "stabilizers": [
+   "The core muscles that keep the torso steady",
+   "The muscles at the back of the shoulder that hold the upper arm in place"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "V-bar attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "resistance training, multiple exercise, 8-15 reps, light or moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and shorter rest. Heavier, vigorous sets sit near the 6.0 MET end of the range.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.423,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.351,
+   "per_minute": 6.58
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Existing elbow tendinopathy or recent elbow or triceps injury, until cleared by a professional",
+   "Recent wrist injury where gripping a bar under load causes pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows pinned to your sides and let only the forearms move; do not lean your body weight into the bar.",
+   "Use a load you can control on the way up, and avoid swinging or jerking the stack.",
+   "Keep wrists straight and do not let them bend back at the bottom.",
+   "Stop short of forcing the arms to lock hard at the bottom if the elbows ache."
+  ]
+ },
+ "progressions": [
+  "Single-arm cable pushdown",
+  "Rope cable pushdown with a split at the bottom",
+  "Pushdown with a slower eccentric, such as a 3 to 4 second lowering phase"
+ ],
+ "regressions": [
+  "Resistance band pushdown anchored high",
+  "Lighter cable load with full range and a short pause"
+ ],
+ "alternatives": [
+  "Cable rope triceps pushdown",
+  "Overhead cable triceps extension",
+  "Close-grip bench press",
+  "Bench dip",
+  "EZ bar skull crusher"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "pushdown",
+  "upper arms",
+  "v-bar",
+  "beginner",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,180 @@
+{
+ "id": "0353",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_concentration_curl_on_stability_ball_0353",
+ "name": "Dumbbell one arm concentration curl (on stability ball)",
+ "aliases": [
+  "One arm concentration curl on stability ball",
+  "Seated one arm dumbbell curl on swiss ball"
+ ],
+ "summary": "A seated single arm dumbbell curl performed on a stability ball that isolates the biceps while the core keeps you steady.",
+ "description": "You sit on a stability ball and rest the back of one upper arm against the inside of your thigh while curling a dumbbell up toward the shoulder. The thigh support keeps the upper arm fixed so the biceps does nearly all the work. The ball adds a small balance demand that brings in the core, making it a useful accessory for building arm strength and control, suited to lifters who already know basic curls.",
+ "instructions": [
+  "Sit on the stability ball with your feet flat on the floor and your knees bent at about 90 degrees.",
+  "Hold a dumbbell in one hand with your palm facing up and your arm hanging toward the floor.",
+  "Rest the back of your upper arm against the inside of your thigh, just above the knee.",
+  "Exhale and curl the dumbbell up toward your shoulder by bending the elbow, keeping the upper arm still.",
+  "Pause briefly at the top with the biceps fully squeezed.",
+  "Inhale and lower the dumbbell slowly back to the starting position, then complete the set and switch arms."
+ ],
+ "cues": [
+  "Keep your upper arm pinned to your thigh throughout.",
+  "Lower the weight slowly, taking about three seconds.",
+  "Squeeze the biceps at the top without leaning back.",
+  "Keep your chest tall and your core braced to stay balanced on the ball."
+ ],
+ "common_mistakes": [
+  "Swinging the torso or using momentum to lift the weight.",
+  "Letting the elbow drift away from the thigh, which turns it into a shoulder-driven lift.",
+  "Rolling or bouncing on the ball instead of keeping still.",
+  "Dropping the weight quickly on the way down."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis under the biceps",
+   "the forearm muscle on the thumb side"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Single arm work, so count each arm's reps separately. Balancing on the stability ball adds a little core effort but barely changes the total. Heavier dumbbells raise the cost only modestly.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.423,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.266,
+   "per_minute": 4.56
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a current or past distal biceps tendon injury or elbow pain should ask a professional first",
+   "People with balance problems or back pain should use a bench or chair instead of the stability ball"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still against the thigh and do not swing the weight up",
+   "Choose a load you can control on the way down",
+   "Sit with feet flat and knees at about 90 degrees, and stop if the ball rolls or you feel unsteady",
+   "Keep wrists straight and avoid bending them back at the top"
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Lengthen the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Perform the curl seated on a flat bench instead of a stability ball",
+  "Use a lighter dumbbell or a resistance band",
+  "Use both arms at once with the same seated setup"
+ ],
+ "alternatives": [
+  "Dumbbell preacher curl",
+  "Seated incline dumbbell curl",
+  "Cable curl",
+  "Hammer curl with dumbbells"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "isolation",
+  "seated",
+  "single arm",
+  "stability ball",
+  "dumbbell",
+  "arm training"
+ ],
+ "source": "exercise-library"
+}

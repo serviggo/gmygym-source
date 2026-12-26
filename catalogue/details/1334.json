@@ -1,0 +1,178 @@
+{
+ "id": "1334",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_back_extension_with_hands_behind_head_1334",
+ "name": "Exercise ball back extension with hands behind head",
+ "aliases": [
+  "Stability ball back extension",
+  "Swiss ball back extension",
+  "Hyperextension on ball with hands behind head"
+ ],
+ "summary": "A bodyweight back extension performed lying face down over a stability ball, which trains the lower back, glutes and upper back.",
+ "description": "You lie face down with your hips on a stability ball and your feet braced against a wall, then lift your upper body until it forms a straight line from head to hips. The ball lets your torso move through a greater range than a floor extension, so the lower back works hard through the whole lift. It suits people who want to build posterior chain strength and control, but beginners should start with a shorter range and light control.",
+ "instructions": [
+  "Place the stability ball on the floor and lie face down with your hips resting on top of it.",
+  "Position your feet against a wall or other stable surface to hold your legs in place.",
+  "Cross your arms behind your head with your hands touching the back of your head.",
+  "Engage your core and slowly lift your upper body until it forms a straight line from head to hips.",
+  "Pause briefly at the top without arching past a straight line.",
+  "Slowly lower your upper body back to the starting position and repeat for the target number of reps."
+ ],
+ "cues": [
+  "Keep your neck in line with your spine, looking at the floor",
+  "Lift with your back muscles, not by swinging your upper body",
+  "Stop when your body is straight, not when you feel strain",
+  "Lower slowly under control"
+ ],
+ "common_mistakes": [
+  "Hyperextending the neck or throwing the head back",
+  "Lifting past a straight line and arching the lower back",
+  "Swinging or using momentum instead of muscle control",
+  "Letting the ball roll because the feet are not braced"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "spinal_erectors"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "hamstrings",
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the long muscles running up either side of your spine"
+  ],
+  "secondary": [
+   "the buttocks",
+   "the back of the thighs",
+   "the muscles between your shoulder blades"
+  ],
+  "stabilizers": [
+   "the abdominal muscles that brace your trunk"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so energy cost is driven by body weight and reps. Holding the top position longer or adding a plate behind the head raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Current low back pain or sciatica",
+   "Disc herniation or other known spinal condition",
+   "Recent back or spine surgery",
+   "Neck injury or pain",
+   "Pregnancy, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only to a straight line from head to hips. Do not arch the back further or throw the upper body up.",
+   "Keep the neck in line with the spine. Do not pull the head back with the hands.",
+   "Make sure the ball is stable and your feet are fixed against a wall or sturdy support before you start.",
+   "Move slowly and control the lowering phase. Stop if you feel sharp pain in the back or pins and needles down the legs."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate against the chest or behind the head",
+  "Add a 2 second pause at the top of each rep",
+  "Extend the arms overhead instead of holding the head",
+  "Use a slower lowering tempo of 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Keep the hands on the hips or cross the arms over the chest",
+  "Use a smaller range and lift only until the body is level",
+  "Perform the same movement lying prone on the floor with the feet anchored"
+ ],
+ "alternatives": [
+  "Prone back extension on the floor",
+  "Hyperextension bench back extension",
+  "Glute ham raise back extension",
+  "Superman hold"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back extension",
+  "lower back",
+  "stability ball",
+  "posterior chain",
+  "glutes",
+  "hamstrings",
+  "bodyweight",
+  "core"
+ ],
+ "source": "exercise-library"
+}

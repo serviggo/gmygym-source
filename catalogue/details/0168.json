@@ -1,0 +1,190 @@
+{
+ "id": "0168",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_hip_adduction_0168",
+ "name": "Cable hip adduction",
+ "aliases": [
+  "Standing cable adduction",
+  "Cable inner thigh adduction",
+  "Cable hip adduction machine"
+ ],
+ "summary": "A standing cable exercise that pulls the leg across the body to train the inner thigh muscles.",
+ "description": "Attach an ankle cuff to one ankle and stand side-on to a low cable, far enough away that the cable stays under tension. Keeping the leg straight, sweep it across the front of the body toward the midline and return it under control. It suits people who want to build hip strength and stability, and it is a useful add-on to squat and lunge work.",
+ "instructions": [
+  "Attach the ankle cuff to one ankle and set the cable to a low position.",
+  "Stand side-on to the machine, far enough away that the cable is taut at the start.",
+  "Hold the machine or a support with one hand for balance.",
+  "Keeping the working leg straight, sweep it across the front of your body toward the midline.",
+  "Pause briefly when the leg reaches the end of its range without rotating the hips.",
+  "Return the leg slowly to the start under control.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Keep your hips level and facing forward",
+  "Move from the inner thigh, not the hip flexors",
+  "Control the return as much as the working stroke",
+  "Keep your standing leg soft and your torso upright"
+ ],
+ "common_mistakes": [
+  "Swinging the leg with momentum instead of controlling it",
+  "Leaning the torso away from the cable to gain range",
+  "Rotating the hips so the working leg crosses too far",
+  "Using too much weight and losing the slow return"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "hip_adduction",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "adductors",
+   "adductor_magnus",
+   "gracilis"
+  ],
+  "secondary": [
+   "glutes",
+   "quads"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "inner thigh muscles",
+   "large inner thigh muscle",
+   "slim inner thigh muscle"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "front thigh muscles"
+  ],
+  "stabilizers": [
+   "outer hip muscle",
+   "side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "ankle cuff"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light cable load adds little energy cost. Cost rises modestly with heavier load and slower tempo. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.531,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.402,
+   "per_minute": 7.1
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "knees",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent hip, groin or adductor injury or strain",
+   "Hip or groin pain that is not yet assessed",
+   "Ankle or knee problems: ask a physiotherapist or doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold the machine for balance and keep the torso upright, not leaning or twisting.",
+   "Use a load you can control. Do not swing the leg or use momentum.",
+   "Keep the ankle cuff snug and the working leg straight, with the knee not locking hard.",
+   "Move slowly across the body and return under control. Stop if you feel sharp pain in the groin."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping clean form",
+  "Add a 1 to 2 second pause at the midline",
+  "Perform the movement with a resistance band looped around the ankles",
+  "Use a lying side hip adduction with added ankle weight"
+ ],
+ "regressions": [
+  "Use a lighter cable load or reduce the range of motion",
+  "Perform lying side hip adduction on the floor without a machine",
+  "Perform the movement with a hand on the machine and slower tempo"
+ ],
+ "alternatives": [
+  "Seated hip adduction machine",
+  "Lying side hip adduction",
+  "Standing resistance band hip adduction",
+  "Copenhagen plank"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "adductors",
+  "inner thigh",
+  "hip adduction",
+  "cable",
+  "lower body",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

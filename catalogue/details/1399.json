@@ -1,0 +1,175 @@
+{
+ "id": "1399",
+ "schema": "afitapp.movement/1",
+ "slug": "bench_dip_on_floor_1399",
+ "name": "Bench dip on floor",
+ "aliases": [
+  "Bench dip",
+  "Chair dip",
+  "Triceps bench dip"
+ ],
+ "summary": "A bodyweight triceps exercise where you lower and raise your body with your hands on a bench behind you and your feet on the floor.",
+ "description": "You support your body with your hands on the edge of a bench or chair behind you while your feet stay on the floor. You bend and straighten your elbows to lower and raise your body. It mainly builds the triceps, with help from the chest and shoulders. It suits people who want a simple way to train the triceps without machines or weights.",
+ "instructions": [
+  "Sit on the edge of a sturdy bench or chair with your hands gripping the edge beside your hips, fingers pointing forward.",
+  "Slide your butt off the front of the bench so your weight rests on your hands, with your legs extended and heels on the floor.",
+  "Bend your elbows to lower your body straight down, keeping your back close to the bench.",
+  "Lower until your upper arms are about parallel to the floor, or only as far as your shoulders feel comfortable.",
+  "Press through your palms to straighten your arms and return to the starting position.",
+  "Repeat for the desired number of repetitions, keeping the movement controlled."
+ ],
+ "cues": [
+  "Keep your elbows pointing straight back, not flaring out.",
+  "Keep your shoulders down and away from your ears.",
+  "Keep your body close to the bench throughout.",
+  "Press through your palms and lock out at the top without snapping the elbows."
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide, which strains the shoulders.",
+  "Going too low and forcing the shoulders into pain.",
+  "Bending the knees to shorten the lever instead of keeping the legs extended, which makes the exercise easier.",
+  "Shrugging the shoulders up toward the ears during the descent.",
+  "Bouncing at the bottom instead of controlling the lowering phase."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "sturdy chair"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, light or moderate effort, general",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Effort rises a lot with feet moved further forward and with a weight on the lap. Counting by reps is the cleanest way to track it.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.295
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or current shoulder, elbow or wrist injury",
+   "Shoulder impingement or instability",
+   "Wrist pain when bearing weight on the hands",
+   "Recent shoulder or elbow surgery, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a stable bench or chair that cannot slide or tip.",
+   "Keep elbows pointing straight back, not flaring out to the sides.",
+   "Lower only as far as comfortable, roughly until upper arms are near parallel to the floor.",
+   "Keep hips close to the bench and back straight, and do not let the shoulders shrug up toward the ears.",
+   "Bend the knees to make the exercise easier and reduce load on the shoulders."
+  ]
+ },
+ "progressions": [
+  "Extend the legs further forward so more body weight sits on the arms",
+  "Bench dip with feet raised on a second bench",
+  "Weighted bench dip with a plate resting on the lap",
+  "Parallel bar dip on dip bars"
+ ],
+ "regressions": [
+  "Bent knee bench dip",
+  "Shorter range of motion, lowering only partway",
+  "Bench tricep press using a sturdy bench with feet close to the hips"
+ ],
+ "alternatives": [
+  "Close grip push up",
+  "Triceps pushdown on a cable machine",
+  "Dip on dip bars",
+  "Lying triceps extension with a dumbbell"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bodyweight",
+  "beginner",
+  "calisthenics",
+  "home workout",
+  "bench dip",
+  "no equipment"
+ ],
+ "source": "exercise-library"
+}

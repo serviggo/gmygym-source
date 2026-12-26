@@ -1,0 +1,195 @@
+{
+ "id": "0544",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_pistol_squat_0544",
+ "name": "Kettlebell pistol squat",
+ "aliases": [
+  "single leg squat",
+  "kettlebell single-leg squat",
+  "counterweight pistol squat"
+ ],
+ "summary": "A single-leg squat done with a kettlebell held at the chest as a counterweight, which trains leg strength, balance and mobility.",
+ "description": "You squat down on one leg while the other leg stays straight and off the floor, holding a kettlebell at your chest to help you balance. It builds strength, control and ankle, hip and hamstring mobility in the working leg. It suits people who already have solid bodyweight squat strength and can balance on one leg, and beginners should reduce the depth or use a support until they are ready.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a kettlebell at your chest with both hands.",
+  "Lift your left foot off the floor and extend that leg straight out in front of you.",
+  "Bend your right knee and hips to lower your body slowly into a single-leg squat, keeping your heel flat on the floor.",
+  "Pause briefly at the bottom while staying balanced and upright.",
+  "Push through your right heel to stand back up to the start position.",
+  "Complete the set on one leg, then switch sides."
+ ],
+ "cues": [
+  "Keep your chest up and the kettlebell close to your body",
+  "Sit down and back between your hips, not straight down",
+  "Drive through the whole mid-foot of the standing leg",
+  "Keep the extended leg straight and reaching forward"
+ ],
+ "common_mistakes": [
+  "Letting the standing heel lift off the floor",
+  "Letting the knee of the working leg cave inward",
+  "Rounding the lower back or leaning too far forward",
+  "Going deeper than your mobility and balance allow, then losing control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "gluteus_medius",
+   "soleus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the thigh",
+   "buttock"
+  ],
+  "secondary": [
+   "back of the thigh",
+   "calf"
+  ],
+  "stabilizers": [
+   "core",
+   "outer hip",
+   "lower calf"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5.5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Counted per leg. Strength work at a controlled pace; the kettlebell adds little energy cost compared with the body weight being lifted on one leg.",
+  "met_base": 3.8,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.629,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.433,
+   "per_minute": 5.91
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 5,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "ankles",
+   "hips"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle injuries or pain under load",
+   "Limited ankle or hip mobility that prevents a controlled full squat",
+   "Balance problems or dizziness",
+   "Beginners who cannot yet squat well on two legs; build up first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the heel of the standing foot flat and the knee tracking over the toes.",
+   "Lower slowly and only as far as you can control; do not drop into the bottom.",
+   "Hold the kettlebell at the chest as a counterweight and keep the torso upright.",
+   "Use a support or a box to reach depth safely while learning.",
+   "Stop if you feel sharp knee or joint pain.",
+   "Complete the set on one leg before switching sides."
+  ]
+ },
+ "progressions": [
+  "Pistol squat onto a low box, then lower the box height over time",
+  "Heavier kettlebell held at the chest",
+  "Unsupported pistol squat with no kettlebell",
+  "Pistol squat with a pause at the bottom held for longer"
+ ],
+ "regressions": [
+  "Box pistol squat to a bench or box at the depth you can control",
+  "Pistol squat holding a sturdy support such as a door frame or rack",
+  "Bulgarian split squat with a light load",
+  "Goblet squat on two legs with a kettlebell at the chest"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Single leg leg press",
+  "Step-up onto a box",
+  "Goblet squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "single leg",
+  "squat",
+  "legs",
+  "balance",
+  "mobility",
+  "kettlebell",
+  "counterweight",
+  "strength",
+  "quads",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

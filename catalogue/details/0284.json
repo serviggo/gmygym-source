@@ -1,0 +1,170 @@
+{
+ "id": "0284",
+ "schema": "afitapp.movement/1",
+ "slug": "donkey_calf_raise_0284",
+ "name": "Donkey calf raise",
+ "aliases": [
+  "Bent-over calf raise",
+  "Hip-hinged calf raise"
+ ],
+ "summary": "A bodyweight calf raise done with the hips bent and the balls of the feet on a raised surface, which trains the calf muscles through a full range.",
+ "description": "The donkey calf raise is a bodyweight exercise where you hinge at the hips with the torso angled forward and the balls of your feet on an elevated step or block. You raise and lower the heels to load the calves through a full range of motion. It suits people who want to build calf strength and size, and it can be done with no equipment beyond a stable step and a wall or rail for balance.",
+ "instructions": [
+  "Stand with the balls of your feet on a step or block and your heels hanging off the edge.",
+  "Hinge forward at the hips so your torso is roughly parallel to the floor, and rest your hands on a wall or rail for balance.",
+  "Keep your knees straight but not locked, and hold your hips still.",
+  "Raise your heels as high as you can, pushing up through the balls of your feet.",
+  "Pause briefly at the top.",
+  "Lower your heels slowly until you feel a full stretch in the calves.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Push up through the balls of the feet",
+  "Keep the hips still and the back flat",
+  "Lower slowly and feel the stretch at the bottom",
+  "Pause at the top before lowering"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the lowering phase",
+  "Bending the knees so the hamstrings and glutes do most of the work",
+  "Letting the hips rise and fall rather than keeping the position steady",
+  "Using the hands to pull the body up rather than the calves"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "stabilizers": [
+   "core",
+   "tibialis_anterior"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The two big calf muscles that push the body up onto the toes"
+  ],
+  "secondary": [
+   "The back of the thigh muscles and the buttock muscles, which help hold the hips in position"
+  ],
+  "stabilizers": [
+   "The deep abdominal wall and the muscle at the front of the shin, which keep the body steady"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "A step or block to stand on"
+  ]
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": [
+   "A wall or railing for balance"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the cost is low. A longer pause at the top or bottom adds time without much extra energy. Holding a dumbbell or wearing a weight vest raises the cost per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.287
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent calf strain, Achilles tendon injury or Achilles pain; get clearance from a professional first",
+   "Ankle instability or recent ankle sprain; ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light hand support on a wall or railing for balance only; do not lean your weight into it.",
+   "Lower the heels slowly and do not bounce at the bottom of the range.",
+   "Step down onto a surface that is stable and not too high, so your heels can drop below the level of your toes without losing balance.",
+   "Stop if you feel sharp pain in the calf or Achilles."
+  ]
+ },
+ "progressions": [
+  "Single-leg donkey calf raise",
+  "Hold a dumbbell in one hand or wear a weight vest to add load",
+  "Slow the tempo with a longer lowering phase and a longer pause at the top",
+  "Increase the range by using a higher step, with control"
+ ],
+ "regressions": [
+  "Standing calf raise with both feet flat on the floor",
+  "Seated calf raise with a light load on the knees",
+  "Shorter range of motion with a smaller step"
+ ],
+ "alternatives": [
+  "Standing calf raise on a step",
+  "Seated calf raise on a calf raise machine",
+  "Leg press calf raise",
+  "Single-leg standing calf raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "donkey calf raise",
+  "bodyweight",
+  "calf isolation",
+  "lower legs",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

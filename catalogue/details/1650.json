@@ -1,0 +1,185 @@
+{
+ "id": "1650",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_alternating_seated_bicep_curl_on_exercise_ball_1650",
+ "name": "Dumbbell alternating seated bicep curl on exercise ball",
+ "aliases": [
+  "Seated alternating dumbbell curl on stability ball",
+  "Swiss ball alternating dumbbell curl",
+  "Alternating seated dumbbell curl on exercise ball"
+ ],
+ "summary": "A seated alternating dumbbell curl performed on an exercise ball that trains the elbow flexors while the core keeps the body upright.",
+ "description": "You sit on an exercise ball and curl one dumbbell at a time, alternating arms. The ball makes the core work to keep you steady, so the curl adds some stability training to the arm work. It suits people who want a basic biceps exercise with light to moderate loads and a bit of balance challenge.",
+ "instructions": [
+  "Sit on the exercise ball with your feet flat on the floor, knees about hip width apart, and your back straight.",
+  "Hold a dumbbell in each hand with your palms facing forward and your arms straight down by your sides.",
+  "Keep your upper arms still and curl one dumbbell up toward your shoulder while rotating your palm to face your shoulder.",
+  "Lower the dumbbell slowly back to the starting position.",
+  "Repeat the curl with the other arm.",
+  "Keep alternating arms until you have completed the set."
+ ],
+ "cues": [
+  "Keep your elbows pinned beside your ribs",
+  "Rotate the palm up as you curl",
+  "Lower with control, do not drop the weight",
+  "Brace your abs to stay tall on the ball"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the upper arm drift forward or away from the body",
+  "Using a weight too heavy to control the lowering phase",
+  "Rushing reps and losing balance on the ball"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front upper arm muscle that bends the elbow",
+   "the muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "the forearm muscles that grip and turn the wrist"
+  ],
+  "stabilizers": [
+   "the front abdominal muscles",
+   "the side abdominal muscles that keep the trunk upright"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal or Nautilus)",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Alternating curls means one arm works per rep. Heavier dumbbells and a slower lowering raise the cost. Seated balance on the ball adds a little effort for the core.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.474,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.391,
+   "per_minute": 5.22
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a biceps tendon injury or elbow pain should ask a professional first",
+   "People with poor balance or who cannot sit upright unsupported should use a bench instead of the ball"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells so the ball does not make you lose control of the weight",
+   "Keep your back straight and do not lean or swing the weight up",
+   "Keep upper arms still, and lower the weight slowly rather than letting it drop",
+   "Stop if the ball rolls or you feel unsteady, and move to a stable seat"
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Perform the curl on a flat bench instead of the ball, then add weight",
+  "Add a pause at the top of each curl"
+ ],
+ "regressions": [
+  "Sit on a flat bench instead of an exercise ball",
+  "Use lighter dumbbells",
+  "Curl both arms together with a light weight",
+  "Perform seated curls with the back supported by a bench"
+ ],
+ "alternatives": [
+  "Seated dumbbell curl on a bench",
+  "Standing alternating dumbbell curl",
+  "Hammer curl with dumbbells",
+  "Preacher curl on a preacher bench"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "forearms",
+  "dumbbell",
+  "exercise ball",
+  "seated",
+  "core stability",
+  "arms",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

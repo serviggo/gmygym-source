@@ -1,0 +1,169 @@
+{
+ "id": "0364",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_wrist_curl_0364",
+ "name": "Dumbbell one arm wrist curl",
+ "aliases": [
+  "One arm dumbbell wrist curl",
+  "Seated dumbbell wrist curl"
+ ],
+ "summary": "A seated single-arm exercise where the wrist alone curls a dumbbell upward to train the forearm muscles on the underside of the forearm.",
+ "description": "With the forearm resting on the thigh and the palm facing up, you lower a dumbbell with the wrist and then curl it back up using only wrist movement. The exercise isolates the forearm flexors, which help grip strength and wrist stability, and it suits anyone building forearm strength for grip-heavy training or sports. Use a light weight and keep the elbow and arm still so the wrist does all the work.",
+ "instructions": [
+  "Sit on a bench or chair with your feet flat on the floor.",
+  "Rest one forearm on your thigh with the wrist just past the knee and the palm facing up.",
+  "Hold a dumbbell in that hand with an underhand grip, letting the wrist drop so the weight hangs toward the floor.",
+  "Curl the wrist up as far as it comfortably goes, bringing the dumbbell toward the forearm.",
+  "Lower the dumbbell slowly under control back to the starting position.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep the forearm pinned to the thigh",
+  "Move only the wrist",
+  "Lower slowly, pause briefly at the bottom"
+ ],
+ "common_mistakes": [
+  "Lifting the elbow or swinging the arm to move the weight",
+  "Using a load so heavy that the range of motion shrinks",
+  "Dropping the weight quickly instead of controlling the lowering"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "forearm_extensors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the underside of the forearm that bend the wrist"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "The muscles on the top of the forearm that control the wrist as it lowers"
+  ]
+ },
+ "body_parts": [
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "Chair (can replace the bench)"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell, hand weights)",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Light single dumbbell and small wrist range make the energy cost very low. Calories rise only slightly with a heavier dumbbell or faster reps.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.075,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.248,
+   "per_minute": 3.82
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist pain, tendon problems or recent wrist injury: ask a professional first",
+   "Carpal tunnel symptoms: avoid or check with a doctor or physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight, since the wrist is a small joint and loads quickly",
+   "Move slowly and keep the forearm resting on the thigh so the elbow does not move",
+   "Stop if you feel sharp pain or numbness in the wrist or elbow"
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell",
+  "Longer pause at the top and slower lowering"
+ ],
+ "regressions": [
+  "Lighter dumbbell",
+  "Wrist curl with both hands on one dumbbell"
+ ],
+ "alternatives": [
+  "Barbell wrist curl",
+  "Dumbbell reverse wrist curl",
+  "Gripper or grip trainer work"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "wrist curl",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "grip"
+ ],
+ "source": "exercise-library"
+}

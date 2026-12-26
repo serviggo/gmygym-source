@@ -1,0 +1,184 @@
+{
+ "id": "0207",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_reverse_grip_pushdown_0207",
+ "name": "Cable reverse-grip pushdown",
+ "aliases": [
+  "Reverse grip triceps pushdown",
+  "Underhand cable pushdown",
+  "Supinated triceps pushdown"
+ ],
+ "summary": "A cable isolation exercise in which the elbows extend against a high pulley to work the triceps, using an underhand grip.",
+ "description": "You stand facing a high cable and push a straight bar down until your elbows are fully straight, keeping your upper arms still. The underhand grip changes how the forearms and wrists are positioned compared with a standard pushdown, and many lifters find it comfortable. It suits anyone building arm size and elbow strength, from beginners learning the movement to experienced lifters using it as an accessory.",
+ "instructions": [
+  "Attach a straight bar to a high pulley on a cable machine and set a weight you can control.",
+  "Stand facing the machine with feet shoulder-width apart and a slight forward lean from the hips.",
+  "Grasp the bar with an underhand grip, palms up, hands about shoulder-width apart.",
+  "Pin your elbows close to your sides and keep your upper arms still throughout.",
+  "Push the bar down by straightening your elbows until your arms are fully extended.",
+  "Pause briefly at the bottom, then return the bar slowly until your forearms are almost level with the floor."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your ribs",
+  "Move only from the elbows",
+  "Squeeze the triceps at the bottom",
+  "Control the bar on the way up"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arms or leaning the torso to move the weight",
+  "Letting the elbows drift away from the sides",
+  "Using too much weight and cutting the range of motion short",
+  "Letting the wrists bend back under load instead of keeping them firm"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the core muscles of the abdomen and back"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "high pulley"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises only slightly with stack weight, since the load is small relative to the body. Calories are mostly driven by the number of reps and rest periods.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.36,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.328,
+   "per_minute": 6.14
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow tendinopathy or recent elbow injury, until cleared by a physiotherapist or doctor",
+   "Wrist pain or wrist injury, as the underhand grip can load the wrists",
+   "Shoulder impingement or pain when the arms are raised overhead, as the body should stay still during the movement"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows pinned at your sides and move only at the elbow joint. Do not lean forward or use your body weight to push the bar down.",
+   "Keep wrists straight and do not let them bend back under load.",
+   "Control the bar on the way up. Do not let the stack slam down between reps.",
+   "Choose a weight you can control for the full range. Stop the set if your form breaks down or your elbows start to flare out.",
+   "Stand with a stable stance and keep your back neutral to avoid strain on the lower back."
+  ]
+ },
+ "progressions": [
+  "Use a heavier stack while keeping strict elbow position and full lockout",
+  "Single-arm reverse-grip cable pushdown, which adds a stabilising demand on the core",
+  "Add a slow 3-second lowering phase and a 1-second pause at full extension"
+ ],
+ "regressions": [
+  "Use a lighter stack and focus on a smooth, controlled range of motion",
+  "Resistance band pushdown anchored high, with the same underhand grip",
+  "Use a higher-rep set with a short rest to build the movement pattern first"
+ ],
+ "alternatives": [
+  "Cable rope pushdown",
+  "Straight bar cable pushdown with an overhand grip",
+  "Cable overhead triceps extension",
+  "Close-grip bench press",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "pushdown",
+  "reverse grip",
+  "upper arms",
+  "beginner",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

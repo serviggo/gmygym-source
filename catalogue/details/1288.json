@@ -1,0 +1,192 @@
+{
+ "id": "1288",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_fly_on_exercise_ball_1288",
+ "name": "Dumbbell one arm fly on exercise ball",
+ "aliases": [
+  "One arm dumbbell fly on stability ball",
+  "Single arm dumbbell fly on ball",
+  "Dumbbell fly on exercise ball"
+ ],
+ "summary": "A single-arm chest fly done with your upper back on a stability ball, which stretches and works the chest.",
+ "description": "You lie back over a stability ball with one dumbbell held above your chest, then lower the weight out to the side in a wide arc and bring it back up. The ball lets the chest work through a larger stretch than a flat bench, and holding your balance trains the core. It suits people with some shoulder and core control who want a chest isolation move, but it is a lighter exercise and not a main strength lift.",
+ "instructions": [
+  "Sit on the exercise ball with a dumbbell in one hand and your feet flat on the floor.",
+  "Walk your feet forward and roll down until your upper back rests on the ball, with hips level and body steady.",
+  "Extend the dumbbell straight up over your chest with your palm facing in and a slight bend in the elbow.",
+  "Slowly lower the dumbbell out to the side in a wide arc until you feel a stretch across the chest.",
+  "Pause briefly, then squeeze the chest to bring the dumbbell back up to the start.",
+  "Complete the set, then roll up off the ball and switch arms."
+ ],
+ "cues": [
+  "Keep a slight, fixed bend in the elbow throughout",
+  "Move the arm in an arc, as if hugging a large tree",
+  "Keep hips level and avoid sagging",
+  "Squeeze the chest to lift, not the shoulder"
+ ],
+ "common_mistakes": [
+  "Using a dumbbell too heavy, which turns the fly into a press",
+  "Lowering the arm so far that the shoulder strains",
+  "Bending the elbow more and more as the set goes on",
+  "Letting the hips drop or the ball roll, causing loss of control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Back of the upper arm"
+  ],
+  "stabilizers": [
+   "Belly muscles",
+   "Side belly muscles",
+   "Deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, bar bell)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "One arm at a time, so energy cost per rep is low. Balancing on the ball adds some core work that the MET value does not fully capture. Heavier dumbbells or a faster pace raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.641,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.311,
+   "per_minute": 4.91
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder injury or rotator cuff problems",
+   "Recent chest or shoulder surgery",
+   "Neck or upper back problems that make lying on a ball uncomfortable",
+   "Poor balance or dizziness when sitting on an exercise ball",
+   "Anyone who has not yet been cleared to lie back with a load overhead"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until balance and control on the ball feel secure.",
+   "Keep the ball still and your feet firmly on the floor before you lie back.",
+   "Lower the weight only as far as you can control, and stop before you feel pain or a sharp stretch in the shoulder.",
+   "Keep a slight bend in the elbow throughout to protect the elbow and shoulder.",
+   "Lower the dumbbell slowly and avoid dropping it on your face or chest if you lose balance.",
+   "Roll off the ball slowly and do not sit up quickly after a set.",
+   "If the ball feels unstable, switch to a flat bench."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase and add a short pause at the stretched position",
+  "Progress to a two-arm dumbbell fly on the ball",
+  "Move to a flat bench for a more stable base and heavier loads"
+ ],
+ "regressions": [
+  "Perform the fly on a flat bench instead of a stability ball",
+  "Use a lighter dumbbell or no weight and focus on range of motion",
+  "Widen the feet to make the ball position more stable",
+  "Use a one-arm cable crossover for constant tension"
+ ],
+ "alternatives": [
+  "Dumbbell fly on a flat bench",
+  "Cable crossover",
+  "Pec deck machine",
+  "Dumbbell chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "fly",
+  "flye",
+  "stability ball",
+  "one arm",
+  "dumbbell",
+  "isolation",
+  "stretch"
+ ],
+ "source": "exercise-library"
+}

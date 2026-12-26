@@ -1,0 +1,190 @@
+{
+ "id": "0099",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_single_leg_split_squat_0099",
+ "name": "Barbell single leg split squat",
+ "aliases": [
+  "Barbell split squat",
+  "Barbell rear foot elevated split squat",
+  "Barbell lunge"
+ ],
+ "summary": "A unilateral lower body strength exercise where you squat on one leg with a barbell on your back, training the quads and glutes.",
+ "description": "You stand in a split stance with the bar across your upper back and lower the body by bending the front knee and hip while the back leg stays straight or rests on a bench. It builds single leg strength and balance, and it suits lifters who want to load each leg on its own. Start with light weight to learn the balance before adding load.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a barbell across your upper back.",
+  "Step one leg forward into a long stance, keeping your torso upright.",
+  "Optionally rest the top of your rear foot on a bench behind you.",
+  "Bend your front knee and hip to lower until your front thigh is about parallel to the ground.",
+  "Pause briefly, then push through your front heel to stand back up.",
+  "Complete the set on one leg, then switch sides."
+ ],
+ "cues": [
+  "Keep your torso tall and your chest up.",
+  "Keep most of your weight through the front heel.",
+  "Let the front knee track in line with your toes.",
+  "Control the lowering phase."
+ ],
+ "common_mistakes": [
+  "Taking too short a step, which pushes the knee past the toes and strains the joint.",
+  "Leaning the torso far forward or letting the bar drift.",
+  "Pushing off the back foot instead of driving through the front heel.",
+  "Letting the front knee cave inward."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "main buttock muscle"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep trunk muscles",
+   "outer hip muscle"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, power lifting or bodybuilding, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Count each leg separately. Energy cost rises with bar load and with a deeper range of motion. Longer rest between sets lowers the total burn per session.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.243,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.361,
+   "per_minute": 6.38
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee or hip pain or recent injury to either joint",
+   "Recent back injury or pain under spinal load",
+   "Poor balance or no experience holding a loaded bar",
+   "Anyone who has not yet mastered the bodyweight or dumbbell split squat"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bar at shoulder height in a squat rack or on squat stands before you step under it.",
+   "Keep the bar on the upper back, not the neck, and brace the trunk before each rep.",
+   "Keep the front knee tracking over the middle of the foot and let the rear heel rise slightly if needed.",
+   "Use a light load first to learn the balance before adding weight.",
+   "Keep the torso upright and avoid bouncing off the rear leg."
+  ]
+ },
+ "progressions": [
+  "Add load to the bar in small steps",
+  "Elevate the rear foot on a bench to increase the range of motion",
+  "Add a pause of 2 to 3 seconds at the bottom of each rep"
+ ],
+ "regressions": [
+  "Bodyweight split squat",
+  "Dumbbell split squat holding weights at the sides",
+  "Goblet split squat holding one dumbbell at the chest"
+ ],
+ "alternatives": [
+  "Dumbbell split squat",
+  "Reverse lunge",
+  "Walking lunge",
+  "Leg press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "legs",
+  "quads",
+  "glutes",
+  "split squat",
+  "unilateral",
+  "barbell",
+  "strength",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "1495",
+ "schema": "afitapp.movement/1",
+ "slug": "oblique_crunch_v_2_1495",
+ "name": "Oblique crunch v. 2",
+ "aliases": [
+  "side crunch",
+  "oblique curl",
+  "alternating oblique crunch"
+ ],
+ "summary": "A floor-based bodyweight crunch where you curl up and rotate the torso, training the side abdominal muscles.",
+ "description": "This is a lying crunch that adds rotation, so the upper body curls up and toward one side at a time. It mainly builds the obliques and supports trunk control. It suits people who can already do a basic crunch comfortably and want more work for the sides of the waist.",
+ "instructions": [
+  "Lie on your back on a mat with your knees bent and feet flat on the floor.",
+  "Place your hands lightly behind your head or cross them over your chest.",
+  "Brace your abs and lift your shoulder blades off the floor, turning your ribcage toward one knee.",
+  "Pause briefly at the top with control.",
+  "Lower your shoulder blades back to the floor.",
+  "Repeat on the other side, alternating until the set is complete."
+ ],
+ "cues": [
+  "Rotate from the ribs, not the neck",
+  "Exhale as you curl up and turn",
+  "Keep the lower back gently pressed toward the floor",
+  "Move slowly on the way down"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands",
+  "Rotating only the hips or legs instead of the upper torso",
+  "Using momentum and rushing the reps",
+  "Lifting the shoulders too high and losing core tension"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side belly muscles (obliques)"
+  ],
+  "secondary": [
+   "the front belly muscles (rectus abdominis)"
+  ],
+  "stabilizers": [
+   "the deep belt-like belly muscle (transversus abdominis)"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), light or moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so no added load. Counts each side as a rep. Slower reps and pauses raise the cost a little.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent abdominal or hernia surgery, or an abdominal hernia, until cleared by a doctor",
+   "Neck problems or neck pain",
+   "Active lower back pain",
+   "Late pregnancy or diastasis recti, unless a professional approves"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not pull on the head or neck with the hands; keep the hands light behind the head or across the chest.",
+   "Lift only the shoulder blades, not the whole upper back, and keep the lower back in contact with the floor.",
+   "Exhale as you curl up and move slowly, without swinging or jerking the torso.",
+   "Stop if you feel sharp pain in the neck or lower back."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or dumbbell on the chest while curling",
+  "Cable oblique crunch with a rope attachment",
+  "Decline oblique crunch on a bench",
+  "Longer pauses at the top of each rep"
+ ],
+ "regressions": [
+  "Keep the hands on the thighs or cross the arms loosely",
+  "Lift only a short distance and reduce the range of motion",
+  "Perform the movement with the feet on a bench to reduce the load"
+ ],
+ "alternatives": [
+  "Side plank",
+  "Bicycle crunch",
+  "Standing cable woodchop",
+  "Russian twist"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "bodyweight",
+  "floor exercise",
+  "calisthenics",
+  "side abs"
+ ],
+ "source": "exercise-library"
+}

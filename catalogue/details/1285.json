@@ -1,0 +1,180 @@
+{
+ "id": "1285",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_bench_fly_1285",
+ "name": "Dumbbell one arm bench fly",
+ "aliases": [
+  "One arm dumbbell fly",
+  "Single arm dumbbell fly",
+  "One arm chest fly"
+ ],
+ "summary": "A single-arm chest isolation exercise done lying on a flat bench, where one dumbbell is lowered and raised in a wide arc to train the chest on one side at a time.",
+ "description": "Lie on a flat bench and hold one dumbbell over your chest with a slight bend in the elbow. Lower the weight out to the side in a wide arc until your upper arm is about level with your torso or your chest feels a comfortable stretch, then bring it back up over the chest. Because each arm works alone, it helps address strength differences between sides and suits lifters who want a controlled chest stretch and squeeze. Keep the weight moderate, since the load on the chest and shoulder is greatest at the bottom of the movement.",
+ "instructions": [
+  "Sit on the end of a flat bench holding one dumbbell in one hand, resting it on your thigh.",
+  "Lie back on the bench and keep the dumbbell pressed against your thigh.",
+  "Use your free hand to help lift the dumbbell up so it sits directly above your shoulder, with your palm facing in.",
+  "Straighten the working arm with a slight bend in the elbow and keep the free hand on the bench or your side.",
+  "Lower the dumbbell out to the side in a wide arc until your upper arm is parallel to the floor.",
+  "Pause briefly, then bring the dumbbell back up in the same arc to the starting position above your chest.",
+  "Complete the set, then switch arms and repeat."
+ ],
+ "cues": [
+  "Keep a soft, fixed bend in the elbow throughout",
+  "Lower slowly along a wide arc, not straight down",
+  "Squeeze the chest to bring the dumbbell back up",
+  "Keep your shoulder blades pulled gently down and back on the bench"
+ ],
+ "common_mistakes": [
+  "Bending the elbows more as the weight drops, which turns the fly into a press",
+  "Lowering too far and letting the shoulder roll forward or strain",
+  "Using too much weight and swinging the dumbbell to get it up",
+  "Lifting the hips or arching the back to gain momentum"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles that keep the joint steady"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells, bar bells, and free weights)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Light single dumbbell with a controlled tempo keeps the cost near the low end. Heavier loads or a faster pace raise it. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.554,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.313,
+   "per_minute": 4.69
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with shoulder instability, or a recent pectoral, rotator cuff or shoulder injury, should ask a professional first.",
+   "Anyone with elbow pain should avoid deep stretch at the bottom of the movement."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until the movement feels controlled.",
+   "Keep a slight bend in the elbow throughout to protect the elbow and reduce strain on the shoulder.",
+   "Lower only as far as the chest stretch feels comfortable, not into pain.",
+   "Use your free hand to help the dumbbell up, and do not let it drop onto your chest or thigh.",
+   "Lie on the bench with your back and head supported and keep the movement slow to avoid bouncing."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same controlled tempo",
+  "Incline bench one arm dumbbell fly to shift work toward the upper chest",
+  "Cable one arm fly with a standing or kneeling stance"
+ ],
+ "regressions": [
+  "Lighter dumbbell",
+  "Shorter range of motion, lowering only to the point of comfortable stretch",
+  "Two arm dumbbell fly with a lighter load"
+ ],
+ "alternatives": [
+  "Dumbbell fly",
+  "Cable crossover",
+  "Pec deck",
+  "Dumbbell chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "fly",
+  "isolation",
+  "dumbbell",
+  "bench",
+  "unilateral",
+  "hypertrophy"
+ ],
+ "source": "exercise-library"
+}

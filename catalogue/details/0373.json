@@ -1,0 +1,183 @@
+{
+ "id": "0373",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_pronate_grip_triceps_extension_0373",
+ "name": "Dumbbell pronate-grip triceps extension",
+ "aliases": [
+  "Palms-down overhead triceps extension",
+  "Seated overhead dumbbell triceps extension",
+  "Pronated grip overhead dumbbell extension"
+ ],
+ "summary": "A seated overhead elbow extension with one dumbbell held palms down that trains the triceps.",
+ "description": "You hold a dumbbell with both hands overhead, palms facing down, then lower it behind your head by bending the elbows and extend back up. The movement loads the triceps, the muscle on the back of the upper arm, through a long stretch. It suits lifters who want direct triceps work with a simple setup and a single dumbbell.",
+ "instructions": [
+  "Sit on a bench or chair with your back straight and feet flat on the floor.",
+  "Hold one dumbbell with both hands, palms facing down.",
+  "Press the dumbbell overhead until your arms are straight.",
+  "Keep your upper arms close to your head and your elbows pointing forward.",
+  "Slowly bend your elbows to lower the dumbbell behind your head.",
+  "Pause briefly at the bottom.",
+  "Straighten your elbows to return the dumbbell overhead and repeat."
+ ],
+ "cues": [
+  "Keep elbows pointed forward and close to your head",
+  "Move only at the elbows",
+  "Lower slowly and control the weight"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide",
+  "Arching the lower back to finish the rep",
+  "Swinging the weight with momentum",
+  "Lowering the dumbbell so far that the shoulders hurt"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, hand weights, bar bells), counting reps",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light to moderate dumbbell load; energy cost rises with heavier weight and slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.343,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.262,
+   "per_minute": 4.37
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow pain or a history of elbow or triceps tendon injury, ask a professional first",
+   "Shoulder impingement or pain when the arms are raised overhead",
+   "Neck problems, since the head is close to the moving weight",
+   "Recent surgery or injury to the shoulder or elbow"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lower the dumbbell only as far as you can control it, stopping before the elbows flare or the upper arms drift away from the head",
+   "Keep the upper arms close to the head and the elbows pointing forward throughout",
+   "Choose a light dumbbell first and build up slowly, since the lowered position loads the elbows heavily",
+   "Keep a firm grip with both hands so the dumbbell cannot slip onto your head or face",
+   "Sit with a back support and keep the back straight to avoid arching the lower back"
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform the movement one arm at a time",
+  "Add a longer pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or perform the movement without weight",
+  "Perform the movement with the elbows supported on a stable surface",
+  "Use a cable overhead triceps extension with a rope or straight bar"
+ ],
+ "alternatives": [
+  "Overhead cable triceps extension",
+  "Dumbbell overhead triceps extension with a neutral grip",
+  "Lying triceps extension with an ez bar",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "upper arms",
+  "dumbbell",
+  "isolation",
+  "overhead",
+  "pronated grip",
+  "strength",
+  "seated"
+ ],
+ "source": "exercise-library"
+}

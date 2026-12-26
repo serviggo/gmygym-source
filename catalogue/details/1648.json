@@ -1,0 +1,186 @@
+{
+ "id": "1648",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_alternate_seated_hammer_curl_1648",
+ "name": "Dumbbell alternate seated hammer curl",
+ "aliases": [
+  "Seated alternating hammer curl",
+  "Alternating seated neutral grip dumbbell curl"
+ ],
+ "summary": "A seated curl with palms facing each other that alternates arms and trains the elbow bending muscles of the upper arm.",
+ "description": "You sit on a bench and curl one dumbbell at a time with a neutral grip, thumbs pointing up. The grip shifts more load onto the brachialis and forearm muscles than a standard curl, which builds arm thickness and grip support. It suits lifters at any level who want direct arm work with simple equipment, and the seated position keeps the body still so the arms do the work.",
+ "instructions": [
+  "Sit on the front edge of a bench with a dumbbell in each hand, arms straight down by your sides and palms facing your thighs.",
+  "Rotate your hands so your palms face each other, then keep your upper arms against your torso.",
+  "Curl the right dumbbell up toward your shoulder while your upper arm stays still.",
+  "Stop when the dumbbell reaches about shoulder height and hold briefly.",
+  "Lower the right dumbbell slowly back to the start with control.",
+  "Repeat the same curl with the left arm.",
+  "Keep alternating arms for the set."
+ ],
+ "cues": [
+  "Keep elbows pinned to your sides",
+  "Thumbs point up throughout",
+  "Lower slower than you lift",
+  "Sit tall with your chest up"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to move the weight",
+  "Letting the elbow drift forward or out",
+  "Rotating the wrist into a regular curl grip",
+  "Dropping the weight on the way down instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front upper arm muscle (biceps)",
+   "the muscle underneath the biceps (brachialis)"
+  ],
+  "secondary": [
+   "the muscle along the outer forearm (brachioradialis)",
+   "the forearm muscles"
+  ],
+  "stabilizers": [
+   "the muscles along the spine that keep you upright"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, free weights, light or moderate effort",
+  "rep_seconds": 4.8,
+  "basis": "per_rep",
+  "notes": "Each arm's curl counts as one rep, so a set of 10 alternating reps is 10 curls per arm. Heavier dumbbells and faster reps raise the cost. Seated position lowers it slightly compared with standing.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.365,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.383,
+   "per_minute": 4.79
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with elbow or biceps tendon pain or a recent biceps injury should ask a professional first.",
+   "Anyone with wrist or forearm pain should use light weight or skip this exercise until it settles."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control through the full range, not one that forces you to swing or jerk.",
+   "Keep your back against the bench and avoid leaning back to lift the weight.",
+   "Keep the elbow close to the torso and the upper arm still.",
+   "Do not lock the elbow hard at the bottom; keep a slight bend to protect the joint."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually as reps become easy.",
+  "Perform the curl standing instead of seated.",
+  "Add a slower lowering phase, such as 3 to 4 seconds down.",
+  "Use a cross-body hammer curl to shift more work to the brachialis."
+ ],
+ "regressions": [
+  "Use lighter dumbbells or perform the curl with a resistance band.",
+  "Perform both arms together instead of alternating to make the set easier to manage.",
+  "Reduce the range of motion slightly if the top position is uncomfortable."
+ ],
+ "alternatives": [
+  "standing dumbbell hammer curl",
+  "cross body hammer curl",
+  "rope hammer curl",
+  "resistance band hammer curl",
+  "dumbbell reverse curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "arms",
+  "dumbbell",
+  "seated",
+  "isolation",
+  "beginner",
+  "hammer curl"
+ ],
+ "source": "exercise-library"
+}

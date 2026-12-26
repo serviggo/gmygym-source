@@ -1,0 +1,197 @@
+{
+ "id": "1282",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_one_arm_press_on_exercise_ball_1282",
+ "name": "Dumbbell incline one arm press on exercise ball",
+ "aliases": [
+  "One arm dumbbell press on stability ball",
+  "Single arm dumbbell press on swiss ball"
+ ],
+ "summary": "A one-arm dumbbell press performed with the upper back supported on a stability ball, training the chest while the core works to keep the body steady.",
+ "description": "You press one dumbbell up from shoulder height while your upper back and head rest on an exercise ball. The unsupported body position makes the core and shoulder stabilizers work hard, so the set is harder to control than a standard bench press. It suits people who already press comfortably with both hands and want to build chest strength and balance, though it is best kept light until the movement feels steady.",
+ "instructions": [
+  "Sit on the exercise ball with a dumbbell in one hand and both feet flat on the floor.",
+  "Walk your feet forward slowly, rolling back until your head, neck and upper back rest on the ball.",
+  "Hold the dumbbell at shoulder height with your palm facing forward and your core braced.",
+  "Press the dumbbell up until your arm is fully extended over your shoulder.",
+  "Pause briefly at the top, then lower the dumbbell slowly to the starting position.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Brace your core as if someone were about to push your stomach",
+  "Keep your hips level and do not let them sag",
+  "Press in a smooth, controlled line over your shoulder",
+  "Keep your feet firmly planted to stay balanced"
+ ],
+ "common_mistakes": [
+  "Using a dumbbell that is too heavy, which causes the ball to shift",
+  "Letting the hips drop or the body twist toward the working arm",
+  "Locking out with a jerk instead of pressing smoothly",
+  "Lowering the dumbbell too fast and losing control at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper chest"
+  ],
+  "secondary": [
+   "front shoulder muscles",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side waist muscles",
+   "shoulder rotator cuff"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight exercises",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per arm. Balancing on the ball adds some effort, and a heavier dumbbell raises the cost. Rest between sets is not included in the rep time.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.364,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.302,
+   "per_minute": 5.03
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or elbow injury, or shoulder impingement, unless cleared by a professional",
+   "Neck or cervical spine problems",
+   "Uncontrolled high blood pressure",
+   "Poor balance or a fear of falling off the ball, until you have practised the setup with light weight",
+   "Anyone who is pregnant or has recently had surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light dumbbell and only go heavier once the ball feels stable and the press is controlled.",
+   "Keep your hips level and your core tight so the ball does not rock or roll.",
+   "Do not let your neck take the weight or push your head into the ball; keep the neck neutral.",
+   "Lower the dumbbell slowly and stop short of any pain in the shoulder or elbow.",
+   "Place the ball on a clear, non-slip floor away from walls and equipment, and step off carefully when finished."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping the same controlled tempo",
+  "Move from the ball to a flat bench for a one arm dumbbell press",
+  "Add a one second pause at the top of each rep",
+  "Perform the press with both arms on the ball once the one arm version is easy",
+  "Slow the lowering phase to four seconds"
+ ],
+ "regressions": [
+  "Perform the press seated on a flat bench with your back supported",
+  "Use a lighter dumbbell or a light weight plate placed in the hand",
+  "Use both hands together on the ball for extra stability",
+  "Perform the press lying on the floor with your back supported"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Dumbbell incline press on a bench",
+  "Push-up",
+  "Chest press machine",
+  "Cable chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "dumbbell",
+  "one arm",
+  "stability ball",
+  "core",
+  "upper body",
+  "pressing",
+  "balance"
+ ],
+ "source": "exercise-library"
+}

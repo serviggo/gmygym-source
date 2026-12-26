@@ -1,0 +1,194 @@
+{
+ "id": "0534",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_goblet_squat_0534",
+ "name": "Kettlebell goblet squat",
+ "aliases": [
+  "Goblet squat",
+  "Kettlebell front squat"
+ ],
+ "summary": "A squat holding a kettlebell at the chest that builds leg and hip strength while keeping the torso upright.",
+ "description": "The goblet squat holds a kettlebell close to the chest while you squat between your hips. The front-loaded weight helps you stay upright and sit down deeper than many squat variations allow. It suits beginners learning squat mechanics and anyone building leg and glute strength with a single weight.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a kettlebell close to your chest with both hands.",
+  "Brace your core and keep your chest up.",
+  "Bend at the hips and knees to lower your body into a squat.",
+  "Keep your heels flat and your knees tracking over your toes as you descend.",
+  "Lower until your thighs are parallel to the floor or as low as you can comfortably go.",
+  "Pause briefly at the bottom.",
+  "Push through your heels to stand back up to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep the kettlebell close to your chest",
+  "Sit between your hips",
+  "Drive through your heels",
+  "Keep your chest tall"
+ ],
+ "common_mistakes": [
+  "Letting the heels lift off the floor",
+  "Rounding the lower back at the bottom",
+  "Letting the knees cave inward",
+  "Leaning forward so the kettlebell drops away from the chest"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weight, vigorous effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with kettlebell weight and with a slower lowering tempo. Count reps and sets; rest between sets does not add to the per-rep figure.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.583,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.357,
+   "per_minute": 5.63
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back pain",
+   "Recent knee or hip surgery until cleared by a physiotherapist",
+   "Limited ankle mobility that forces the heels to lift (use a raised heel or lighter load)",
+   "Pregnancy: check with a doctor before loading the trunk"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the kettlebell close to the chest and the elbows down so the load stays over the middle of the foot.",
+   "Keep the heels flat and the chest up; stop the descent before the lower back rounds.",
+   "Let the knees track in line with the toes and do not let them cave inward.",
+   "Choose a weight you can control through the full range; drop the load before form breaks down.",
+   "Stop and reduce load if sharp pain occurs at the knee, hip or back."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell",
+  "Pause goblet squat with a 3 to 5 second hold at the bottom",
+  "Goblet squat to a box set at parallel, then stand without touching",
+  "Front squat with a barbell",
+  "Bulgarian split squat holding a kettlebell"
+ ],
+ "regressions": [
+  "Bodyweight squat to a chair or bench",
+  "Goblet squat to a box at a comfortable depth",
+  "Goblet squat with a light kettlebell or a dumbbell",
+  "Heel-elevated goblet squat for limited ankle mobility"
+ ],
+ "alternatives": [
+  "Dumbbell goblet squat",
+  "Front squat",
+  "Leg press",
+  "Hack squat",
+  "Box squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "legs",
+  "quads",
+  "glutes",
+  "beginner",
+  "kettlebell",
+  "strength",
+  "lower body",
+  "core"
+ ],
+ "source": "exercise-library"
+}

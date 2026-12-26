@@ -1,0 +1,191 @@
+{
+ "id": "1743",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_twisting_bench_press_1743",
+ "name": "Dumbbell twisting bench press",
+ "aliases": [
+  "Twisting dumbbell press",
+  "Dumbbell rotation bench press"
+ ],
+ "summary": "A dumbbell bench press where the wrists rotate through each rep, training the chest and triceps with a rotating element.",
+ "description": "You press two dumbbells from the chest while lying on a bench, turning your wrists so the palms move from facing away to facing you as the weights lower, then reverse the turn as you press up. The added wrist rotation changes the feel of the press and can add variety to a chest session. It suits lifters who already know the standard dumbbell press and have comfortable shoulders and wrists.",
+ "instructions": [
+  "Lie flat on a bench with your feet flat on the floor and your back pressed into the pad.",
+  "Hold a dumbbell in each hand with an overhand grip, palms facing away from you, and press them up over your chest with a slight bend in the elbows.",
+  "Lower the dumbbells towards your chest while keeping your elbows at about 45 degrees from your body.",
+  "As you lower, rotate your wrists so your palms face you at the bottom of the movement.",
+  "Pause briefly at the bottom with the dumbbells just above your chest.",
+  "Press the dumbbells up while rotating your wrists back so your palms face away from you at the top.",
+  "Finish all repetitions with control, then return the dumbbells to your thighs and sit up."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down on the bench",
+  "Rotate the wrists smoothly and keep the turn controlled",
+  "Move the dumbbells on a steady path over the chest",
+  "Keep the elbows tucked rather than flared out wide"
+ ],
+ "common_mistakes": [
+  "Twisting the wrists too fast so the dumbbells lose control",
+  "Letting the elbows flare to shoulder level, which strains the shoulders",
+  "Bouncing the dumbbells off the chest",
+  "Lifting the hips or arching the back off the bench to push the weight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles",
+   "Forearms"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), bench press, power lifting or body building, vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Cost rises with dumbbell weight and a slower lowering. The wrist twist adds little energy cost. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.39,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.345,
+   "per_minute": 5.92
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a rotator cuff injury, unless cleared by a professional",
+   "Recent elbow or wrist injury",
+   "Uncontrolled high blood pressure",
+   "Anyone who cannot safely lift the dumbbells to the chest and back without a spotter"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Lower the dumbbells slowly and under control, and do not bounce them off the chest.",
+   "Keep the elbows at roughly 45 degrees to the body to protect the shoulders.",
+   "Keep the wrist twist gentle and smooth. Do not force the rotation under load.",
+   "Start with light dumbbells to learn the twist before adding weight.",
+   "Use a spotter or safety bars when working heavy, and set the dumbbells up on your thighs before lying down.",
+   "Keep feet flat and the lower back in light contact with the bench throughout."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping control",
+  "Add a 1 to 2 second pause at the bottom",
+  "Perform on an incline bench to shift emphasis to the upper chest"
+ ],
+ "regressions": [
+  "Dumbbell bench press without the wrist twist",
+  "Dumbbell floor press, which limits the range of motion for the shoulders",
+  "Lighter dumbbells with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Barbell bench press",
+  "Dumbbell floor press",
+  "Incline dumbbell press",
+  "Push-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "triceps",
+  "shoulders",
+  "dumbbell",
+  "bench press",
+  "wrist rotation",
+  "push",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

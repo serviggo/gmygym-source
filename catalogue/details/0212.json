@@ -1,0 +1,179 @@
+{
+ "id": "0212",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_seated_crunch_0212",
+ "name": "Cable seated crunch",
+ "aliases": [
+  "Seated cable crunch",
+  "Seated cable ab crunch",
+  "Cable crunch"
+ ],
+ "summary": "A seated cable crunch where you curl the torso forward against a cable pull to train the abs.",
+ "description": "You sit at a cable machine and hold a rope or handle behind your head, then curl your upper body forward against the resistance. The movement mainly works the front abdominal wall and is a useful way to add load to core flexion. It suits people who can already brace their trunk and want progressive resistance for the abs.",
+ "instructions": [
+  "Sit at the cable machine with your feet flat on the floor and your knees bent.",
+  "Hold the handle with both hands and bring it behind your head.",
+  "Brace your abs and curl your upper body forward, moving your chest toward your knees.",
+  "Pause briefly at the bottom of the curl.",
+  "Slowly return to the starting position under control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Think about bringing your ribs down toward your hips.",
+  "Keep the movement in the spine, not the hips.",
+  "Exhale as you curl forward.",
+  "Resist the cable on the way back."
+ ],
+ "common_mistakes": [
+  "Pulling with the arms instead of curling the torso.",
+  "Rocking the hips or swinging the body to build momentum.",
+  "Using a weight so heavy that the range of motion shrinks.",
+  "Holding your breath throughout the set."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "obliques"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Abs",
+   "Front stomach muscles"
+  ],
+  "secondary": [
+   "Side waist muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscle that wraps the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises only modestly with cable load. Slow, paused reps burn slightly more than fast ones.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.183,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.275,
+   "per_minute": 4.86
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Anyone with neck or lower back pain, or a recent abdominal or spinal injury, should ask a professional first.",
+   "Anyone who finds the handle position uncomfortable behind the head should use a different crunch variation."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the load light enough to curl with the abs, not by pulling with the arms or neck.",
+   "Move slowly and do not let the weight stack drop or jerk the torso back.",
+   "Keep the neck relaxed and the chest moving toward the knees rather than the head pulling forward.",
+   "Stop if the movement causes sharp pain in the neck or lower back."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping clean form.",
+  "Use a longer pause at the fully curled position.",
+  "Switch to a kneeling cable crunch and add load.",
+  "Add a rotation toward one side to shift work toward the obliques."
+ ],
+ "regressions": [
+  "Use a lighter cable load or body weight only.",
+  "Perform a floor crunch with hands lightly on the head or chest."
+ ],
+ "alternatives": [
+  "kneeling cable crunch",
+  "machine crunch",
+  "decline bench crunch",
+  "floor crunch"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "cable",
+  "seated",
+  "crunch",
+  "abdominal flexion",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

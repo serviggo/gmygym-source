@@ -1,0 +1,196 @@
+{
+ "id": "1622",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_reverse_grip_press_1622",
+ "name": "Dumbbell one arm reverse grip press",
+ "aliases": [
+  "Single arm reverse grip dumbbell press",
+  "One arm reverse grip dumbbell bench press"
+ ],
+ "summary": "A single-arm dumbbell press done with the palm facing you, which trains the chest, front shoulder and triceps one side at a time.",
+ "description": "This is a unilateral press where you lie on a flat bench and push one dumbbell up from chest level with your palm facing you. The reverse grip shifts more work toward the upper chest and triceps and lets you train each side separately to spot imbalances. It suits lifters who want chest and pressing strength with extra stability demands, but anyone with shoulder pain should keep the load light or choose a different press.",
+ "instructions": [
+  "Lie back on a flat bench with a dumbbell in one hand and your palm facing you.",
+  "Plant both feet flat on the floor and keep your head, upper back and hips in contact with the bench.",
+  "Bring the dumbbell to the front of your upper chest with your elbow tucked to about 45 degrees from your body.",
+  "Press the dumbbell straight up until your elbow is fully extended above your shoulder.",
+  "Pause briefly at the top without locking your shoulder out.",
+  "Lower the dumbbell under control back to the start position.",
+  "Complete the set on this arm, then repeat on the other side."
+ ],
+ "cues": [
+  "Keep your palm facing you the whole way through.",
+  "Tuck your elbow rather than flaring it out wide.",
+  "Press up and slightly back toward your head.",
+  "Keep your free hand on your hip or the bench, not on the weight."
+ ],
+ "common_mistakes": [
+  "Letting the hips rise or twisting the torso to push the weight up.",
+  "Flaring the elbow out to the side, which strains the shoulder.",
+  "Lowering the dumbbell too fast and losing control at the bottom.",
+  "Using a load too heavy to keep the wrist stacked over the elbow."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles, upper part especially",
+   "Upper chest"
+  ],
+  "secondary": [
+   "Back of the upper arm (triceps)",
+   "Front of the shoulder"
+  ],
+  "stabilizers": [
+   "Deep shoulder cuff muscles",
+   "Core muscles around the trunk",
+   "Muscles along the side of the ribs that help move the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weights (barbell or dumbbell), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per repetition on one arm; both arms are done in total. Energy cost rises with dumbbell load and with shorter rest between sets.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.236,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.272,
+   "per_minute": 4.8
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury: ask a physiotherapist or doctor first.",
+   "Recent chest, shoulder or elbow injury or surgery.",
+   "Uncontrolled high blood pressure: check with a doctor before lifting heavy loads."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back flat against the bench and your hips stable; do not arch or twist to lift the weight.",
+   "Keep the wrist straight over the forearm and the elbow tucked close to the body, not flared out.",
+   "Lower the dumbbell under control and avoid bouncing it off the chest or shoulder.",
+   "Choose a weight you can control through the full range; the one-arm version is harder on the core and shoulder stabilisers than it looks.",
+   "Use a stable bench and place the dumbbell down carefully between sets."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight in small steps while keeping good form.",
+  "Add a longer pause at the top or a slower lowering phase.",
+  "Perform the press on an incline bench to shift more load to the upper chest.",
+  "Use a single-arm press on a stability ball for added core challenge."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a set of lighter reps.",
+  "Perform the press with both arms together using the same palm grip.",
+  "Press with the free hand supporting the working elbow or resting on the thigh for stability.",
+  "Do a push-up variation with hands turned slightly in to reduce shoulder load."
+ ],
+ "alternatives": [
+  "dumbbell bench press",
+  "dumbbell neutral grip press",
+  "push-up",
+  "chest press machine",
+  "cable chest press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pecs",
+  "upper chest",
+  "dumbbell",
+  "one arm",
+  "reverse grip",
+  "press",
+  "bench",
+  "unilateral",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

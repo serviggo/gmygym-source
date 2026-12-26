@@ -1,0 +1,182 @@
+{
+ "id": "0490",
+ "schema": "afitapp.movement/1",
+ "slug": "incline_close_grip_push_up_0490",
+ "name": "Incline close-grip push-up",
+ "aliases": [
+  "Bench close-grip push-up",
+  "Elevated close-grip push-up",
+  "Incline diamond-ish push-up"
+ ],
+ "summary": "A push-up with hands raised on a bench or step and placed close together, mainly training the triceps.",
+ "description": "You perform a push-up with your hands on an elevated surface and set narrower than shoulder width, so the elbows stay close to the body. The raised hands reduce the load compared with a floor push-up, which makes this a good option for building triceps and chest strength before progressing to flat or decline variations.",
+ "instructions": [
+  "Set your hands on a sturdy bench or step, slightly wider than shoulder width, then bring them closer together so they sit just under your chest.",
+  "Walk your feet back until your body forms a straight line from head to heels, with the balls of your feet on the floor.",
+  "Brace your abs and squeeze your glutes to keep your hips level.",
+  "Lower your chest toward the bench by bending your elbows, keeping them close to your sides.",
+  "Pause briefly at the bottom.",
+  "Press through your palms to straighten your arms and return to the start.",
+  "Repeat for the target number of reps."
+ ],
+ "cues": [
+  "Keep elbows tucked close to your ribs",
+  "Hands stay under your chest",
+  "Move your body as one straight line"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Flaring the elbows out to the sides",
+  "Lowering too quickly and losing control",
+  "Placing the hands on a surface too low, which makes the movement too hard to control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rectus_abdominis",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the chest muscles (pecs)",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the core",
+   "the abdominal wall",
+   "the muscles along the ribs that hold the shoulder blades steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "sturdy step or box for the hands"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, light or moderate care",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Elevated hands reduce the load compared with a floor push-up, so the cost is lower. Close grip and a slow lowering add effort. Cost scales with body weight.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury",
+   "Shoulder impingement or pain when pressing overhead or to the side",
+   "Wrist pain when bearing weight on the hands",
+   "Anyone who should avoid push-ups in general should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a stable bench, step or box that cannot slide or tip.",
+   "Keep the body in one straight line and do not let the hips sag or pike.",
+   "Keep the elbows close to the sides, as a narrow grip with flared elbows strains the shoulders.",
+   "Stop if you feel sharp elbow or shoulder pain.",
+   "Do not lock the elbows hard at the top."
+  ]
+ },
+ "progressions": [
+  "Lower the height of the incline surface",
+  "Close-grip push-up on the floor",
+  "Decline close-grip push-up with feet raised",
+  "Close-grip push-up with a weight vest or a backpack",
+  "Slow eccentric push-up with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Use a higher incline such as a counter or wall",
+  "Wall close-grip push-up",
+  "Hands slightly wider than shoulders for less triceps load"
+ ],
+ "alternatives": [
+  "Triceps dip on a bench",
+  "Close-grip bench press",
+  "Triceps pushdown on a cable machine",
+  "Diamond push-up on the floor",
+  "Overhead dumbbell triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "chest",
+  "push-up",
+  "bodyweight",
+  "calisthenics",
+  "upper body",
+  "home workout",
+  "incline"
+ ],
+ "source": "exercise-library"
+}

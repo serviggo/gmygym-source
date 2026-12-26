@@ -1,0 +1,191 @@
+{
+ "id": "1262",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_decline_chest_fly_1262",
+ "name": "Cable one arm decline chest fly",
+ "aliases": [
+  "One arm decline cable fly",
+  "Single arm decline cable chest fly"
+ ],
+ "summary": "A single-arm cable fly performed on a decline bench that works the chest, with the lower chest emphasised.",
+ "description": "You lie on a decline bench beside a low cable and bring one arm across and up in a wide arc, keeping a slight bend in the elbow. The movement stretches and then squeezes the chest under load, with extra emphasis on the lower chest. It suits lifters who want controlled chest isolation and balance work between the two sides.",
+ "instructions": [
+  "Attach a D-handle to the low pulley of a cable machine and set a bench to a decline angle.",
+  "Lie on the bench with your head towards the machine and hold the handle in your right hand.",
+  "Extend your arm straight up above your chest with a slight bend in the elbow.",
+  "Lower your arm out to the side in a controlled arc until your hand is in line with your shoulder.",
+  "Pause briefly, then reverse the motion and bring your arm back to the starting position.",
+  "Complete the set, then switch to your left arm and repeat."
+ ],
+ "cues": [
+  "Keep a soft, fixed bend in the elbow throughout",
+  "Move your arm in an arc, as if hugging a large tree",
+  "Feel the stretch across the chest without letting the shoulder roll forward",
+  "Squeeze the chest to bring the hand back up"
+ ],
+ "common_mistakes": [
+  "Bending the elbow more as you lower, turning it into a press",
+  "Letting the shoulder roll forward or the torso twist on the bench",
+  "Going so low that the shoulder strains or the chest loses control",
+  "Using too much weight and swinging the handle"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "lower part of the chest"
+  ],
+  "secondary": [
+   "front shoulder muscles",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "core"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "D-handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance (weight) training, moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per rep for each arm separately. Light cable loads sit near the low end of the range, heavier loads and slow lowering push it toward the high end. Calories are per arm, so both sides double the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.118,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.264,
+   "per_minute": 4.39
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a current rotator cuff injury",
+   "Recent chest or pectoral muscle tear",
+   "Shoulder instability or a history of shoulder dislocation",
+   "Anyone with a history of elbow pain should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a slight, fixed bend in the elbow throughout and do not straighten or lock it.",
+   "Use a light load so the cable stays under control on the way back.",
+   "Stop lowering once the hand reaches shoulder height. Going further stretches the shoulder joint and can strain it.",
+   "Keep the bench stable and the hips and back supported on the pad. Do not twist the torso to reach the handle.",
+   "Do not let the cable pull the arm across the body or snap it back at the top."
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight in small steps while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the stretched position",
+  "Perform the set with a single arm for higher time under tension"
+ ],
+ "regressions": [
+  "Use a lighter cable weight",
+  "Perform the two-arm cable fly instead, standing or lying on a flat bench",
+  "Shorten the range of motion to a smaller arc",
+  "Use a flat bench instead of a decline angle to reduce load on the lower chest"
+ ],
+ "alternatives": [
+  "Cable one arm chest fly",
+  "Decline dumbbell fly",
+  "Cable crossover",
+  "Flat dumbbell fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "lower chest",
+  "pecs",
+  "cable",
+  "one arm",
+  "isolation",
+  "decline",
+  "fly",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

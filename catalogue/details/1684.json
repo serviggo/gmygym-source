@@ -1,0 +1,196 @@
+{
+ "id": "1684",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_step_up_single_leg_balance_with_bicep_curl_1684",
+ "name": "Dumbbell step up single leg balance with bicep curl",
+ "aliases": [
+  "Single leg step up with bicep curl",
+  "Step up curl",
+  "Step up with dumbbell curl"
+ ],
+ "summary": "A single leg step up combined with a dumbbell bicep curl that trains the legs, glutes, biceps and balance at the same time.",
+ "description": "You step up onto a box or platform on one leg, then curl two dumbbells at the top of the step. The step up builds strength and balance in the legs and glutes, while the curl adds work for the biceps. It suits people who already have basic control of a step up and want a combined lower body and arm exercise.",
+ "instructions": [
+  "Stand in front of a sturdy step or platform holding a dumbbell in each hand at your sides, palms facing your body.",
+  "Place one whole foot flat on the step.",
+  "Push through the heel of that foot to rise up onto the step, bringing the other knee up towards your chest.",
+  "At the top, bend your elbows and curl both dumbbells towards your shoulders while holding your balance.",
+  "Lower the dumbbells and step back down with control, bringing the other foot to the floor.",
+  "Finish the reps on one side, then switch and repeat with the other leg."
+ ],
+ "cues": [
+  "Drive through the heel of the working foot",
+  "Keep your torso tall and your core braced",
+  "Pause briefly at the top before curling",
+  "Lower slowly and under control"
+ ],
+ "common_mistakes": [
+  "Pushing off the back foot instead of driving through the working leg",
+  "Swinging the body or leaning forward to get up onto the step",
+  "Choosing a step that is too high to balance on",
+  "Rushing the lowering phase and losing balance"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "glutes",
+   "biceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "core",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the thigh",
+   "buttocks",
+   "upper arm front"
+  ],
+  "secondary": [
+   "back of the thigh",
+   "muscle under the biceps"
+  ],
+  "stabilizers": [
+   "deep abdominal and back core muscles",
+   "outer hip muscle"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "plyo_box"
+  ],
+  "other": [
+   "step or platform"
+  ]
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weights (barbell, dumbbell), light or moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Counts one step per leg, so a rep of both sides is two steps. Heavier dumbbells or a higher step raise the cost. Balance demands add some effort.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.536,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.445,
+   "per_minute": 6.07
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "elbows"
+  ],
+  "contraindications": [
+   "Knee or hip pain or recent injury to either",
+   "Balance disorders or dizziness",
+   "Recent ankle or foot injury",
+   "Elbow or biceps tendon problems when curling heavy"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a step low enough that the working knee stays over the foot and the thigh gets near parallel at the top.",
+   "Push through the whole working foot, not the toes, and do not push off the trailing foot.",
+   "Keep dumbbells light enough that balance and posture hold through the curl.",
+   "Lower the trailing foot under control rather than dropping it.",
+   "Hold a wall or rail if balance is unsteady."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping control",
+  "Raise the step height",
+  "Slow the lowering phase to three or four seconds",
+  "Perform the step on an unstable surface such as a bosu ball"
+ ],
+ "regressions": [
+  "Hold a rail or wall for support",
+  "Use lighter dumbbells or no weight",
+  "Step up without the curl first",
+  "Use a lower step"
+ ],
+ "alternatives": [
+  "Dumbbell step up",
+  "Standing dumbbell curl",
+  "Dumbbell reverse lunge",
+  "Dumbbell hammer curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "step up",
+  "single leg",
+  "balance",
+  "biceps",
+  "glutes",
+  "dumbbell",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

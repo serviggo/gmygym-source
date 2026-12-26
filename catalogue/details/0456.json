@@ -1,0 +1,166 @@
+{
+ "id": "0456",
+ "schema": "afitapp.movement/1",
+ "slug": "flexion_leg_sit_up_bent_knee_0456",
+ "name": "Flexion leg sit up (bent knee)",
+ "aliases": [
+  "Bent knee sit up",
+  "Tuck sit up"
+ ],
+ "summary": "A floor sit-up where the knees stay bent and draw toward the chest, training the abs and hip flexors together.",
+ "description": "Lie on your back, knees bent and feet flat, then curl your upper body up while drawing your knees toward your chest. The bent knees take some load off the hip flexors and lower back compared with a straight-leg raise, which makes this a reasonable option for building trunk strength. It suits beginners and anyone building toward harder core work, as long as the movement stays slow and controlled.",
+ "instructions": [
+  "Lie flat on your back on a mat with your knees bent and feet flat on the floor.",
+  "Place your hands lightly behind your head with your elbows pointing out to the sides.",
+  "Brace your abs and slowly lift your upper body off the floor until your torso is at about 45 degrees.",
+  "As you lift, bring your knees toward your chest, keeping them bent.",
+  "Pause briefly at the top with your abs tight.",
+  "Lower your upper body and legs slowly back to the starting position and repeat."
+ ],
+ "cues": [
+  "Lead with the ribs, not the head",
+  "Exhale as you curl up",
+  "Keep the lower back in contact with the floor as you lower",
+  "Pull the knees in only as far as the abs can control"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands",
+  "Swinging the body up using momentum",
+  "Letting the lower back arch off the floor at the bottom",
+  "Rushing the lowering phase"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Stomach muscles"
+  ],
+  "secondary": [
+   "Muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "Side belly muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, sit-ups, abdominal crunches, moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Slower, controlled reps with a pause at the top cost more energy than fast reps. Adding a held weight raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "neck"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or disc problems, ask a professional first",
+   "Recent abdominal surgery or a known hernia, get medical clearance first",
+   "Neck pain or neck injury",
+   "Pregnancy, check with a doctor before doing abdominal flexion work"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your neck relaxed and do not pull on your head with your hands.",
+   "Exhale as you curl up and keep the movement slow, avoiding jerking or using momentum.",
+   "Stop if you feel sharp pain in your lower back or neck.",
+   "Keep your feet flat and your lower back in control as you lower back down."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or dumbbell against your chest",
+  "Perform on a decline bench",
+  "Increase reps or add a pause at the top for longer holds",
+  "Slow the lowering phase to three or four seconds"
+ ],
+ "regressions": [
+  "Keep the feet on the floor and lift only the upper body",
+  "Use a shorter range, lifting only until the shoulder blades leave the floor",
+  "Cross the arms over the chest instead of behind the head"
+ ],
+ "alternatives": [
+  "Crunch",
+  "Reverse crunch",
+  "Dead bug",
+  "Hanging knee raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "hip flexors",
+  "bodyweight",
+  "beginner",
+  "floor exercise",
+  "sit-up"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,178 @@
+{
+ "id": "1379",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_calf_raise_1379",
+ "name": "Dumbbell seated calf raise",
+ "aliases": [
+  "Seated dumbbell calf raise",
+  "Seated calf raise with dumbbell"
+ ],
+ "summary": "A seated calf raise where you lift your heels with a dumbbell resting on your thighs, training the lower calf muscle.",
+ "description": "You sit with a dumbbell across your thighs and raise your heels off a step while keeping the balls of your feet on the edge. With the knees bent, the work falls mostly on the soleus, the deeper calf muscle, rather than the larger gastrocnemius. It builds strength and endurance in the lower leg and suits anyone training for calf size or strength, or for running and jumping.",
+ "instructions": [
+  "Sit on a bench or chair with your feet flat on the floor and the balls of your feet on a step or block, heels hanging off the edge.",
+  "Rest a dumbbell across your thighs just above the knees and hold it in place with both hands.",
+  "Raise your heels as high as you can, lifting onto the balls of your feet.",
+  "Pause briefly at the top.",
+  "Lower your heels slowly below the step until you feel a stretch in the calves.",
+  "Repeat for the set, then rest and switch to the next set."
+ ],
+ "cues": [
+  "Pause at the top and lower slowly.",
+  "Keep the knees still and bent at the same angle.",
+  "Use a full range, from a deep stretch to full height.",
+  "Keep the weight steady on the thighs."
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the lowering.",
+  "Cutting the range short and not stretching the calves at the bottom.",
+  "Rocking the upper body or lifting the knees to cheat the weight up.",
+  "Letting the heels rise and fall off the step too quickly."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "soleus"
+  ],
+  "secondary": [
+   "gastrocnemius"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the deep lower calf muscle (soleus)"
+  ],
+  "secondary": [
+   "the large back calf muscle"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": [
+   "step or block for the heels"
+  ]
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load is light for most people. Calorie cost rises only slightly with heavier dumbbells and slower tempo. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.036,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.213,
+   "per_minute": 3.75
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury; check with a professional first",
+   "Pain at the front of the knee when seated with load on the thighs",
+   "Balance or foot problems that make a raised edge unsafe"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold the dumbbell steady on your thighs and do not let it slide off.",
+   "Use a sturdy step or block with a rail or wall nearby for balance.",
+   "Lower the heels slowly until you feel a stretch in the calf, then rise without bouncing.",
+   "Pause fully at the top to get the most from the soleus.",
+   "Stop if you feel sharp pain in the calf or Achilles tendon."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping the tempo controlled",
+  "Lengthen the pause at the top and the bottom of each rep",
+  "Perform one leg at a time",
+  "Use a deeper stretch on the step at the bottom of each rep"
+ ],
+ "regressions": [
+  "Perform the raise without a dumbbell",
+  "Hold a wall or rail for balance and use fewer reps",
+  "Raise the heels on flat ground instead of from a step"
+ ],
+ "alternatives": [
+  "standing dumbbell calf raise",
+  "seated calf raise machine",
+  "standing calf raise machine",
+  "leg press calf raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "soleus",
+  "seated",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "lower leg",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

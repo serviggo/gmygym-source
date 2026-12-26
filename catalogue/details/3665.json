@@ -1,0 +1,182 @@
+{
+ "id": "3665",
+ "schema": "afitapp.movement/1",
+ "slug": "power_point_plank_3665",
+ "name": "Power point plank",
+ "aliases": [
+  "Plank shift",
+  "Plank to forearm plank shift"
+ ],
+ "summary": "A plank variation that moves between a high plank and a forearm plank, one arm at a time, to train the abs and shoulders.",
+ "description": "You hold a straight-body plank and shift your weight from your hands down to your forearms and back, one arm at a time. It builds core stability and shoulder control under load. It suits people who can already hold a solid high plank and want a harder anti-extension challenge.",
+ "instructions": [
+  "Start in a high plank with your hands directly under your shoulders and your body in a straight line from head to toe.",
+  "Brace your abs and squeeze your glutes to keep your hips level.",
+  "Lower one forearm to the floor, then the other, so you end on your forearms.",
+  "Hold the forearm plank with the same straight line from head to toe.",
+  "Push through your forearms and lift one hand back to the floor, then the other, to return to a high plank.",
+  "Repeat for the set number of reps, keeping the body still throughout."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels.",
+  "Move one arm at a time and keep the hips still.",
+  "Brace the abs as if about to be pushed in the stomach.",
+  "Keep your shoulders stacked over your elbows or hands."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up during the shift.",
+  "Rushing the transitions instead of controlling each arm.",
+  "Holding the breath instead of bracing and breathing steadily.",
+  "Letting the shoulders drift forward past the hands or elbows."
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "anti_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "transversus_abdominis"
+  ],
+  "secondary": [
+   "anterior_deltoid",
+   "triceps",
+   "gluteus_maximus"
+  ],
+  "stabilizers": [
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abs wall",
+   "the deep belly corset muscle"
+  ],
+  "secondary": [
+   "the front of the shoulders",
+   "the back of the upper arms",
+   "the buttocks"
+  ],
+  "stabilizers": [
+   "the side belly muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "arms",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Plank exercise, pushups, sit-ups, pilates-type exercises",
+  "rep_seconds": 4.4,
+  "basis": "per_minute",
+  "notes": "Energy cost rises with a slower, more controlled shift between hands and forearms and with longer holds. Rest between sets lowers the average.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 45,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder, wrist or elbow injury",
+   "Shoulder impingement or rotator cuff problems",
+   "Current lower back pain until cleared by a professional",
+   "Late pregnancy or abdominal diastasis, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips level with the body, not sagging or piking up.",
+   "Shift slowly so the hips do not rock from side to side.",
+   "Breathe steadily during the hold and do not hold your breath.",
+   "Stop if you feel sharp pain in the shoulders, wrists or lower back.",
+   "Place the forearms under the shoulders, with elbows directly below them."
+  ]
+ },
+ "progressions": [
+  "Hold each forearm position for longer before shifting",
+  "Perform the shift more slowly with a controlled count",
+  "Elevate the feet on a bench to increase load on the shoulders and abs",
+  "Add a pause in each high plank position before shifting back"
+ ],
+ "regressions": [
+  "Perform the plank with knees on the mat",
+  "Hold a static forearm plank without shifting",
+  "Shorten the hold to 15 to 20 seconds per set",
+  "Place hands on a raised surface such as a bench"
+ ],
+ "alternatives": [
+  "Forearm plank",
+  "Side plank",
+  "Plank shoulder tap",
+  "Hollow body hold",
+  "Ab wheel rollout from knees"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "plank",
+  "core",
+  "abs",
+  "isometric",
+  "shoulders",
+  "bodyweight",
+  "anti-extension",
+  "home"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,198 @@
+{
+ "id": "1330",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_reverse_grip_incline_bench_one_arm_row_1330",
+ "name": "Dumbbell reverse grip incline bench one arm row",
+ "aliases": [
+  "Incline one arm dumbbell row",
+  "Underhand grip one arm dumbbell row",
+  "Chest supported one arm dumbbell row"
+ ],
+ "summary": "A one-arm dumbbell row with an underhand grip, supported on an incline bench, that trains the upper back and biceps one side at a time.",
+ "description": "You lie chest side on an incline bench with one hand and knee supported, and pull a dumbbell up toward your hip with the other arm. The underhand grip, palm facing up, shifts more work into the biceps and lower lats. The support takes stress off the lower back, so it suits lifters who want to load the upper back without bending hard at the waist.",
+ "instructions": [
+  "Set an incline bench to a moderate angle and place one knee and the same-side hand on it for support.",
+  "Hold a dumbbell in the free hand with your palm facing up, arm hanging straight down.",
+  "Keep your back flat and your core braced, with your chest facing the floor.",
+  "Pull the dumbbell up toward your hip, keeping your elbow close to your body.",
+  "Pause briefly at the top and squeeze your shoulder blade back.",
+  "Lower the dumbbell under control until your arm is fully straightened.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Pull the elbow toward the ceiling, not out to the side",
+  "Lead with the elbow, not the hand",
+  "Keep your shoulders square to the floor",
+  "Let the shoulder blade move fully on the lowering phase"
+ ],
+ "common_mistakes": [
+  "Rotating the torso to swing the weight up",
+  "Letting the elbow flare wide away from the body",
+  "Shrugging the shoulder up toward the ear at the top",
+  "Using a weight too heavy to control on the way down",
+  "Dropping the weight instead of lowering it under control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back that pull the arm down and back",
+   "the muscles between the shoulder blades that pull them together",
+   "the middle upper back muscles that pull the shoulder blade back"
+  ],
+  "secondary": [
+   "the front of the upper arm that bends the elbow",
+   "the back of the shoulder that helps pull the arm back"
+  ],
+  "stabilizers": [
+   "the deep abdominal wall and core",
+   "the side abdominal muscles that resist twisting",
+   "the muscles along the spine that keep the back straight"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weight (barbell or dumbbell), moderate effort",
+  "rep_seconds": 3.1,
+  "basis": "per_rep",
+  "notes": "Counted per arm; log each side separately. A light dumbbell changes the energy cost very little, so effort and rest matter more than load for the calorie estimate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.161,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.21,
+   "per_minute": 4.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "elbows"
+  ],
+  "contraindications": [
+   "Low back pain or a recent back injury, unless cleared by a professional",
+   "Shoulder injury or pain on overhead or pulling movements",
+   "Anyone with a history of disc problems should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips level; do not round or twist the spine to get the weight up.",
+   "Brace the supporting hand and knee firmly on the bench and make sure the bench is stable and set at its angle before starting.",
+   "Pull with the back, not by swinging the torso or jerking the weight.",
+   "Lower under control; avoid letting the dumbbell drop to the floor.",
+   "Choose a weight you can control through the full range on both sides."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight in small steps while keeping good form",
+  "Add a one-second pause at the top of each rep",
+  "Slow the lowering phase to three seconds",
+  "Move to a heavier single-arm row with a longer range of motion"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Perform the row with the chest fully supported on a flat bench",
+  "Use a seated cable row or a seated row machine with both hands"
+ ],
+ "alternatives": [
+  "Chest supported dumbbell row",
+  "Seated cable row",
+  "Lat pulldown",
+  "Barbell bent over row",
+  "Dumbbell bent over row with both hands"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "single arm",
+  "dumbbell",
+  "incline bench",
+  "pulling",
+  "hypertrophy",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

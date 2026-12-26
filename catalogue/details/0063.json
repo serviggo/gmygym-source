@@ -1,0 +1,201 @@
+{
+ "id": "0063",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_narrow_stance_squat_0063",
+ "name": "Barbell narrow stance squat",
+ "aliases": [
+  "Narrow stance back squat",
+  "Close stance barbell squat"
+ ],
+ "summary": "A back squat with the feet set closer together than usual, which shifts more of the work onto the quadriceps.",
+ "description": "This is a barbell back squat performed with a narrower foot stance, usually around hip width. The narrower stance increases knee travel and quad involvement compared with a wider squat. It suits lifters who already know the basic back squat and want more quad emphasis within a squat programme. Keep the load controlled and check that the knees and hips move in a comfortable, pain-free range.",
+ "instructions": [
+  "Set the barbell on a squat rack at about mid-chest height, step under it, and rest it across the upper back on the traps or rear delts.",
+  "Unrack the bar, take two steps back, and set the feet about hip width apart with the toes turned slightly out.",
+  "Brace the core, keep the chest up, and hold the bar steady.",
+  "Slowly bend the knees and push the hips back and down until the thighs reach about parallel to the floor.",
+  "Pause briefly at the bottom while keeping the torso stable.",
+  "Push through the whole foot, especially the heels, to stand back up to the starting position.",
+  "Re-rack the bar once the set is complete."
+ ],
+ "cues": [
+  "Keep the feet close, roughly hip width.",
+  "Brace the core before you descend.",
+  "Keep the chest up and the bar over mid-foot.",
+  "Drive through the heels to stand."
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward as you stand up.",
+  "Lifting the heels off the floor at the bottom.",
+  "Rounding the lower back under load.",
+  "Going too deep for your mobility, which causes the pelvis to tuck and the back to round."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "quadriceps",
+   "rectus_femoris",
+   "vastus_lateralis",
+   "vastus_medialis"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "hamstrings",
+   "adductor_magnus"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "rectus_abdominis",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Quadriceps",
+   "Rectus femoris",
+   "Outer thigh muscle of the quad group",
+   "Inner thigh muscle of the quad group"
+  ],
+  "secondary": [
+   "Buttock muscles",
+   "Back of thigh muscles",
+   "Large inner thigh muscle"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Abdominal muscles",
+   "Deep abdominal muscle",
+   "Calf muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weights (barbells, dumbbells, bench), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "MET reflects effort level rather than load, so heavier sets cost about the same calories per minute but take more recovery. Rest periods of 2 to 3 minutes make the session longer and raise total minutes.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.467,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.471,
+   "per_minute": 8.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 5,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute knee, hip, ankle or lower back injury until cleared by a professional",
+   "Anyone who has not yet learned the back squat with good form, who should start with bodyweight or goblet versions",
+   "Pregnancy or recent abdominal surgery without medical advice"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the squat rack safety pins just below the bottom of the squat so the bar can be dropped safely.",
+   "Keep the heels flat and knees tracking over the toes; do not let them collapse inward.",
+   "Keep the lower back neutral and do not round it at the bottom of the rep.",
+   "Narrow stance reduces balance, so start light and build up gradually.",
+   "Do not bounce out of the bottom; control the weight through every rep."
+  ]
+ },
+ "progressions": [
+  "Pause narrow stance squat with a 2 second hold at the bottom",
+  "Tempo narrow stance squat with a 4 second lowering phase",
+  "Heavier barbell load within the rep range",
+  "Narrow stance squat with a weight vest added for load"
+ ],
+ "regressions": [
+  "Bodyweight narrow stance squat",
+  "Goblet squat holding a dumbbell at the chest",
+  "Narrow stance squat to a bench for a set depth"
+ ],
+ "alternatives": [
+  "Barbell back squat",
+  "Hack squat",
+  "Leg press",
+  "Smith machine squat",
+  "Leg extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "quads",
+  "squat",
+  "barbell",
+  "lower body",
+  "strength",
+  "leg day"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,189 @@
+{
+ "id": "1653",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_bicep_curl_with_stork_stance_1653",
+ "name": "Dumbbell bicep curl with stork stance",
+ "aliases": [
+  "Stork stance dumbbell curl",
+  "Single-leg balance dumbbell curl",
+  "One-leg standing dumbbell curl"
+ ],
+ "summary": "A standing dumbbell curl done while balancing on one leg in a stork stance, which trains the biceps while challenging balance.",
+ "description": "You curl two dumbbells toward your shoulders while standing on one leg with the other leg raised behind you. The elbow bend does the main work for the biceps, and the single-leg stance adds a balance demand for the standing leg and trunk. It suits people who already curl comfortably and have steady balance, and it is best done with light weights.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a dumbbell in each hand with your palms facing forward.",
+  "Lift one leg behind you and balance on the toes of the standing foot.",
+  "Keep your upper arms still and curl both dumbbells up toward your shoulders while breathing out.",
+  "Raise the dumbbells until your biceps are fully contracted and the weights are at shoulder level.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Breathe in and slowly lower the dumbbells back to the starting position.",
+  "Complete your set, then switch legs and repeat."
+ ],
+ "cues": [
+  "Keep your elbows pinned close to your sides.",
+  "Move slowly so your balance stays under control.",
+  "Squeeze the biceps at the top of each rep.",
+  "Keep your standing knee soft and your hips level."
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weights.",
+  "Letting the elbows drift forward or away from the body.",
+  "Using weights too heavy to hold balance safely.",
+  "Rushing the lowering phase instead of controlling it."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the muscle at the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis, a muscle under the biceps that bends the elbow",
+   "the muscles of the forearm that help grip and bend the wrist"
+  ],
+  "stabilizers": [
+   "the gluteus medius, the hip muscle that keeps the standing hip steady",
+   "the core muscles around the trunk that keep you upright"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells, hand weights, or kettlebells)",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Single-leg balance adds effort and slows the pace, so the energy cost per rep is slightly higher than a standard seated or two-foot curl at the same weight. Heavier dumbbells and a slower lowering phase raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.539,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.315,
+   "per_minute": 6.3
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "ankles"
+  ],
+  "contraindications": [
+   "Balance disorders or a history of falls",
+   "Recent ankle, knee or hip injury affecting standing on one leg",
+   "Dizziness or light-headedness when standing",
+   "Elbow tendon pain, where curls should be avoided until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight until the balance is steady, since a wobble with a heavy dumbbell can cause a fall or a strain.",
+   "Hold a wall, rail or sturdy support with one hand if balance is poor.",
+   "Keep the upper arms still and the torso upright; do not swing the weights or lean back to lift them.",
+   "Switch legs evenly so both sides get the same number of reps.",
+   "Keep the standing knee slightly bent and stay on the ball of the foot to stay stable."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight in small steps while keeping good form.",
+  "Lower the weights more slowly, for example over three to four seconds.",
+  "Hold the top position for a longer squeeze.",
+  "Do the curls on a slightly unstable surface only once balance is excellent, such as a folded mat."
+ ],
+ "regressions": [
+  "Perform the curl with both feet on the floor in a standard standing position.",
+  "Perform the curl seated on a bench with the back supported.",
+  "Hold a wall or sturdy rail with the free hand while balancing.",
+  "Use a lighter pair of dumbbells or a resistance band."
+ ],
+ "alternatives": [
+  "Standing dumbbell curl with both feet planted",
+  "Seated dumbbell curl",
+  "Hammer curl",
+  "Cable curl",
+  "Preacher curl",
+  "Barbell curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "balance",
+  "dumbbell",
+  "stork stance",
+  "unilateral",
+  "arms",
+  "single leg"
+ ],
+ "source": "exercise-library"
+}

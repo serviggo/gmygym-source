@@ -1,0 +1,192 @@
+{
+ "id": "0026",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_bench_squat_0026",
+ "name": "Barbell bench squat",
+ "aliases": [
+  "Bench squat",
+  "Barbell squat to bench"
+ ],
+ "summary": "A barbell back squat that uses a bench behind you as a depth target, training the quads and glutes.",
+ "description": "You squat with a loaded barbell on your upper back, sitting back until you lightly touch a bench, then stand up. It builds leg and hip strength and teaches a consistent squat depth. It suits lifters who want a controlled, repeatable squat, and beginners can use the bench to learn where to stop.",
+ "instructions": [
+  "Set the barbell on the squat rack at about chest height and step under it so the bar rests across your upper back.",
+  "Hold the bar with a grip slightly wider than your shoulders and unrack it by straightening your legs.",
+  "Step back so your feet are about shoulder-width apart, with the bench directly behind you.",
+  "Brace your core, then sit your hips back and bend your knees until you lightly touch the bench.",
+  "Pause briefly on the bench without relaxing your back, then drive up through your heels to stand.",
+  "Return the bar to the rack when the set is finished."
+ ],
+ "cues": [
+  "Sit the hips back and down, not straight down",
+  "Keep the chest up and the back flat",
+  "Push the knees out in line with the toes",
+  "Touch the bench lightly, do not sit and rest on it"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back as you descend",
+  "Letting the knees cave inward as you stand up",
+  "Bouncing off the bench to start the next rep",
+  "Stopping well above the bench depth"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "erectors"
+  ],
+  "stabilizers": [
+   "core",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of thigh muscles",
+   "inner thigh muscles",
+   "lower back muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "calf muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with barbell load and rest is short; a light, slow set costs less than a heavy set with long rests.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.442,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.487,
+   "per_minute": 7.69
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "hips",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back injury until cleared by a professional",
+   "Recent shoulder or wrist injury that prevents a secure rack position",
+   "Anyone new to squatting should first learn the movement with bodyweight or light load"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety pins or bars just below the bottom of the squat before loading the bar.",
+   "Brace the core and keep the chest up; stop the set if the back rounds.",
+   "Keep knees tracking over the toes and do not let them cave inward.",
+   "Step out of the rack with control and keep the bar over mid-foot.",
+   "Use a bench height that stops you at a safe depth, not a fast drop onto it."
+  ]
+ },
+ "progressions": [
+  "Pause squat with a longer hold at the bottom",
+  "Heavier load in the 3 to 5 rep range",
+  "Front squat with the barbell on the front of the shoulders"
+ ],
+ "regressions": [
+  "Goblet squat holding a dumbbell at the chest",
+  "Bodyweight box squat to bench height",
+  "Smith machine squat with the bar on a fixed path"
+ ],
+ "alternatives": [
+  "Goblet squat",
+  "Leg press",
+  "Hack squat",
+  "Smith machine squat",
+  "Bulgarian split squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "glutes",
+  "barbell",
+  "strength",
+  "lower body",
+  "bench squat"
+ ],
+ "source": "exercise-library"
+}

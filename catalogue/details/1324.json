@@ -1,0 +1,196 @@
+{
+ "id": "1324",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_upper_row_1324",
+ "name": "Cable upper row",
+ "aliases": [
+  "Cable high row",
+  "Straight bar cable row",
+  "Upper chest cable row"
+ ],
+ "summary": "A seated or standing cable row with a straight bar pulled toward the upper chest that trains the upper back and rear shoulders.",
+ "description": "You pull a straight bar on a cable machine toward your upper chest while keeping your torso steady. The movement builds the upper back, rear shoulders and rhomboids, and it helps balance out pressing work. It suits lifters of most levels who want a controlled pulling exercise with an easy-to-adjust load.",
+ "instructions": [
+  "Attach a straight bar to a cable machine set at chest height.",
+  "Stand facing the machine with feet shoulder-width apart.",
+  "Grasp the bar with an overhand grip, hands slightly wider than shoulder-width.",
+  "Keep your back straight and your core braced.",
+  "Pull the bar toward your upper chest while squeezing your shoulder blades together.",
+  "Pause briefly at the top of the movement.",
+  "Slowly return the bar to the starting position with control.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Squeeze the shoulder blades together at the end",
+  "Keep the chest tall and the back flat"
+ ],
+ "common_mistakes": [
+  "Leaning back to swing the weight",
+  "Shrugging the shoulders up toward the ears",
+  "Letting the bar pull the shoulders forward at the end of the range"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Muscles between the shoulder blades",
+   "Middle upper back muscles",
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Back wing muscles",
+   "Front of the upper arm",
+   "Muscle under the upper arm"
+  ],
+  "stabilizers": [
+   "Lower back muscles",
+   "Abdominal muscles",
+   "Forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Straight cable bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell), or weight machines",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load and pace change the cost. Heavier loads and faster sets push the MET toward the high end. Rest between sets lowers the average.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.282,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.311,
+   "per_minute": 5.5
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder or rotator cuff injury",
+   "Shoulder impingement or pain when lifting the arm forward",
+   "Acute low back pain",
+   "Anyone with a history of shoulder instability should check with a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your torso still and do not lean back to move the weight. Leaning turns it into a swing and strains the lower back.",
+   "Pull with your elbows and shoulder blades, not by bending the wrists.",
+   "Do not let the shoulders shrug up toward the ears.",
+   "Control the bar on the way back. Do not let the stack slam.",
+   "Choose a weight you can control through the full range."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping strict form",
+  "Slow the lowering phase to 3 seconds",
+  "Switch to a single-arm cable row with a D-handle",
+  "Add a longer pause at the chest with a squeeze"
+ ],
+ "regressions": [
+  "Reduce the load and focus on a full, controlled range",
+  "Use a seated row with chest support to remove lower back effort",
+  "Use a lighter resistance band row at home"
+ ],
+ "alternatives": [
+  "seated_row",
+  "lat_pulldown",
+  "chest_supported dumbbell row",
+  "resistance_band row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "rear delts",
+  "row",
+  "cable",
+  "pulling",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

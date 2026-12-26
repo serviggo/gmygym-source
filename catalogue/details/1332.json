@@ -1,0 +1,185 @@
+{
+ "id": "1332",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_alternating_arm_ups_1332",
+ "name": "Exercise ball alternating arm ups",
+ "aliases": [
+  "Seated alternating dumbbell raise",
+  "Stability ball alternating arm raise"
+ ],
+ "summary": "A seated dumbbell raise done one arm at a time on a stability ball, training the front of the shoulders while the core keeps the body balanced.",
+ "description": "You sit on a stability ball and raise one dumbbell at a time toward shoulder height, alternating arms. The ball makes the core work hard to keep you steady, so the exercise suits people building shoulder strength and control. Use a light weight at first, because the unstable seat adds a balance demand.",
+ "instructions": [
+  "Sit on the stability ball with your feet flat on the floor, hip-width apart, and your back tall.",
+  "Hold a dumbbell in each hand with your palms facing your thighs and your arms hanging by your sides.",
+  "Brace your core and raise one arm forward and up toward shoulder height, keeping a slight bend in the elbow.",
+  "Pause briefly at the top without shrugging the shoulder.",
+  "Lower the arm slowly back to the starting position.",
+  "Repeat with the other arm and keep alternating for the set."
+ ],
+ "cues": [
+  "Keep your ribs stacked over your hips.",
+  "Lead the lift with the elbow, not the wrist.",
+  "Lower slower than you lift.",
+  "Keep your feet planted and your core braced."
+ ],
+ "common_mistakes": [
+  "Swinging the weight up using momentum from the torso.",
+  "Shrugging the shoulder toward the ear at the top.",
+  "Arching the lower back or leaning side to side on the ball.",
+  "Raising the arm above shoulder height, which strains the shoulder."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts"
+  ],
+  "secondary": [
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "upper part of the trapezius, the upper back muscle near the neck"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side abdominal muscles",
+   "muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball",
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, bench, machine)",
+  "rep_seconds": 4.8,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the energy cost low. Balancing on the ball adds some effort, so the cost rises a little with heavier loads, longer sets or shorter rest.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.638,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.45,
+   "per_minute": 5.62
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or recent shoulder surgery; ask a physiotherapist or doctor first",
+   "Back pain or a history of back injury that is aggravated by sitting or balance work",
+   "Poor balance or a history of falls; use a seated bench instead"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells until the movement feels controlled.",
+   "Keep the lower back neutral and do not arch or lean back on the ball.",
+   "Do not lift the arm above shoulder height or force the range of motion.",
+   "Keep the elbow slightly bent and lower slowly to protect the shoulder.",
+   "Stop if you feel sharp pain in the shoulder or neck."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells as the reps become easy",
+  "Perform the same raise standing on the floor",
+  "Add a short pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use very light dumbbells or water bottles",
+  "Sit on a stable bench instead of a stability ball",
+  "Lift one arm at a time while seated with the back supported"
+ ],
+ "alternatives": [
+  "Seated dumbbell lateral raise",
+  "Standing dumbbell front raise",
+  "Cable lateral raise",
+  "Seated dumbbell shoulder press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "shoulders",
+  "lats",
+  "core",
+  "stability ball",
+  "dumbbell",
+  "seated",
+  "alternating",
+  "beginner",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

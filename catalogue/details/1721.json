@@ -1,0 +1,182 @@
+{
+ "id": "1721",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_reverse_grip_skullcrusher_1721",
+ "name": "Barbell reverse grip skullcrusher",
+ "aliases": [
+  "Reverse grip lying triceps extension",
+  "Reverse grip French press"
+ ],
+ "summary": "A lying elbow extension with a barbell held in a reverse grip that trains the triceps, with the forearms helping to hold the bar.",
+ "description": "You lie on a flat bench and lower a barbell held with palms facing you toward your forehead, then press it back up by straightening the elbows. The reverse grip changes the wrist angle compared with a standard skullcrusher, which some lifters find easier on the wrists. It suits lifters who want direct triceps work for arm size and elbow strength, and it should be done with a light to moderate load and good control.",
+ "instructions": [
+  "Lie flat on a bench with your feet flat on the floor and your head at the end of the bench, holding the barbell above your chest with straight arms.",
+  "Hold the bar with a reverse grip, palms facing you, hands about shoulder-width apart.",
+  "Keep your upper arms still and pointing toward the ceiling, with elbows tucked in.",
+  "Bend only at the elbows to lower the bar slowly toward your forehead.",
+  "Pause briefly when the bar is just above your forehead.",
+  "Straighten your elbows to press the bar back to the starting position above your chest."
+ ],
+ "cues": [
+  "Keep upper arms vertical and still",
+  "Move only at the elbows",
+  "Lower slowly, press with control",
+  "Keep wrists straight under the bar"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift back over the head",
+  "Lowering the bar too far and losing control near the face",
+  "Using momentum or swinging the bar to finish the rep",
+  "Locking the wrists to bend the bar backwards"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The forearms, which hold the bar"
+  ],
+  "stabilizers": [
+   "The muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell, bench press, curl)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and slower lowering. Reverse grip adds little extra cost but does add wrist strain, so keep the load modest.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.451,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.44,
+   "per_minute": 7.34
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow or wrist pain or a past elbow or wrist injury",
+   "Shoulder problems that make lying with arms overhead painful",
+   "Anyone new to lifting heavy weights overhead should ask a coach or physiotherapist first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Lower the bar to just above the forehead or the top of the head, never onto the face",
+   "Use a spotter or set the safety pins so a dropped bar lands safely",
+   "Keep elbows pointed toward the ceiling and upper arms still throughout",
+   "Reverse grip can strain the wrists, so keep the wrists straight and start light",
+   "Do not bounce the bar off the forehead or use momentum to lift it",
+   "Use a bench with a stable base and feet flat on the floor"
+  ]
+ },
+ "progressions": [
+  "Increase the load in small steps while keeping clean form",
+  "Use a slower 3 to 4 second lowering phase with a pause at the bottom",
+  "Perform the movement on a slight decline bench",
+  "Switch to a dumbbell version to add stability demands"
+ ],
+ "regressions": [
+  "Lying dumbbell triceps extension with a neutral grip",
+  "Cable overhead triceps extension",
+  "Lighter barbell or an empty bar with controlled reps"
+ ],
+ "alternatives": [
+  "Lying triceps extension with an EZ bar",
+  "Close grip bench press",
+  "Cable triceps pushdown",
+  "Dumbbell skullcrusher",
+  "Overhead cable triceps extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "skullcrusher",
+  "reverse grip",
+  "barbell",
+  "lying extension",
+  "isolation",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

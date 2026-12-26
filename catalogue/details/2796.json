@@ -1,0 +1,189 @@
+{
+ "id": "2796",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_step_up_lunge_2796",
+ "name": "Dumbbell step-up lunge",
+ "aliases": [
+  "Dumbbell step-up",
+  "Weighted step-up lunge"
+ ],
+ "summary": "A dumbbell step-up that ends in a lunge-style lowering, mainly training the glutes and quads of one leg at a time.",
+ "description": "You step up onto a sturdy box or platform while holding a dumbbell in each hand, then lower back down under control. The lead leg does most of the work, with the glutes and quads driving you up. It suits people building leg strength and hip power who can balance well on one leg.",
+ "instructions": [
+  "Stand facing a sturdy step or box with a dumbbell in each hand, arms relaxed at your sides.",
+  "Place one whole foot flat on the step.",
+  "Press through the heel of that foot to rise onto the step, bringing the other foot up beside it.",
+  "Lower the trailing foot back toward the floor in a controlled way while the working foot stays on the step.",
+  "Step back down to the start with control.",
+  "Switch legs and repeat for the set."
+ ],
+ "cues": [
+  "Keep your whole foot on the step.",
+  "Drive through the heel of the working leg.",
+  "Keep your torso upright and chest tall.",
+  "Lower slowly rather than dropping down."
+ ],
+ "common_mistakes": [
+  "Pushing off the back foot instead of the working leg.",
+  "Letting the front knee cave inward.",
+  "Using a step that is too high, which forces the hips to tip.",
+  "Rushing the lowering phase."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large buttock muscle",
+   "the front thigh muscles"
+  ],
+  "secondary": [
+   "the back of the thigh",
+   "the calf muscles"
+  ],
+  "stabilizers": [
+   "the outer hip muscle that keeps the hip level",
+   "the core muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "plyo_box"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "medium",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance training, free weight, vigorous",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Counted per rep on each leg. Cost rises with heavier dumbbells, a taller step and faster reps. Rest between sets lowers the average.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.524,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.414,
+   "per_minute": 6.2
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee or hip pain or recent injury to either joint",
+   "Poor balance or dizziness",
+   "Recent ankle or Achilles injury",
+   "Anyone unsure about loading one leg at a time should ask a physiotherapist or qualified coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a step at or below knee height when starting, and keep the whole foot flat on the step.",
+   "Push through the heel of the stepping foot. Do not push off the back foot hard, and do not let the lower leg swing up.",
+   "Keep the knee in line with the toes and avoid letting it cave inward.",
+   "Lower the trailing foot under control. Do not drop it onto the floor.",
+   "Hold the dumbbells at your sides and keep the torso upright. Do not lean forward to get up."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping clean form",
+  "Use a taller step",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Hold the top position briefly on each rep"
+ ],
+ "regressions": [
+  "Do the step-up with no weight",
+  "Use a lower step",
+  "Hold a rail or wall for balance",
+  "Use lighter dumbbells or none"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Reverse lunge",
+  "Dumbbell step-up",
+  "Goblet squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "glutes",
+  "quads",
+  "legs",
+  "lunge",
+  "step-up",
+  "dumbbell",
+  "unilateral",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

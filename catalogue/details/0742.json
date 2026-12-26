@@ -1,0 +1,185 @@
+{
+ "id": "0742",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_forward_angled_calf_raise_0742",
+ "name": "Sled forward angled calf raise",
+ "aliases": [
+  "Sled calf press",
+  "Angled sled calf raise",
+  "Sled calf raise"
+ ],
+ "summary": "A seated or inclined sled calf raise that loads the calves by pushing the sled platform up through ankle extension.",
+ "description": "You sit or lean on an angled sled with your toes on the platform and heels hanging off the edge, then push through the balls of your feet to raise your heels. It builds calf strength and size, and the bent-knee or angled set-up keeps the load on the calves. It suits anyone who wants heavier calf work than standing raises allow, and it is a sensible option for lifters who need a controlled, machine-guided movement.",
+ "instructions": [
+  "Set the sled to a light working weight and sit or lean into the machine so the angle is comfortable.",
+  "Place the balls of both feet on the platform with your heels hanging off the edge.",
+  "Hold the handles or the sides of the machine to stay stable.",
+  "Push through the balls of your feet and raise your heels as high as you can.",
+  "Pause briefly at the top, keeping your knees soft and your hips still.",
+  "Lower your heels slowly until you feel a full stretch in the calves.",
+  "Repeat for the planned number of reps before racking the sled."
+ ],
+ "cues": [
+  "Push through the balls of the feet, not the toes.",
+  "Pause at the top for a moment.",
+  "Lower slowly and feel the stretch at the bottom.",
+  "Keep your knees soft and your hips still."
+ ],
+ "common_mistakes": [
+  "Bouncing off the bottom instead of controlling the lowering phase.",
+  "Rolling onto the toes or letting the heels drift sideways.",
+  "Using too much load and cutting the range of motion short.",
+  "Locking the knees and letting the hips shift to help the press."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "gluteus_maximus"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calf muscles",
+   "the main calf muscle",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "buttock muscle"
+  ],
+  "stabilizers": [
+   "core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "calves",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "sled"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Cost rises with the sled load and a slower tempo. Calorie counts are small because the working muscles are small and the range of motion is short.",
+  "met_base": 3,
+  "load": {
+   "equipment": "leg_press",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.035,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.239,
+   "per_minute": 3.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury, until cleared by a professional",
+   "Ankle or knee pain during the raise",
+   "Anyone with a history of Achilles tendon rupture should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light load and add weight only when the last reps feel controlled.",
+   "Keep the knees soft, not locked, and push through the balls of the feet.",
+   "Do not bounce at the bottom; lower under control to a full stretch.",
+   "Keep the hands on the handles or sides, not pulling the body, and check the sled's safety stop and foot position before each set.",
+   "Stop if you feel a sharp pain in the calf or heel."
+  ]
+ },
+ "progressions": [
+  "Single leg sled calf raise",
+  "Slower tempo with a longer pause at the top",
+  "Heavier sled load in the 6 to 10 rep range"
+ ],
+ "regressions": [
+  "Bodyweight standing calf raise on a step",
+  "Lighter sled load with a full range of motion",
+  "Seated calf raise"
+ ],
+ "alternatives": [
+  "Seated calf raise",
+  "Standing calf raise on calf raise machine",
+  "Single leg calf raise on a step",
+  "Donkey calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "calves",
+  "lower legs",
+  "sled",
+  "calf raise",
+  "strength",
+  "machine",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

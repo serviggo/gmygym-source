@@ -1,0 +1,175 @@
+{
+ "id": "0149",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_alternate_triceps_extension_0149",
+ "name": "Cable alternate triceps extension",
+ "aliases": [
+  "Alternating cable triceps extension",
+  "Single arm cable triceps extension"
+ ],
+ "summary": "A single arm cable elbow extension done with alternating arms that works the back of the upper arm.",
+ "description": "You stand facing a cable machine and straighten one elbow at a time against the cable, alternating arms each rep. The upper arm stays still while the forearm moves, which isolates the triceps. It suits lifters who want focused arm work with a steady load and an easy way to train each arm on its own.",
+ "instructions": [
+  "Set the cable pulley at a high or head height and stand facing the machine with feet shoulder-width apart.",
+  "Grip the cable handle with your right hand and raise your upper arm so it is level with the floor, with the elbow bent to about 90 degrees.",
+  "Keep your upper arm still and extend your forearm back until your arm is fully straight.",
+  "Pause briefly at full extension.",
+  "Bend the elbow slowly to return to the starting position.",
+  "Repeat with your left arm, then keep alternating arms for the set."
+ ],
+ "cues": [
+  "Keep your upper arm still",
+  "Drive the elbow straight without swinging",
+  "Control the return slowly",
+  "Stay tall through the torso"
+ ],
+ "common_mistakes": [
+  "Swinging the upper body to move the weight",
+  "Letting the upper arm drift forward or up",
+  "Stopping short of full elbow extension",
+  "Returning the weight too fast"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles on the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the midsection muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Each rep is one arm, so a set of 12 alternating reps is 12 single-arm extensions. Energy cost rises with cable load and slower tempo.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.141,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.272,
+   "per_minute": 4.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow tendinitis or pain on the back of the elbow, until cleared by a doctor or physiotherapist",
+   "Shoulder impingement or pain when the upper arm is raised parallel to the floor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still and move only the forearm, so the shoulder does not take over.",
+   "Use a weight you can control; do not swing the handle or let the cable pull your arm back.",
+   "Do not lock the elbow with a jolt at the end of the extension.",
+   "Keep your torso upright and avoid leaning forward or arching the lower back to help the rep."
+  ]
+ },
+ "progressions": [
+  "Increase cable load while keeping strict form",
+  "Single-arm overhead cable triceps extension with the cable behind the head",
+  "Slower tempo with a longer pause at full extension"
+ ],
+ "regressions": [
+  "Reduce the cable load and focus on a full, smooth range",
+  "Cable triceps pushdown with the elbows at the sides",
+  "Seated or supported version to reduce balance demands"
+ ],
+ "alternatives": [
+  "cable triceps pushdown",
+  "overhead dumbbell triceps extension",
+  "ez bar skull crusher",
+  "bench dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "arms",
+  "alternating",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,183 @@
+{
+ "id": "0065",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_one_arm_floor_press_0065",
+ "name": "Barbell one arm floor press",
+ "aliases": [
+  "Single arm barbell floor press",
+  "One hand barbell floor press"
+ ],
+ "summary": "A single arm floor press done lying on the back with a barbell, which mainly trains the triceps with a shortened range of motion.",
+ "description": "You lie on the floor and press a barbell with one arm, lowering it until the upper arm touches the floor. The floor stops the bottom of the movement, which limits shoulder range and makes it a gentler option for pressing work. It suits lifters who want triceps and pressing strength while keeping stress off the shoulders, but it is less stable than a two arm press, so use a manageable weight.",
+ "instructions": [
+  "Lie flat on your back on the floor with your knees bent and feet flat on the ground.",
+  "Hold the barbell in one hand with your palm facing your feet and extend your arm straight up over your chest.",
+  "Lower the barbell slowly until your upper arm lightly touches the floor, keeping your elbow close to your body.",
+  "Pause briefly on the floor without relaxing your grip or shoulder.",
+  "Press the barbell back up to the starting position until your arm is straight.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep your elbow tucked close to your body",
+  "Pause on the floor without bouncing",
+  "Press up in a straight line over your shoulder",
+  "Keep your free hand flat on the floor for balance"
+ ],
+ "common_mistakes": [
+  "Letting the elbow flare out wide",
+  "Bouncing the bar off the floor",
+  "Arching the lower back off the floor to get the weight up",
+  "Letting the bar drift toward one side of the body"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm, which straightens the elbow"
+  ],
+  "secondary": [
+   "The chest muscles and the front of the shoulder"
+  ],
+  "stabilizers": [
+   "The abdominal muscles and the deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Floor space to lie on"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per rep. One arm works at a time, so cost is lower than a two-arm press at the same weight. Heavier loads, shorter rest and pauses raise the cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.199,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.282,
+   "per_minute": 4.69
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder or elbow injury, unless cleared by a physiotherapist or doctor",
+   "Recent triceps or pectoral tear",
+   "Wrist pain under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light barbell and build up slowly, since one arm carries the full load unevenly.",
+   "Keep the free hand flat on the floor to stay stable and square.",
+   "Lower under control and stop the bar just above the chest. Do not bounce it off the chest or the floor.",
+   "Keep the elbow tucked and the wrist stacked over the elbow to protect the shoulder."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell with the same controlled tempo",
+  "Longer pause at the bottom",
+  "Two-arm barbell floor press",
+  "Close grip barbell floor press"
+ ],
+ "regressions": [
+  "Dumbbell one arm floor press with a light weight",
+  "Lighter barbell with shorter range of motion",
+  "Two-arm floor press with a light weight"
+ ],
+ "alternatives": [
+  "Dumbbell one arm floor press",
+  "Close grip barbell floor press",
+  "Lying triceps extension with an ez_bar"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "floor press",
+  "triceps",
+  "single arm",
+  "barbell",
+  "chest",
+  "shoulder friendly",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

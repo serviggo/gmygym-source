@@ -1,0 +1,178 @@
+{
+ "id": "1327",
+ "schema": "afitapp.movement/1",
+ "slug": "close_grip_chin_up_1327",
+ "name": "Close grip chin-up",
+ "aliases": [
+  "Close grip chin up",
+  "Underhand close grip pull-up",
+  "Close grip supinated pull-up"
+ ],
+ "summary": "A bodyweight pulling exercise done with an underhand grip and hands close together, which trains the lats and biceps.",
+ "description": "You hang from a bar with palms facing you and hands close together, then pull your body up until your chin clears the bar. The close underhand grip shifts more work onto the biceps than a wide grip does, while the lats still drive the movement. It suits anyone building pulling strength who can control their own bodyweight.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with palms facing you and hands close together, about shoulder-width or a little narrower.",
+  "Hang with arms fully extended and feet off the ground.",
+  "Brace your core and pull your shoulder blades down and back to start the movement.",
+  "Pull your body up towards the bar, keeping your elbows close to your sides.",
+  "Raise yourself until your chin is above the bar.",
+  "Pause briefly at the top, then lower under control until your arms are fully extended."
+ ],
+ "cues": [
+  "Pull your elbows down towards your hips",
+  "Keep your chest tall and ribs down",
+  "Lower slowly for a count of two or three"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking the legs to get the chin over the bar",
+  "Shrugging the shoulders up towards the ears at the start",
+  "Dropping quickly on the way down instead of controlling the lowering phase",
+  "Stopping short of full extension at the bottom of each rep"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rhomboids",
+   "lower_traps",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the middle and lower back"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the muscles between the shoulder blades",
+   "the lower part of the upper back",
+   "the abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, pushups, pull-ups, situps",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so cost rises with body weight and reps. A slow lowering phase and a pause at the top raise the cost per rep. Kipping or half reps lower it.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder, elbow or wrist pain or injury",
+   "Biceps tendon problems",
+   "Rotator cuff injury",
+   "Anyone who cannot yet hang from the bar with straight arms and a stable grip; build up with assisted or negative reps first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start from a full dead hang and pull up without swinging or kipping.",
+   "Lower under control rather than dropping back down.",
+   "Keep the shoulders pulled down and away from the ears to protect the joint at the top.",
+   "Check that the bar is secure and rated for your body weight before use.",
+   "Stop the set before form breaks down, since fatigue raises the risk of shoulder and elbow strain."
+  ]
+ },
+ "progressions": [
+  "Add load with a dip belt or weighted vest",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top",
+  "Single-arm assisted chin-up progressing to full single-arm chin-up"
+ ],
+ "regressions": [
+  "Band-assisted close grip chin-up",
+  "Assisted machine chin-up",
+  "Close grip negative chin-up, stepping up to the top and lowering slowly",
+  "Close grip lat pulldown with a lighter load"
+ ],
+ "alternatives": [
+  "Close grip lat pulldown",
+  "Seated cable row with a close neutral grip",
+  "Inverted row under a bar",
+  "Neutral grip pull-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "biceps",
+  "pull",
+  "bodyweight",
+  "upper body",
+  "calisthenics",
+  "chin-up",
+  "underhand grip"
+ ],
+ "source": "exercise-library"
+}

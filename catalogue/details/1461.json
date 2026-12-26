@@ -1,0 +1,200 @@
+{
+ "id": "1461",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_full_squat_back_pov_1461",
+ "name": "Barbell full squat (back POV)",
+ "aliases": [
+  "Barbell back squat",
+  "Back squat"
+ ],
+ "summary": "A full-depth barbell squat with the bar on the upper back, which trains the legs and glutes and challenges the trunk to stay braced.",
+ "description": "The barbell sits across the upper back while you lower into a deep squat and drive back up through the heels. It builds strength and size in the quads and glutes, with the hamstrings, adductors and trunk working to support the lift. It suits anyone who has learned to brace and squat with a light load and wants a core lower-body lift, though it needs a rack and supervision when loads get heavy.",
+ "instructions": [
+  "Set the bar on the rack at about upper-chest height, step under it and rest it across your upper back on the traps or rear delts.",
+  "Grip the bar with hands wider than shoulder width and lift it off the rack by standing tall, then take two or three steps back.",
+  "Set your feet about shoulder-width apart with toes turned slightly out, and brace your core.",
+  "Bend at the hips and knees together, sending the hips back and down as if sitting into a chair, keeping the chest up.",
+  "Lower until the thighs are at least parallel to the floor, keeping the knees in line with the toes and the weight over the mid-foot and heels.",
+  "Drive through the heels to stand back up, extending the hips and knees together.",
+  "Rack the bar once the set is finished."
+ ],
+ "cues": [
+  "Brace the core before you descend",
+  "Sit the hips back and down",
+  "Keep the chest up and the back flat",
+  "Push the knees out over the toes",
+  "Drive through the whole foot, especially the heels"
+ ],
+ "common_mistakes": [
+  "Knees caving inward as you stand up",
+  "Heels lifting off the floor",
+  "Chest dropping forward so the back rounds",
+  "Rising out of the bottom too fast with the hips shooting up",
+  "Stopping well above parallel and cutting the range short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "erectors"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "inner thigh muscles",
+   "lower back muscles"
+  ],
+  "stabilizers": [
+   "trunk and core muscles",
+   "front abdominal muscles",
+   "side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Heavier loads and short rests raise the cost. Longer rests between sets add time but little energy, so the per-rep figure stays close to the same.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.442,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.459,
+   "per_minute": 8.09
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 5,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "hips",
+   "ankles",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back injury until cleared by a professional",
+   "Recent spine or lower limb surgery without medical clearance",
+   "Uncontrolled high blood pressure",
+   "Beginners with no experience of loaded squats should learn bodyweight or goblet squats first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety pins just below the bottom of the squat when working near max, and use a spotter or bars.",
+   "Warm up with the empty bar and build the load in small steps.",
+   "Brace the core and keep the spine neutral. Do not let the lower back round at the bottom.",
+   "Keep the knees tracking over the toes and the weight through the heels and mid foot.",
+   "Stop the set if you feel sharp joint pain, numbness or loss of balance.",
+   "Re-rack the bar carefully after each set and keep the feet clear of the bar path."
+  ]
+ },
+ "progressions": [
+  "Add load gradually across sessions",
+  "Barbell pause squat with a 2 second hold at the bottom",
+  "Barbell front squat",
+  "Slower tempo squat with a 4 second lowering phase"
+ ],
+ "regressions": [
+  "Goblet squat holding a dumbbell at the chest",
+  "Box squat to a bench at parallel depth",
+  "Bodyweight squat to a box"
+ ],
+ "alternatives": [
+  "Hack squat",
+  "Leg press",
+  "Smith machine squat",
+  "Goblet squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "barbell",
+  "quads",
+  "legs",
+  "glutes",
+  "strength",
+  "compound",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

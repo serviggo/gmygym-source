@@ -1,0 +1,167 @@
+{
+ "id": "0417",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_calf_raise_0417",
+ "name": "Dumbbell standing calf raise",
+ "aliases": [
+  "Standing dumbbell calf raise",
+  "Dumbbell calf raise"
+ ],
+ "summary": "A standing calf raise done holding a dumbbell in each hand, which trains the calf muscles through plantar flexion of the ankle.",
+ "description": "You stand tall holding a dumbbell in each hand and rise up onto the balls of your feet, then lower the heels under control. The load comes from the dumbbells, so the calves work against added resistance rather than body weight alone. It suits anyone who wants to build calf strength and size, and it is a simple way to add load to a standing calf exercise.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and a dumbbell in each hand at your sides.",
+  "Brace your core and keep your knees straight but not locked.",
+  "Press through the balls of your feet and raise your heels as high as you can.",
+  "Pause briefly at the top while keeping your weight over the forefoot.",
+  "Lower your heels slowly until your calves are fully stretched below the starting position.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Rise high and pause at the top",
+  "Lower slowly over three seconds",
+  "Keep the movement in the ankles, not the hips"
+ ],
+ "common_mistakes": [
+  "Bouncing through the bottom instead of controlling the stretch",
+  "Rolling onto the outer edges of the feet",
+  "Bending the knees and shifting the hips forward"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "tibialis_anterior"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The large calf muscle that shows at the back of the lower leg",
+   "The deeper calf muscle under it"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "The muscle at the front of the shin that keeps the ankle steady"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting (free weight, nautilus or universal-type), light or moderate effort, body building",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell load and slower lowering. Count reps, since the effort per rep is small.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.048,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.251,
+   "per_minute": 3.86
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent ankle, foot or Achilles tendon injury: ask a physiotherapist or doctor first",
+   "Calf or Achilles pain: check with a professional before loading"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold a wall or rail for balance if needed, but keep the load in the calves.",
+   "Lower the heels slowly. Do not bounce at the bottom.",
+   "Use a load you can control through the full range, and avoid rolling the ankles outward or inward.",
+   "Stop if you feel sharp pain in the calf or Achilles."
+  ]
+ },
+ "progressions": [
+  "Single-leg dumbbell standing calf raise",
+  "Increase dumbbell load while keeping the 3-second lowering",
+  "Dumbbell calf raise on a step with a full stretch at the bottom"
+ ],
+ "regressions": [
+  "Bodyweight standing calf raise with a wall for balance",
+  "Bodyweight calf raise with a slower tempo and a pause at the top"
+ ],
+ "alternatives": [
+  "Calf raise on leg press",
+  "Standing calf raise on calf raise machine",
+  "Seated dumbbell calf raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "dumbbell",
+  "standing",
+  "lower legs",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

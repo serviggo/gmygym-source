@@ -1,0 +1,186 @@
+{
+ "id": "1421",
+ "schema": "afitapp.movement/1",
+ "slug": "modified_push_up_to_lower_arms_1421",
+ "name": "Modified push up to lower arms",
+ "aliases": [
+  "Forearm push up",
+  "Push up to forearms",
+  "Elbow push up"
+ ],
+ "summary": "A bodyweight push-up regression where you lower from high plank onto your forearms and press back up, training the chest, triceps and shoulders.",
+ "description": "This is a modified push-up that lowers your body to the elbows and forearms rather than the full chest-to-floor range. It suits people building up to standard push-ups, or anyone wanting a pressing exercise with less load on the wrists. The chest, triceps and shoulders do most of the work, and the forearms and core keep the body steady.",
+ "instructions": [
+  "Start in a high plank with your hands directly under your shoulders and your body in a straight line from head to heels.",
+  "Brace your core and squeeze your glutes to keep your hips level.",
+  "Bend your elbows and lower your chest toward the floor, keeping your elbows close to your sides.",
+  "When your elbows reach about 90 degrees, lower your forearms to the floor with your elbows directly under your shoulders.",
+  "Pause briefly with your body still in a straight line.",
+  "Press through your palms and forearms to push back up to the starting plank.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Elbows about 45 degrees from your torso, not flared out",
+  "Press the floor away to finish each rep",
+  "Keep your neck neutral and eyes looking slightly ahead"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Flaring the elbows out wide",
+  "Dropping the forearms down quickly without control",
+  "Shrugging the shoulders up toward the ears"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "abs",
+   "transversus_abdominis",
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms",
+   "Front of the shoulders"
+  ],
+  "secondary": [
+   "Chest",
+   "Shoulders"
+  ],
+  "stabilizers": [
+   "Forearm muscles",
+   "Abdominal muscles",
+   "Deep core muscles",
+   "Muscles along the side of the ribs",
+   "Rotator cuff muscles around the shoulder"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g. push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Energy cost is lower than a full push-up because more of the body weight is supported on the forearms. Slower lowering increases the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent wrist, elbow or shoulder injury without clearance from a professional",
+   "Shoulder impingement or rotator cuff problems that cause pain when pressing",
+   "Significant lower back pain",
+   "Late pregnancy or any condition where lying on the front is uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels and do not let the hips sag or pike up.",
+   "Keep the elbows close to the sides and under the shoulders rather than flaring out.",
+   "Lower the forearms only as far as control allows and stop if sharp pain appears in the elbows or shoulders.",
+   "Keep the neck long and look at the floor slightly ahead of the hands."
+  ]
+ },
+ "progressions": [
+  "Standard push-up",
+  "Decline push-up with feet raised",
+  "Slow tempo push-up with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Incline push-up with hands on a bench or wall",
+  "Forearm plank hold",
+  "Knee push-up"
+ ],
+ "alternatives": [
+  "Incline push-up",
+  "Forearm plank",
+  "Triceps dip on a bench"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "push-up",
+  "forearms",
+  "chest",
+  "triceps",
+  "shoulders",
+  "bodyweight",
+  "calisthenics",
+  "beginner",
+  "home"
+ ],
+ "source": "exercise-library"
+}

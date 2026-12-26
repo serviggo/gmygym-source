@@ -1,0 +1,187 @@
+{
+ "id": "0040",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_front_raise_and_pullover_0040",
+ "name": "Barbell front raise and pullover",
+ "aliases": [
+  "Front raise to pullover",
+  "Barbell front raise to overhead pullover"
+ ],
+ "summary": "A barbell movement that raises the bar in front to shoulder height and then lowers it behind the head, training the front shoulders and the chest and lats through a straight-arm path.",
+ "description": "Lying face up on a flat bench, you hold a barbell with straight arms over your hips and sweep it in a wide arc over your chest and face to behind your head, then bring it back along the same arc. The front of the shoulders lifts the bar through the first half and the lats and chest control it overhead.",
+ "instructions": [
+  "Lie face up on a flat bench, head near the end, feet flat on the floor.",
+  "Hold a barbell with an overhand, shoulder-width grip, arms straight, the bar over your hips.",
+  "Keeping the arms almost straight, raise the bar in an arc over your chest and face.",
+  "Continue the arc behind your head until your arms are about in line with your body and you feel a stretch through the lats and chest.",
+  "Bring the bar back along the same arc to over your hips."
+ ],
+ "cues": [
+  "Keep your ribs down and your core braced",
+  "Move the bar in a slow, controlled arc",
+  "Keep your elbows nearly straight throughout",
+  "Stop the overhead part where your shoulders stay comfortable"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to swing the bar up",
+  "Using momentum instead of controlled reps",
+  "Lowering the bar behind the head past comfortable shoulder range",
+  "Bending the elbows to make the lift easier"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "lats"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles",
+   "chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "back muscles under the arms"
+  ],
+  "stabilizers": [
+   "core muscles",
+   "small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "chest",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, bench, nautilus or universal-type, light or moderate effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Counts two movements per rep (front raise and overhead pullover). Heavier barbell loads and fast reps push the cost toward the high MET. Rest between sets adds little.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.424,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.528,
+   "per_minute": 7.04
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or shoulder instability; ask a professional first",
+   "Limited shoulder mobility that stops the arms reaching overhead without arching the back",
+   "Lower back pain or disc problems",
+   "Recent shoulder or elbow surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light barbell, since the load is held at arm's length and the shoulders bear the strain.",
+   "Keep the ribs down and the lower back neutral; do not arch when the bar goes overhead.",
+   "Lower the bar behind the head only if the shoulders move freely. Otherwise stop the pullover at a comfortable point above the head.",
+   "Keep the arms straight but not locked, and control the bar on the way down.",
+   "Stop if you feel sharp pain in the shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping strict form",
+  "Lengthen the lowering phase to 3 to 4 seconds",
+  "Add a pause at the top of the front raise and at the bottom of the pullover"
+ ],
+ "regressions": [
+  "Use a light barbell or an empty bar",
+  "Do the front raise and the pullover as separate exercises",
+  "Use dumbbells held in one hand each, with a smaller range of motion"
+ ],
+ "alternatives": [
+  "Barbell front raise",
+  "Dumbbell front raise",
+  "Dumbbell pullover",
+  "Barbell pullover"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "barbell",
+  "shoulders",
+  "chest",
+  "front raise",
+  "pullover",
+  "compound",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "0169",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_incline_bench_press_0169",
+ "name": "Cable incline bench press",
+ "aliases": [
+  "Incline cable press",
+  "Cable incline press"
+ ],
+ "summary": "A seated incline pressing movement against a cable stack that trains the upper chest, front shoulders and triceps.",
+ "description": "You sit on an incline bench facing a cable machine with the handles set at high pulleys, then press the handles forward and up. The cable keeps tension on the chest through the whole range, which makes it a useful alternative to dumbbell or barbell incline presses. It suits people who want steady chest work with controlled loading and a comfortable shoulder path.",
+ "instructions": [
+  "Set the bench to a 45-degree incline.",
+  "Attach the cable handles to the high pulleys.",
+  "Sit on the bench facing the cable machine with your feet flat on the floor.",
+  "Grasp both handles with an overhand grip and bring them to shoulder height.",
+  "Press the handles forward and up until your arms are fully extended.",
+  "Pause briefly, then slowly lower the handles back to shoulder height."
+ ],
+ "cues": [
+  "Keep your chest up and shoulder blades pulled back against the bench.",
+  "Press up and slightly in, following the line of your upper chest.",
+  "Lower under control rather than letting the stack drop.",
+  "Keep your wrists straight and elbows at a comfortable angle."
+ ],
+ "common_mistakes": [
+  "Arching the lower back and lifting the hips off the bench.",
+  "Letting the shoulders roll forward at the bottom of the rep.",
+  "Using momentum to swing the handles up instead of pressing.",
+  "Locking the elbows hard at the top of every rep."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Upper part of the chest"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Back of the upper arms"
+  ],
+  "stabilizers": [
+   "Muscles along the side of the ribs that hold the shoulder blade steady",
+   "Small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench",
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell) or resistance machines",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and effort. Slower lowering and short rest raise the cost. Counted per rep, so more reps and sets add up.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.116,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.3,
+   "per_minute": 4.99
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury",
+   "Unstable or painful shoulder joint",
+   "Recent pectoral muscle tear",
+   "Uncontrolled high blood pressure, ask a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bench firmly at about 30 to 45 degrees, not steeper, so the shoulders stay comfortable.",
+   "Keep the shoulder blades pulled back and down against the bench, with feet flat on the floor.",
+   "Do not let the shoulders roll forward or shrug toward the ears.",
+   "Keep the wrists straight and the elbows at a comfortable angle, not flared hard out to the sides.",
+   "Choose a weight you can control both up and down. Stop if you feel sharp shoulder pain.",
+   "Check the cable pulleys and handles before each set so the cable cannot slip."
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight in small steps while keeping good form",
+  "Single-arm cable incline press",
+  "Slower lowering tempo, such as 3 to 4 seconds down"
+ ],
+ "regressions": [
+  "Lighter cable weight with a shorter range of motion",
+  "Incline dumbbell bench press with a lighter load",
+  "Incline push-up with hands on a raised surface"
+ ],
+ "alternatives": [
+  "Incline dumbbell bench press",
+  "Incline barbell bench press",
+  "Machine chest press set to an incline",
+  "Low-to-high cable fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "incline",
+  "cable",
+  "press",
+  "pectorals",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

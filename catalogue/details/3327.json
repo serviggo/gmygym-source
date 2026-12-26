@@ -1,0 +1,182 @@
+{
+ "id": "3327",
+ "schema": "afitapp.movement/1",
+ "slug": "full_planche_push_up_3327",
+ "name": "Full planche push-up",
+ "aliases": [
+  "Planche push-up",
+  "Full planche press-up"
+ ],
+ "summary": "A very advanced bodyweight push-up performed with the body held nearly horizontal and the feet off the floor, training the chest, shoulders and triceps.",
+ "description": "The full planche push-up starts from a planche hold, with the body leaning forward over the hands and the feet lifted off the ground. You lower the chest towards the floor by bending the elbows, then press back up to the start. It builds strength and control for the chest, front shoulders and triceps, and it also demands strong core tension and wrist strength. It suits experienced trainees who can already hold a planche lean and perform many strict push-ups, and it is not a beginner exercise.",
+ "instructions": [
+  "Set your hands on the floor slightly wider than shoulder-width apart, with fingers pointing forward.",
+  "Lean your shoulders forward past your hands and lift your feet off the floor to reach a planche position.",
+  "Brace your core and keep your body in one straight line from head to heels.",
+  "Bend your elbows and lower your chest towards the floor, keeping the elbows close to your sides.",
+  "Stop when your chest is just above the floor, without letting your hips sag.",
+  "Press through your hands to straighten your arms and lift your body back to the planche position.",
+  "Repeat for the set, and lower your feet back to the floor when you finish."
+ ],
+ "cues": [
+  "Lean forward from the shoulders and keep the body straight",
+  "Keep the elbows tucked close to the sides",
+  "Push the floor away through the palms and fingers",
+  "Squeeze the glutes and abs to keep the hips level"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up, which breaks the straight body line",
+  "Flaring the elbows out wide, which stresses the shoulders",
+  "Lowering too far and losing wrist or shoulder control",
+  "Rushing the movement instead of controlling the lowering phase"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "front_delts",
+   "triceps"
+  ],
+  "secondary": [
+   "serratus",
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "transversus_abdominis",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "front of the shoulders",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "muscles along the side of the ribs",
+   "upper part of the chest"
+  ],
+  "stabilizers": [
+   "deep and front abdominal muscles",
+   "forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 6,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort, general (e.g., pushups, situps, pullups, jumping jacks, burpees, squats, lunges)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Very slow lowering under a planche lean is hard work for the chest, shoulders and triceps. Energy cost per rep is modest because reps are few and rest is long, so count it by reps done and treat the figure as a rough estimate.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with current wrist, elbow or shoulder pain or a recent injury to these joints",
+   "Anyone who cannot yet hold a straight plank and a forward lean with straight arms",
+   "Anyone with a history of rotator cuff or shoulder instability problems, unless cleared by a professional",
+   "People who have not built up their wrist tolerance gradually"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build up through the prerequisites first: plank, push-up, planche lean and pseudo planche push-up, before attempting full planche push-ups.",
+   "Warm up the wrists and shoulders thoroughly before every session.",
+   "Keep the core and glutes tight and the body in one straight line. Do not let the hips sag or pike.",
+   "Stop at once for sharp wrist, elbow or shoulder pain. Dull muscle fatigue is normal, joint pain is not.",
+   "Lower under control and stop above the floor. Do not drop onto the ground.",
+   "Keep the rest long, since the movement is demanding on the nervous system and the joints."
+  ]
+ },
+ "progressions": [
+  "Full planche push-up on parallettes to reduce wrist strain and increase range",
+  "Full planche push-up with a longer, slower lowering and a pause at the bottom",
+  "Full planche push-up with a pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Pseudo planche push-up with hands by the hips and fingers turned toward the feet",
+  "Planche lean with a push-up, feet on the floor",
+  "Decline push-up with the feet on a raised surface and the body leaning forward"
+ ],
+ "alternatives": [
+  "Pseudo planche push-up",
+  "Pike push-up",
+  "Planche lean",
+  "Decline push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calisthenics",
+  "bodyweight",
+  "planche",
+  "chest",
+  "shoulders",
+  "triceps",
+  "advanced",
+  "elite",
+  "push-up",
+  "core"
+ ],
+ "source": "exercise-library"
+}

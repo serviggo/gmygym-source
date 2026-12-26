@@ -1,0 +1,173 @@
+{
+ "id": "0488",
+ "schema": "afitapp.movement/1",
+ "slug": "hyperextension_on_bench_0488",
+ "name": "Hyperextension (on bench)",
+ "aliases": [
+  "Back extension",
+  "Roman chair back extension",
+  "45-degree back extension"
+ ],
+ "summary": "A bodyweight movement where you raise and lower your upper body on a bench, training the lower back, glutes and hamstrings.",
+ "description": "You lie face down on a hyperextension bench with your hips on the pad and your legs locked in place, then raise your torso and lower it under control. The exercise builds strength in the lower back and hips and supports posture and athletic movements that rely on hip extension. It suits beginners when done with a small range of motion and suits more advanced lifters who add a plate or hold a weight at the chest.",
+ "instructions": [
+  "Set the bench so your hips rest on the pad and your feet or ankles are secured under the support.",
+  "Cross your arms over your chest or place your hands lightly behind your head.",
+  "Lower your upper body toward the floor by bending at the hips while keeping your back flat and neutral.",
+  "Pause briefly at the bottom of the movement without relaxing your back.",
+  "Raise your torso until it lines up with your legs, squeezing your glutes and lower back at the top.",
+  "Repeat for the planned number of repetitions, then step off the bench carefully."
+ ],
+ "cues": [
+  "Move from the hips, not the lower back",
+  "Keep the neck in line with the spine",
+  "Squeeze the glutes at the top",
+  "Lower slowly and control the return"
+ ],
+ "common_mistakes": [
+  "Hyperextending past a straight line at the top, which strains the lower back",
+  "Rounding the back on the way down",
+  "Swinging or using momentum instead of muscle",
+  "Letting the hips slide off the pad or the feet come loose"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "spinal_erectors",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "core",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "muscles along the spine",
+   "the buttock muscles"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "lower back muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal and midsection muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "hyperextension_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight only. Holding a plate or dumbbell on the chest or behind the head raises the energy cost. Slow lowering and pauses raise it a little. Rest between sets does not count.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent or current low back injury, unless cleared by a professional",
+   "Disc herniation or sciatica that causes pain or numbness down the leg",
+   "Spinal stenosis or spondylolisthesis, unless cleared by a professional",
+   "Pregnancy, especially later stages, should check with a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only to a line with your legs. Do not arch the back past neutral to reach higher.",
+   "Move slowly. Do not swing or jerk the torso up.",
+   "Keep the neck in line with the spine. Do not crank the head up or pull on the head.",
+   "Stop at once if pain spreads down a leg or you feel numbness or tingling.",
+   "Adjust the pad so the hips, not the stomach, sit on it, and secure the feet before starting."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or dumbbell on the chest",
+  "Hold a weight plate behind the head",
+  "Slow the lowering phase to 3 to 4 seconds and hold at the top for 2 seconds"
+ ],
+ "regressions": [
+  "Perform a smaller range of motion, raising only to the level of the hips",
+  "Cross the arms on the chest and keep the movement short and controlled",
+  "Do prone back extensions on the floor with the arms by the sides"
+ ],
+ "alternatives": [
+  "Prone back extension on the floor",
+  "Bodyweight good morning",
+  "Superman hold",
+  "Glute bridge"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back extension",
+  "lower back",
+  "glutes",
+  "hamstrings",
+  "bodyweight",
+  "bench",
+  "posterior chain",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,168 @@
+{
+ "id": "2706",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_supination_on_floor_2706",
+ "name": "Dumbbell lying supination on floor",
+ "aliases": [
+  "Lying dumbbell forearm supination",
+  "Supine dumbbell forearm rotation",
+  "Lying dumbbell palm rotation"
+ ],
+ "summary": "A floor exercise where you rotate the forearms with a dumbbell in each hand to train the forearm muscles that turn the palms up.",
+ "description": "You lie on your back on the floor with a dumbbell in each hand and rotate your forearms so the palms turn up, keeping the elbows close to the sides. The movement mainly works the supinator and the biceps, which turn and bend the forearm. It suits lifters who want to build forearm and wrist rotation strength or support elbow health, and it is best done with light weight and controlled reps.",
+ "instructions": [
+  "Lie flat on your back on the floor with your legs extended and hold a dumbbell in each hand.",
+  "Bend your elbows so your upper arms rest close to your sides and your palms face inward or down.",
+  "Slowly rotate your forearms so your palms turn up toward the ceiling, keeping your upper arms still.",
+  "Pause briefly when your palms face fully up.",
+  "Slowly rotate your palms back to the starting position under control.",
+  "Repeat for the desired number of repetitions, then set the dumbbells down on the floor."
+ ],
+ "cues": [
+  "Keep the elbows pinned to your sides",
+  "Move only the forearms, not the shoulders",
+  "Rotate slowly and control the way back",
+  "Use a weight you can control through the full range"
+ ],
+ "common_mistakes": [
+  "Swinging the dumbbells or using momentum",
+  "Lifting the elbows away from the body or shrugging the shoulders",
+  "Using too heavy a weight and losing control of the rotation",
+  "Rushing the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "other",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "supinator"
+  ],
+  "secondary": [
+   "biceps",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscle that turns the forearm to face palm up"
+  ],
+  "secondary": [
+   "the front upper arm muscle",
+   "the thick muscle along the outer forearm"
+  ],
+  "stabilizers": [
+   "the shoulder muscles that keep the upper arm steady"
+  ]
+ },
+ "body_parts": [
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (dumbbell)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Light load and a floor start keep the energy cost low. Heavier dumbbells or faster reps raise the MET toward the high value. Rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent elbow, wrist or forearm tendon injury, such as tennis or golfer's elbow, until cleared by a physiotherapist or doctor",
+   "Recent biceps tendon injury or surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and build up slowly; forearm muscles fatigue quickly and are easy to overload.",
+   "Keep elbows pinned close to the sides and move only at the forearms, not by swinging the shoulders off the floor.",
+   "Control both the rotation and the lowering; do not drop the dumbbells to the floor.",
+   "Stop if you feel sharp pain in the elbow or wrist, as opposed to a muscle burn."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Perform the movement seated on a bench, which allows a fuller range",
+  "Add a pause of two to three seconds at the top of each rep"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or no weight with a slow tempo",
+  "Work one arm at a time while the other rests on the floor",
+  "Perform the supination with the forearm resting on the thigh while seated"
+ ],
+ "alternatives": [
+  "seated dumbbell supination curl",
+  "dumbbell hammer curl",
+  "dumbbell reverse curl",
+  "wrist curl with dumbbell"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "supination",
+  "biceps",
+  "floor",
+  "dumbbell",
+  "beginner",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

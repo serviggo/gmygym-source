@@ -1,0 +1,185 @@
+{
+ "id": "3302",
+ "schema": "afitapp.movement/1",
+ "slug": "handstand_3302",
+ "name": "Handstand",
+ "aliases": [
+  "Wall handstand",
+  "Handstand hold"
+ ],
+ "summary": "A bodyweight balance hold on the hands with the body inverted, which trains shoulder stability, triceps strength and core control.",
+ "description": "A handstand is a static hold where you support your full body weight on your hands with your legs straight up overhead. It builds shoulder strength and stability, triceps endurance and body control, and is often learned against a wall first. It suits people with solid shoulder health and wrist tolerance who are ready for bodyweight skill work, but it is not a good fit for anyone with recent shoulder or neck injuries.",
+ "instructions": [
+  "Clear an open space with a wall behind you and a mat or soft surface under your hands.",
+  "Place your hands on the floor about shoulder-width apart with fingers pointing forward.",
+  "Kick one leg up, then bring the other up so your legs rest against the wall.",
+  "Push firmly through your hands, keeping your shoulders pulled up away from the floor and your body in a straight line.",
+  "Hold the position for the planned time while breathing steadily.",
+  "Bend your knees slightly, bring your feet down one at a time, and step out of the hold under control."
+ ],
+ "cues": [
+  "Push the floor away and keep your shoulders active",
+  "Squeeze your glutes and ribs to keep the body straight",
+  "Look at the floor between your hands to keep the neck neutral",
+  "Spread your fingers and press evenly through the whole hand"
+ ],
+ "common_mistakes": [
+  "Arching the lower back and letting the hips sag",
+  "Shrugging the shoulders into the ears and collapsing into them",
+  "Kicking up with too much force and losing control of the landing",
+  "Holding the head in a hard tilt instead of keeping the neck neutral"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "triceps"
+  ],
+  "secondary": [
+   "core",
+   "serratus"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles",
+   "back of the upper arm muscles"
+  ],
+  "secondary": [
+   "deep core muscles",
+   "muscles along the ribs that help hold the shoulder blade"
+  ],
+  "stabilizers": [
+   "small shoulder cuff muscles",
+   "forearm muscles",
+   "abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 2.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_minute",
+  "notes": "Counted by time held. Effort rises with balance corrections and time spent upside down. Calories are modest because it is a static hold, not repeated work.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 90,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injury, or pain in those joints",
+   "Neck problems or recent neck injury",
+   "High blood pressure or heart conditions, without medical clearance",
+   "Pregnancy",
+   "Anyone who cannot yet hold a plank or pike hold with control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with the feet against a wall and build up time before trying to kick up freely.",
+   "Keep the neck neutral and look between the hands, not forward at the floor.",
+   "Warm up the wrists and shoulders before attempting the hold.",
+   "Come down slowly with control rather than falling; bail out by stepping or lowering the legs to the floor.",
+   "Do not hold inverted for long periods if you feel dizzy, lightheaded or pressure in the head.",
+   "Keep the lower back tight to avoid arching and overloading it."
+  ]
+ },
+ "progressions": [
+  "Freestanding handstand hold away from the wall",
+  "Longer holds with controlled balance shifts",
+  "Handstand push-up",
+  "Handstand walk"
+ ],
+ "regressions": [
+  "Pike hold with hands on the floor and hips high",
+  "Wall-assisted handstand hold with feet on the wall",
+  "Forearm plank for core and shoulder endurance",
+  "Pike push-up against a wall"
+ ],
+ "alternatives": [
+  "Pike push-up",
+  "Dumbbell overhead press",
+  "Forearm plank",
+  "Pike hold"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "handstand",
+  "bodyweight",
+  "isometric",
+  "shoulders",
+  "triceps",
+  "core",
+  "balance",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

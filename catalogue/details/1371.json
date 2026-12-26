@@ -1,0 +1,173 @@
+{
+ "id": "1371",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_seated_calf_raise_1371",
+ "name": "Barbell seated calf raise",
+ "aliases": [
+  "Seated barbell calf raise",
+  "Barbell seated calf press",
+  "Seated calf raise with barbell"
+ ],
+ "summary": "A seated calf exercise where you raise and lower your heels under a barbell on your thighs to train the soleus.",
+ "description": "You sit on a bench with a barbell across your thighs and raise and lower your heels while the balls of your feet stay on a raised platform. Bending the knee takes the gastrocnemius out of the lead, so the soleus does most of the work. It suits lifters who want to build the lower calf and add load to a calf routine.",
+ "instructions": [
+  "Sit on a bench with your feet flat on the floor and the barbell resting across your thighs.",
+  "Place the balls of your feet on a raised platform such as a block or step, keeping your heels free to move.",
+  "Lower your heels as far as is comfortable to stretch the calves.",
+  "Raise your heels as high as possible, pausing briefly at the top.",
+  "Lower under control and repeat for the planned number of reps."
+ ],
+ "cues": [
+  "Keep the knees bent at a steady angle throughout",
+  "Pause at the top and at the bottom",
+  "Move only at the ankles"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom of the rep",
+  "Rocking the knees or hips to move the weight",
+  "Lifting the heels too quickly and losing the stretch"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "soleus"
+  ],
+  "secondary": [
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "tibialis_anterior"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the deep calf muscle under the larger calf muscle"
+  ],
+  "secondary": [
+   "the large calf muscle"
+  ],
+  "stabilizers": [
+   "the muscle along the front of the shin"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [
+   "plyo_box"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics, light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load is a barbell resting on the thighs, so the energy cost rises with added weight and slower tempo. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.043,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.241,
+   "per_minute": 4.02
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Ankle or Achilles tendon injury, ask a professional first",
+   "Recent calf or Achilles strain or rupture"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the barbell padded on the thighs and do not let it slide toward the knees.",
+   "Use a light load first to get used to the seated position and the stretch at the bottom.",
+   "Stand the bar back on the rack or step away safely when finished, rather than dropping it.",
+   "Control the stretch at the bottom and avoid bouncing out of it."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping full range of motion",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Use a single-leg seated calf raise"
+ ],
+ "regressions": [
+  "Seated calf raise with body weight only",
+  "Seated calf raise with a dumbbell on the thighs"
+ ],
+ "alternatives": [
+  "seated calf raise machine",
+  "standing calf raise",
+  "leg press calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "soleus",
+  "seated",
+  "strength",
+  "lower legs",
+  "barbell"
+ ],
+ "source": "exercise-library"
+}

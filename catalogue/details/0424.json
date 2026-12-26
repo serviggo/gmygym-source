@@ -1,0 +1,186 @@
+{
+ "id": "0424",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_one_arm_palm_in_press_0424",
+ "name": "Dumbbell standing one arm palm in press",
+ "aliases": [
+  "One arm standing dumbbell press palm in",
+  "Standing one arm neutral grip dumbbell press"
+ ],
+ "summary": "A standing single-arm overhead press with the palm facing in, which trains the shoulders and triceps.",
+ "description": "You press one dumbbell overhead while standing, with the palm facing your body. The palm-in grip is often more comfortable for the shoulder joint than a palm-forward grip, so it suits people who find standard presses awkward. Working one arm at a time also lets you correct imbalances between sides.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a dumbbell in one hand at shoulder height, palm facing in.",
+  "Brace your core and keep your ribs down and your back straight.",
+  "Press the dumbbell up until your arm is fully extended overhead.",
+  "Pause briefly at the top.",
+  "Lower the dumbbell slowly back to shoulder height.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Brace your core before you press",
+  "Keep the wrist stacked over the elbow",
+  "Press in a straight line over the shoulder",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to get the weight up",
+  "Leaning the torso sideways to assist the press",
+  "Letting the elbow drift forward or flare out",
+  "Dropping the weight quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The front and side parts of the shoulder, which lift the weight overhead"
+  ],
+  "secondary": [
+   "The back of the upper arm, which straightens the elbow"
+  ],
+  "stabilizers": [
+   "The deep belly and side core muscles, and the lower back, which keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, bar bells, and body weight)",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Counted per repetition, per arm. Energy cost rises with dumbbell weight and slower lowering. Rest between sets adds little.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.527,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.3,
+   "per_minute": 5.46
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist",
+   "Recent shoulder or elbow surgery",
+   "Elbow or wrist pain under load",
+   "Uncontrolled high blood pressure, where overhead pressing should be discussed with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ribs down and core braced so the lower back does not arch as the weight goes up.",
+   "Keep the wrist stacked over the elbow and the dumbbell over the shoulder.",
+   "Use a weight you can control on the way down; do not drop the dumbbell.",
+   "Stop if you feel sharp pain in the shoulder, as opposed to muscle effort.",
+   "Do not slam the elbow into full lockout at the top; finish with a firm but soft elbow."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Perform seated on a bench with back support, then standing",
+  "Switch to a single-arm standing press with a half-kneeling base to add core demand"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a water bottle",
+  "Perform seated with back support to remove leg and trunk involvement",
+  "Perform the press with both arms together using light dumbbells"
+ ],
+ "alternatives": [
+  "Dumbbell standing two arm overhead press",
+  "Dumbbell seated shoulder press",
+  "Landmine press",
+  "Dumbbell Arnold press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "triceps",
+  "single arm",
+  "dumbbell",
+  "overhead press",
+  "joint friendly",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

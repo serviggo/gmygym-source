@@ -1,0 +1,172 @@
+{
+ "id": "0508",
+ "schema": "afitapp.movement/1",
+ "slug": "janda_sit_up_0508",
+ "name": "Janda sit-up",
+ "aliases": [
+  "Janda sit up",
+  "Glute-squeeze sit-up",
+  "Glute and quad sit-up"
+ ],
+ "summary": "A bodyweight sit-up done with the glutes and quads braced, which trains the abs with less help from the hip flexors.",
+ "description": "The Janda sit-up is a floor exercise where you lie on your back with knees bent and curl the upper body up toward a partial sit. Squeezing the glutes and quads keeps the pelvis anchored, so the abs do more of the work and the hip flexors help less. It suits people who want a controlled core exercise and can be used by beginners, though the range of motion should stay comfortable.",
+ "instructions": [
+  "Lie on your back on the floor or a mat with your knees bent and feet flat on the ground.",
+  "Place your hands behind your head with your elbows pointing out to the sides.",
+  "Squeeze your glutes and quads to keep your hips pressed down.",
+  "Brace your abs and slowly curl your upper body up until your torso is at about 45 degrees.",
+  "Pause briefly at the top while keeping the hips down.",
+  "Lower your upper body slowly back to the starting position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Glutes and quads squeezed the whole time",
+  "Curl up from the abs, not the neck",
+  "Exhale as you rise, slow lowering",
+  "Elbows wide, head light in the hands"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands",
+  "Lifting the hips off the floor",
+  "Swinging up with momentum instead of controlled abs",
+  "Going too far up and letting the lower back arch hard"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "gluteus_maximus",
+   "quadriceps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Stomach muscles (abs)",
+   "Front abdominal wall"
+  ],
+  "secondary": [
+   "Hip flexors at the front of the hips",
+   "Lower back muscles"
+  ],
+  "stabilizers": [
+   "Buttock muscles",
+   "Front thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "curl-ups or crunches",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so no added load. A slow controlled tempo lowers the effort per rep; a fast tempo with a pause at the top raises it.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Recent abdominal or hernia surgery, or an active abdominal hernia, until cleared by a doctor",
+   "Current lower back or neck pain, or a disc problem, until checked by a professional",
+   "Late pregnancy or diastasis recti, where a physiotherapist should advise on ab work"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hands light behind the head and do not pull on the neck to lift the torso.",
+   "Keep the knees bent and the feet flat, with the glutes and quads squeezed to keep the hips down.",
+   "Stop the lift at about 45 degrees; going further mostly recruits the hip flexors and strains the lower back.",
+   "Exhale on the way up and lower under control rather than dropping back down."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or dumbbell on the chest during the sit-up",
+  "Perform the sit-up on a decline bench",
+  "Perform the sit-up with a resistance band or cable anchored overhead for added load"
+ ],
+ "regressions": [
+  "Crunch with the shoulders lifted only a few centimetres off the floor",
+  "Sit-up with the arms crossed over the chest instead of behind the head",
+  "Dead bug or heel slide to build core control first"
+ ],
+ "alternatives": [
+  "Crunch",
+  "Cable crunch",
+  "Ab wheel rollout from the knees",
+  "Reverse crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "sit-up",
+  "crunch",
+  "bodyweight",
+  "calisthenics",
+  "janda",
+  "abdominals"
+ ],
+ "source": "exercise-library"
+}

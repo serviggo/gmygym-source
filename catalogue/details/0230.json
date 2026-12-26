@@ -1,0 +1,185 @@
+{
+ "id": "0230",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_lift_0230",
+ "name": "Cable standing lift",
+ "aliases": [
+  "Standing cable woodchop",
+  "Cable wood chop",
+  "Standing cable twist lift"
+ ],
+ "summary": "A standing cable lift that sweeps the handle diagonally up and across the body, training the trunk to rotate and resist twisting.",
+ "description": "You stand beside a cable stack and pull the handle from waist height up across your body toward the opposite shoulder, turning through the torso as you go. The movement builds rotational strength and control in the core, which carries over to sports and lifting tasks that involve twisting. It suits lifters who already have basic bracing and want to add controlled rotation, and it should be done with light to moderate load first.",
+ "instructions": [
+  "Stand side-on to a cable machine with your feet shoulder-width apart and knees slightly bent.",
+  "Set the cable at waist height and grip the handle with both hands.",
+  "Brace your core and keep your back flat and your spine neutral.",
+  "Exhale and lift the handle diagonally up toward your opposite shoulder, turning your torso as you go.",
+  "Pause briefly at the top with control.",
+  "Inhale and slowly return the handle to the start position.",
+  "Complete the set, then turn around and repeat on the other side."
+ ],
+ "cues": [
+  "Turn from the hips and ribs, not the arms.",
+  "Keep the hips facing forward as the torso rotates.",
+  "Move slowly on the way back and resist the cable pulling you."
+ ],
+ "common_mistakes": [
+  "Swinging the arms and using momentum instead of the trunk.",
+  "Letting the lower back arch or round during the turn.",
+  "Rotating the hips with the torso, which removes the core demand.",
+  "Using a load too heavy to control."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse",
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "lower_back"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles along the sides of the waist",
+   "the front belly muscles"
+  ],
+  "secondary": [
+   "the muscles along the lower back"
+  ],
+  "stabilizers": [
+   "the deep belly wrap muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells) or Nautilus/Universal-type machines",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Counted per repetition on each side. Energy cost rises with cable load and a slower tempo. Calories are low at light loads, and the cost of a set is small compared with compound lifts.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.543,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.382,
+   "per_minute": 7.65
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current or recent low back pain, disc problems or spinal surgery: ask a physiotherapist or doctor first.",
+   "Recent shoulder injury: keep the range of motion pain-free or skip the exercise.",
+   "Pregnancy: ask a qualified professional about rotational work."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Brace the core and keep the spine long; rotate through the hips and upper back rather than twisting the lower back.",
+   "Do not jerk the cable. Use a controlled lift and a slow return, and choose a weight that lets you keep form.",
+   "Stand side-on or at an angle so the cable pulls in line with the arms, and keep feet planted.",
+   "Stop if you feel sharp pain in the lower back or shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase cable load while keeping a controlled tempo",
+  "Perform the lift from a half-kneeling stance to add balance demand",
+  "Add a pause at the top of each rep with a longer hold",
+  "Use a single-arm version to challenge anti-rotation"
+ ],
+ "regressions": [
+  "Use a lighter cable load or a resistance band anchored at the same height",
+  "Perform the movement seated on a bench to limit hip and lower back motion",
+  "Reduce the range of rotation and lift only to chest height"
+ ],
+ "alternatives": [
+  "cable woodchop",
+  "landmine rotation",
+  "pallof press",
+  "russian twist",
+  "medicine ball rotational throw"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "obliques",
+  "abs",
+  "rotation",
+  "cable",
+  "woodchop",
+  "twisting",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

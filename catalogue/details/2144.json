@@ -1,0 +1,188 @@
+{
+ "id": "2144",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_seated_chest_press_2144",
+ "name": "Cable seated chest press",
+ "aliases": [
+  "Seated cable chest press",
+  "Seated cable press",
+  "Seated cable chest press machine"
+ ],
+ "summary": "A seated pushing movement where you press cable handles forward away from the chest, training the chest, front shoulders and triceps.",
+ "description": "You sit at a cable machine and press the handles straight forward from chest height until your arms are extended, then return under control. It builds pressing strength and chest size with steady cable tension, and suits beginners and anyone who wants a supported alternative to a barbell or dumbbell press.",
+ "instructions": [
+  "Set the seat height and cable handle position so the handles start at about shoulder height.",
+  "Sit upright with your back against the pad and feet flat on the floor.",
+  "Grasp each handle with an overhand grip, elbows slightly below shoulder level.",
+  "Press the handles forward until your arms are almost fully extended, without locking the elbows.",
+  "Pause briefly with the chest working.",
+  "Slowly return the handles to the starting position under control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your chest tall and back against the pad",
+  "Press the handles forward, not up",
+  "Squeeze the chest at the end of the press",
+  "Control the return, do not let the weight snap back"
+ ],
+ "common_mistakes": [
+  "Arching the lower back and lifting the hips off the seat",
+  "Letting the elbows drop below the shoulders at the start",
+  "Locking the elbows hard at the end of each rep",
+  "Rushing the return so the chest loses tension"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Back of the upper arms"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, power lifting or bodybuilding",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the cable load and slower tempo. Rest between sets is not counted, so calories per rep stay modest.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.151,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.27,
+   "per_minute": 4.62
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder, rotator cuff or elbow pain or injury; check with a physiotherapist or doctor first",
+   "Recent chest or shoulder surgery until cleared",
+   "Anyone with uncontrolled high blood pressure should keep loads light and avoid breath holding"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back against the pad and do not arch or lean back to push the load.",
+   "Set the seat so the handles start at about shoulder height and your elbows sit slightly below your shoulders.",
+   "Do not let the weight stack drop onto itself; control the return.",
+   "Do not shrug the shoulders up toward the ears as you press.",
+   "Do not lock the elbows hard at the end of the press.",
+   "Use a weight you can control through the full range before increasing it."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to a 3 or 4 second count",
+  "Add a 1 second pause with arms fully extended before returning",
+  "Single arm cable chest press with the same control",
+  "Increase the stack weight in small steps while keeping form"
+ ],
+ "regressions": [
+  "Reduce the stack weight and keep a full, controlled range",
+  "Shorten the range slightly if the shoulders feel strained, keeping the chest working",
+  "Do the same movement with light dumbbells on a bench"
+ ],
+ "alternatives": [
+  "Seated chest press machine",
+  "Dumbbell bench press",
+  "Push-up",
+  "Dumbbell chest press on a flat bench"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pecs",
+  "cable",
+  "seated",
+  "press",
+  "strength",
+  "beginner",
+  "machine"
+ ],
+ "source": "exercise-library"
+}

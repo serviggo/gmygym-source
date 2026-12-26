@@ -1,0 +1,189 @@
+{
+ "id": "1309",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_wide_grip_decline_bench_press_1309",
+ "name": "Smith wide grip decline bench press",
+ "aliases": [
+  "Wide grip decline Smith press",
+  "Decline Smith bench press"
+ ],
+ "summary": "A wide grip press done on a decline bench in a Smith machine, which mainly trains the lower chest.",
+ "description": "You lie on a decline bench under a Smith machine bar and press it up from the lower chest with a wide grip. The guided bar path makes the movement stable, so it suits lifters who want to load the chest without balancing a free weight. It is a useful option for building pressing strength in the lower part of the chest, though the wide grip and decline angle put more stress on the shoulders, so it suits people with healthy shoulders.",
+ "instructions": [
+  "Set the bench to a decline angle and lie on it with your feet secured under the foot pads.",
+  "Set the Smith bar at a height where you can unrack it with arms straight.",
+  "Grip the bar wider than shoulder width with your hands evenly spaced.",
+  "Unrack the bar and hold it above your chest with arms extended.",
+  "Lower the bar slowly to your lower chest while keeping your elbows pointed out to the sides.",
+  "Pause briefly when the bar touches your chest.",
+  "Press the bar back up until your arms are fully extended, then rerack it."
+ ],
+ "cues": [
+  "Pull your shoulder blades down and back before you unrack.",
+  "Lower the bar to the lower chest.",
+  "Keep your elbows at about 45 degrees from your body.",
+  "Press the bar up in a smooth, controlled path."
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare straight out to the sides, which strains the shoulders.",
+  "Bouncing the bar off the chest.",
+  "Lifting the hips or back off the bench to push the weight up.",
+  "Setting the bench at too steep an angle, which makes the pressing path awkward."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "lower part of the chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arm muscles",
+   "front of the shoulder muscles"
+  ],
+  "stabilizers": [
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight bench press, vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load, decline angle, tempo and rest between sets all change the energy cost. A heavier load at a slow tempo costs more per rep.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.26,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.345,
+   "per_minute": 5.92
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury",
+   "Uncontrolled high blood pressure",
+   "Recent chest or shoulder surgery; ask a professional first",
+   "Anyone new to resistance training should start with a lighter load and a flat or incline bench"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the Smith safety stops just below chest height before loading the bar.",
+   "Lock the decline bench and secure both feet under the pads before unracking.",
+   "Lower the bar under control and do not bounce it off the chest.",
+   "A wide grip under load can strain the shoulders; stop if you feel a pinch at the front of the shoulder.",
+   "Keep the elbows at a comfortable angle rather than flaring them fully out."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping clean form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Pause longer on the chest",
+  "Move to a decline barbell bench press off the Smith machine"
+ ],
+ "regressions": [
+  "Reduce the load and use fewer reps",
+  "Use a shoulder-width grip",
+  "Use a flat or incline Smith bench press",
+  "Use a decline dumbbell bench press with lighter weight"
+ ],
+ "alternatives": [
+  "Decline dumbbell bench press",
+  "Decline barbell bench press",
+  "Chest press machine",
+  "Dips on dip bars"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "lower chest",
+  "decline",
+  "smith machine",
+  "bench press",
+  "strength",
+  "pectorals",
+  "triceps"
+ ],
+ "source": "exercise-library"
+}

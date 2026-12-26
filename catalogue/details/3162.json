@@ -1,0 +1,181 @@
+{
+ "id": "3162",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_standing_one_arm_row_3162",
+ "name": "Bodyweight standing one arm row",
+ "aliases": [
+  "Standing one arm dumbbell row",
+  "Hinged one arm row",
+  "Standing single arm row"
+ ],
+ "summary": "A standing one arm row from a hip hinge that pulls a dumbbell toward the hip or chest one side at a time, training the upper back and lats.",
+ "description": "This exercise pulls a dumbbell up from a hinged, standing position, with the working arm hanging straight down and the other hand resting on the body or a support. It builds the upper back, lats and rear shoulders, and it challenges the lower back and core to keep the torso still. It suits lifters who already have a solid hip hinge and can row with control, and it is a useful addition to balance out pushing work.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart, knees slightly bent, holding a dumbbell in one hand.",
+  "Hinge forward at the hips with a flat back and engaged core until the torso is near parallel to the floor.",
+  "Let the dumbbell hang straight down in front of you with the arm fully extended.",
+  "Pull the dumbbell up toward your chest or hip, keeping the elbow close to your body.",
+  "Squeeze the shoulder blade back and together at the top of the movement.",
+  "Lower the dumbbell under control to the start position, then complete the set and switch sides."
+ ],
+ "cues": [
+  "Keep your back flat and your chest proud",
+  "Lead with the elbow, not the hand",
+  "Pause briefly and squeeze the shoulder blade",
+  "Let the shoulder fully reach at the bottom"
+ ],
+ "common_mistakes": [
+  "Rotating the torso to swing the weight up",
+  "Letting the back round or the hips rise",
+  "Shrugging the shoulder toward the ear",
+  "Pulling with the biceps instead of the back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lats along the sides of the back",
+   "rhomboids between the shoulder blades",
+   "middle upper back muscles"
+  ],
+  "secondary": [
+   "biceps in the front of the upper arm",
+   "forearm muscles",
+   "rear shoulder muscles"
+  ],
+  "stabilizers": [
+   "muscles along the spine",
+   "core muscles around the midsection"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance (weight) training, moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Count each side separately. Load is a single dumbbell, so energy cost stays modest. Heavier loads and faster sets raise the MET toward the high value.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.278
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recurring lower back pain",
+   "Disc problems in the lumbar spine",
+   "Shoulder injury that limits overhead or pulling movements",
+   "Anyone who cannot hinge at the hips with a flat back"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and do not round the back during the hinge.",
+   "Keep the torso still. Do not twist or swing the body to lift the weight.",
+   "Pull with the elbow close to the body and squeeze the shoulder blades at the top.",
+   "Start with a light dumbbell to learn the hinge position before adding load.",
+   "Support the free hand on a bench or the thigh if balance or back control is a problem."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping strict form",
+  "Add a pause of 1 to 2 seconds at the top of each rep",
+  "Use a slower lowering phase of 3 seconds",
+  "Perform the row with a heavier kettlebell or a weighted backpack"
+ ],
+ "regressions": [
+  "Bench-supported one arm row with the free hand on the bench and the chest supported",
+  "Perform the row with a light resistance band anchored at hip height"
+ ],
+ "alternatives": [
+  "Seated cable single arm row",
+  "Chest-supported dumbbell row",
+  "Single arm dumbbell row on a bench",
+  "Seated row machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "one arm",
+  "row",
+  "dumbbell",
+  "hip hinge",
+  "unilateral",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

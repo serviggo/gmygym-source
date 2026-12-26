@@ -1,0 +1,192 @@
+{
+ "id": "0750",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_chair_squat_0750",
+ "name": "Smith chair squat",
+ "aliases": [
+  "Smith machine box squat",
+  "Smith machine squat to bench"
+ ],
+ "summary": "A squat performed on a Smith machine that uses a chair as a depth target, training the quads and glutes.",
+ "description": "You squat down on a fixed bar in a Smith machine until you reach a chair set behind you. The bar's guided path and the chair give a consistent depth each rep, which suits lifters learning to squat or wanting a repeatable range of motion. It builds leg and glute strength while keeping the load steady.",
+ "instructions": [
+  "Set the Smith machine bar at about upper-chest height and set the safety stops just below your lowest squat depth.",
+  "Place a chair behind you at the depth you want to reach.",
+  "Stand under the bar with the bar resting across your upper back on your traps, feet shoulder-width apart and toes slightly turned out.",
+  "Unhook the bar by turning it, then step back so your feet are clear of the machine.",
+  "Brace your core, keep your chest up, and bend your hips and knees to lower until you lightly touch the chair.",
+  "Pause briefly, then drive through your heels to stand back up."
+ ],
+ "cues": [
+  "Sit back and down, not straight down",
+  "Keep your chest up and your spine neutral",
+  "Drive through the whole foot, mainly the heels"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward as you stand up",
+  "Rounding the lower back at the bottom of the squat",
+  "Sitting fully onto the chair and rocking back to stand",
+  "Setting the feet too far forward so the bar path drifts"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of the thigh muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal muscles",
+   "muscles along the spine",
+   "lower leg muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell, universal machine, or Nautilus), vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and shorter rest. The brief pause on the chair adds little. Counting reps understates the work of heavy sets, so log the load too.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.395,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.395,
+   "per_minute": 6.76
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back pain or a recent injury to these joints, until cleared by a professional",
+   "Uncontrolled high blood pressure or heart problems: check with a doctor before loading heavily",
+   "Pregnancy: ask a professional about loaded squats"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety catches just below the depth you plan to reach so the bar can be caught if you fail.",
+   "Sit back onto the chair with control. Do not drop onto it or bounce off it.",
+   "Keep your heels down and your back tight, and stop the set if your lower back rounds.",
+   "Smith machines fix the bar path, so your feet should sit slightly in front of the bar to keep the knees and hips safe.",
+   "Stand up from the chair without a rest that lets you lose tension."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same depth and tempo.",
+  "Lengthen the lowering phase to 3 to 4 seconds.",
+  "Pause for 2 seconds on the chair before standing.",
+  "Lower the chair height gradually as depth and strength improve.",
+  "Move to a free barbell back squat once the Smith version feels stable."
+ ],
+ "regressions": [
+  "Squat with body weight only and a chair at a comfortable height.",
+  "Use a higher chair to reduce the range of motion.",
+  "Hold the bar lightly on the rack and keep the load to a comfortable weight.",
+  "Use a leg press with a shorter range while the knees and hips adapt."
+ ],
+ "alternatives": [
+  "goblet squat",
+  "leg press",
+  "hack squat",
+  "box squat",
+  "bodyweight squat to chair"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "glutes",
+  "smith machine",
+  "chair squat",
+  "lower body",
+  "strength",
+  "depth marker"
+ ],
+ "source": "exercise-library"
+}

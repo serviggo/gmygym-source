@@ -1,0 +1,185 @@
+{
+ "id": "0165",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_hammer_curl_with_rope_0165",
+ "name": "Cable hammer curl (with rope)",
+ "aliases": [
+  "Rope hammer curl",
+  "Cable rope hammer curl",
+  "Neutral grip cable curl"
+ ],
+ "summary": "A standing cable curl done with a neutral grip on a rope attachment that trains the biceps and brachialis at the front of the upper arm.",
+ "description": "You stand facing a low cable with a rope attachment and curl it toward your shoulders while your palms face each other. The neutral grip shifts more work onto the brachialis and forearm muscles than a standard curl. It suits lifters who want steady, controlled arm work with constant cable tension and a comfortable wrist position.",
+ "instructions": [
+  "Set the rope attachment on a low pulley and stand facing the machine with feet shoulder-width apart and knees slightly bent.",
+  "Grip the rope with palms facing each other and let your arms hang fully extended in front of your thighs.",
+  "Keep your upper arms still at your sides and exhale as you curl the rope toward your shoulders.",
+  "Stop when your hands reach about shoulder height and your biceps are fully contracted.",
+  "Pause briefly while squeezing your biceps.",
+  "Inhale and lower the rope slowly back to the start until your arms are fully extended."
+ ],
+ "cues": [
+  "Keep elbows pinned to your ribs",
+  "Hands stay in a neutral grip throughout",
+  "Lower slower than you lift",
+  "Pause at the top without swinging"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the elbows drift forward or flare out",
+  "Cutting the lowering short and losing tension at the bottom",
+  "Letting the cable pull the arms straight without control at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front upper arm muscle (biceps)",
+   "Muscle under the biceps (brachialis)"
+  ],
+  "secondary": [
+   "Muscle along the outer forearm (brachioradialis)",
+   "Forearm muscles"
+  ],
+  "stabilizers": [
+   "Muscles that control the wrist and fingers on the palm side of the forearm"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load is light to moderate on a cable stack, so the energy cost stays low. Slow lowering and a pause at the top raise the cost a little. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.398,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.354,
+   "per_minute": 6.24
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear",
+   "Elbow or wrist pain during curling",
+   "Wrist or forearm injury that makes gripping the rope painful"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep upper arms still against the sides and do not swing the body to lift the load.",
+   "Lower the rope slowly so the cable does not pull the elbows into a jolt at full extension.",
+   "Choose a weight that lets you control the full range on every rep.",
+   "Stand with a stable stance and keep the cable path clear."
+  ]
+ },
+ "progressions": [
+  "Increase cable load while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Single-arm cable hammer curl",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Reduce cable load",
+  "Seated cable hammer curl to remove body sway",
+  "Resistance band hammer curl"
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Resistance band hammer curl",
+  "Cross-body hammer curl",
+  "Seated dumbbell hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "arms",
+  "cable",
+  "hammer curl",
+  "isolation",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

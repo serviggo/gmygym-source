@@ -1,0 +1,190 @@
+{
+ "id": "0316",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_breeding_0316",
+ "name": "Dumbbell incline breeding",
+ "aliases": [
+  "Incline dumbbell fly",
+  "Incline dumbbell chest fly"
+ ],
+ "summary": "A seated incline chest movement where the arms open and close with dumbbells, training the upper chest through shoulder horizontal adduction.",
+ "description": "The dumbbell incline breeding is a chest isolation exercise done on an inclined bench, with the dumbbells held above the upper chest and lowered out to the sides in a wide arc. It places the upper pecs under stretch and then brings them back together, which builds upper chest size and shoulder control. It suits lifters who want to add pec volume without heavy pressing, though the weight should stay moderate because the shoulders are vulnerable at the stretched bottom position.",
+ "instructions": [
+  "Set an incline bench to about 30 to 45 degrees.",
+  "Sit on the bench with your back and head supported and your feet flat on the floor.",
+  "Hold a dumbbell in each hand with a neutral grip, palms facing each other.",
+  "Press the dumbbells up over your upper chest with your arms straight, then keep a slight bend in your elbows.",
+  "Lower the dumbbells in a wide arc out to the sides until you feel a stretch across your chest.",
+  "Pause briefly, then squeeze your chest to bring the dumbbells back up over the upper chest.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep a soft bend in the elbows throughout",
+  "Move the weights in an arc, not a press",
+  "Lower only as far as the stretch stays comfortable",
+  "Squeeze the upper chest to bring the weights together"
+ ],
+ "common_mistakes": [
+  "Bending the elbows too much so the movement turns into a press",
+  "Lowering the weights below shoulder level and straining the front of the shoulders",
+  "Using a steep incline that shifts the work to the front delts",
+  "Using momentum or bouncing the weights off the chest",
+  "Flaring the elbows out wide and losing control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Upper part of the chest"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Back of the upper arms"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles",
+   "Core"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), light to vigorous effort, nearest match",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with dumbbell load and shorter rest; a slow lowering tempo adds time under load but little extra energy.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.411,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.357,
+   "per_minute": 5.96
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff tear or recent shoulder or chest injury: ask a physiotherapist first",
+   "Uncontrolled high blood pressure",
+   "Recent pectoral muscle tear"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Keep a slight bend in the elbows throughout and do not force the arms lower than a comfortable stretch in the chest and shoulders.",
+   "Lower the dumbbells slowly and under control; the shoulder is most at risk at the bottom of the movement.",
+   "Use a weight you can control; do not let the dumbbells drop onto the chest.",
+   "Set the bench at a moderate incline, not steep, to keep the load on the upper chest and reduce shoulder strain.",
+   "Bring the dumbbells in with control and keep them stable before starting the next rep."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell load while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds with a longer pause at the bottom",
+  "Incline cable crossover with a controlled stretch"
+ ],
+ "regressions": [
+  "Use lighter dumbbells and a shorter range of motion",
+  "Reduce the bench incline to a gentler angle",
+  "Practise the arm path with light dumbbells before adding load"
+ ],
+ "alternatives": [
+  "Incline dumbbell fly",
+  "Incline cable fly",
+  "Pec deck fly",
+  "Incline dumbbell press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "incline",
+  "dumbbell",
+  "fly",
+  "isolation",
+  "pectorals",
+  "hypertrophy"
+ ],
+ "source": "exercise-library"
+}

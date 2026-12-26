@@ -1,0 +1,186 @@
+{
+ "id": "0184",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_lying_extension_pullover_with_rope_attachment_0184",
+ "name": "Cable lying extension pullover (with rope attachment)",
+ "aliases": [
+  "Lying rope pullover",
+  "Straight-arm cable pullover",
+  "Cable lat pullover on bench"
+ ],
+ "summary": "A straight-arm cable pullover done lying on a bench that trains the lats and stretches the chest.",
+ "description": "You lie on a bench facing away from a high cable pulley and pull a rope attachment from above your chest in an arc over your head and back down. The elbows stay nearly straight, so the shoulder does the work. It builds the lats and gives a stretch through the chest and triceps, and suits lifters who want to train the back without heavy pulling.",
+ "instructions": [
+  "Attach a rope to a cable machine and set the pulley at the highest position.",
+  "Lie back on a bench with your head towards the cable machine and your feet flat on the floor.",
+  "Hold the rope with both hands and extend your arms straight up above your chest.",
+  "Keep your arms nearly straight and slowly lower the rope in an arc behind your head until you feel a stretch in your lats.",
+  "Pause briefly at the bottom.",
+  "Slowly bring the rope back over your head to the starting position."
+ ],
+ "cues": [
+  "Keep elbows soft but mostly straight throughout",
+  "Move from the shoulders, not the elbows",
+  "Keep ribs down and do not arch the lower back",
+  "Control the weight on the way down"
+ ],
+ "common_mistakes": [
+  "Bending the elbows and turning the movement into a triceps press",
+  "Arching the lower back off the bench to lower the weight further",
+  "Using momentum or swinging the rope instead of controlled movement",
+  "Lowering the rope past a comfortable stretch and straining the shoulders"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "pecs",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles of the upper back under the armpits"
+  ],
+  "secondary": [
+   "The back of the upper arm",
+   "The chest muscles",
+   "The front and side of the shoulders"
+  ],
+  "stabilizers": [
+   "The deep abdominal and trunk muscles that keep you steady on the bench"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "chest"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell) or nautilus or universal-type",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and a slower lowering phase. Light loads with controlled tempo sit at the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.193,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.316,
+   "per_minute": 4.73
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Lower back pain that worsens when lying flat with the back arched",
+   "Anyone with unstable or painful shoulders should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light cable load and build up slowly.",
+   "Keep the ribs down and the lower back in contact with the bench; do not arch hard.",
+   "Keep a slight softness in the elbows to protect them rather than locking them straight.",
+   "Lower the rope only as far as your shoulders move comfortably without pain.",
+   "Keep the cable pulley set high and control the rope the whole way; do not let it drop."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load gradually while keeping strict form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Perform the movement one arm at a time with a single handle"
+ ],
+ "regressions": [
+  "Reduce the cable load",
+  "Shorten the range of motion so the rope stops short of the head",
+  "Perform the movement seated or standing with a lighter cable"
+ ],
+ "alternatives": [
+  "Straight arm cable pulldown",
+  "Dumbbell pullover on a bench",
+  "Lat pulldown with a close grip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lats",
+  "triceps",
+  "chest",
+  "cable",
+  "pullover",
+  "rope",
+  "back",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

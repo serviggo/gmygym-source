@@ -1,0 +1,189 @@
+{
+ "id": "1280",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_one_arm_fly_on_exercise_ball_1280",
+ "name": "Dumbbell incline one arm fly on exercise ball",
+ "aliases": [
+  "One arm incline dumbbell fly on stability ball",
+  "Single arm incline fly on ball"
+ ],
+ "summary": "A single-arm dumbbell fly performed with your upper back on a stability ball, which stretches and trains the upper chest while the core works to keep you steady.",
+ "description": "You lie back over an exercise ball and hold one dumbbell with the arm extended above your chest, then open the arm out to the side and bring it back up. It mainly builds the upper chest and gives a deep stretch across the front of the shoulder. The unstable ball adds a core demand, so it suits intermediate lifters with good shoulder comfort. Use a light weight and keep the movement controlled.",
+ "instructions": [
+  "1. Sit on the exercise ball with a dumbbell in one hand.",
+  "2. Walk your feet forward and roll down until your head, neck and upper back rest on the ball.",
+  "3. Hold the dumbbell with your arm straight up over your chest, palm facing in.",
+  "4. Lower the dumbbell out to the side in a wide arc, keeping a slight bend in the elbow.",
+  "5. Pause when your upper arm is level with your shoulder.",
+  "6. Squeeze your chest to bring the dumbbell back over your chest.",
+  "7. Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep a slight bend in the elbow throughout",
+  "Move the weight in a wide arc, like hugging a large tree",
+  "Keep your hips level and your core braced",
+  "Lower only as far as you can control with your chest"
+ ],
+ "common_mistakes": [
+  "Bending the elbow too much so the movement becomes a press",
+  "Lowering the weight too far and stressing the front of the shoulder",
+  "Letting the hips sag or the ball roll, which breaks control",
+  "Using a weight that is too heavy and swinging the arm"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "other",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "upper chest muscles"
+  ],
+  "secondary": [
+   "front shoulder muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell, or bar bells)",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Light dumbbell and a slow, controlled tempo keep the energy cost low. Balancing on the ball adds some core work that raises effort slightly. Heavier loads raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.401,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.288,
+   "per_minute": 4.43
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability, impingement, or a recent rotator cuff or pectoral injury",
+   "Neck or upper back problems that make lying on a ball uncomfortable",
+   "Poor balance or fear of falling off the ball",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and build up slowly, since the unstable ball makes control harder than a bench fly.",
+   "Keep a slight bend in the elbow throughout to protect the elbow and shoulder.",
+   "Lower only as far as you can control with a comfortable stretch in the chest. Do not force the arm down.",
+   "Keep hips level and the ball steady. Stop if you feel sharp shoulder pain or the ball starts rolling.",
+   "Get on and off the ball slowly and keep the dumbbell away from your face while repositioning."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping a slow, controlled tempo",
+  "Slow the lowering phase further and add a longer pause at the stretched position",
+  "Move to a flat bench for a more stable version that allows more load",
+  "Perform the same fly with both arms at once using a light pair of dumbbells"
+ ],
+ "regressions": [
+  "Perform the fly lying on a flat bench, which gives a stable base",
+  "Use a lighter dumbbell or a light water bottle",
+  "Shorten the range of motion and stop short of the full stretch",
+  "Keep one foot on the floor for extra stability while seated on the ball"
+ ],
+ "alternatives": [
+  "Dumbbell incline fly on an incline bench",
+  "Cable crossover",
+  "Pec deck fly",
+  "Dumbbell incline press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "upper chest",
+  "fly",
+  "isolation",
+  "stability ball",
+  "dumbbell",
+  "one arm",
+  "core stability",
+  "intermediate"
+ ],
+ "source": "exercise-library"
+}

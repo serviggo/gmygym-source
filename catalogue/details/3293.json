@@ -1,0 +1,176 @@
+{
+ "id": "3293",
+ "schema": "afitapp.movement/1",
+ "slug": "archer_pull_up_3293",
+ "name": "Archer pull up",
+ "aliases": [
+  "Archer pull-up",
+  "Wide one-arm-biased pull-up"
+ ],
+ "summary": "A wide pull-up where you pull toward one hand while the other arm stays straight, training the lats and building toward the one arm pull-up.",
+ "description": "The archer pull-up is a wide-grip pull-up where most of the work shifts to one arm at a time. Your body rises toward the bent arm while the straight arm assists less and less, which builds strength in the lats and arms. It suits people who can already do several strict pull-ups and want a step toward unilateral pulling.",
+ "instructions": [
+  "Hang from a pull-up bar with an overhand grip, hands slightly wider than shoulder width.",
+  "Brace your core and pull your shoulder blades down and back.",
+  "Pull up while bending one arm and bringing that elbow toward your side, keeping the other arm straight.",
+  "Keep pulling until your chin is above the bar and the bent arm is fully flexed.",
+  "Lower yourself under control, straightening the bent arm back to the hanging position.",
+  "Repeat the movement on the other side, alternating sides with each rep."
+ ],
+ "cues": [
+  "Pull the bent elbow down toward your side",
+  "Keep the straight arm long and firm",
+  "Move the body toward the bent arm, not the bar",
+  "Lower slowly and keep the shoulders packed"
+ ],
+ "common_mistakes": [
+  "Letting the straight arm bend and turning it into a regular pull-up",
+  "Swinging or kicking the legs to get the chin over the bar",
+  "Shrugging the shoulders up toward the ears at the top",
+  "Dropping quickly on the way down instead of lowering with control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rhomboids",
+   "lower_traps",
+   "rear_delts",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back under the arms (lats)"
+  ],
+  "secondary": [
+   "the front of the upper arm (biceps)",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the muscles between the shoulder blades",
+   "the lower part of the upper back and traps",
+   "the back of the shoulders",
+   "the deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "pull-ups or chin-ups, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Each rep is slow and one-sided, so the lats work hard on the pulling side. Adding a dip belt or weight vest raises the cost. Rest between sets is excluded from the estimate.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 3,
+  "reps_high": 6,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a current shoulder, elbow or wrist injury, or past rotator cuff or tendon problems, should ask a professional first.",
+   "Anyone who cannot yet do several strict pull-ups or wide pull-ups with good control should build up on regressions first."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lower slowly on the straight-arm side and do not drop into the hang.",
+   "Keep the shoulder blades pulled down and back so the shoulder does not shrug up toward the ear.",
+   "Do not kip or swing to reach the top; the movement should come from the lats.",
+   "Use a full, controlled range on each side and stop the set when form breaks down.",
+   "Alternate sides evenly and keep the sets short to avoid overloading one elbow."
+  ]
+ },
+ "progressions": [
+  "One arm pull-up",
+  "Weighted archer pull-up with a dip belt or weight vest",
+  "Slow three second lowering archer pull-up with a pause at the bottom"
+ ],
+ "regressions": [
+  "Wide grip pull-up with both arms working equally",
+  "Wide grip lat pulldown",
+  "Band-assisted wide grip pull-up",
+  "Assisted machine pull-up"
+ ],
+ "alternatives": [
+  "Wide grip pull-up",
+  "Assisted pull-up",
+  "Lat pulldown",
+  "Single arm lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "pull-up",
+  "calisthenics",
+  "unilateral",
+  "bodyweight",
+  "advanced",
+  "one arm progression"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,168 @@
+{
+ "id": "0634",
+ "schema": "afitapp.movement/1",
+ "slug": "negative_crunch_0634",
+ "name": "Negative crunch",
+ "aliases": [
+  "slow lowering crunch",
+  "eccentric crunch",
+  "controlled crunch"
+ ],
+ "summary": "A floor crunch where you lift the upper body and then lower it slowly under control to work the abs.",
+ "description": "You lie on your back with knees bent and curl your upper body up toward your knees, then lower it back down over a slow count. The slow lowering phase adds time under tension for the abs. It suits anyone building trunk strength who can already do basic crunches with good control.",
+ "instructions": [
+  "Lie flat on your back on a mat with knees bent and feet flat on the floor.",
+  "Place your fingertips lightly behind your head with elbows pointing out to the sides.",
+  "Brace your abs and lift your shoulder blades off the floor, curling your torso forward to about 45 degrees.",
+  "Pause briefly at the top while keeping your lower back in contact with the floor.",
+  "Lower your upper body back down slowly over about three seconds until your shoulder blades touch the floor.",
+  "Repeat for the set number of repetitions without rushing the lowering phase."
+ ],
+ "cues": [
+  "Exhale as you curl up and keep the lowering slow.",
+  "Think of pulling your ribs toward your hips rather than pulling your head forward.",
+  "Keep your neck relaxed and long.",
+  "Let the abs do the work instead of your hands."
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands.",
+  "Dropping down fast so the eccentric phase is lost.",
+  "Lifting too high and letting the hip flexors take over.",
+  "Holding the breath during the lowering phase."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "abdominal muscles",
+   "six-pack muscle"
+  ],
+  "secondary": [
+   "hip flexors at the front of the hips"
+  ],
+  "stabilizers": [
+   "deep belly wrap muscle",
+   "side belly muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4.1,
+  "basis": "per_rep",
+  "notes": "Body weight only. The slow lowering and the pause at the top add time under tension, so each rep costs a little more than a quick crunch. Holding a plate on the chest raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.318
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent abdominal or spinal surgery, or a known hernia, without medical clearance",
+   "Neck or lower back problems that flare with trunk flexion",
+   "Later pregnancy, where lying flat on the back should be checked with a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not pull on the neck with the hands. Keep the hands light behind the head or across the chest.",
+   "Lift with the abs and keep the lower back comfortable. Stop if sharp pain appears.",
+   "Lower slowly and under control rather than dropping back to the floor.",
+   "Breathe out as you curl up and in as you lower."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or dumbbell on the chest during the crunch",
+  "Decline bench crunch with slow lowering",
+  "Cable crunch with a controlled eccentric"
+ ],
+ "regressions": [
+  "Standard crunch with arms crossed over the chest",
+  "Shorter range crunch with the head and shoulders lifting only a little",
+  "Crunch with a towel-assisted lift of the head"
+ ],
+ "alternatives": [
+  "Crunch",
+  "Reverse crunch",
+  "Cable crunch",
+  "Ab wheel rollout from the knees"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "bodyweight",
+  "beginner",
+  "slow eccentric",
+  "time under tension",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

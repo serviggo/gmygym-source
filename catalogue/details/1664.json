@@ -1,0 +1,173 @@
+{
+ "id": "1664",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_high_curl_1664",
+ "name": "Dumbbell high curl",
+ "aliases": [
+  "High dumbbell curl",
+  "Dumbbell peak curl"
+ ],
+ "summary": "A standing dumbbell curl lifted high toward the shoulder that trains the peak of the biceps contraction.",
+ "description": "The dumbbell high curl is a standing biceps isolation exercise performed with a dumbbell in each hand. The elbows stay fixed at your sides while you curl the weights as high as comfortably possible, emphasising the squeeze at the top of the movement. It suits anyone building arm size or looking for extra biceps work after compound pulling exercises.",
+ "instructions": [
+  "Stand tall with a dumbbell in each hand, arms straight at your sides and palms facing forward.",
+  "Keep your upper arms still against your torso and your elbows close to your sides.",
+  "Curl both dumbbells up toward your shoulders by bending at the elbows until the biceps are fully contracted.",
+  "Pause briefly at the top while squeezing the biceps.",
+  "Lower the dumbbells slowly back to the starting position with control.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Pin your elbows to your sides",
+  "Squeeze the biceps at the top",
+  "Lower slowly for two to three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weights",
+  "Letting the elbows drift forward",
+  "Dropping the weights on the way down instead of controlling them"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front upper arm muscle that bends the elbow"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow",
+   "the forearm muscles that grip the weights"
+  ],
+  "stabilizers": [
+   "the shoulder muscles that keep the upper arms still"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell, bar bell, etc.)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Calories rise with the weight lifted, the pause at the top and shorter rest between sets.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.499,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.318,
+   "per_minute": 5.96
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a recent biceps tendon injury or tear should ask a professional first.",
+   "Anyone with elbow or wrist pain should avoid heavy loads until cleared."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still and do not swing the body to lift the weight.",
+   "Choose a weight you can control through the full range, especially on the way down.",
+   "Keep the wrists straight and avoid bending them back at the top."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form.",
+  "Lengthen the lowering phase to three or four seconds.",
+  "Use a single-arm version for more load on each side."
+ ],
+ "regressions": [
+  "Use lighter dumbbells.",
+  "Perform the curl seated to reduce body swing.",
+  "Stop the curl at a comfortable height rather than fully high."
+ ],
+ "alternatives": [
+  "dumbbell hammer curl",
+  "incline dumbbell curl",
+  "barbell curl",
+  "cable curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "curl",
+  "dumbbell",
+  "arms",
+  "peak contraction",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

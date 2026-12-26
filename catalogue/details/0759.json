@@ -1,0 +1,184 @@
+{
+ "id": "0759",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_incline_shoulder_raises_0759",
+ "name": "Smith incline shoulder raises",
+ "aliases": [
+  "Smith machine incline front raise",
+  "Incline smith front raise"
+ ],
+ "summary": "A seated or inclined front raise done on a Smith machine that lifts a bar forward and up to shoulder height, training the front of the shoulders.",
+ "description": "This exercise raises a bar in front of the body with both hands while lying back on an incline bench inside a Smith machine. The fixed bar path keeps the movement steady and predictable. It builds the front shoulder muscles and suits lifters who want controlled shoulder work without balancing a free weight. Keep loads moderate and stop short of pain in the shoulder joint.",
+ "instructions": [
+  "Set an incline bench inside the Smith machine and adjust the bar so it sits just above your shoulders.",
+  "Sit or lie back on the incline bench with your back supported and feet flat on the floor.",
+  "Grip the bar with an overhand grip, hands slightly wider than shoulder-width.",
+  "Unrack the bar and hold it at the start position with elbows slightly bent.",
+  "Raise the bar forward and up toward eye level by moving the elbows, keeping the back against the pad.",
+  "Pause briefly at the top, then lower the bar slowly back to the start position.",
+  "Rack the bar when the set is finished."
+ ],
+ "cues": [
+  "Lead with the elbows, not the wrists.",
+  "Keep your back against the pad.",
+  "Lower the bar slowly, taking about three seconds.",
+  "Stop the raise at shoulder height."
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the bar.",
+  "Arching the lower back off the pad.",
+  "Using a load too heavy to control.",
+  "Raising the bar above shoulder height, which strains the shoulder joint."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "anterior_deltoid"
+  ],
+  "secondary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front shoulder muscles"
+  ],
+  "secondary": [
+   "Upper chest muscles"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Rotator cuff muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load is light to moderate, so the energy cost is mostly from the smith bar weight. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.26,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.338,
+   "per_minute": 5.97
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Anyone with shoulder pain when lifting the arm forward",
+   "Anyone with uncontrolled high blood pressure should ask a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light load. Good form matters more than weight.",
+   "Set the smith safety stops just below the bottom of the movement so the bar can be dropped safely.",
+   "Raise the bar only to about eye or shoulder height. Going higher strains the shoulders.",
+   "Keep the torso still. Do not swing or lean back to lift the bar.",
+   "Lower the bar slowly and under control.",
+   "Keep the wrists straight and the elbows slightly bent."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping strict form",
+  "Use a lower incline setting so the bar path changes and the load shifts",
+  "Switch to single-arm cable front raises"
+ ],
+ "regressions": [
+  "Use the empty smith bar or a lighter load",
+  "Lower the incline or reduce the range of motion",
+  "Use a seated dumbbell front raise with light weights"
+ ],
+ "alternatives": [
+  "Dumbbell front raise",
+  "Cable front raise",
+  "Weight plate front raise",
+  "Incline dumbbell front raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "front delts",
+  "smith machine",
+  "incline",
+  "raise",
+  "beginner",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "0761",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_narrow_row_0761",
+ "name": "Smith narrow row",
+ "aliases": [
+  "Narrow grip smith machine row",
+  "Smith machine close grip row"
+ ],
+ "summary": "A seated pulling movement on a smith machine that drives the shoulder blades together to train the mid back.",
+ "description": "This row uses a narrow overhand grip on the smith machine bar and pulls it toward the torso while seated. It builds the muscles between the shoulder blades and through the mid back, and the fixed bar path makes it a steady option for learning the row. It suits lifters who want a controlled back exercise without balancing a free barbell.",
+ "instructions": [
+  "Set the seat height so the handles sit at about mid chest level and sit down with your feet flat on the floor.",
+  "Grasp the handles with an overhand grip, slightly narrower than shoulder width.",
+  "Sit tall with your chest up and your back straight, and keep your arms extended in front of you.",
+  "Pull the handles toward your lower ribs while squeezing your shoulder blades together.",
+  "Pause briefly when the handles reach your body.",
+  "Slowly return the handles to the start until your arms are fully extended."
+ ],
+ "cues": [
+  "Lead with the elbows and pull them back past your torso",
+  "Squeeze the shoulder blades together at the end of each rep",
+  "Keep the chest up and avoid rounding the upper back",
+  "Control the return instead of letting the weight drop"
+ ],
+ "common_mistakes": [
+  "Leaning back hard to move more weight",
+  "Shrugging the shoulders up toward the ears",
+  "Letting the lower back round at the start of each rep",
+  "Jerking the handles instead of pulling smoothly",
+  "Stopping the return short of full arm extension"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "lats"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the front of the upper arms",
+   "the broad muscles of the back"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the deep abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, bench, vigorous",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and with a slow lowering phase. Light loads and short rests lower the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.34,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.367,
+   "per_minute": 6.48
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Acute or recurring lower back pain",
+   "Shoulder impingement or recent rotator cuff injury",
+   "Anyone with a recent back surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up. Do not round the back or swing the torso to move the load.",
+   "Set the bar at a height and position that lets you start with arms fully extended and without strain.",
+   "Keep the pull controlled and stop the bar at the torso, not at the neck or chin.",
+   "Use a load you can control through the full range. Start light to learn the set-up."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping good form",
+  "Add a longer pause at the peak of the pull",
+  "Slow the lowering phase to four seconds",
+  "Switch to a single-arm version on the smith machine"
+ ],
+ "regressions": [
+  "Use a lighter load",
+  "Reduce the range of motion slightly",
+  "Use a seated cable row with a neutral grip"
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "T-bar row",
+  "Dumbbell row",
+  "Chest-supported row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "smith machine",
+  "pull",
+  "mid back",
+  "rhomboids",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "0066",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_one_arm_side_deadlift_0066",
+ "name": "Barbell one arm side deadlift",
+ "aliases": [
+  "One arm side deadlift",
+  "Single arm side deadlift",
+  "Lateral barbell deadlift"
+ ],
+ "summary": "A single-arm, side-loaded hinge that trains the glutes and hamstrings while the trunk resists sideways pull.",
+ "description": "The bar is held in one hand and lowered along the outside of one leg while the hips hinge back and the trunk stays upright. It builds hip and back strength and challenges grip and side stability. It suits lifters who already know a conventional deadlift and want more single-side work.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and hold a barbell in one hand with an overhand grip, arm straight.",
+  "Brace the core, keep the chest up and the back flat.",
+  "Hinge at the hips and lower the bar down the outside of that leg, keeping the arm straight.",
+  "Stop when the bar reaches a point where the back stays flat, without rounding.",
+  "Pause briefly, then drive through the hips to return to standing.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Push hips back, not down",
+  "Keep the back flat and chest up",
+  "Let the bar travel close to the leg",
+  "Drive through the heel and hips to stand"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to reach further",
+  "Letting the trunk lean sideways instead of hinging",
+  "Pulling with the arm instead of the hips",
+  "Using a load too heavy to control the lowering"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "erectors",
+   "quads"
+  ],
+  "stabilizers": [
+   "quadratus_lumborum",
+   "obliques",
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Back of the thigh muscles"
+  ],
+  "secondary": [
+   "Lower back muscles",
+   "Front of the thigh muscles"
+  ],
+  "stabilizers": [
+   "Side of the lower back muscles",
+   "Side belly muscles",
+   "Forearm grip muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Single-arm loading is asymmetric and light, so the energy cost per rep is lower than a two-hand deadlift at the same weight. A slow lowering tempo and a pause raise the cost somewhat. Rest between sets changes the total session cost more than the per-rep figure.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.228,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.285,
+   "per_minute": 4.75
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Anyone with current or recent low back pain or disc problems should ask a physiotherapist or doctor first",
+   "Anyone recovering from a hip or knee injury should get clearance first",
+   "Beginners who have not yet learned a solid hip hinge should learn the two-hand deadlift first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight: the one-sided load twists the spine and hips, so start well below your two-hand deadlift weight",
+   "Keep the spine neutral and do not round the lower back as the bar drops",
+   "Keep the bar close to the leg and avoid letting the torso rotate or lean sideways to chase the bar",
+   "Brace the core before each rep and keep the hips level",
+   "Stop if you feel sharp, pinching or radiating pain in the lower back, hip or knee",
+   "Switch sides evenly and use the same load on both sides to avoid building an imbalance"
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping form strict",
+  "Add a 1-second pause at the bottom of each rep",
+  "Lower the bar only as far as you can keep a neutral spine, then build range over several weeks",
+  "Move to a single-arm deadlift with a kettlebell or dumbbell held at the side for more control before heavier barbell work"
+ ],
+ "regressions": [
+  "Use a single dumbbell or kettlebell held at the side instead of a barbell",
+  "Practise the hip hinge with no load, hands on the hips, until the pattern is steady",
+  "Use a shorter range by lowering onto a raised platform or box"
+ ],
+ "alternatives": [
+  "dumbbell one arm side deadlift",
+  "kettlebell deadlift",
+  "barbell romanian deadlift",
+  "trap bar deadlift",
+  "hip thrust"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "deadlift",
+  "glutes",
+  "hamstrings",
+  "hinge",
+  "unilateral",
+  "lower back",
+  "barbell",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

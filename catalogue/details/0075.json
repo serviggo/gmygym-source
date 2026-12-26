@@ -1,0 +1,184 @@
+{
+ "id": "0075",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_rear_delt_raise_0075",
+ "name": "Barbell rear delt raise",
+ "aliases": [
+  "Bent over barbell rear delt raise",
+  "Bent over barbell lateral raise"
+ ],
+ "summary": "A bent-over raise where you lift a barbell out to the sides with straight arms to train the rear shoulders.",
+ "description": "Standing tall, you hold a barbell behind your hips with an overhand grip and raise it backward and slightly up, away from your body, with nearly straight arms. The arms move back behind the body (shoulder extension), which puts the rear deltoids to work; the upper back helps hold the shoulders in place.",
+ "instructions": [
+  "Set a barbell in a rack at about hip height, step in front of it facing away, and take it behind you with an overhand grip, hands about shoulder-width apart.",
+  "Stand tall with the bar resting against the back of your hips, arms straight, chest up and shoulders down.",
+  "Keeping the elbows almost straight, raise the bar backward and up, away from your body, by moving the arms back.",
+  "Pause briefly when the bar is a few centimetres off your hips and the rear shoulders are squeezed.",
+  "Lower the bar under control back to your hips."
+ ],
+ "cues": [
+  "Arms almost straight",
+  "Move the bar back, not just up",
+  "Stay tall: do not lean forward",
+  "Squeeze the back of the shoulders at the top"
+ ],
+ "common_mistakes": [
+  "Bending the elbows to turn it into a row",
+  "Leaning the torso forward to move the bar",
+  "Shrugging the shoulders up to the ears"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "erectors",
+   "hamstrings",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the upper back muscles between the shoulder blades",
+   "the muscles that pull the shoulder blades together"
+  ],
+  "stabilizers": [
+   "the lower back muscles",
+   "the back of the thighs",
+   "the buttocks"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbells, dumbbells, bench, universal)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light load, so energy cost is modest. Heavier loads or faster reps push the MET toward the high end. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.183,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.31,
+   "per_minute": 5.16
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Lower back pain or disc problems, since the bent-over hinge loads the spine",
+   "Recent shoulder or back surgery without medical clearance"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight. Ego lifting causes swinging and shoulder strain.",
+   "Keep the back flat and the hinge fixed. Do not round the spine or stand up to lift the bar.",
+   "Lift with the rear delts, not the traps. Do not shrug the bar up.",
+   "Keep arms nearly straight with a slight elbow bend, and stop at shoulder height.",
+   "Lower under control rather than letting the bar drop."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a 1 to 2 second pause at the top of each rep",
+  "Switch to the cable rear delt fly for constant tension"
+ ],
+ "regressions": [
+  "Seated dumbbell rear delt raise with the chest supported on a bench",
+  "Bent-over dumbbell rear delt raise with very light weight",
+  "Prone rear delt raise lying on a bench with light dumbbells"
+ ],
+ "alternatives": [
+  "dumbbell rear delt fly",
+  "cable rear delt fly",
+  "reverse pec deck fly",
+  "face pull",
+  "prone y raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "rear delts",
+  "posterior deltoid",
+  "barbell",
+  "isolation",
+  "upper back",
+  "posture"
+ ],
+ "source": "exercise-library"
+}

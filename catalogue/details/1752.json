@@ -1,0 +1,177 @@
+{
+ "id": "1752",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_machine_incline_tricep_extension_1752",
+ "name": "Smith machine incline tricep extension",
+ "aliases": [
+  "Incline smith machine skullcrusher",
+  "Guided incline lying tricep extension"
+ ],
+ "summary": "A guided, seated incline version of the tricep extension that lowers a Smith machine bar toward the forehead to train the triceps in isolation.",
+ "description": "You sit on an incline bench under a Smith machine and extend the elbows to lift the bar overhead, then lower it toward the forehead and press it back up. The fixed bar path keeps the motion steady, so you can focus on the triceps. It suits lifters who want a controlled elbow-extension exercise, and it should be used with a weight you can control fully.",
+ "instructions": [
+  "Set the Smith machine bar at shoulder height and set the bench at a moderate incline under it.",
+  "Sit on the bench with your back against the pad and your feet flat on the floor.",
+  "Grip the bar overhand, slightly wider than shoulder width.",
+  "Unhook the bar and extend your arms so it sits above your chest.",
+  "Lower the bar slowly toward your forehead by bending only at the elbows, keeping the upper arms still.",
+  "Pause briefly near the forehead, then extend the elbows to press the bar back to the start and rerack it when finished."
+ ],
+ "cues": [
+  "Keep the upper arms fixed and move only the forearms",
+  "Lower slowly, about two to three seconds",
+  "Keep the elbows pointing toward the ceiling rather than flaring out"
+ ],
+ "common_mistakes": [
+  "Letting the elbows drift wide or sliding the upper arms back and forth",
+  "Lowering the bar to the head or forehead too fast or with a bounce",
+  "Using too much weight and losing control of the bar path",
+  "Arching the lower back off the pad to lift the bar"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting (free weight, bench, nautilus or universal-type), light or moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Load and tempo change the cost. The guided bar adds little load of its own, so add plates and slow the lowering to raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.411,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.408,
+   "per_minute": 5.82
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Painful or injured elbows, especially tendon or ligament problems",
+   "Shoulder injury or pain when the arms are raised overhead",
+   "Anyone with a history of elbow or wrist surgery should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below the lowest point you want to reach so the bar cannot drop onto your face or chest.",
+   "Lower the bar toward the forehead or just above it, not onto the head, and keep the elbows pointing up rather than flaring wide.",
+   "Do not bounce the bar off your forehead or use momentum to finish the rep.",
+   "Check that the bench is set to an incline you can hold steady and that your back stays against the pad.",
+   "Start with a light weight to learn the path before adding load."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping 8 to 10 clean reps",
+  "Lower the bar over 4 seconds for more time under tension",
+  "Use a heavier load for 5 to 6 reps with full rest between sets"
+ ],
+ "regressions": [
+  "Lower the load and keep the same tempo",
+  "Cable overhead triceps extension with a rope attachment",
+  "Seated dumbbell triceps extension with light weight"
+ ],
+ "alternatives": [
+  "lying triceps extension",
+  "close grip bench press",
+  "cable overhead triceps extension",
+  "bench dip",
+  "cable triceps pushdown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "smith machine",
+  "triceps",
+  "incline",
+  "skull crusher",
+  "isolation",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

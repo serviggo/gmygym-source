@@ -1,0 +1,179 @@
+{
+ "id": "1701",
+ "schema": "afitapp.movement/1",
+ "slug": "medicine_ball_close_grip_push_up_1701",
+ "name": "Medicine ball close grip push up",
+ "aliases": [
+  "Close grip push up on medicine ball",
+  "Medicine ball narrow push up",
+  "Close grip push up with hands on medicine ball"
+ ],
+ "summary": "A push up with the hands close together on a medicine ball that mainly trains the triceps while challenging balance and core stability.",
+ "description": "You perform a push up from a high plank with both hands on a medicine ball, placed close together under the chest. Bending and straightening the elbows moves the body up and down while the ball adds an unstable base that the shoulders, chest and core must control. It suits people who can already do a standard push up with good form and want more triceps work and stability demand.",
+ "instructions": [
+  "Set a medicine ball on a firm, non-slip floor and place both hands on top of it, shoulder-width apart or slightly narrower.",
+  "Get into a high plank with the body in a straight line from head to heels and the core braced.",
+  "Bend the elbows and lower the chest towards the ball, keeping the elbows close to the sides.",
+  "Pause briefly once the chest is just above the ball without letting the hips sag.",
+  "Press through the palms to straighten the arms and return to the starting plank.",
+  "Repeat for the set, keeping the ball still and the body in one straight line."
+ ],
+ "cues": [
+  "Keep elbows tucked close to the ribs",
+  "Squeeze the glutes and brace the abs to keep the body straight",
+  "Press the ball down evenly through both palms",
+  "Move slowly so the ball stays steady"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or the lower back arch",
+  "Flaring the elbows out wide, which loads the shoulders",
+  "Using a ball that rolls or is too soft to control",
+  "Dropping quickly into the bottom position and losing control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "triceps",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arms",
+   "the chest"
+  ],
+  "secondary": [
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the core",
+   "the abs",
+   "the muscles along the sides of the ribcage that hold the shoulder blades in place"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "medicine_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, light or moderate effort, general (e.g., push-ups, sit-ups, pull-ups, jumping jacks, situps)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Higher effort and more calories per rep when the ball is unstable or the tempo is fast. Body weight is the main load, so calories rise with body weight and with more reps.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.294
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist, elbow or shoulder pain or injury, ask a professional first",
+   "Recent shoulder or wrist surgery",
+   "Anyone who cannot hold a plank with straight hips and shoulders"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ball firmly in place on a non-slip floor. A rolling ball can cause a fall.",
+   "Keep the body in a straight line from head to heels. Do not let the hips sag or pike.",
+   "Keep elbows close to the sides to protect the shoulders.",
+   "Lower under control rather than dropping onto the ball.",
+   "Stop if the wrists or elbows hurt."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Elevate the feet on a bench or plyo box",
+  "Use a stability ball or bosu ball under the hands for more instability",
+  "Add a pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Do the push-up with hands on the floor instead of on the ball",
+  "Place hands on a bench or chair for an incline push-up",
+  "Perform the push-up from the knees",
+  "Use a wall push-up with hands on the wall"
+ ],
+ "alternatives": [
+  "close grip push up",
+  "diamond push up",
+  "bench dip",
+  "triceps press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "push up",
+  "calisthenics",
+  "medicine ball",
+  "upper body",
+  "bodyweight",
+  "core stability"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,180 @@
+{
+ "id": "2133",
+ "schema": "afitapp.movement/1",
+ "slug": "farmers_walk_2133",
+ "name": "Farmers walk",
+ "aliases": [
+  "Farmer's walk",
+  "Farmer's carry",
+  "Farmer carry"
+ ],
+ "summary": "A loaded carry where you walk while holding a heavy dumbbell in each hand, training grip, trunk stability and posture.",
+ "description": "You hold a dumbbell in each hand and walk forward with short, controlled steps while keeping your torso tall and steady. The load builds grip and forearm strength, and your trunk, shoulders and legs work to keep you upright. It suits anyone who wants functional strength and grip work and can carry a load safely, and it can be scaled by changing the weight or the distance.",
+ "instructions": [
+  "Stand tall with a dumbbell in each hand at your sides, palms facing your thighs.",
+  "Brace your core and pull your shoulders down and back.",
+  "Take a short, controlled step forward while keeping your torso upright.",
+  "Keep walking with small steps, holding the dumbbells steady without swinging them.",
+  "Continue for the set distance or time.",
+  "Stop, then lower the dumbbells to the floor with control."
+ ],
+ "cues": [
+  "Grip hard and keep your wrists straight",
+  "Stand tall with your ribs down and chest up",
+  "Take short, quick steps",
+  "Keep your shoulders packed down away from your ears"
+ ],
+ "common_mistakes": [
+  "Leaning to one side or hunching forward",
+  "Shrugging the shoulders up toward the ears",
+  "Swinging the dumbbells or taking long, bouncing steps",
+  "Using a weight too heavy to control posture and grip"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "carry",
+  "pattern": "carry",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors",
+   "upper_traps"
+  ],
+  "secondary": [
+   "glutes",
+   "quads",
+   "calves"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Forearm muscles that grip the handles",
+   "Upper back muscles at the top of the shoulders"
+  ],
+  "secondary": [
+   "Buttock muscles",
+   "Front thigh muscles",
+   "Calf muscles"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Side waist muscles",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "forearms",
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.3,
+  "met_high": 7.5,
+  "compendium_activity": "carrying heavy load (e.g., bricks, stones, wood, bags)",
+  "rep_seconds": 2.4,
+  "basis": "per_minute",
+  "notes": "Energy cost rises with dumbbell weight and walking speed. Light loads sit near the low MET, heavy loads and brisk pace near the high MET.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.221
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 40,
+  "rest_seconds": 90,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent wrist, elbow or shoulder injury",
+   "Lower back pain or disc problems, until cleared by a professional",
+   "Uncontrolled high blood pressure or heart conditions, until cleared by a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine tall and the core braced; do not lean sideways to balance the load.",
+   "Use a weight you can hold with an upright posture for the whole walk.",
+   "Do not let the dumbbells swing or knock against your legs.",
+   "Walk on a clear, level path and set the weights down with control rather than dropping them.",
+   "Stop if grip fails, the shoulders hunch, or you feel back pain."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping posture tall",
+  "Increase walking distance or time per set",
+  "Walk faster while keeping the same posture",
+  "Switch to a suitcase carry with one heavy dumbbell held on one side",
+  "Carry heavier implements such as a kettlebell or sandbag"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Shorten the walking distance or time per set",
+  "Walk on a flat, short course with a pause at the midpoint"
+ ],
+ "alternatives": [
+  "Suitcase carry",
+  "Kettlebell carry",
+  "Sandbag carry",
+  "Dead hang from a pull up bar for grip endurance"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "carry",
+  "grip",
+  "forearms",
+  "core",
+  "loaded carry",
+  "total body",
+  "conditioning"
+ ],
+ "source": "exercise-library"
+}

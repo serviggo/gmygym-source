@@ -1,0 +1,191 @@
+{
+ "id": "1279",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_one_arm_fly_1279",
+ "name": "Dumbbell incline one arm fly",
+ "aliases": [
+  "Single arm incline dumbbell fly",
+  "Incline one arm dumbbell fly"
+ ],
+ "summary": "A single-arm chest fly performed on an incline bench that trains the upper chest through shoulder horizontal adduction.",
+ "description": "This is a one-arm version of the incline dumbbell fly, with the bench set to roughly 30 to 45 degrees. Working one side at a time shows left-right differences and lets you focus on the upper chest. It suits lifters who want an isolated chest stretch and squeeze with a light to moderate load and controlled movement.",
+ "instructions": [
+  "Set the incline bench to about 30 to 45 degrees.",
+  "Sit on the bench holding one dumbbell, resting it on your thigh.",
+  "Lie back on the bench with your feet flat on the floor.",
+  "Lift the dumbbell so your arm is straight above your chest.",
+  "Lower the dumbbell out to the side in a wide arc, keeping a slight bend in the elbow.",
+  "Pause when your upper arm is level with the floor, then bring the dumbbell back to the start.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep a slight, fixed bend in the elbow",
+  "Move the dumbbell in an arc, not a press",
+  "Stop where you feel a stretch across the chest",
+  "Squeeze the chest to bring the weight back up"
+ ],
+ "common_mistakes": [
+  "Bending the elbow into a press or curl",
+  "Lowering too far and stressing the shoulder",
+  "Using a weight that forces the torso to rock or twist",
+  "Letting the shoulder shrug up toward the ear"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "upper_chest",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Upper chest",
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Back of the upper arms"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles",
+   "Core"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), light or moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Single arm, so each set works one side. Energy cost rises with dumbbell weight and slower tempo, and is modest at light loads.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.593,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.305,
+   "per_minute": 4.82
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Recent pectoral muscle or tendon tear",
+   "Elbow or wrist pain under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a slight bend in the elbow throughout so the load goes through the chest rather than the joint.",
+   "Lower only as far as you can control, stopping when the arm reaches about parallel to the floor or when you feel a pinch at the front of the shoulder.",
+   "Use a weight you can control on the way down, and avoid dropping the dumbbell.",
+   "Keep your feet flat and your back and head supported on the bench; do not arch excessively.",
+   "Switch arms evenly and use a lighter load on the weaker side if you have left-right differences."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell with the same range",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform the same single-arm movement with a low cable crossover set to an incline"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell and shorter range of motion",
+  "Perform the movement on a flat bench",
+  "Perform a two-arm incline dumbbell fly with light weights"
+ ],
+ "alternatives": [
+  "Incline dumbbell fly",
+  "Incline dumbbell press",
+  "Cable crossover",
+  "Pec deck"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "pectorals",
+  "dumbbell",
+  "incline bench",
+  "single arm",
+  "fly",
+  "isolation",
+  "unilateral",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

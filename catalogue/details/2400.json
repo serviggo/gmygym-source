@@ -1,0 +1,174 @@
+{
+ "id": "2400",
+ "schema": "afitapp.movement/1",
+ "slug": "inverse_leg_curl_on_pull_up_cable_machine_2400",
+ "name": "Inverse leg curl (on pull-up cable machine)",
+ "aliases": [
+  "Prone cable leg curl",
+  "Lying cable hamstring curl"
+ ],
+ "summary": "A prone knee-bending movement where the ankles are curled toward the glutes against cable resistance, mainly training the hamstrings.",
+ "description": "The inverse leg curl is performed lying face down on a bench with ankle straps attached to a cable machine. You bend the knees to draw the heels toward the glutes, then lower under control. It is a useful isolation exercise for the hamstrings and suits lifters who want direct hamstring work without heavy hip hinging. Start with light resistance to learn the range and keep the hips down on the bench.",
+ "instructions": [
+  "Set the cable machine so the ankle straps sit at the lowest anchor point.",
+  "Attach the ankle straps to your feet and lie face down on the bench with your legs extended.",
+  "Hold the handles or sides of the bench to keep your hips pressed down.",
+  "Bend your knees and curl your heels toward your glutes, squeezing the hamstrings.",
+  "Pause briefly at the top of the movement.",
+  "Lower your legs slowly back to the starting position with control.",
+  "Repeat for the set, then release the straps before getting up."
+ ],
+ "cues": [
+  "Keep hips pressed into the bench",
+  "Curl the heels up toward the glutes",
+  "Lower slowly over two to three seconds",
+  "Keep the lower back relaxed and still"
+ ],
+ "common_mistakes": [
+  "Lifting the hips off the bench to cheat the curl",
+  "Swinging the legs instead of controlling the lowering phase",
+  "Using a weight that forces the lower back to arch",
+  "Stopping the curl too early and losing the hamstring squeeze"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "knee_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "spinal_erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the thighs (hamstrings)"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "ankle straps"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, machine",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Body weight is the only load unless the cable stack or an ankle weight is added, so energy cost stays modest. Cost rises with a heavier stack, a slower lowering phase and shorter rest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.272
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips"
+  ],
+  "contraindications": [
+   "Recent hamstring strain or tear until cleared by a physiotherapist",
+   "Knee or hip pain during leg curls",
+   "Lower back pain when lying face down",
+   "Anyone who cannot safely get on and off the bench"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips pressed into the bench and do not arch the lower back as the legs curl.",
+   "Check that the ankle straps are secure and the cable is not frayed before each set.",
+   "Curl the legs smoothly. Do not jerk the stack up or let it drop.",
+   "Keep the lowering phase controlled so the cable does not snap the legs back.",
+   "Stop if you feel sharp pain behind the knee."
+  ]
+ },
+ "progressions": [
+  "Increase the stack in small steps while keeping clean form",
+  "Slow the lowering phase to 4 seconds",
+  "Add a single-leg version one leg at a time",
+  "Add a one-second hold at the top with the hamstrings fully squeezed"
+ ],
+ "regressions": [
+  "Reduce the stack to the lightest setting",
+  "Use a partial range of motion and stop short of full curl",
+  "Perform the movement with a resistance band looped around the ankles on a bench"
+ ],
+ "alternatives": [
+  "Lying leg curl",
+  "Seated leg curl",
+  "Stability ball leg curl",
+  "Nordic hamstring curl",
+  "Glute ham raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "hamstrings",
+  "leg curl",
+  "cable",
+  "machine",
+  "isolation",
+  "lower body",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

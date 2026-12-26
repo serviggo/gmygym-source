@@ -1,0 +1,191 @@
+{
+ "id": "0664",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_to_side_plank_0664",
+ "name": "Push-up to side plank",
+ "aliases": [
+  "Push-up side plank",
+  "Push-up to side plank combo"
+ ],
+ "summary": "A push-up followed by a rotation into a side plank, training the chest, triceps, shoulders and obliques together.",
+ "description": "You perform a push-up, then rotate your body onto one hand and lift the other arm toward the ceiling to hold a side plank. Alternating sides builds pressing strength along with control of the trunk when it rotates and resists bending. It suits people who already manage a standard push-up with good form and want a challenge for the core and shoulders.",
+ "instructions": [
+  "Start in a high plank with hands slightly wider than shoulder-width and your body in a straight line from head to heels.",
+  "Bend your elbows to lower your chest toward the floor, keeping your core tight and your hips level.",
+  "Press back up to the starting position.",
+  "Shift your weight onto your left hand and rotate your body to the right, stacking your feet and lifting your right arm toward the ceiling.",
+  "Hold the side plank for a few seconds, then lower back to the starting plank.",
+  "Repeat the push-up and side plank on the other side.",
+  "Continue alternating sides for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Brace your core before you lower",
+  "Rotate from the trunk, not just the shoulder",
+  "Keep the hips up in the side plank"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike during the push-up",
+  "Rotating the shoulders without lifting through the obliques",
+  "Rushing the transition and losing control of the plank",
+  "Holding the breath through the whole set"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal",
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps",
+   "obliques"
+  ],
+  "secondary": [
+   "front_delts",
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "rotator_cuff",
+   "quadratus_lumborum"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms",
+   "side abdominal muscles"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "front abdominal muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal wall",
+   "shoulder cuff muscles",
+   "muscles along the lower back and side of the waist"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "One repetition is a push-up plus a side plank on one side, about 6 seconds at a controlled pace. Cost rises with added load, slower tempo or longer holds, and falls with knee push-ups or short rest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 7.35,
+   "per_rep": 0.551
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury",
+   "Wrist pain or wrist injury",
+   "Current lower back pain",
+   "Anyone who cannot complete a full push-up with good form",
+   "Pregnant people in later stages should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in a straight line in the push-up and do not let the hips sag or pike.",
+   "Keep the hips stacked over each other in the side plank and do not let the top hip drop forward.",
+   "Stop the set when form breaks down, since fatigue raises the risk to the shoulders and lower back.",
+   "Lower with control and avoid bouncing off the floor.",
+   "Rest between sides if the wrist or shoulder on the supporting arm feels strained."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Hold the side plank for 10 to 20 seconds per side",
+  "Pause for 1 to 2 seconds at the bottom of each push-up",
+  "Raise the feet on a stability_ball or plyo_box for the push-up",
+  "Add a dip movement of the hips in the side plank"
+ ],
+ "regressions": [
+  "Perform the push-up from the knees",
+  "Perform the push-up against a wall or on a raised surface",
+  "Use a short side plank on the bottom knee",
+  "Hold each side plank for 5 seconds"
+ ],
+ "alternatives": [
+  "Side plank with hip dip",
+  "Push-up plus",
+  "Renegade row",
+  "Bird dog",
+  "Suitcase carry"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "push-up",
+  "side plank",
+  "obliques",
+  "core",
+  "chest",
+  "shoulders",
+  "triceps",
+  "calisthenics",
+  "bodyweight",
+  "anti-rotation"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,179 @@
+{
+ "id": "0223",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_side_crunch_0223",
+ "name": "Cable side crunch",
+ "aliases": [
+  "Standing cable side crunch",
+  "Cable oblique crunch",
+  "Low cable side bend"
+ ],
+ "summary": "A standing side-bending crunch against a low cable that trains the obliques of the working side.",
+ "description": "You stand sideways to a low pulley and bend your torso toward the cable, drawing the elbow down toward the hip against steady resistance. It builds side core strength and control, which supports posture and everyday trunk stability. It suits people who can already brace their trunk well and want to add targeted oblique work.",
+ "instructions": [
+  "Attach a single handle to a low pulley and stand side-on to the machine.",
+  "Grasp the handle with the hand furthest from the machine and place your other hand on your hip.",
+  "Set your feet about shoulder-width apart with your knees slightly bent.",
+  "Brace your abs, then bend sideways at the waist, bringing your elbow down toward your hip.",
+  "Pause briefly at the bottom of the movement.",
+  "Slowly return to the starting position, then complete your reps and switch sides."
+ ],
+ "cues": [
+  "Bend sideways, not forward",
+  "Keep your hips square to the machine",
+  "Move slowly on the way back",
+  "Keep your shoulders stacked over your hips"
+ ],
+ "common_mistakes": [
+  "Rotating or leaning the torso forward or backward",
+  "Using momentum and yanking the weight down",
+  "Letting the hips shift away from the cable",
+  "Bending too far and losing control at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "stabilizers": [
+   "quadratus_lumborum"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side abdominal muscles"
+  ],
+  "secondary": [
+   "front abdominal muscles"
+  ],
+  "stabilizers": [
+   "lower back side muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Load from the cable stack raises the cost only slightly. Slower lowering and a pause at the bottom add a little more effort per rep.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.119,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.24,
+   "per_minute": 4.49
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Low back pain or a recent spinal injury: ask a professional first",
+   "Recent shoulder injury: keep the load light or skip the exercise"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light load and move slowly; the obliques are small and do not need heavy weight.",
+   "Bend straight sideways. Do not rotate or twist the torso.",
+   "Keep your hips stacked and do not lean forward or backward.",
+   "Let the cable return under control rather than letting it snap back."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load gradually while keeping strict form",
+  "Add a longer pause at the bottom of each rep",
+  "Slow the lowering phase to three or four seconds",
+  "Move to a cable woodchop or a rotational cable pattern"
+ ],
+ "regressions": [
+  "Standing bodyweight side bend with a hand behind the head",
+  "Side bend with a light dumbbell held in one hand",
+  "Reduce the cable weight until the movement is fully controlled"
+ ],
+ "alternatives": [
+  "Standing dumbbell side bend",
+  "Cable woodchop",
+  "Hanging oblique raise",
+  "Side plank with hip dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "abs",
+  "core",
+  "cable",
+  "side bend",
+  "waist",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

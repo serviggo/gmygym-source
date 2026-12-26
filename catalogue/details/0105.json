@@ -1,0 +1,200 @@
+{
+ "id": "0105",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_bradford_press_0105",
+ "name": "Barbell standing Bradford press",
+ "aliases": [
+  "Bradford press",
+  "Bradford overhead press",
+  "Barbell Bradford press"
+ ],
+ "summary": "A standing barbell press that moves the bar from the front of the shoulders over the head to behind the neck, then back again, to train the shoulder muscles and triceps.",
+ "description": "The bar travels in a continuous arc: pressed from the front of the shoulders to behind the neck, then pressed back over the head to the front. It builds strength and size in the shoulders and develops control through a full range of overhead motion. It suits lifters who already have solid overhead pressing strength and good shoulder mobility, and it is usually done with light to moderate loads.",
+ "instructions": [
+  "Set the barbell in a rack at about upper-chest height, or clean it to your front shoulders.",
+  "Stand with feet shoulder-width apart, grip the bar slightly wider than shoulder width, and hold it across the front of your shoulders.",
+  "Brace your core and squeeze your glutes to keep the torso upright.",
+  "Press the bar up and slightly back so it passes your face, then move your head forward as the bar clears it.",
+  "Continue pressing until the bar is directly over your upper back and behind your head, then lower it under control to the back of your shoulders.",
+  "Press the bar back up over the head, bring the head back, and lower the bar to the front of the shoulders.",
+  "Repeat for the set, then rack the bar."
+ ],
+ "cues": [
+  "Keep the torso upright and the core braced throughout",
+  "Move the bar in a smooth arc close to the body",
+  "Keep the wrists stacked over the elbows",
+  "Lower under control and keep the same path each rep"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to press the bar overhead",
+  "Lowering the bar behind the neck too quickly or without shoulder mobility",
+  "Using a load too heavy, which turns the lift into a swinging movement",
+  "Letting the elbows drift too far forward or flare too wide"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts",
+   "rear_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles",
+   "side shoulder muscles",
+   "back shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper back and neck muscles that lift the shoulder blades"
+  ],
+  "stabilizers": [
+   "core muscles around the midsection",
+   "deep muscles around the shoulder joint",
+   "lower back muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Load, speed and rest change the cost. Heavier sets with longer rests burn more per set but less per minute. The behind-the-head path is slower and more controlled than a front press.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.643,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.599,
+   "per_minute": 8.99
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "neck",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "shoulder impingement or rotator cuff injury",
+   "recent shoulder, neck or elbow surgery",
+   "limited overhead or shoulder external rotation mobility",
+   "neck or cervical spine problems",
+   "unstable or dislocating shoulders",
+   "uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Keep the load light until the overhead and behind-the-head positions feel stable and pain free.",
+   "Do not drop the bar onto the neck or shoulders. Lower it under control.",
+   "Tilt the head back slightly so the bar clears the face and head without hitting them.",
+   "Brace the core and keep the ribs down to avoid arching the lower back when pressing overhead.",
+   "Stop if you feel sharp pain in the shoulder, neck or elbow.",
+   "Use safety bars in a squat rack when pressing heavy."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell load with the same controlled tempo",
+  "Add a pause at the top or at the behind-the-head position",
+  "Push press to a full Bradford press with more load",
+  "Seated Bradford press on a bench with back support once strength allows"
+ ],
+ "regressions": [
+  "Standing dumbbell overhead press",
+  "Seated dumbbell shoulder press with back support",
+  "Landmine press",
+  "Front barbell overhead press without the behind-the-head path"
+ ],
+ "alternatives": [
+  "Standing barbell overhead press",
+  "Seated dumbbell shoulder press",
+  "Push press",
+  "Landmine press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "overhead press",
+  "barbell",
+  "delts",
+  "bradford press",
+  "strength",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

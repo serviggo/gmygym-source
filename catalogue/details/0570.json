@@ -1,0 +1,175 @@
+{
+ "id": "0570",
+ "schema": "afitapp.movement/1",
+ "slug": "leg_pull_in_flat_bench_0570",
+ "name": "Leg pull in flat bench",
+ "aliases": [
+  "Seated leg pull",
+  "Bench leg pull-in",
+  "Seated knee tuck on bench"
+ ],
+ "summary": "A bodyweight core exercise done seated on a flat bench that trains the lower abs and hip flexors by pulling the legs toward the chest.",
+ "description": "You sit on a flat bench with your hands beside your hips for support and lift your straight legs, then pull your knees toward your chest and lower them under control. The movement mainly works the lower abdominals and hip flexors, which help control and flex the trunk and hip. It suits people who want a bodyweight core exercise with a simple setup, though beginners may need to bend the knees to keep the back controlled.",
+ "instructions": [
+  "Sit on the front edge of a flat bench with your hips at the bench and your legs extended straight out in front of you.",
+  "Place your hands on the bench beside your hips and lean back slightly to support your upper body.",
+  "Brace your abs and lift your feet off the floor.",
+  "Pull your knees toward your chest by curling your pelvis up, keeping the movement controlled.",
+  "Pause briefly at the top of the movement.",
+  "Lower your legs slowly back to the starting position without letting your heels touch the floor."
+ ],
+ "cues": [
+  "Pull the belly button toward the spine as the knees rise",
+  "Move slowly on the way down",
+  "Keep the chest tall and the shoulders away from the ears",
+  "Use the abs to lift, not momentum"
+ ],
+ "common_mistakes": [
+  "Swinging the legs or using momentum to lift them",
+  "Leaning too far back and losing control of the trunk",
+  "Letting the lower back arch hard at the bottom of the movement",
+  "Dropping the legs quickly instead of lowering them with control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Lower abdominal muscles (the front stomach wall)"
+  ],
+  "secondary": [
+   "Hip flexors (muscles at the front of the hip that lift the leg)",
+   "Iliopsoas (deep hip flexor muscle)"
+  ],
+  "stabilizers": [
+   "Deep core muscle that wraps around the waist",
+   "Side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Effort rises with slower reps, a pause at the top, or a higher number of reps. Use the high MET only for fast, hard sets.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current lower back pain or a history of disc problems unless cleared by a professional",
+   "Recent abdominal or hernia surgery until cleared by a doctor",
+   "Hip flexor or groin strain",
+   "Late pregnancy or any pregnancy-related abdominal concerns without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your lower back pressed gently into the bench and stop if it arches or the pelvis tips forward hard.",
+   "Use your hands on the bench for support and do not swing the legs or use momentum.",
+   "Lift the knees with your abs, not by pulling hard with the hip flexors alone.",
+   "Lower the legs under control and stop short of the floor if you cannot keep the back flat.",
+   "Stop if you feel sharp pain in the lower back or hips."
+  ]
+ },
+ "progressions": [
+  "Hanging knee raise from a pull-up bar",
+  "Captain's chair knee raise with straight legs",
+  "Hanging leg raise to a straight-leg position",
+  "Ab wheel rollout from the knees"
+ ],
+ "regressions": [
+  "Seated knee tuck with the feet on the floor",
+  "Lying knee tuck on a mat with the lower back supported",
+  "Reduce the range and lift the knees only partway"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Captain's chair knee raise",
+  "Reverse crunch",
+  "Lying leg raise",
+  "Seated knee tuck"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "hip flexors",
+  "core",
+  "bodyweight",
+  "bench",
+  "beginner-friendly core"
+ ],
+ "source": "exercise-library"
+}

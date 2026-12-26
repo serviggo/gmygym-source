@@ -1,0 +1,192 @@
+{
+ "id": "2432",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_bar_close_grip_bench_press_2432",
+ "name": "EZ-bar close-grip bench press",
+ "aliases": [
+  "Close-grip EZ bar bench press",
+  "EZ bar triceps bench press",
+  "Close-grip bench press"
+ ],
+ "summary": "A pressing movement lying on a bench that works the triceps with the elbows kept close to the body.",
+ "description": "You lie on a flat bench and press an EZ bar from the chest to full arm extension, with the hands placed about shoulder-width apart. The narrower grip shifts more of the work onto the triceps than a standard bench press, and the angled bar can feel easier on the wrists. It suits lifters who want to build arm and pressing strength and who have the control to keep the elbows tucked.",
+ "instructions": [
+  "Lie flat on a bench with your feet flat on the floor and your back pressed into the pad.",
+  "Grip the EZ bar with hands about shoulder-width apart, palms facing forward.",
+  "Unrack the bar and hold it over your chest with your arms fully extended.",
+  "Lower the bar slowly to the lower chest while keeping your elbows close to your sides.",
+  "Pause briefly when the bar touches your chest.",
+  "Press the bar back up until your arms are fully extended.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep the elbows tucked to about 45 degrees from the torso",
+  "Lower under control and avoid bouncing the bar off the chest",
+  "Keep the wrists straight and stacked over the forearms",
+  "Drive the bar up in a smooth line over the shoulders"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out wide, which shifts load to the shoulders",
+  "Letting the wrists bend back under the bar",
+  "Bouncing the bar off the chest to get momentum",
+  "Lifting the hips or back off the bench during the press",
+  "Gripping too narrow, which can strain the wrists and elbows"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the chest muscles",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the shoulder cuff muscles",
+   "the forearms"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load, pause length and rest between sets change the energy cost. Heavier sets with longer rests cost more per rep but less per minute.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.41,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.375,
+   "per_minute": 6.43
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Elbow tendinopathy or recent elbow injury",
+   "Recent chest or shoulder surgery until cleared by a clinician",
+   "Anyone lifting heavy without a spotter or safety bars"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use safety bars or a spotter when the load is heavy, and set the bars so the bar can rest on them if you fail.",
+   "Keep the elbows tucked toward the body rather than flared, to protect the shoulders.",
+   "Keep the wrists straight and stacked over the forearms; stop if the wrists bend back under load.",
+   "Lower to the lower chest with control and do not bounce the bar off the chest.",
+   "Stop the set if you feel sharp elbow or shoulder pain, not just muscle burn.",
+   "Use a secure grip and check the EZ bar is locked on the rack before lifting off."
+  ]
+ },
+ "progressions": [
+  "Close-grip bench press with a straight barbell",
+  "Weighted bench dips on dip bars",
+  "Close-grip bench press with a 3-second lowering phase or a pause on the chest"
+ ],
+ "regressions": [
+  "Close-grip push-up on the floor",
+  "Close-grip dumbbell floor press with lighter load",
+  "Close-grip bench press with an empty bar or lighter plates"
+ ],
+ "alternatives": [
+  "Cable triceps pushdown",
+  "Lying triceps extension with an EZ bar",
+  "Bench dip",
+  "Dumbbell close-grip press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "chest",
+  "shoulders",
+  "strength",
+  "bench press",
+  "ez bar",
+  "upper arms",
+  "compound press"
+ ],
+ "source": "exercise-library"
+}

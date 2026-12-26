@@ -1,0 +1,188 @@
+{
+ "id": "1278",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_fly_on_exercise_ball_1278",
+ "name": "Dumbbell incline fly on exercise ball",
+ "aliases": [
+  "Incline dumbbell fly on stability ball",
+  "Incline dumbbell flye",
+  "Dumbbell flye on exercise ball"
+ ],
+ "summary": "A lying chest fly done on an incline bench with the upper back supported on a stability ball, which trains the chest through a wide stretch and horizontal arm movement.",
+ "description": "You lie back on an incline bench with your upper back supported and your hips held up by an exercise ball, then open your arms out to the sides with dumbbells and bring them back together over the upper chest. The movement is mainly for the upper chest and pecs, and the ball adds a balance demand that works the core. It suits lifters who already control light to moderate dumbbells and want a stretch-focused chest exercise, but beginners and anyone with shoulder problems should use light weight and a shallow range.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees.",
+  "Sit on the exercise ball, then roll forward until your upper back rests on the bench and your hips are supported by the ball.",
+  "Hold a dumbbell in each hand with palms facing each other and arms extended above your chest.",
+  "Lower the dumbbells out to the sides in a wide arc, keeping a slight bend in the elbows, until you feel a stretch across your chest.",
+  "Pause briefly at the bottom.",
+  "Squeeze your chest to bring the dumbbells back up over your upper chest.",
+  "Repeat for the set, then return the dumbbells to the floor under control."
+ ],
+ "cues": [
+  "Keep a slight bend in the elbows throughout",
+  "Move the weights in one wide arc",
+  "Squeeze the chest to lift, not the shoulders",
+  "Keep the hips level and the core braced"
+ ],
+ "common_mistakes": [
+  "Lowering too far and stressing the front of the shoulder",
+  "Bending the elbows so much that the movement becomes a press",
+  "Letting the hips sag or the ball roll the body off line",
+  "Using weights too heavy to control the arc"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Upper chest"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep core muscles",
+   "Small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal weight)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Load and the balance demand of the stability ball raise effort. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.193,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.28,
+   "per_minute": 4.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or recent pectoral tear: ask a professional first",
+   "Recent shoulder or elbow surgery",
+   "Anyone who cannot control their balance on a stability ball"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells until the balance and shoulder path feel controlled.",
+   "Keep a slight bend in the elbows throughout to protect the elbow joints.",
+   "Lower only as far as you can control, stopping before a painful stretch in the front of the shoulder.",
+   "Check that the incline bench is stable and the ball is firm before rolling into position.",
+   "Stop if you feel sharp shoulder pain or dizziness."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping the same range",
+  "Slow the lowering phase to a 4 or 5 second tempo",
+  "Pause briefly at the bottom of each rep before pressing back up"
+ ],
+ "regressions": [
+  "Perform the fly on a flat bench instead of the ball",
+  "Use a cable crossover at light load for a steadier path",
+  "Use a lighter pair of dumbbells with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Cable crossover",
+  "Pec deck",
+  "Dumbbell flat bench fly",
+  "Dumbbell incline bench fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "pectorals",
+  "incline fly",
+  "dumbbell",
+  "stability ball",
+  "isolation",
+  "balance"
+ ],
+ "source": "exercise-library"
+}

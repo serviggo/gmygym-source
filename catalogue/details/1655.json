@@ -1,0 +1,195 @@
+{
+ "id": "1655",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_biceps_curl_squat_1655",
+ "name": "Dumbbell biceps curl squat",
+ "aliases": [
+  "Squat and curl",
+  "Squat to curl",
+  "Dumbbell squat curl"
+ ],
+ "summary": "A bodyweight-style squat performed while curling two dumbbells, training the legs and the biceps together.",
+ "description": "This move pairs a full squat with a standing dumbbell curl, so the legs and arms work at the same time. It suits people who want a time-efficient full-body session or who are building leg strength and arm size together. Lighter dumbbells are a good starting point so the squat stays controlled while the arms curl.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart, holding a dumbbell in each hand with your palms facing forward and arms hanging by your sides.",
+  "Keep your chest up and your back straight, then lower into a squat by bending your hips and knees until your thighs are about parallel to the floor.",
+  "Drive through your heels to stand back up, and as you rise, curl both dumbbells up towards your shoulders.",
+  "Pause briefly at the top with the dumbbells near your shoulders and your biceps squeezed.",
+  "Lower the dumbbells back to your sides as you return to the start position, keeping control throughout.",
+  "Repeat for the set, keeping the squat depth and curl speed consistent on every rep."
+ ],
+ "cues": [
+  "Keep your elbows close to your sides during the curl",
+  "Sit your hips back and down as if reaching for a chair",
+  "Drive up through your heels",
+  "Keep your chest tall and your back neutral"
+ ],
+ "common_mistakes": [
+  "Swinging the dumbbells up with momentum instead of curling with the biceps",
+  "Letting the elbows drift forward away from the body",
+  "Rounding the lower back at the bottom of the squat",
+  "Cutting squat depth short to finish the curls faster"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus",
+   "biceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "brachialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles",
+   "upper arm front muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "muscle under the biceps",
+   "forearm muscles that bend the wrist and fingers"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "muscles along the spine",
+   "calf muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, vigorous effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Counts one squat with a curl as one rep. Heavier dumbbells and a faster pace raise the cost. Rest between sets lowers the average.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.949,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.553,
+   "per_minute": 7.37
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Knee, hip or lower back injuries: ask a physiotherapist or coach first",
+   "Recent elbow or biceps tendon injury: skip the curl or use a lighter load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back neutral and chest up through the squat; do not round the lower back.",
+   "Keep knees tracking over the toes and do not let them cave inward.",
+   "Curl with control, keeping elbows still at your sides; do not swing the dumbbells.",
+   "Choose a weight you can control through the whole squat and curl. Start light to learn the pattern.",
+   "Stop if you feel sharp pain in the knees, lower back or elbows."
+  ]
+ },
+ "progressions": [
+  "Goblet squat holding the dumbbells at the chest, then add the curl",
+  "Heavier dumbbells with the same reps",
+  "Slower tempo such as 3-1-1-1 on each rep",
+  "Pause at the bottom of the squat for two seconds before standing"
+ ],
+ "regressions": [
+  "Bodyweight squat with the curl done with light dumbbells",
+  "Squat to a box or chair for depth control, curl with light weights",
+  "Seated dumbbell curl first, then add the squat once the curl is comfortable"
+ ],
+ "alternatives": [
+  "Standing dumbbell biceps curl",
+  "Goblet squat",
+  "Dumbbell front squat",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "legs",
+  "biceps",
+  "compound",
+  "dumbbell",
+  "squat",
+  "curl",
+  "beginner-friendly",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

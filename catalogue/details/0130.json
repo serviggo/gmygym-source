@@ -1,0 +1,166 @@
+{
+ "id": "0130",
+ "schema": "afitapp.movement/1",
+ "slug": "bench_hip_extension_0130",
+ "name": "Bench hip extension",
+ "aliases": [
+  "Glute bridge on bench",
+  "Bench glute bridge",
+  "Bench hip thrust"
+ ],
+ "summary": "A bodyweight exercise where you lift the hips from a bench while the upper back rests on it, training the glutes and hamstrings.",
+ "description": "You sit on the floor with your upper back against a bench, knees bent and feet flat, then drive through the heels to lift the hips until the body forms a straight line from knees to shoulders. The bench supports the upper back so the hips can travel further than a floor bridge. It suits people who want to build glute strength and hip power without weights, and it can be made harder over time by adding a load across the hips.",
+ "instructions": [
+  "Sit on the floor with your upper back resting against the edge of a sturdy bench, with your shoulder blades on the bench.",
+  "Walk your feet forward so your knees are bent to about 90 degrees with your feet flat on the floor, hip width apart.",
+  "Rest your hands on your hips or across your chest, keeping your chin tucked slightly.",
+  "Brace your core, then drive through your heels to lift your hips until your body forms a straight line from knees to shoulders.",
+  "Squeeze your glutes hard at the top for a brief pause without arching your lower back.",
+  "Slowly lower your hips back to the floor under control, then repeat for the set."
+ ],
+ "cues": [
+  "Drive through your heels",
+  "Squeeze your glutes at the top",
+  "Keep your ribs down",
+  "Move slowly on the way down"
+ ],
+ "common_mistakes": [
+  "Arching the lower back at the top instead of stopping at a straight line",
+  "Pushing through the toes so the heels lift off the floor",
+  "Letting the knees splay outward during the lift",
+  "Rushing the lowering phase and bouncing off the floor"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large muscles of the buttocks"
+  ],
+  "secondary": [
+   "the muscles at the back of the thigh"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general (e.g., push-ups, sit-ups, pull-ups, jumping jacks, situps, lunges)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the cost is low. Adding a load or a single-leg version raises the effort and the calories.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Anyone with an acute hip, knee or lower back injury should check with a professional first.",
+   "Anyone recovering from recent hip or lower back surgery should get clearance before starting."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep ribs down and avoid arching the lower back at the top; the lift should come from the glutes.",
+   "Place the bench so it does not slide, and keep the feet flat so the shins are near vertical at the top.",
+   "Stop if you feel sharp pain in the lower back or hip joint."
+  ]
+ },
+ "progressions": [
+  "Single-leg bench hip extension",
+  "Barbell hip thrust with a pad on a bench",
+  "Band-resisted hip extension with a loop band across the hips"
+ ],
+ "regressions": [
+  "Glute bridge on the floor",
+  "Shorter range of motion with a pause at the top"
+ ],
+ "alternatives": [
+  "Glute bridge",
+  "Barbell hip thrust",
+  "Cable pull-through"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "hamstrings",
+  "hip extension",
+  "bench",
+  "bodyweight",
+  "beginner",
+  "home"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "2810",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_split_squat_v_2_2810",
+ "name": "Barbell split squat v. 2",
+ "aliases": [
+  "Long stance barbell split squat",
+  "Barbell split squat"
+ ],
+ "summary": "A unilateral lower body lift with a barbell on the upper back that trains the quads and glutes one leg at a time.",
+ "description": "This is a split squat done with a barbell resting across the upper back and a long stance, so the front leg takes most of the load. It builds strength and size in the quads and glutes while challenging balance and hip control on each side. It suits lifters who already have basic squat control and want a single-leg movement to build leg strength.",
+ "instructions": [
+  "Set the barbell across your upper back, or unrack it from a squat rack set to about upper-chest height.",
+  "Stand with your feet about shoulder-width apart and your torso upright.",
+  "Step your right foot forward into a long stance so both feet are planted.",
+  "Lower your body by bending both knees until your right thigh is about parallel to the floor.",
+  "Pause briefly, then push through your right heel to return to the starting position.",
+  "Complete the reps on the right side, then step the left foot forward and repeat."
+ ],
+ "cues": [
+  "Take a long step so the front shin stays close to vertical",
+  "Keep your torso tall and your chest up",
+  "Drive through the whole front foot, especially the heel",
+  "Keep the back knee soft and under control"
+ ],
+ "common_mistakes": [
+  "Taking too short a step, which pushes the front knee far past the toes and strains the knee",
+  "Leaning the torso forward and losing control of the bar",
+  "Bouncing off the bottom instead of pausing and driving up with control",
+  "Letting the front knee collapse inward"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "adductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal and trunk muscles",
+   "inner thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per rep, with each leg working on its own rep. Heavier load, slower lowering and longer rest raise the total cost. Calories scale with body weight.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.258,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.369,
+   "per_minute": 6.51
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent knee, hip or ankle injury, or pain in these joints, until cleared by a physiotherapist or doctor",
+   "Balance problems or poor control in a split stance",
+   "Lower back pain while loaded; ask a professional before adding weight"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the bar at a safe height in a squat rack with safety bars, and use the bars to unrack and rerack.",
+   "Pad the bar across the upper back and keep the torso upright throughout.",
+   "Keep the front knee tracking over the middle of the foot and do not let it cave inward.",
+   "Keep most of your weight on the front heel and let the back knee lower toward the floor under control.",
+   "Start light to learn the balance before adding load."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Add a pause at the bottom of each rep",
+  "Rear foot elevated barbell split squat",
+  "Deficit barbell split squat with the front foot on a low plate"
+ ],
+ "regressions": [
+  "Bodyweight split squat",
+  "Dumbbell split squat holding the weights at your sides",
+  "Split squat holding a support for balance",
+  "Split squat to a box with a shorter stance"
+ ],
+ "alternatives": [
+  "Dumbbell split squat",
+  "Bulgarian split squat",
+  "Walking lunge",
+  "Barbell step-up",
+  "Leg press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "legs",
+  "quads",
+  "glutes",
+  "split squat",
+  "barbell",
+  "unilateral",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

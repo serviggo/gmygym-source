@@ -1,0 +1,184 @@
+{
+ "id": "0076",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_rear_delt_row_0076",
+ "name": "Barbell rear delt row",
+ "aliases": [
+  "Wide-grip barbell bent-over row",
+  "Bent-over barbell rear delt row",
+  "Barbell reverse fly row"
+ ],
+ "summary": "A bent-over barbell row using a wide overhand grip that pulls the bar to the chest to train the rear delts and upper back.",
+ "description": "You hinge forward at the hips with a barbell held wide and pull it up to the lower chest while keeping the torso still. The wide grip shifts the work toward the rear delts and upper back, which helps balance shoulder strength and posture. It suits lifters who already have a solid hinge and can keep a flat back under load.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and knees slightly bent, holding a barbell at arm's length with an overhand grip slightly wider than shoulder-width.",
+  "Hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat and chest up.",
+  "Let the arms hang straight down from the shoulders with the bar just below the knees.",
+  "Pull the bar toward your lower chest, leading with the elbows and squeezing the shoulder blades together.",
+  "Pause briefly at the top with the bar touching or near your torso.",
+  "Lower the bar under control back to full arm extension without letting the torso rise."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Pull the bar to your lower chest",
+  "Keep your back flat and your chest up",
+  "Squeeze the shoulder blades together at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to get the bar moving",
+  "Standing up or jerking the torso to swing the weight",
+  "Pulling the bar to the belly instead of the lower chest",
+  "Using too much weight so the reps become momentum"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids",
+   "biceps"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the shoulders"
+  ],
+  "secondary": [
+   "The middle of the upper back",
+   "The muscles between the shoulder blades",
+   "The front of the upper arms"
+  ],
+  "stabilizers": [
+   "The muscles along the spine",
+   "The core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and shorter rest. Light loads with controlled tempo sit near the low end; heavy sets with short rest sit near the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.32,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.399,
+   "per_minute": 7.04
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Existing low back pain or disc problems, ask a professional first",
+   "Shoulder impingement or rotator cuff injury, ask a professional first",
+   "Recent back surgery, avoid until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up throughout; do not round the lower back.",
+   "Lift the bar with the back and arms, not by jerking it upward with momentum.",
+   "Choose a weight you can control on the way down.",
+   "Stop if you feel sharp pain in the lower back or shoulder."
+  ]
+ },
+ "progressions": [
+  "Pendlay row from the floor with a strict dead stop each rep",
+  "Heavier barbell rear delt row with slow lowering",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Chest-supported dumbbell rear delt row",
+  "Cable face pull",
+  "Bent-over dumbbell rear delt fly with light weight"
+ ],
+ "alternatives": [
+  "Reverse pec deck",
+  "Cable face pull",
+  "Dumbbell rear delt fly",
+  "Seated rear delt machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "rear delts",
+  "upper back",
+  "barbell",
+  "row",
+  "posterior deltoid",
+  "pull",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

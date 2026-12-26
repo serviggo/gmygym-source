@@ -1,0 +1,164 @@
+{
+ "id": "1384",
+ "schema": "afitapp.movement/1",
+ "slug": "hack_one_leg_calf_raise_1384",
+ "name": "Hack one leg calf raise",
+ "aliases": [
+  "Single leg hack calf raise",
+  "One leg hack machine calf raise"
+ ],
+ "summary": "A single-leg calf raise performed on a hack machine that trains one calf at a time under a supported load.",
+ "description": "This exercise raises and lowers the heel on one leg while the load rests on the shoulders through the machine's pads. Working one calf at a time helps even out strength between sides and adds stability demands that a two-leg raise does not. It suits anyone who wants more calf strength and can balance safely on one leg with support.",
+ "instructions": [
+  "Set the hack machine to a suitable load and check that the pads sit comfortably on your shoulders.",
+  "Step onto the platform with the ball of one foot, keeping the other foot off the platform.",
+  "Hold the handles or pads for balance and keep your knee straight.",
+  "Raise your heel as high as possible by pushing up through the ball of your foot.",
+  "Pause briefly at the top, keeping your ankle steady.",
+  "Lower your heel slowly until the calf is fully stretched.",
+  "Complete the set on one leg, then switch sides and repeat."
+ ],
+ "cues": [
+  "Push up through the big toe",
+  "Keep the knee straight without locking it",
+  "Pause at the top",
+  "Lower slowly over three seconds"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the stretch",
+  "Rolling the ankle inward or outward",
+  "Bending the knee so the hamstrings take over",
+  "Using a load too heavy to hold a full range of motion"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calf muscles at the back of the lower leg"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "hack_squat"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance training, moderate effort, single exercise",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load is set on the machine, so calorie cost rises mainly with heavier loads and slower reps. Each leg is counted as its own set of reps.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.331
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent Achilles tendon or calf injury without clearance from a professional",
+   "Ankle instability or recent ankle sprain",
+   "Knee pain under load, unless a professional has approved the movement"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use the handles for balance only, not to push your body up.",
+   "Lower the heel slowly and control the stretch at the bottom.",
+   "Keep the standing knee soft rather than locked.",
+   "Start with a light load to learn the range before adding weight.",
+   "Stop if you feel sharp pain in the calf, Achilles or ankle."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the full range of motion.",
+  "Add a 2 to 3 second pause at the bottom stretch.",
+  "Slow the lowering phase to 4 to 5 seconds.",
+  "Use a single-leg calf raise on a step with a dumbbell held at the side."
+ ],
+ "regressions": [
+  "Do the raise with both feet on the platform and lighter load.",
+  "Use a seated calf raise with both feet on the platform.",
+  "Hold a wall or rail for balance and do a shorter range."
+ ],
+ "alternatives": [
+  "Standing calf raise on a calf raise machine",
+  "Seated calf raise",
+  "Leg press calf raise",
+  "Single-leg calf raise on a step"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "calves",
+  "single leg",
+  "calf raise",
+  "machine",
+  "lower legs",
+  "strength",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

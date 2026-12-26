@@ -1,0 +1,187 @@
+{
+ "id": "0045",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_guillotine_bench_press_0045",
+ "name": "Barbell guillotine bench press",
+ "aliases": [
+  "Neck bench press",
+  "Bench press to the neck"
+ ],
+ "summary": "A barbell bench press where the bar is lowered toward the neck, mainly training the upper chest, front shoulders and triceps.",
+ "description": "This is a flat bench press variation in which the bar is lowered higher on the body, toward the upper chest and neck, instead of the usual mid-chest. It targets the upper part of the chest and is harder on the shoulders and elbows because of the steeper, more extended path. It suits experienced lifters with good shoulder mobility and is best used with light to moderate loads and a spotter or safety bars, since the bar sits close to the throat if it slips.",
+ "instructions": [
+  "Lie flat on a bench with your eyes under the bar, feet flat on the floor and back pressed into the bench.",
+  "Grip the barbell with an overhand grip slightly wider than shoulder width.",
+  "Unrack the bar and hold it over the upper chest with arms straight.",
+  "Lower the bar slowly to just above the upper chest or collarbone area, keeping elbows at about 45 degrees to the torso.",
+  "Pause briefly without bouncing the bar off your body.",
+  "Press the bar back up in a smooth path until the arms are fully extended, then rack it."
+ ],
+ "cues": [
+  "Lower the bar to the upper chest, not onto the neck",
+  "Keep elbows tucked, not flared out",
+  "Keep wrists stacked over the elbows",
+  "Drive feet into the floor and keep your back on the bench"
+ ],
+ "common_mistakes": [
+  "Lowering the bar onto the neck or throat",
+  "Flaring the elbows out wide",
+  "Bouncing the bar off the chest",
+  "Using a grip or load that is too heavy to control",
+  "Training without a spotter or safety bars set"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles, upper part",
+   "Back of the upper arm"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Shoulder cuff muscles",
+   "Muscles along the side of the ribs"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench",
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Slow lowering to the neck and a pause at the bottom add time under load. Calories rise with the load lifted and the rest taken between sets.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.241,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.375,
+   "per_minute": 6.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "neck"
+  ],
+  "contraindications": [
+   "Anyone with neck, cervical spine or shoulder injuries",
+   "Anyone new to heavy barbell pressing",
+   "Anyone with uncontrolled high blood pressure",
+   "Anyone without a spotter or safety bars"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "The bar travels down to the neck, so a small loss of control can injure the neck or throat. Set the safety bars just below the lowest point of the bar path.",
+   "Use a spotter for every set, and do not use heavy loads without one.",
+   "Keep the bar path controlled and avoid bouncing it off the neck.",
+   "Keep the elbows pointed outwards at a moderate angle to protect the shoulders.",
+   "Stop if you feel neck pain, tingling or numbness in the arms.",
+   "Choose a standard bench press unless a coach has taught you this variation and you have the control for it."
+  ]
+ },
+ "progressions": [
+  "Add load slowly over weeks, keeping a spotter and a controlled pause at the neck"
+ ],
+ "regressions": [
+  "Barbell bench press with the bar lowered to the chest",
+  "Dumbbell bench press"
+ ],
+ "alternatives": [
+  "Barbell bench press",
+  "Dumbbell bench press",
+  "Dumbbell chest fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "bench press",
+  "barbell",
+  "advanced",
+  "neck",
+  "spotter required"
+ ],
+ "source": "exercise-library"
+}

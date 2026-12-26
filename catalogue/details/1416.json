@@ -1,0 +1,176 @@
+{
+ "id": "1416",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_one_leg_prone_lower_body_rotation_1416",
+ "name": "Exercise ball one leg prone lower body rotation",
+ "aliases": [
+  "Prone stability ball leg rotation",
+  "Stability ball one leg hip extension",
+  "Swiss ball single leg prone glute raise"
+ ],
+ "summary": "A face-down bodyweight move over a stability ball that lifts one straight leg and rotates it outward to train the glutes and hips while the core stabilizes.",
+ "description": "You lie face down over a stability ball with your hips on the ball and your legs behind you, then lift one straight leg and rotate it slightly outward. The movement mainly builds the glutes and supports hip control, and the core works to keep the pelvis and trunk steady. It suits people who want to add gentle glute and hip work to a routine, but it is best kept light and controlled.",
+ "instructions": [
+  "Lie face down over the stability ball with your hips resting on it and your legs extended straight behind you.",
+  "Place your hands on the floor in front of you for support.",
+  "Brace your core and squeeze your glutes to keep your hips and trunk steady.",
+  "Slowly lift one straight leg until it is roughly parallel to the floor.",
+  "Rotate that leg slightly outward, away from your body, while keeping your hips and upper body still.",
+  "Pause briefly, then slowly return the leg to the start and repeat on the other side."
+ ],
+ "cues": [
+  "Keep the hips level and the ball steady",
+  "Lift from the glute, not the lower back",
+  "Move slowly and pause at the top",
+  "Keep the lifted leg straight"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to lift the leg higher",
+  "Letting the hips rotate or drop to one side",
+  "Swinging the leg instead of controlling it",
+  "Lifting the leg too high and losing balance"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "gluteus_medius"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large muscle of the buttock"
+  ],
+  "secondary": [
+   "the back of the thigh and the side of the hip"
+  ],
+  "stabilizers": [
+   "the lower back muscles and deep belly muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "calisthenics, light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only, so load is just the leg and trunk. Effort rises with slower tempo, longer holds and balancing on the ball.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.257
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Pregnancy",
+   "Current or recent lower back or hip injury",
+   "Balance problems or dizziness",
+   "Ask a professional first if you have ever had back surgery or chronic back pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips resting on the ball and do not let the lower back sag or arch.",
+   "Lift the leg only as high as you can keep the hips level, not higher.",
+   "Move slowly, since the ball can roll.",
+   "Keep the neck neutral by looking at the floor rather than lifting the head.",
+   "Stop if you feel sharp pain in the lower back, hip or sacroiliac area."
+  ]
+ },
+ "progressions": [
+  "Add a light ankle weight",
+  "Slow the tempo and hold the top position for 2 to 3 seconds",
+  "Lift both legs together for a more challenging version",
+  "Use a resistance band around the ankles"
+ ],
+ "regressions": [
+  "Keep both feet on the floor and lift only the upper body",
+  "Perform the leg lift without the outward rotation",
+  "Do the exercise on a bench instead of a ball, with support from the hands",
+  "Lift the leg a smaller distance"
+ ],
+ "alternatives": [
+  "Prone hip extension on a bench",
+  "Glute bridge",
+  "Cable hip extension",
+  "Standing single leg glute kickback with a cable"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "hips",
+  "stability ball",
+  "core stability",
+  "beginner",
+  "posterior chain",
+  "body weight",
+  "prone"
+ ],
+ "source": "exercise-library"
+}

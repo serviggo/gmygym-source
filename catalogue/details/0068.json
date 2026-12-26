@@ -1,0 +1,195 @@
+{
+ "id": "0068",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_one_leg_squat_0068",
+ "name": "Barbell one leg squat",
+ "aliases": [
+  "Barbell single leg squat",
+  "Barbell pistol-style single leg squat",
+  "Bar on back one leg squat"
+ ],
+ "summary": "A single-leg squat performed with a barbell resting on the upper back, which trains the quads and glutes of one leg at a time while challenging balance.",
+ "description": "The barbell one leg squat is a rear-foot-elevated single-leg squat: you hold a bar across your upper back, rest the top of your back foot on a flat bench behind you and squat on the front leg until the front thigh is about parallel to the floor. It builds strength and control in the quads and glutes and shows up any imbalance between the legs. It suits lifters who already squat comfortably with both legs and want more single-leg strength and stability, and it should be done with light weight and a stable setup first.",
+ "instructions": [
+  "Set the barbell across your upper back, ideally from a squat rack, and stand about one long stride in front of a flat bench, facing away from it.",
+  "Grip the bar firmly, brace your core and reach one foot back to rest its top on the end of the bench.",
+  "Keep your weight on the front foot, chest up and back straight.",
+  "Bend the front knee and lower your body straight down until the front thigh is about parallel to the floor; the back knee drops toward the floor.",
+  "Push through the heel of the front foot to stand back up to the start position.",
+  "Complete the set on one leg, then switch legs and repeat."
+ ],
+ "cues": [
+  "Keep the chest tall and the back flat",
+  "Sit back into the hip and knee together",
+  "Drive through the whole midfoot and heel of the standing leg",
+  "Keep the knee tracking over the middle of the foot"
+ ],
+ "common_mistakes": [
+  "Letting the knee collapse inward during the descent",
+  "Leaning the torso too far forward or rounding the lower back",
+  "Going below a depth you can control, which loses balance and position",
+  "Using too much weight before balance and single-leg strength are ready"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "stabilizers": [
+   "core",
+   "calves",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "inner thigh muscles"
+  ],
+  "stabilizers": [
+   "deep trunk muscles",
+   "calf muscles",
+   "hip side muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load, depth and balance demands raise the cost. Counted per rep and per leg, so the figure rises with bar weight and set volume. Rest periods lower the per-minute average.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.262,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.385,
+   "per_minute": 6.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle injuries that cause pain under load",
+   "Balance disorders or recent falls",
+   "Lower back pain that worsens when the spine is loaded",
+   "Anyone new to squatting should first learn bodyweight single leg squats"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set safety pins or bars in a squat rack at knee height before starting.",
+   "Use a light bar or bodyweight until balance and knee control are reliable.",
+   "Keep the knee tracking in line with the toes and the chest up. Do not let the lower back round.",
+   "Drive through the midfoot and heel of the standing leg, not the inside of the knee.",
+   "Keep the working leg's foot steady. Avoid bouncing at the bottom."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell load with the same reps",
+  "Barbell Bulgarian split squat",
+  "Pistol squat"
+ ],
+ "regressions": [
+  "Bodyweight single leg squat to a box",
+  "Goblet split squat holding a dumbbell",
+  "Single leg squat holding a rack or wall for balance"
+ ],
+ "alternatives": [
+  "Barbell Bulgarian split squat",
+  "Barbell back squat",
+  "Single leg leg press",
+  "Walking lunge",
+  "Step up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "single leg squat",
+  "unilateral",
+  "quads",
+  "glutes",
+  "balance",
+  "barbell",
+  "squat rack"
+ ],
+ "source": "exercise-library"
+}

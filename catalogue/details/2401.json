@@ -1,0 +1,174 @@
+{
+ "id": "2401",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_biceps_curl_with_arm_blaster_2401",
+ "name": "Dumbbell biceps curl (with arm blaster)",
+ "aliases": [
+  "Arm blaster dumbbell curl",
+  "Dumbbell curl with arm blaster",
+  "Isolated dumbbell curl"
+ ],
+ "summary": "A standing curl with dumbbells, with the upper arms fixed in an arm blaster, that isolates the biceps.",
+ "description": "This is a standing dumbbell curl where an arm blaster holds the upper arms still, so the elbow bend does the work and the shoulders do not swing the weight. It is a simple way to build the biceps and suits lifters at any level who want to target the front of the upper arm with control. Because the upper arms are fixed, the load stays on the biceps rather than being shared with the shoulders.",
+ "instructions": [
+  "Stand upright with an arm blaster secured over the upper arms and a dumbbell in each hand, palms facing forward.",
+  "Keep the upper arms pressed against the blaster and the elbows close to the torso.",
+  "Exhale and curl both dumbbells upward by bending the elbows until the weights reach shoulder level.",
+  "Pause briefly at the top and squeeze the biceps.",
+  "Inhale and slowly lower the dumbbells back to full arm extension.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep the upper arms still against the blaster",
+  "Curl up with control and lower slowly",
+  "Squeeze the biceps at the top"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weights",
+  "Letting the elbows drift away from the arm blaster",
+  "Dropping the weights quickly on the way down instead of lowering under control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the large muscle at the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis, a deep muscle under the biceps",
+   "the forearms"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "arm_blaster"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower tempo. Rest periods between sets lower the average calories per minute.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.471,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.311,
+   "per_minute": 5.83
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or distal biceps tear",
+   "Elbow tendinopathy or pain at the front of the elbow",
+   "Wrist or elbow pain that worsens under load, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can lower under control for the full tempo; do not swing the dumbbells up.",
+   "Keep the upper arms in the arm blaster and the wrists straight, not bent back.",
+   "Stop if you feel sharp elbow pain; mild muscle burn is expected.",
+   "Lower the weights slowly, since the lowering phase builds much of the strength."
+  ]
+ },
+ "progressions": [
+  "Add weight in small steps while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of each rep",
+  "Switch to a single-arm curl with the arm blaster"
+ ],
+ "regressions": [
+  "Use lighter dumbbells and focus on control",
+  "Shorten the range of motion slightly if full curls cause elbow discomfort",
+  "Perform the curl seated with the back supported"
+ ],
+ "alternatives": [
+  "Cable biceps curl",
+  "Hammer curl",
+  "Preacher curl",
+  "Incline dumbbell curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "isolation",
+  "arm blaster",
+  "dumbbell",
+  "arms",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

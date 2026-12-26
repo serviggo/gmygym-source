@@ -1,0 +1,186 @@
+{
+ "id": "0451",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_reverse_grip_curl_0451",
+ "name": "EZ barbell reverse grip curl",
+ "aliases": [
+  "Reverse grip EZ bar curl",
+  "Overhand EZ bar curl",
+  "EZ bar pronated curl"
+ ],
+ "summary": "A standing curl with an EZ bar held palms down, which trains the biceps and forearms with more emphasis on the forearm muscles than a standard curl.",
+ "description": "You hold an EZ bar with an overhand (palms down) grip and curl it toward your shoulders while keeping your upper arms still. The palms-down grip shifts some of the work toward the brachialis and the forearm muscles, so it is a useful addition to a standard arm routine. It suits lifters at most levels who want to build arm and grip strength, and it is usually done with a moderate weight and controlled reps.",
+ "instructions": [
+  "Stand upright with your feet about shoulder-width apart and hold the EZ bar with an overhand grip at about shoulder width.",
+  "Let the bar hang in front of your thighs with your arms straight and your palms facing down.",
+  "Pin your elbows close to your sides and keep your upper arms still for the whole set.",
+  "Curl the bar up by bending your elbows until it is near shoulder height, breathing out as you lift.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Lower the bar slowly back to the starting position, breathing in, without letting your arms fully swing down.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Turn the bar with your wrists, not your shoulders",
+  "Lower slowly for a count of about three",
+  "Squeeze at the top without leaning back"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the elbows drift forward so the shoulders take over",
+  "Using a load too heavy to control, which cuts the range of motion short",
+  "Rushing the lowering phase and losing tension in the biceps"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearm_extensors"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm",
+   "the brachialis under the biceps"
+  ],
+  "secondary": [
+   "the forearm muscles that bend the wrist back and the muscle along the outer forearm"
+  ],
+  "stabilizers": [
+   "the forearm muscles that grip and bend the wrist",
+   "the front of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the EZ bar and with faster, heavier sets. Rest periods between sets do not add much cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.44,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.342,
+   "per_minute": 6.04
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Elbow pain or lateral epicondylitis (tennis elbow)",
+   "Wrist pain or wrist injury",
+   "Recent biceps tendon injury or tear",
+   "Anyone with a history of elbow or wrist surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light load until the wrists and forearms are used to the overhand grip, since this grip puts more strain on the wrists and forearms than an underhand grip.",
+   "Keep the wrists straight and do not let them bend back during the curl.",
+   "Keep the elbows pinned to the sides and do not swing the torso to lift the bar.",
+   "Lower the bar slowly and under control.",
+   "Stop if you feel sharp pain at the elbow or wrist."
+  ]
+ },
+ "progressions": [
+  "Heavier EZ bar load over time",
+  "Reverse dumbbell curl",
+  "Reverse curl with a barbell",
+  "Slower lowering phase with a longer pause at the top"
+ ],
+ "regressions": [
+  "Lighter EZ bar or an empty bar",
+  "Reverse curl with a light dumbbell in each hand",
+  "Shorter range of motion while the wrists get used to the grip"
+ ],
+ "alternatives": [
+  "Hammer curl",
+  "Reverse barbell curl",
+  "Dumbbell hammer curl",
+  "Preacher curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "ez bar",
+  "reverse curl",
+  "overhand curl",
+  "biceps",
+  "forearms",
+  "brachialis",
+  "arm training"
+ ],
+ "source": "exercise-library"
+}

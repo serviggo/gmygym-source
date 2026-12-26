@@ -1,0 +1,181 @@
+{
+ "id": "0862",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_twist_up_down_0862",
+ "name": "Cable twist (up-down)",
+ "aliases": [
+  "Cable torso twist",
+  "Standing cable rotation"
+ ],
+ "summary": "A standing cable exercise where you rotate the torso against resistance to train the obliques and abs.",
+ "description": "You stand side-on or square to a cable machine, hold the handle at chest height, and rotate the upper body to one side and back, then repeat on the other side. The movement builds rotational strength and control through the trunk while the hips and legs stay steady. It suits anyone who already has good control in standing core work and wants to train rotation with load.",
+ "instructions": [
+  "Stand facing the cable machine with feet shoulder-width apart and knees slightly bent.",
+  "Hold the cable handle with both hands in front of your chest, arms slightly bent.",
+  "Brace your core and keep your hips and legs still.",
+  "Slowly rotate your torso to one side, moving only through a range you can control.",
+  "Pause briefly at the end of the rotation.",
+  "Return slowly to the start, then rotate to the opposite side.",
+  "Alternate sides for the set."
+ ],
+ "cues": [
+  "Rotate from the ribcage, not the arms.",
+  "Keep the hips facing forward.",
+  "Move slowly on the way back.",
+  "Keep the handle close to your chest."
+ ],
+ "common_mistakes": [
+  "Swinging the arms to create momentum.",
+  "Letting the hips or knees turn with the torso.",
+  "Using too much weight and losing control of the return.",
+  "Arching or rounding the lower back during the twist."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side belly muscles"
+  ],
+  "secondary": [
+   "abs",
+   "lower back"
+  ],
+  "stabilizers": [
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights or universal gym",
+  "rep_seconds": 2.8,
+  "basis": "per_rep",
+  "notes": "Counted per rotation to each side. Energy cost rises only modestly with cable load, so light to moderate weight is typical. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.346,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.298,
+   "per_minute": 6.39
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent or current low back pain or disc problems, ask a professional first",
+   "Recent spinal or abdominal surgery, ask a professional first",
+   "Shoulder injury that limits overhead or forward arm work"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Rotate from the torso and keep the hips and legs still. Do not swing the handle or jerk the weight.",
+   "Use a light weight until the movement is controlled on both sides.",
+   "Keep the arms slightly bent and the chest up. Do not let the lower back arch or round as you twist.",
+   "Stop if you feel sharp pain in the lower back or a pinch in the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight while keeping strict form",
+  "Slow the tempo, especially the pause at the end of each rotation",
+  "Perform the movement kneeling to reduce leg support",
+  "Use a high-to-low diagonal cable chop pattern"
+ ],
+ "regressions": [
+  "Use a lighter cable weight or a lighter handle grip",
+  "Perform the movement seated on a bench to limit hip motion",
+  "Shorten the range of rotation"
+ ],
+ "alternatives": [
+  "Cable woodchop",
+  "Russian twist",
+  "Pallof press",
+  "Landmine rotation"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "obliques",
+  "core",
+  "rotation",
+  "cable",
+  "abs",
+  "waist",
+  "twist"
+ ],
+ "source": "exercise-library"
+}

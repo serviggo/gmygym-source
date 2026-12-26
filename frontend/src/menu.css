@@ -1,0 +1,60 @@
+/* The dietitian's week and its recipes on screen (views/Nutrition.jsx), in afitapp's brand: a
+   hero in the brand colour, the week as day tabs, meals as cards with macro pills, a shopping list
+   to tick off. The same design as the printout (lib/recipe-print.js). */
+.menu .mn-hero{position:relative;overflow:hidden;margin:0 0 16px;padding:18px 18px 16px;border-radius:var(--r-card);color:#fff;
+  background:var(--acc);background:linear-gradient(135deg,var(--acc) 0%,#232A58 100%)}
+.menu .mn-hero::after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.07)}
+.mn-eyebrow{display:block;font-size:var(--fs-caption);font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.mn-hero h2{margin:4px 0 6px;font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.mn-hero p{margin:0 0 10px;font-size:var(--fs-subhead);line-height:1.4;opacity:.92}
+.mn-hero-pills{display:flex;flex-wrap:wrap;gap:6px}
+.mn-hero-pills span{padding:4px 10px;border-radius:12px;background:rgba(255,255,255,.16);font-size:var(--fs-caption);font-weight:650}
+.mn-hero .mn-pills{margin-top:4px}
+.mn-days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:0 0 12px}
+.mn-day{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 9px;border-radius:14px;background:var(--surface);color:var(--label-2);font-size:var(--fs-caption)}
+.mn-day b{font-size:17px;color:var(--label);font-variant-numeric:tabular-nums}
+.mn-day.today b{color:var(--acc-ink,var(--acc))}
+.mn-day.on{background:var(--acc);color:#fff}
+.mn-day.on b{color:#fff}
+.mn-day i{position:absolute;bottom:4px;width:5px;height:5px;border-radius:50%;background:var(--orange)}
+.mn-panel{margin:0 0 22px;padding:12px;border-radius:var(--r-card);background:var(--surface)}
+.mn-panel-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px}
+.mn-badge{display:inline-flex;align-items:center;gap:6px;min-width:0;padding:5px 10px;border-radius:12px;background:var(--surface-2);font-size:var(--fs-footnote);color:var(--label-2);font-weight:600}
+.mn-badge.train{color:var(--orange)}
+.mn-total{font-size:var(--fs-footnote);color:var(--label-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.mn-total b{font-size:17px;color:var(--label)}
+.mn-bar{margin:0 0 10px}
+.mn-meal{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:3px;width:100%;margin:6px 0 0;padding:11px 34px 11px 12px;border-radius:14px;background:var(--surface-2);text-align:start}
+.mn-meal:active{transform:scale(var(--press-scale-sm))}
+.mn-slot{font-size:var(--fs-caption);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--label-2)}
+.mn-name{font-size:var(--fs-callout);font-weight:650;color:var(--label)}
+.mn-chev{position:absolute;right:10px;top:50%;margin-top:-9px;color:var(--label-2)}
+.mn-pills{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.mn-pill{padding:2px 8px;border-radius:10px;font-size:11px;font-weight:650;font-variant-numeric:tabular-nums}
+.mn-pill.kcal{background:rgba(255,106,82,.16);color:#ff8a76}
+.mn-pill.p{background:rgba(84,104,255,.18);color:#8e9dff}
+.mn-pill.c{background:rgba(245,165,36,.16);color:#f5b54a}
+.mn-pill.f{background:rgba(31,181,122,.16);color:#3dd598}
+:root[data-theme="light"] .mn-pill.kcal{color:#d6402a}
+:root[data-theme="light"] .mn-pill.p{color:#2238d6}
+:root[data-theme="light"] .mn-pill.c{color:#9a6400}
+:root[data-theme="light"] .mn-pill.f{color:#12875a}
+.mn-hero .mn-pill{background:rgba(255,255,255,.16);color:#fff}
+.mn-empty{padding:12px;color:var(--label-2);font-size:var(--fs-footnote)}
+.mn-habits{margin:0;padding:6px 14px 6px 14px;list-style:none;counter-reset:h}
+.mn-habits li{counter-increment:h;position:relative;padding:8px 0 8px 32px;border-bottom:var(--hair) solid var(--sep-op)}
+.mn-habits li:last-child{border-bottom:0}
+.mn-habits li::before{content:counter(h);position:absolute;left:0;top:8px;width:22px;height:22px;border-radius:50%;background:var(--orange);color:#fff;font-size:12px;font-weight:800;text-align:center;line-height:22px}
+.mn-habits b{display:block;font-size:var(--fs-subhead)}
+.mn-habits span{display:block;font-size:var(--fs-footnote);color:var(--label-2);margin-top:1px}
+.mn-shop{display:flex;flex-direction:column}
+.mn-shop-i{display:flex;align-items:center;gap:10px;width:100%;padding:10px 14px;text-align:start;border-bottom:var(--hair) solid var(--sep-op)}
+.mn-shop-i:last-child{border-bottom:0}
+.mn-box{display:inline-flex;align-items:center;justify-content:center;flex:none;width:20px;height:20px;border-radius:6px;border:1.5px solid var(--label-2);font-size:13px;--icon-stroke:2.6}
+.mn-shop-i.got .mn-box{background:var(--green);border-color:var(--green);color:#fff}
+.mn-shop-n{flex:1;min-width:0;color:var(--label)}
+.mn-shop-i.got .mn-shop-n{color:var(--label-2);text-decoration:line-through}
+.mn-q{color:var(--label-2);font-size:var(--fs-footnote);font-variant-numeric:tabular-nums}
+.mn-steps{margin:0;padding:8px 14px;list-style:none;counter-reset:s}
+.mn-steps li{counter-increment:s;position:relative;padding:8px 0 8px 34px;line-height:1.45}
+.mn-steps li::before{content:counter(s);position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#fff;font-size:12px;font-weight:800;text-align:center;line-height:24px}

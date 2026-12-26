@@ -1,0 +1,15 @@
+**/node_modules
+frontend/dist
+media
+data
+.env
+.git
+*.log
+data-db
+data-s3
+
+data-dev
+data-dev-db
+.env.dev
+backups
+site-dev

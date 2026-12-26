@@ -1,0 +1,185 @@
+{
+ "id": "2799",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_sitted_alternate_leg_raise_2799",
+ "name": "Barbell seated alternate leg raise",
+ "aliases": [
+  "Seated alternate leg raise with barbell",
+  "Barbell seated leg raise"
+ ],
+ "summary": "A seated core exercise where you alternate lifting straight legs while holding a barbell across the thighs, training the hip flexors and abs.",
+ "description": "You sit on a bench holding a barbell across your thighs for light resistance, then lift one straight leg at a time while the other stays on the floor. The movement mainly trains the hip flexors and the front abdominal wall, and it suits lifters who want a controlled lower-body and core exercise. Keep the load light and the back upright so the work stays in the hips and abs.",
+ "instructions": [
+  "Sit on the front edge of a bench with your back tall and feet flat on the floor.",
+  "Rest a barbell across your thighs and hold it with both hands.",
+  "Keep both legs straight and lift one leg until it is as high as you can control.",
+  "Lower that leg back down slowly until the heel nearly touches the floor.",
+  "Lift the other leg in the same way.",
+  "Keep alternating legs for the set and then place the barbell down."
+ ],
+ "cues": [
+  "Keep your back tall and avoid rocking backward",
+  "Lift with the hip, keeping the leg straight",
+  "Lower slowly and under control",
+  "Brace the abs before each lift"
+ ],
+ "common_mistakes": [
+  "Leaning back to swing the leg up",
+  "Bending the knee too much to gain height",
+  "Using a heavy barbell that causes the torso to shake",
+  "Holding breath instead of bracing steadily"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "secondary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "erectors",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "hip flexors that lift the thigh",
+   "deep hip muscle that lifts the thigh"
+  ],
+  "secondary": [
+   "front abdominal muscles",
+   "straight stomach muscle"
+  ],
+  "stabilizers": [
+   "lower back muscles that keep the spine upright",
+   "side abdominal muscles that keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics, moderate effort, abdominal exercises (e.g., crunches, sit-ups)",
+  "rep_seconds": 5.7,
+  "basis": "per_rep",
+  "notes": "Bodyweight load is the legs only. Holding a heavier barbell across the thighs raises the effort, so the MET rises toward the high end. Rest between sets adds no cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.046,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.372,
+   "per_minute": 3.91
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems",
+   "Hip flexor strain or hip pain",
+   "Recent abdominal or groin surgery, or an abdominal hernia",
+   "Anyone who cannot sit upright on a bench without pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back pressed against the bench and the trunk still. Do not rock or swing the torso to lift the legs.",
+   "Use a light barbell or no load at first. The barbell should rest secure across the thighs and be lowered with control.",
+   "Keep the legs straight only as far as comfortable. Stop if the lower back arches or pulls.",
+   "Place the bench on a stable, level floor and keep the barbell away from the knees and feet."
+  ]
+ },
+ "progressions": [
+  "Add a heavier plate to the barbell while keeping strict form",
+  "Hanging leg raise from a pull up bar",
+  "Lying leg raise with straight legs on a bench"
+ ],
+ "regressions": [
+  "Seated alternate knee tuck without load",
+  "Seated alternate marching with hands gripping the bench"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Captains chair leg raise",
+  "Lying leg raise",
+  "Cable crunch"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "hip flexors",
+  "seated",
+  "barbell",
+  "core",
+  "lower abs",
+  "leg raise",
+  "bench"
+ ],
+ "source": "exercise-library"
+}

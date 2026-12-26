@@ -1,0 +1,180 @@
+{
+ "id": "1735",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_single_extension_1735",
+ "name": "Dumbbell lying single extension",
+ "aliases": [
+  "Single-arm lying triceps extension",
+  "One-arm skull crusher with dumbbell",
+  "Dumbbell lying triceps extension"
+ ],
+ "summary": "A single-arm lying triceps extension done with one dumbbell, isolating one triceps at a time.",
+ "description": "Lie on a bench and extend one arm straight above your chest while holding a dumbbell. Bend only at the elbow to lower the weight toward your forehead, then straighten the arm back up. Working one side at a time helps you spot strength gaps between arms and keeps the load controlled, which suits lifters building triceps size and elbow strength.",
+ "instructions": [
+  "Lie flat on a bench holding a dumbbell in one hand with that arm fully extended above your chest.",
+  "Keep your upper arm still and bend only at the elbow to lower the dumbbell toward your forehead.",
+  "Pause briefly when the dumbbell is near your forehead without letting the elbow flare out.",
+  "Straighten the elbow to return the dumbbell to the starting position above your chest.",
+  "Complete the set on this arm, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep the upper arm still and move only the forearm",
+  "Lower slowly and control the weight",
+  "Keep the elbow pointing toward the ceiling"
+ ],
+ "common_mistakes": [
+  "Letting the upper arm drift back or flare out",
+  "Dropping the weight too fast",
+  "Lowering the dumbbell too far and stressing the elbow"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "Shoulders"
+  ],
+  "stabilizers": [
+   "Forearms"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbell, barbell, bar bell)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "One arm at a time, so each side counts separately. A heavier dumbbell changes the effort more than the energy cost. Rest periods do not add to the count.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.413,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.271,
+   "per_minute": 4.51
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain or recent elbow injury or surgery",
+   "Shoulder impingement or rotator cuff problems",
+   "Anyone with a history of elbow or wrist instability, who should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Lower the dumbbell only to forehead level, not behind the head, to protect the elbows.",
+   "Keep the upper arm still and move only at the elbow.",
+   "Hold the dumbbell over your chest, not over your face, and never let it drop onto your head.",
+   "Use a light weight first and build up slowly.",
+   "Keep the wrist straight and the grip firm.",
+   "Stop if you feel sharp elbow pain."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same controlled tempo",
+  "Slower lowering phase, such as 4 to 5 seconds",
+  "Lying extension with an EZ bar for both arms at once",
+  "Incline bench variation for a deeper stretch"
+ ],
+ "regressions": [
+  "Lighter dumbbell",
+  "Cable overhead triceps extension",
+  "Seated dumbbell overhead triceps extension with support under the back",
+  "Resistance band triceps extension"
+ ],
+ "alternatives": [
+  "Lying triceps extension with an EZ bar",
+  "Dumbbell overhead triceps extension",
+  "Cable triceps pushdown",
+  "Close grip bench press",
+  "Triceps dip on dip bars"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "single arm",
+  "dumbbell",
+  "elbow extension",
+  "arm training",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

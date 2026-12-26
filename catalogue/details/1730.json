@@ -1,0 +1,187 @@
+{
+ "id": "1730",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_bent_over_alternate_kickback_1730",
+ "name": "Dumbbell seated bent over alternate kickback",
+ "aliases": [
+  "Seated bent over alternating triceps kickback",
+  "Seated one arm dumbbell kickback",
+  "Bench triceps kickback"
+ ],
+ "summary": "A seated, bent over elbow extension done one arm at a time with a dumbbell, which trains the triceps.",
+ "description": "You sit on a bench, hinge forward with a dumbbell in each hand, and straighten one elbow to push the weight back behind you while the upper arm stays close to the body. The movement isolates the triceps and finishes with a brief squeeze at full extension. It suits lifters who want extra triceps volume with light to moderate loads and controlled reps.",
+ "instructions": [
+  "Sit on the edge of a flat bench with a dumbbell in each hand and your palms facing in.",
+  "Hinge forward at the hips until your torso is roughly parallel to the floor, keeping your back flat.",
+  "Bring your upper arms up so they sit beside your torso, with elbows bent around 90 degrees.",
+  "Straighten one elbow to extend the dumbbell back until the arm is fully straight, keeping the upper arm still.",
+  "Pause briefly at the top and squeeze the triceps.",
+  "Lower the dumbbell slowly back to the starting bend.",
+  "Repeat on the other arm and alternate for the set."
+ ],
+ "cues": [
+  "Keep your upper arm still and let only the forearm move",
+  "Squeeze the triceps at the top for a moment",
+  "Keep your back flat and your chest up",
+  "Lower slowly, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arm or using the torso to move the weight",
+  "Letting the back round or the hips drop",
+  "Lifting weights too heavy and losing control of the lockout",
+  "Rushing the lowering phase instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the rear part of the shoulder"
+  ],
+  "stabilizers": [
+   "the muscles along the lower spine"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort (free weight, hand weight)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Counted per rep with each arm. Load is light, so energy cost depends mostly on rep count and rest. Heavier dumbbells and shorter rest raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.253,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.307,
+   "per_minute": 4.6
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Existing lower back pain or disc problems, unless cleared by a professional",
+   "Shoulder or elbow injury, unless cleared by a professional",
+   "Recent elbow or wrist surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the torso still. Do not swing the weight or rock the body to lift it.",
+   "Use a light dumbbell and build up slowly.",
+   "Keep the upper arm close to the body and move only the forearm.",
+   "Do not lock the elbow hard at the top. Keep a slight bend and squeeze the triceps.",
+   "Control the weight on the way back. Do not let it drop."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Lengthen the pause at the top of each rep",
+  "Do both arms together instead of alternating",
+  "Switch to a cable triceps kickback",
+  "Add a slow lowering phase of 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or no weight",
+  "Support the free hand and chest on the bench or an incline bench",
+  "Do the exercise standing with a slight hinge at the hips",
+  "Reduce the range of motion while keeping the elbow close to the body"
+ ],
+ "alternatives": [
+  "Cable triceps pushdown",
+  "Overhead dumbbell triceps extension",
+  "Dip bar triceps dip",
+  "Close grip push-up",
+  "Lying triceps extension with a dumbbell"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "kickback",
+  "dumbbell",
+  "isolation",
+  "arms",
+  "upper arms",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

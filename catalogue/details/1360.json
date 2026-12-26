@@ -1,0 +1,197 @@
+{
+ "id": "1360",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_one_arm_row_1360",
+ "name": "Smith one arm row",
+ "aliases": [
+  "Smith machine single arm row",
+  "One arm smith row",
+  "Single arm smith machine row"
+ ],
+ "summary": "A single-arm row performed on a smith machine that trains the upper back and lats one side at a time along a guided bar path.",
+ "description": "Set the smith bar at about waist height, hinge forward with a flat back, and pull the bar toward your hip while keeping the elbow close to the body. Because the bar moves on a fixed track, the exercise is easy to control and suits lifters building back strength or working each side separately. It is a good choice for those who want a stable pulling option without free-weight balance demands.",
+ "instructions": [
+  "Set the smith machine bar to about waist height and load it with a weight you can control.",
+  "Stand facing the bar with feet shoulder-width apart and knees slightly bent.",
+  "Hinge forward at the hips with a flat back until your torso is near parallel to the floor.",
+  "Grip the bar with one hand, palm facing down, and let the arm hang straight.",
+  "Pull the bar toward your waist, keeping the elbow close to your body and squeezing the shoulder blade back.",
+  "Pause briefly at the top, then lower the bar slowly until the arm is fully extended.",
+  "Complete the set on one side, then switch to the other arm."
+ ],
+ "cues": [
+  "Pull the elbow back, not out to the side",
+  "Lead with the shoulder blade",
+  "Keep the torso still and braced",
+  "Lower slowly for a full stretch"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to lift the weight",
+  "Turning the torso to swing the bar up",
+  "Shrugging the shoulder toward the ear",
+  "Using a load too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "erectors",
+   "forearms",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Wide back muscles (lats)",
+   "Muscles between the shoulder blades (rhomboids)",
+   "Middle upper back (mid traps)"
+  ],
+  "secondary": [
+   "Front upper arm (biceps)",
+   "Back of the shoulder (rear delts)"
+  ],
+  "stabilizers": [
+   "Lower back muscles (erectors)",
+   "Forearms",
+   "Abdominals"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight, moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with a heavier load and a slower tempo. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.3,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.353,
+   "per_minute": 6.22
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current or recent lower back injury, unless cleared by a professional",
+   "Shoulder pain or impingement when pulling overhead or across the body, until checked by a professional",
+   "Recent elbow or wrist injury affecting grip or pulling"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the trunk still. Do not twist or swing the torso to move a heavier load.",
+   "Set the bar height so the arm can reach it with a straight, relaxed start position.",
+   "Pull to the waist with the elbow tucked, not out wide.",
+   "Lower under control. Do not let the weight drop to the stack.",
+   "Use a load you can control through the full range before increasing it.",
+   "Keep the free hand on the knee or a bench for support, and check the bar path is clear before starting."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping strict form",
+  "Add a longer pause at the top of each rep",
+  "Slow the lowering phase to three or four seconds",
+  "Move to a single arm row with a dumbbell and a greater range of motion"
+ ],
+ "regressions": [
+  "Reduce the load and focus on controlled reps",
+  "Use a cable single arm row with a lighter stack",
+  "Perform the row with the free hand supported on a bench"
+ ],
+ "alternatives": [
+  "dumbbell one arm row",
+  "cable single arm row",
+  "seated row",
+  "chest supported row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "one arm",
+  "row",
+  "smith machine",
+  "strength",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,195 @@
+{
+ "id": "2327",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_reverse_grip_row_female_2327",
+ "name": "Dumbbell reverse grip row (female)",
+ "aliases": [
+  "Bent over reverse grip dumbbell row",
+  "Underhand dumbbell row",
+  "Supinated dumbbell row"
+ ],
+ "summary": "A bent-over row with dumbbells held palms forward that pulls the weight toward the body to train the upper back and biceps.",
+ "description": "You hinge forward at the hips and pull two dumbbells up toward your torso while holding them with an underhand grip. The reverse grip brings the biceps in more than a standard overhand row. It suits anyone building upper back strength and posture, and it can be scaled with lighter weight.",
+ "instructions": [
+  "Stand with your feet hip-width apart, a dumbbell in each hand, and your knees slightly bent.",
+  "Hinge forward at the hips until your torso is roughly parallel to the floor, keeping your back flat and core braced.",
+  "Let the dumbbells hang straight down with your palms facing forward and your elbows slightly bent.",
+  "Pull the dumbbells up toward your lower ribs, keeping your elbows close to your body.",
+  "Squeeze your shoulder blades together at the top and pause briefly.",
+  "Lower the dumbbells slowly back to full arm extension.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your chest proud and your back flat",
+  "Lead with the elbows, not the hands",
+  "Squeeze the shoulder blades at the top",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back under load",
+  "Standing too upright so the torso is not hinged",
+  "Swinging the torso to lift the weight",
+  "Letting the elbows flare wide away from the body"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "biceps"
+  ],
+  "secondary": [
+   "rear_delts",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Wide back muscles",
+   "Muscles between the shoulder blades",
+   "Mid upper back muscles",
+   "Biceps at the front of the upper arm"
+  ],
+  "secondary": [
+   "Muscles at the back of the shoulders",
+   "Muscles that bend the wrist and grip"
+  ],
+  "stabilizers": [
+   "Muscles along the spine",
+   "Deep abdominal and trunk muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weight, body building, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest between sets change the cost. Heavier dumbbells and slower lowering raise it. Calories rise with weight lifted and reps completed.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.392,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.339,
+   "per_minute": 5.97
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain or disc problems: ask a professional first",
+   "Recent bicep or elbow injury: check with a clinician before loading the arms",
+   "Shoulder impingement or rotator cuff injury: use a lighter load or a supported variation"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the back flat throughout. Do not round the lower back to lift heavier.",
+   "Hinge from the hips, keep the knees soft, and hold the torso steady rather than swinging the weights up.",
+   "Squeeze the shoulder blades together at the top, then lower under control instead of letting the weights drop.",
+   "Use a load you can control for the full range. Start light to learn the position."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Pause for 2 seconds at the top of each rep",
+  "Single-arm dumbbell row with a hand on a bench for support",
+  "Chest-supported row on an incline bench to remove low back load"
+ ],
+ "regressions": [
+  "Chest-supported dumbbell row with the torso resting on a bench",
+  "Lighter dumbbells with a shorter range of motion",
+  "Band row anchored at a fixed point",
+  "Bodyweight row under a sturdy table or low bar"
+ ],
+ "alternatives": [
+  "Dumbbell row with an overhand grip",
+  "Single-arm dumbbell row",
+  "Seated cable row",
+  "Inverted row",
+  "Chest-supported dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "reverse grip",
+  "biceps",
+  "dumbbell",
+  "pulling",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

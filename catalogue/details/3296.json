@@ -1,0 +1,187 @@
+{
+ "id": "3296",
+ "schema": "afitapp.movement/1",
+ "slug": "front_lever_3296",
+ "name": "Front lever",
+ "aliases": [
+  "front lever hold"
+ ],
+ "summary": "A straight-body hanging hold held horizontal to the ground that trains the abs, lats and shoulders isometrically.",
+ "description": "From a hang on a pull-up bar, the body is held straight and level with the ground, with the arms straight and the core braced. It builds strong pulling and anterior core strength and is a demanding gymnastics skill. It suits people with solid pull-up and hanging strength who progress slowly through tuck and advanced tuck holds, and it is not a starting exercise.",
+ "instructions": [
+  "Hang from a pull-up bar with an overhand grip, hands shoulder-width apart, and arms straight.",
+  "Pull the shoulder blades down and back and brace the core.",
+  "Lift the legs into a tuck with the knees toward the chest, keeping the arms straight.",
+  "Extend the hips and knees to straighten the body until it is level with the ground.",
+  "Hold the horizontal position for the set time while breathing steadily.",
+  "Lower slowly back to the hang by reversing the movement."
+ ],
+ "cues": [
+  "Shoulders down and away from the ears",
+  "Keep the arms locked straight",
+  "Squeeze the glutes and legs straight",
+  "Keep the body level with the bar"
+ ],
+ "common_mistakes": [
+  "Bending the arms to lift the body",
+  "Arching the lower back",
+  "Hips sagging below the body line",
+  "Holding the breath during the hold",
+  "Attempting the full lever before tuck holds are controlled, risking shoulder or elbow strain"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "abs"
+  ],
+  "secondary": [
+   "shoulders",
+   "rectus_abdominis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "rhomboids",
+   "lower_traps",
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back muscles that pull the arms down and in (lats)",
+   "Abdominal muscles that hold the body straight (abs)"
+  ],
+  "secondary": [
+   "Shoulder muscles",
+   "Front abdominal muscles",
+   "Forearm muscles that grip the bar"
+  ],
+  "stabilizers": [
+   "Muscles between the shoulder blades",
+   "Lower upper-back muscles that steady the shoulder blades",
+   "Rotator cuff muscles that hold the shoulder joint",
+   "Forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "core",
+  "shoulders",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 4.4,
+  "basis": "per_minute",
+  "notes": "Counted by time held. Cost rises with a straighter body and longer holds, and falls with a tuck or advanced tuck position. Body weight is the load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.719
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 15,
+  "rest_seconds": 120,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injuries or tendon problems",
+   "Lower back pain or disc problems",
+   "Anyone without solid pull-up and hanging core strength",
+   "Beginners should build tuck and advanced tuck holds first and ask a qualified coach before attempting straight-body holds"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build strength in tuck and advanced tuck holds before attempting a straight body.",
+   "Keep the arms straight and the shoulders depressed; do not let the shoulders shrug toward the ears.",
+   "Do not swing or kick the legs up; lift with the abs and lats under control.",
+   "Stop at once for sharp pain in the shoulders, elbows, wrists or lower back.",
+   "Keep the lower back from arching; a slight posterior tilt keeps the hold safer.",
+   "Breathe steadily during the hold and do not hold your breath.",
+   "Lower the legs slowly and under control rather than dropping them."
+  ]
+ },
+ "progressions": [
+  "Straight-leg front lever hold with a longer time under tension",
+  "Single-leg front lever",
+  "Front lever pull-up or front lever raise from a hang"
+ ],
+ "regressions": [
+  "Tuck front lever hold",
+  "Advanced tuck front lever hold",
+  "Hanging knee raise with a controlled pause",
+  "Front lever hold with the bar at a lower height using a band for support"
+ ],
+ "alternatives": [
+  "Hanging leg raise",
+  "Hanging knee raise",
+  "Hollow body hold",
+  "Ab wheel rollout from the knees"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "front lever",
+  "gymnastics",
+  "bodyweight",
+  "isometric",
+  "core",
+  "lats",
+  "advanced",
+  "pull-up bar",
+  "hold"
+ ],
+ "source": "exercise-library"
+}

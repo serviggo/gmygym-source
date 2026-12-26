@@ -1,0 +1,178 @@
+{
+ "id": "0407",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_side_bend_0407",
+ "name": "Dumbbell side bend",
+ "aliases": [
+  "Standing dumbbell side bend",
+  "Dumbbell lateral bend",
+  "One-arm dumbbell side bend"
+ ],
+ "summary": "A standing one-arm bend sideways with a dumbbell that trains the obliques and the side of the trunk.",
+ "description": "You stand tall holding a dumbbell in one hand and bend your trunk sideways, lowering the weight along your leg and then returning upright. The exercise targets the oblique muscles on the side of your waist and builds control of side-to-side trunk movement. It suits people who want to add direct side-core work to a training plan, and the load should stay light enough that the bend stays controlled.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in one hand, letting it hang by your side.",
+  "Brace your core and keep your chest facing forward with your back straight.",
+  "Slowly bend sideways at the waist, away from the dumbbell, lowering the weight only as far as you can control.",
+  "Pause briefly at the bottom without letting your hips shift.",
+  "Slowly return to the upright starting position using your side muscles.",
+  "Complete the set on this side, then switch the dumbbell to the other hand and repeat."
+ ],
+ "cues": [
+  "Move only through the waist, keeping hips level",
+  "Lower slowly, then pull back up with the side of your waist",
+  "Keep your shoulders stacked over your hips",
+  "Breathe out as you come up"
+ ],
+ "common_mistakes": [
+  "Leaning forward or backward instead of straight sideways",
+  "Swinging the weight to create momentum",
+  "Shifting the hips out to the side to get extra range",
+  "Using a dumbbell that is too heavy to control the bend"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "quadratus_lumborum"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side belly muscles (obliques)"
+  ],
+  "secondary": [
+   "the front abdominal muscles",
+   "the deep muscle at the lower back side (quadratus lumborum)"
+  ],
+  "stabilizers": [
+   "the muscles along the spine (lower back)",
+   "the hip muscle on the side of the hip (gluteus medius)"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), light or moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "A light dumbbell adds little cost. Heavier loads and slower, controlled reps raise the cost somewhat.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.069,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.253,
+   "per_minute": 3.8
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent or current back pain or back injury, ask a professional first",
+   "Recent back surgery or spinal condition, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Bend straight to the side. Do not twist or lean forward or backward.",
+   "Use a light weight. Heavy loads strain the lower back and obliques.",
+   "Move slowly and avoid bouncing at the bottom of the bend.",
+   "Stop if you feel sharp pain in the lower back."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell",
+  "Longer pause at the bottom of each rep",
+  "Standing cable side bend with a slow tempo"
+ ],
+ "regressions": [
+  "Bodyweight side bend with no weight",
+  "Shorter range of motion",
+  "Side bend while seated on a bench"
+ ],
+ "alternatives": [
+  "Standing cable side bend",
+  "Suitcase carry",
+  "Farmer carry",
+  "Side plank"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "core",
+  "side abs",
+  "dumbbell",
+  "beginner",
+  "isolation",
+  "waist"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,179 @@
+{
+ "id": "0656",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_on_stability_ball_0656",
+ "name": "Push-up (on stability ball)",
+ "aliases": [
+  "Stability ball push-up",
+  "Swiss ball push-up",
+  "Ball push-up"
+ ],
+ "summary": "A push-up performed with the hands resting on a stability ball, which trains the chest and arms while asking the core and shoulders to keep the body steady.",
+ "description": "You support your body with your hands on a stability ball and your toes on the floor, then lower and press back up. The ball's unstable surface adds a demand for control that a standard push-up does not have, so it works the chest and triceps along with the core and shoulder stabilizers. It suits people who already manage regular push-ups with good form and want a more challenging variation. Beginners should start on the floor first.",
+ "instructions": [
+  "Place the stability ball on the floor and kneel or stand with your hands on top of it, shoulder-width apart.",
+  "Walk your feet back until your body forms a straight line from head to heels, with your toes on the floor.",
+  "Brace your core and keep your hips level.",
+  "Bend your elbows and lower your chest toward the ball while keeping your body straight.",
+  "Pause briefly when your chest is close to the ball without letting your hips sag.",
+  "Press through your palms to straighten your arms and return to the start position.",
+  "Repeat for the set, keeping the ball still throughout."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Brace your core before you lower",
+  "Keep your hands centered and steady on the ball",
+  "Lower with control rather than dropping onto the ball"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Flaring the elbows out wide",
+  "Rolling the ball forward or sideways instead of holding it steady",
+  "Bouncing off the ball at the bottom of the movement",
+  "Shortening the range of motion"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side waist muscles",
+   "shoulder rotator cuff",
+   "muscles along the side of the ribs"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, push-ups, pull-ups, sit-ups",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight load. Hands on an unstable ball add stabilising effort, so effort sits in the upper-moderate range. Slower tempo or pauses raise the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.523
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury",
+   "Unable to hold a straight plank position",
+   "Pregnancy in later stages without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Place the ball on a non-slip floor and keep it still; stop if it rolls or shifts.",
+   "Keep hands shoulder-width apart and directly under the shoulders to protect the wrists and shoulders.",
+   "Keep the body in a straight line and do not let the hips sag or pike.",
+   "Start with a larger ball or a shallow range of motion until balance is reliable."
+  ]
+ },
+ "progressions": [
+  "Feet raised on a bench while keeping hands on the ball",
+  "Weighted vest",
+  "Slower tempo with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Hands on the ball with knees on the floor",
+  "Incline push-up with hands on a bench",
+  "Push-up with hands on the floor"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Incline push-up",
+  "Dumbbell bench press",
+  "Chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "push-up",
+  "bodyweight",
+  "core stability",
+  "unstable surface",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

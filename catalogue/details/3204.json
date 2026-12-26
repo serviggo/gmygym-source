@@ -1,0 +1,162 @@
+{
+ "id": "3204",
+ "schema": "afitapp.movement/1",
+ "slug": "arms_overhead_full_sit_up_male_3204",
+ "name": "Arms overhead full sit-up (male)",
+ "aliases": [
+  "Overhead arms sit-up",
+  "Long-lever sit-up"
+ ],
+ "summary": "A full sit-up done with the arms held overhead, which trains the abs and hip flexors through a longer lever.",
+ "description": "You lie on your back and curl the whole torso up off the floor while your arms stay stretched overhead. Holding the arms out lengthens the lever, so the abs have to work harder than in a standard sit-up. It suits people who already manage regular sit-ups with control and want a harder bodyweight core exercise.",
+ "instructions": [
+  "Lie flat on your back on a mat with your knees bent and feet flat on the floor.",
+  "Stretch both arms straight overhead, keeping them close to your ears.",
+  "Brace your abs and slowly curl your upper body forward until your torso is upright.",
+  "Pause briefly at the top with your abs still tight.",
+  "Lower your upper body slowly back to the floor with control and repeat."
+ ],
+ "cues": [
+  "Keep the arms long and close to the ears throughout",
+  "Lead the movement with the chest, not the head",
+  "Lower slowly, taking about as long as the lift",
+  "Keep the feet flat and the knees bent"
+ ],
+ "common_mistakes": [
+  "Yanking up with the arms or neck instead of using the abs",
+  "Letting the feet lift off the floor",
+  "Dropping the lower back down too fast without control",
+  "Pulling on the neck or head with the hands"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "lower_back"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "Abdominal muscles"
+  ],
+  "secondary": [
+   "Hip flexors",
+   "Lower back muscles"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort to vigorous effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Arms held overhead lengthen the lever and raise the effort compared with a standard sit-up. Faster, momentum-driven reps push the MET toward the high end.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.449
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck",
+   "hips"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or disc problems, ask a professional first",
+   "Neck problems, ask a professional first",
+   "Recent abdominal surgery or abdominal hernia, ask a doctor first",
+   "Pregnancy, check with a doctor before doing abdominal work"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the arms straight and overhead only as far as you can control. Let the arms drop if the lower back starts to arch or strain.",
+   "Do not pull on the neck or head to get up. Let the abs do the lifting.",
+   "Lower under control. Dropping back quickly loads the lower back.",
+   "Stop if you feel sharp pain in the back or neck."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate or dumbbell overhead during the sit-up",
+  "Perform the sit-up on a decline bench",
+  "Add a pause with the arms overhead at the top of each rep"
+ ],
+ "regressions": [
+  "Perform the sit-up with the arms crossed on the chest",
+  "Perform a crunch with the shoulders lifted off the floor",
+  "Keep the arms reaching forward instead of overhead"
+ ],
+ "alternatives": [
+  "crunch",
+  "cable crunch",
+  "hanging knee raise",
+  "bicycle crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "sit-up",
+  "core",
+  "hip flexors",
+  "bodyweight",
+  "calisthenics",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

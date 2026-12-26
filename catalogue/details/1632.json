@@ -1,0 +1,177 @@
+{
+ "id": "1632",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_drag_curl_1632",
+ "name": "Cable drag curl",
+ "aliases": [
+  "Cable bicep curl",
+  "Drag curl"
+ ],
+ "summary": "A cable curl where the handle is drawn up close to the body, which trains the biceps with the elbows pulled back.",
+ "description": "This is a standing cable curl in which the handle is drawn up along the front of the body instead of away from it. Keeping the upper arms still and the elbows back shifts the work onto the biceps and keeps tension on the muscle through the whole range. It suits anyone building arm size and strength who wants steady, controlled tension from a cable.",
+ "instructions": [
+  "Stand facing a cable machine with your feet shoulder-width apart and set the cable at a low position.",
+  "Grasp the attachment with an underhand grip, palms facing up, and let your arms fully extend.",
+  "Keep your upper arms still and exhale as you curl the attachment up towards your shoulders.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and lower the attachment slowly until your arms are fully extended.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your elbows pinned near your sides",
+  "Squeeze the biceps at the top",
+  "Lower slowly, resisting the cable on the way down",
+  "Keep your torso still and do not lean back"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the upper arms drift forward or up",
+  "Stopping short of full extension at the bottom",
+  "Lowering the weight too fast"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "forearm muscles"
+  ],
+  "stabilizers": [
+   "core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (dumbbell, barbell)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cable load sets the cost. Heavier loads and slower lowering raise it. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.38,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.347,
+   "per_minute": 6.13
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or rupture",
+   "Elbow tendinopathy or pain on curling, until cleared by a physiotherapist or doctor",
+   "Recent elbow or wrist surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still and do not swing the body to move the load.",
+   "Use a load you can control on the way down, and never let the stack crash.",
+   "Keep wrists straight and avoid bending them back at the top.",
+   "Stand clear of the cable path and check the attachment is locked before each set."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Use a single-arm version to correct side imbalances",
+  "Add a longer hold at the top of each rep"
+ ],
+ "regressions": [
+  "Lower the cable load and focus on a full range of motion",
+  "Perform the curl seated on a bench to limit body movement",
+  "Use a resistance band anchored low as a lighter substitute"
+ ],
+ "alternatives": [
+  "dumbbell curl",
+  "hammer curl",
+  "preacher curl",
+  "resistance band curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "cable",
+  "isolation",
+  "curl",
+  "upper arms",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

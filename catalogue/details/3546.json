@@ -1,0 +1,194 @@
+{
+ "id": "3546",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_alternate_shoulder_3546",
+ "name": "Dumbbell seated alternate shoulder",
+ "aliases": [
+  "Seated alternating dumbbell shoulder press",
+  "Seated alternating dumbbell overhead press"
+ ],
+ "summary": "A seated overhead press with one dumbbell in each hand, where the arms take turns pressing, that trains the shoulders and triceps.",
+ "description": "You sit on a bench and press one dumbbell overhead while the other stays at shoulder height, then swap sides on each rep. It builds shoulder strength and size and adds triceps work. Because each arm works alone, it suits people who want to correct side-to-side imbalances, and it is a good step toward heavier two-arm pressing.",
+ "instructions": [
+  "Sit on a bench with your back straight and feet flat on the floor.",
+  "Hold a dumbbell in each hand with palms facing in and raise both to shoulder height.",
+  "Press the right dumbbell straight up overhead while the left stays at shoulder height.",
+  "Lower the right dumbbell back to shoulder height.",
+  "Press the left dumbbell straight up overhead while the right stays at shoulder height.",
+  "Lower the left dumbbell back to shoulder height.",
+  "Repeat, alternating arms, for the set."
+ ],
+ "cues": [
+  "Keep your back tall and ribs down",
+  "Press the dumbbell up in a straight line over your shoulder",
+  "Pause briefly when the dumbbells are at shoulder height",
+  "Move with control, not momentum"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to lift the weight",
+  "Letting the elbow drift out wide or behind the shoulder line",
+  "Locking out hard at the top with a jerky motion",
+  "Using a weight too heavy to keep the pressing arm steady"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles",
+   "side shoulder muscles"
+  ],
+  "secondary": [
+   "triceps at the back of the upper arm",
+   "upper trapezius at the top of the shoulders"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles around the shoulder joint",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), light or moderate effort to vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Alternating arms means each rep is one arm pressing. Heavier dumbbells and slower lowering raise the energy cost. Rest periods between sets lower the average MET over a session.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.449,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.395,
+   "per_minute": 5.93
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or neck injury",
+   "Shoulder impingement or pain when pressing overhead",
+   "Uncontrolled high blood pressure",
+   "Anyone who has had recent shoulder surgery should ask a physiotherapist or doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Sit on a bench with a back support and keep your back flat against it; do not arch your lower back to push the weight up.",
+   "Brace your core and keep feet flat on the floor.",
+   "Choose a weight you can control on the way down, and do not swing the dumbbells.",
+   "Stop the press just short of a locked elbow and keep wrists straight over the elbows.",
+   "Stop if you feel sharp pain in the shoulder."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same seated alternating press",
+  "Standing alternating dumbbell press, which adds core and leg work to balance the load",
+  "Standing alternating press with a slower lowering phase, such as a 3-second lower",
+  "Seated dumbbell press with both arms pressing together"
+ ],
+ "regressions": [
+  "Lighter dumbbells with the same seated alternating press",
+  "Seated press with a neutral grip (palms facing each other) to ease the shoulders",
+  "Seated alternating press with a shorter range of motion, stopping below full lockout",
+  "Seated landmine press or a resistance band press for a lighter, more controlled load"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press with both arms together",
+  "Dumbbell Arnold press",
+  "Standing dumbbell shoulder press",
+  "Seated barbell overhead press",
+  "Machine shoulder press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "triceps",
+  "dumbbell",
+  "seated",
+  "alternating",
+  "press",
+  "overhead press",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

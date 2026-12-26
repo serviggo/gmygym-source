@@ -1,0 +1,181 @@
+{
+ "id": "2189",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbells_seated_triceps_extension_2189",
+ "name": "Dumbbells seated triceps extension",
+ "aliases": [
+  "Seated overhead triceps extension",
+  "Seated dumbbell overhead extension",
+  "Seated two-hand triceps extension"
+ ],
+ "summary": "A seated overhead elbow extension using one dumbbell held in both hands, which trains the back of the upper arms.",
+ "description": "You sit upright and hold one dumbbell overhead with both hands, then lower it behind your head by bending the elbows and straighten the arms to lift it back up. It is an isolation movement for the triceps, with the shoulders assisting. It suits anyone building arm size and elbow strength, and the seated position supports the back while you work.",
+ "instructions": [
+  "Sit on a bench with your back straight and feet flat on the floor.",
+  "Hold one dumbbell vertically in both hands with an overhand grip and press it overhead with arms extended.",
+  "Bend your elbows and lower the dumbbell behind your head, keeping your upper arms close to your ears.",
+  "Extend your arms and raise the dumbbell back to the starting position overhead.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep your upper arms still and close to your head.",
+  "Lower slowly until you feel a stretch in the triceps.",
+  "Squeeze the triceps to straighten the arms fully."
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide instead of keeping them pointing forward.",
+  "Arching the lower back and leaning forward to push the weight up.",
+  "Lowering the weight too fast or too far, which strains the elbows and shoulders."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The shoulder muscles"
+  ],
+  "stabilizers": [
+   "The abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. Rest between sets adds little to total burn.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.445,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.299,
+   "per_minute": 4.49
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain or a recent elbow or triceps injury, ask a professional first",
+   "Shoulder impingement or shoulder pain overhead, avoid or use a shorter range",
+   "Recent shoulder surgery or instability, check with a physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light dumbbell and build up gradually",
+   "Hold the dumbbell by the top end with both hands and keep a firm grip",
+   "Keep the upper arms close to the head and do not let the elbows flare wide",
+   "Lower the weight only as far as you can control, without letting it drop behind the head",
+   "Keep the lower back supported against the bench and avoid arching it",
+   "Set the dumbbell down carefully after the last rep"
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight in small steps",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform the movement one arm at a time while seated",
+  "Add a pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Reduce the range of motion by lowering only partway behind the head",
+  "Perform the movement with the back fully supported on an upright bench"
+ ],
+ "alternatives": [
+  "Cable overhead triceps extension",
+  "Ez bar overhead triceps extension",
+  "Lying triceps extension",
+  "Close-grip push-up",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "upper arms",
+  "overhead extension",
+  "dumbbell",
+  "seated",
+  "isolation",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,186 @@
+{
+ "id": "0335",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lateral_to_front_raise_0335",
+ "name": "Dumbbell lateral to front raise",
+ "aliases": [
+  "lateral to front raise",
+  "dumbbell front and side raise",
+  "side to front raise"
+ ],
+ "summary": "A standing dumbbell raise that moves the arms out to the side and then forward to the front, training all three heads of the shoulder.",
+ "description": "You raise two dumbbells out to the sides until the arms are level with the floor, lower them, then raise them in front of you to shoulder height and lower again. It builds shoulder strength and size across the side and front delts and suits lifters who want more shoulder volume with light to moderate weight. Keep the weights light enough that the movement stays controlled.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart, holding a dumbbell in each hand with your palms facing your body.",
+  "Keep your back straight and brace your core.",
+  "Raise your arms out to the sides until they are level with the floor, keeping a slight bend in your elbows.",
+  "Pause briefly at the top, then lower your arms slowly to your sides.",
+  "Raise your arms in front of you until they are level with the floor, keeping a slight bend in your elbows.",
+  "Pause briefly at the top, then lower your arms slowly to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the weights no higher than shoulder height",
+  "Lower slowly for two to three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the dumbbells up with momentum",
+  "Shrugging the shoulders toward the ears",
+  "Arching the lower back to lift the weights",
+  "Going heavier than the shoulders can control through the full range"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "biceps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulders (front and side parts)"
+  ],
+  "secondary": [
+   "upper back trapezius muscles",
+   "upper arm front muscles"
+  ],
+  "stabilizers": [
+   "core abdominal muscles",
+   "deep shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Light dumbbells at a controlled pace. One rep is a side raise followed by a front raise, so count both raises as one rep. Heavier loads and longer rest raise the total only a little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.516,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.247,
+   "per_minute": 4.93
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder surgery or dislocation",
+   "Anyone with unexplained shoulder pain should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells; the load is small and form matters more than weight.",
+   "Stop each raise at shoulder height, parallel to the floor. Going higher pinches the shoulder.",
+   "Keep a slight bend in the elbows and avoid swinging or using momentum.",
+   "Do not shrug the shoulders up toward the ears; keep the neck relaxed.",
+   "Keep the back upright and the core braced; do not lean back to lift the weights."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to three or four seconds",
+  "Add a pause at the top of each raise",
+  "Perform the side and front raises as separate sets"
+ ],
+ "regressions": [
+  "Use lighter dumbbells or no weight at all",
+  "Do the side raise and front raise as separate exercises with fewer reps",
+  "Perform the move seated on a bench to reduce balance demands"
+ ],
+ "alternatives": [
+  "dumbbell lateral raise",
+  "dumbbell front raise",
+  "cable lateral raise",
+  "weight plate front raise",
+  "seated dumbbell overhead press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "dumbbell",
+  "lateral raise",
+  "front raise",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

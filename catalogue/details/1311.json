@@ -1,0 +1,170 @@
+{
+ "id": "1311",
+ "schema": "afitapp.movement/1",
+ "slug": "wide_hand_push_up_1311",
+ "name": "Wide hand push up",
+ "aliases": [
+  "Wide grip push up",
+  "Wide push-up"
+ ],
+ "summary": "A push-up with the hands set wider than the shoulders that shifts more of the work onto the chest.",
+ "description": "You lower and press your body from a high plank with your hands wide apart. The wider hand spacing shortens the range of the elbows and puts more emphasis on the chest than a standard push-up. It suits anyone building pressing strength without equipment, though those with shoulder pain should keep the hands only slightly wider than shoulder width.",
+ "instructions": [
+  "Start in a high plank with your hands on the floor a little wider than your shoulders and your fingers pointing forward.",
+  "Brace your abs and squeeze your glutes so your head, back and legs form one straight line.",
+  "Bend your elbows and lower your chest towards the floor, keeping your elbows angled about 45 degrees from your body rather than flared straight out.",
+  "Pause briefly when your chest is just above the floor, keeping your hips level.",
+  "Push through your palms to straighten your arms and return to the starting position.",
+  "Repeat for the set number of repetitions, keeping the body rigid throughout."
+ ],
+ "cues": [
+  "Spread the hands wide but keep the wrists under the shoulders",
+  "Lead with the chest and keep the body in one straight line",
+  "Push the floor away rather than pushing the body up",
+  "Keep the elbows at an angle, not flared out to the sides"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up out of the straight line",
+  "Going so wide that the shoulders feel pinched or strained",
+  "Dropping the chest only partway without a full range of motion",
+  "Flaring the elbows straight out to the sides",
+  "Letting the head drop forward instead of keeping the neck neutral"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Muscles along the ribs at the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "push-ups",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight only. Cost rises with a weight vest or elevated feet and falls with knee or incline versions. Fast, explosive reps push the effort toward the high MET.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current shoulder or rotator cuff injury, or pain when pressing overhead or wide",
+   "Wrist pain or wrist injury that makes weight bearing uncomfortable",
+   "Recent shoulder or elbow surgery without clearance from a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hands wider than shoulders increase shoulder stress; stop if the shoulders pinch or ache at the bottom.",
+   "Keep the body in one straight line and brace the core; do not let the hips sag or pike up.",
+   "Lower under control and keep the elbows at a comfortable angle rather than flaring them straight out.",
+   "Place the hands on a stable surface or use padding if the wrists are sensitive."
+  ]
+ },
+ "progressions": [
+  "Wide hand push up with feet elevated on a bench",
+  "Weighted wide hand push up wearing a weight vest",
+  "Slow tempo wide hand push up with a 3 second lowering phase"
+ ],
+ "regressions": [
+  "Wide hand push up from the knees",
+  "Wide hand push up with hands on a bench or chair (incline)"
+ ],
+ "alternatives": [
+  "Standard push up",
+  "Incline push up",
+  "Chest press machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "push up",
+  "chest",
+  "pectorals",
+  "bodyweight",
+  "calisthenics",
+  "upper body",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

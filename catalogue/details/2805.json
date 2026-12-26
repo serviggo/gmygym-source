@@ -1,0 +1,188 @@
+{
+ "id": "2805",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_single_leg_deadlift_with_stepbox_support_2805",
+ "name": "Dumbbell single leg deadlift with stepbox support",
+ "aliases": [
+  "Single leg dumbbell deadlift",
+  "One leg dumbbell deadlift",
+  "Rear foot elevated single leg deadlift"
+ ],
+ "summary": "A single leg hinge where you lower a dumbbell with the rear foot resting on a box, training the hamstrings and glutes on the working leg.",
+ "description": "You stand on one leg and hold a dumbbell in the opposite hand while the other foot rests behind you on a step box. You hinge forward at the hip, lowering the weight while the rear leg lifts to keep the body in one straight line. It builds hamstring and glute strength and balance on the standing leg, and it suits people who already control a two leg hinge well.",
+ "instructions": [
+  "Stand with your feet hip-width apart and hold a dumbbell in one hand, on the same side as the leg that will stay on the ground.",
+  "Place the other foot on a step box or low elevated surface behind you.",
+  "Brace your core and keep your back flat as you hinge forward at the hips.",
+  "Lower the dumbbell towards the floor while the rear leg lifts behind you, keeping head, back and heel in one line.",
+  "Stop when you feel a stretch in the hamstring of the standing leg, without rounding your back.",
+  "Drive through the standing heel and squeeze the glute to return to the start.",
+  "Finish all reps on this side, then switch hands and legs."
+ ],
+ "cues": [
+  "Hinge at the hips, not the lower back",
+  "Keep the hips square to the floor",
+  "Push the heel of the standing foot into the ground",
+  "Let the dumbbell travel close to the standing leg"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to reach further down",
+  "Twisting the hips open toward the rear leg",
+  "Letting the dumbbell drift away from the body",
+  "Lifting the rear leg too high and losing the hip hinge",
+  "Using a box so high that the stretch is forced"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "lower_back",
+   "spinal_erectors"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques",
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the thigh (hamstrings)",
+   "buttocks (glutes)"
+  ],
+  "secondary": [
+   "main buttock muscle",
+   "lower back muscles"
+  ],
+  "stabilizers": [
+   "deep core and abdominal muscles",
+   "side waist muscles",
+   "grip muscles of the forearm"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "plyo_box"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load and balance effort raise the cost. Counted per rep, so heavier dumbbells and slower lowering add energy. Rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain",
+   "Herniated disc or sciatica without clearance from a professional",
+   "Recent hamstring or hip injury",
+   "Balance problems or dizziness",
+   "Pregnancy or late stage pregnancy without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and do not round the back as you hinge.",
+   "Start with a light dumbbell to learn the balance and hip hinge before adding load.",
+   "Keep the standing knee soft, not locked, and push the hips back rather than bending the knee.",
+   "Use a sturdy step box or bench at a low height so the rear foot stays stable.",
+   "Stop if you feel sharp pain in the lower back, hip or hamstring, or if you lose balance."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping good form",
+  "Add a 1 to 2 second pause at the bottom of each rep",
+  "Raise the rear foot to a higher surface, which increases the stretch",
+  "Perform the lift with the dumbbell in the opposite hand for balanced practice"
+ ],
+ "regressions": [
+  "Do the movement without a dumbbell, reaching toward the floor with the hands",
+  "Hold a wall or sturdy support with one hand for balance",
+  "Use a two leg dumbbell Romanian deadlift with a light load",
+  "Reduce the range of motion, lowering only until the hamstring is comfortably stretched"
+ ],
+ "alternatives": [
+  "Single leg Romanian deadlift",
+  "Two leg dumbbell Romanian deadlift",
+  "Lying leg curl",
+  "Glute bridge with a dumbbell on the hips",
+  "Kettlebell single leg deadlift"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "single leg",
+  "hinge",
+  "dumbbell",
+  "balance",
+  "posterior chain",
+  "step box"
+ ],
+ "source": "exercise-library"
+}

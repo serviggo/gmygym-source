@@ -1,0 +1,185 @@
+{
+ "id": "0519",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_alternating_press_on_floor_0519",
+ "name": "Kettlebell alternating press on floor",
+ "aliases": [
+  "Lying alternating kettlebell press",
+  "Floor alternating kettlebell press"
+ ],
+ "summary": "A lying floor press where you push one kettlebell up at a time, training the chest, front shoulders and triceps while the core keeps the body still.",
+ "description": "You lie on your back and press a kettlebell in each hand straight up, one arm at a time, so one weight is always rising while the other lowers toward the shoulder. The floor limits how far you can lower the weight, which makes it a safer way to build pressing strength for people with sore shoulders or limited shoulder mobility. It suits beginners learning to press overhead and anyone wanting to train each arm on its own.",
+ "instructions": [
+  "Lie on your back on the floor with your knees bent and feet flat on the ground.",
+  "Hold a kettlebell in each hand with your palms facing your feet and your arms straight up above your chest.",
+  "Lower one kettlebell toward your shoulder while the other stays straight up.",
+  "Press the lowered kettlebell back up to the top while lowering the other kettlebell toward your shoulder.",
+  "Keep alternating arms until you have completed the set."
+ ],
+ "cues": [
+  "Keep your ribs down and core braced so your lower back stays on the floor.",
+  "Press the weight straight up over your shoulder, not out to the side.",
+  "Move slowly and keep the working arm under control on the way down."
+ ],
+ "common_mistakes": [
+  "Arching the lower back off the floor to get the weight up.",
+  "Letting the elbow flare out wide instead of keeping the press in line with the shoulder.",
+  "Rushing the lowering phase and letting the kettlebell drop onto the shoulder."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arm"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance training (weight lifting, free weight, body building), moderate to vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Each rep is one press of one arm. Heavier bells, slower lowering and longer rest raise the cost; floor support keeps the effort lower than a standing press.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 12,
+   "travel_m": 0.3,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.345,
+   "per_minute": 5.75
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder, elbow or wrist pain or injury without clearance from a professional",
+   "Recent shoulder surgery or rotator cuff tear",
+   "Uncontrolled high blood pressure, check with a doctor before heavy pressing"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a bell you can press with clean form for every rep; start light.",
+   "Keep wrists straight and stacked over the elbows, do not let the bell tilt.",
+   "Lower the bell under control toward the shoulder and keep the elbow tucked, not flared wide.",
+   "Move the bells with care when setting up and finishing, so they do not drop onto your chest or face.",
+   "Keep the non-working bell steady at full arm extension and avoid locking or shrugging the shoulder."
+  ]
+ },
+ "progressions": [
+  "Use a heavier kettlebell for the same reps",
+  "Add a 2-second pause at the bottom of each press",
+  "Move to a seated or half-kneeling version to add balance demand",
+  "Switch to a bench press with the same alternating pattern"
+ ],
+ "regressions": [
+  "Use a lighter kettlebell or a single dumbbell pressed with the same alternating pattern",
+  "Shorten the range by pressing only halfway up",
+  "Do a standard floor press with both arms together"
+ ],
+ "alternatives": [
+  "Dumbbell alternating floor press",
+  "Dumbbell bench press",
+  "Push-up",
+  "Dumbbell alternating press on bench"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "shoulders",
+  "triceps",
+  "kettlebell",
+  "floor press",
+  "alternating",
+  "home",
+  "strength",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

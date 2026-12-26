@@ -1,0 +1,186 @@
+{
+ "id": "1760",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_goblet_squat_1760",
+ "name": "Dumbbell goblet squat",
+ "aliases": [
+  "goblet squat",
+  "dumbbell goblet squat to box"
+ ],
+ "summary": "A squat holding one dumbbell against the chest that trains the quads and glutes while keeping the torso upright.",
+ "description": "The goblet squat is a front-loaded squat where you hold a single dumbbell close to your chest, which helps you stay upright as you sit down between your heels. It builds leg and glute strength and is a good first squat for beginners or a useful warm-up for heavier squatting. It suits most people who can control a bodyweight squat.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold one dumbbell vertically against your chest with both hands.",
+  "Brace your core and keep your chest up.",
+  "Push your hips back and bend your knees to lower into a squat.",
+  "Keep lowering until your thighs are parallel to the floor, or as low as you can comfortably go.",
+  "Pause briefly at the bottom.",
+  "Push through your heels to stand back up to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep the dumbbell close to your chest",
+  "Sit down between your heels",
+  "Keep your chest tall throughout"
+ ],
+ "common_mistakes": [
+  "Letting the heels lift off the floor",
+  "Rounding the lower back at the bottom",
+  "Letting the knees cave inward"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "rectus_abdominis",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front thigh muscles",
+   "Main buttock muscle"
+  ],
+  "secondary": [
+   "Back of thigh muscles",
+   "Inner thigh muscles"
+  ],
+  "stabilizers": [
+   "Lower back muscles",
+   "Abdominal muscles",
+   "Calf muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight, depth and tempo. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.599,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.345,
+   "per_minute": 5.44
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute knee, hip or ankle pain until cleared by a professional",
+   "Recent lower back injury without medical clearance",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the dumbbell close to the chest so the load stays over the middle of the foot.",
+   "Keep the heels down and the chest tall throughout the lowering.",
+   "Choose a weight you can lower with control and stand up from without rounding the back.",
+   "Stop and reset if sharp pain appears in the knees, hips or lower back."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same range and tempo",
+  "Longer lowering phase, such as a 4 to 5 second descent",
+  "Heel-elevated goblet squat",
+  "Pause at the bottom for 3 to 5 seconds"
+ ],
+ "regressions": [
+  "Goblet squat to a box at a comfortable height",
+  "Bodyweight squat with arms held forward",
+  "Partial range squat within a comfortable depth"
+ ],
+ "alternatives": [
+  "Barbell back squat",
+  "Leg press",
+  "Hack squat",
+  "Bodyweight squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "legs",
+  "quads",
+  "glutes",
+  "dumbbell",
+  "goblet squat",
+  "beginner",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

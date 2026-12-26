@@ -1,0 +1,194 @@
+{
+ "id": "0054",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_lunge_0054",
+ "name": "Barbell lunge",
+ "aliases": [
+  "Barbell walking lunge",
+  "Barbell forward lunge"
+ ],
+ "summary": "A bar-on-back walking lunge that trains the glutes and quads one leg at a time.",
+ "description": "You hold a barbell across your upper back and step forward into a lunge, lowering until the back knee is near the floor, then push back up. Alternating legs as you walk builds strength, balance and hip control in the legs and glutes. It suits lifters who already have basic squat control and can keep an upright torso under load.",
+ "instructions": [
+  "Set the barbell on a rack at upper-chest height, step under it and rest it across your upper back.",
+  "Stand tall with feet about shoulder-width apart and unrack the bar.",
+  "Step forward with one foot and keep your torso upright.",
+  "Lower until both knees are bent near 90 degrees and the back knee is close to the floor.",
+  "Push through the front heel to rise and bring the back foot forward to stand tall.",
+  "Step forward with the other leg and repeat, alternating legs for the set."
+ ],
+ "cues": [
+  "Keep your chest up and eyes forward",
+  "Take a long step so the front shin stays fairly upright",
+  "Drive through the full front foot",
+  "Brace your core before each step"
+ ],
+ "common_mistakes": [
+  "Taking steps too short, which pushes the knee past the toes and strains it",
+  "Leaning forward or letting the torso collapse",
+  "Letting the back knee slam into the floor",
+  "Rushing the steps instead of controlling each rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "calves"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large buttock muscle",
+   "the front thigh muscles"
+  ],
+  "secondary": [
+   "the back thigh muscles",
+   "the inner thigh muscles",
+   "the calf muscles"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance (weight) training, squats, vigorous",
+  "rep_seconds": 7.2,
+  "basis": "per_rep",
+  "notes": "Counted per rep, with each leg's step as one rep. The barbell load raises energy cost, and a heavier bar or slower tempo pushes the value toward the high end. Rest between sets adds little.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.344,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.682,
+   "per_minute": 5.69
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle injuries until cleared by a physiotherapist",
+   "Balance problems or dizziness",
+   "Recent lower back injury or pain under load",
+   "Beginners should first master bodyweight lunges"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Rack the bar in a squat rack at about shoulder height and set it before you start; do not carry it in from the floor.",
+   "Keep the bar on the upper back, not the neck, and keep the torso upright.",
+   "Keep the front knee tracking over the middle of the foot and do not let it cave inward.",
+   "Step far enough that the front shin stays near vertical and the back heel can rise.",
+   "Lower under control and push through the front heel to stand.",
+   "Use lighter weight until balance and form are steady; stop if the lower back rounds."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell load while keeping form",
+  "Slower lowering tempo, such as 3 seconds down",
+  "Barbell walking lunge over a longer distance",
+  "Barbell reverse lunge"
+ ],
+ "regressions": [
+  "Bodyweight walking lunge",
+  "Bodyweight stationary split squat",
+  "Barbell stationary split squat with the bar lightly loaded"
+ ],
+ "alternatives": [
+  "Barbell split squat",
+  "Bulgarian split squat",
+  "Dumbbell lunge",
+  "Step-up",
+  "Barbell reverse lunge"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lunge",
+  "barbell",
+  "glutes",
+  "quadriceps",
+  "hamstrings",
+  "unilateral",
+  "legs",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

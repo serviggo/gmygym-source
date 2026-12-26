@@ -1,0 +1,186 @@
+{
+ "id": "1649",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_alternating_bicep_curl_with_leg_raised_on_exercise_ball_1649",
+ "name": "Dumbbell alternating bicep curl with leg raised on exercise ball",
+ "aliases": [
+  "Single-leg stability ball alternating dumbbell curl",
+  "Alternating dumbbell curl with foot on ball"
+ ],
+ "summary": "A standing alternating dumbbell curl done with one foot resting on an exercise ball behind you, which trains the elbow flexors while challenging balance.",
+ "description": "You curl one dumbbell at a time while standing on one leg with the other foot resting on an exercise ball behind you. The movement is mainly the biceps bending the elbow, and the raised leg adds a balance demand that works the core and hip stabilisers. It suits people who already curl comfortably and want a harder balance challenge, but it is not a good first curl for anyone with balance problems.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand, palms facing forward.",
+  "Place an exercise ball behind you and rest one foot on top of it, keeping your balance.",
+  "Keep your elbows close to your sides and your upper arms still while you curl one dumbbell towards your shoulder.",
+  "Lower the dumbbell under control to the starting position with your arm fully extended.",
+  "Repeat with the other arm and keep alternating for the set."
+ ],
+ "cues": [
+  "Keep your upper arms still and move only the forearms",
+  "Lower the weight slowly, taking about three seconds",
+  "Keep your hips level and your standing knee soft"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the elbow drift forward away from the side",
+  "Losing balance because the ball is placed too far back or the stance is too narrow",
+  "Dropping the weight on the way down instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearm_flexors",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "core",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The biceps on the front of the upper arm",
+   "The brachialis, a muscle under the biceps that also bends the elbow"
+  ],
+  "secondary": [
+   "The forearm muscles that help grip and bend the wrist",
+   "The brachioradialis, a forearm muscle that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "The deep abdominal and back muscles that keep the trunk steady",
+   "The hip muscle on the side of the standing leg that keeps the hips level"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Counted per curl (each arm alternates). Balancing on the ball with one leg raised adds effort, and heavier dumbbells or slower lowering raise the cost. Rest between sets changes the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.456,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.381,
+   "per_minute": 5.19
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon, elbow or wrist injury: ask a physiotherapist or doctor first",
+   "Balance problems or dizziness: use a wall or a sturdy support, or choose a seated version",
+   "Pregnancy or recent surgery: check with a professional before starting"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells until balance on the ball feels steady",
+   "Keep the ball still and the raised leg controlled; stop if the ball rolls or you wobble",
+   "Keep the upper arm still and avoid swinging the body to lift the weight",
+   "Keep the lifting arm near the side and do not rock backward",
+   "Keep breathing steadily and do not hold your breath during the curl"
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to three or four seconds",
+  "Hold the top of each curl for one second",
+  "Perform the curl while standing on the ball with both feet supported on the floor only when balance allows"
+ ],
+ "regressions": [
+  "Seated alternating dumbbell curl with both feet on the floor",
+  "Standing alternating dumbbell curl with feet on the floor and no ball",
+  "Two-arm dumbbell curl standing with feet on the floor"
+ ],
+ "alternatives": [
+  "Seated alternating dumbbell curl",
+  "Standing dumbbell hammer curl",
+  "Cable curl with a straight bar",
+  "Resistance band curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "dumbbell",
+  "stability ball",
+  "balance",
+  "arms",
+  "curl",
+  "core stability",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

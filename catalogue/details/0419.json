@@ -1,0 +1,181 @@
+{
+ "id": "0419",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_front_raise_above_head_0419",
+ "name": "Dumbbell standing front raise above head",
+ "aliases": [
+  "Standing dumbbell overhead front raise",
+  "Dumbbell front raise to overhead"
+ ],
+ "summary": "A standing shoulder exercise where you raise two dumbbells in front of you and up overhead with mostly straight arms, training the front of the shoulders.",
+ "description": "You stand holding a dumbbell in each hand and raise both arms forward and up until the weights pass shoulder height and reach above your head. The movement mainly trains the front deltoids, with the upper traps and biceps helping. It suits people who want to build shoulder strength and overhead range, and it needs only light to moderate dumbbells.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart, holding a dumbbell in each hand with palms facing down toward your thighs.",
+  "Brace your core and keep your ribs down, then raise both arms forward together with elbows nearly straight.",
+  "Continue lifting the dumbbells in front of you until they pass shoulder height and reach above your head.",
+  "Pause briefly at the top while keeping your torso still.",
+  "Lower the dumbbells slowly back down in front of you to the starting position.",
+  "Repeat for the set, keeping the same controlled pace on every rep."
+ ],
+ "cues": [
+  "Lift with the front of the shoulders, not the torso",
+  "Keep ribs down and core braced",
+  "Move slowly on the way down"
+ ],
+ "common_mistakes": [
+  "Swinging the body or leaning back to lift the weights",
+  "Arching the lower back as the weights go overhead",
+  "Using weights too heavy to control the lowering",
+  "Shrugging the shoulders up toward the ears"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "biceps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles"
+  ],
+  "secondary": [
+   "upper back and neck muscles at the top of the shoulders",
+   "upper arm front muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier dumbbells and a slower tempo. Light dumbbells keep the cost near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 1.056,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.533,
+   "per_minute": 7.11
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Pain when lifting arms overhead",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can lift with strict control and no swinging.",
+   "Keep your lower back neutral and avoid arching to lift the weights.",
+   "Keep wrists straight and stop if the shoulders pinch at the top.",
+   "Lower the dumbbells slowly rather than letting them drop."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells",
+  "Alternating arms",
+  "Slower lowering tempo",
+  "Seated version with a back support"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Front raise to shoulder height only",
+  "Seated version with a back support"
+ ],
+ "alternatives": [
+  "Dumbbell front raise to shoulder height",
+  "Barbell front raise",
+  "Cable front raise",
+  "Landmine press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "front delts",
+  "dumbbell",
+  "overhead",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

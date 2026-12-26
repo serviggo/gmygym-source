@@ -1,0 +1,187 @@
+{
+ "id": "3315",
+ "schema": "afitapp.movement/1",
+ "slug": "full_maltese_3315",
+ "name": "Full maltese",
+ "aliases": [
+  "Maltese hold",
+  "Full Maltese cross hold"
+ ],
+ "summary": "A very advanced gymnastic rings hold in which the body is held horizontal with the arms straight out to the sides, training pressing and pulling strength across the chest, shoulders, lats and core.",
+ "description": "The full maltese is a static hold on gymnastic rings. You lock out your arms, lift your body until it is level with the floor, and keep the arms straight and out to the sides. It is a demanding strength skill that builds straight-arm pressing and pulling strength, shoulder stability and trunk control. It suits experienced athletes with strong shoulders and prior progressions such as the support hold and the planche lean, and it is not suitable for beginners or anyone with shoulder or elbow problems.",
+ "instructions": [
+  "Set the rings at a height where you can hang clear of the floor, and grip them with a firm hold.",
+  "Pull up into a support position with arms straight and body stacked over the rings.",
+  "Slowly lean forward, keeping the arms locked, until the body moves towards horizontal.",
+  "Open the arms out to the sides so the body is held level with the floor, arms straight in a cross shape.",
+  "Hold the position with a tight core, squeezed glutes and straight legs for the target time.",
+  "Lower slowly back to the support position, then drop to the floor under control."
+ ],
+ "cues": [
+  "Lock the elbows and keep the arms straight throughout",
+  "Press the shoulders down away from the ears",
+  "Keep the body rigid, with a tight core and straight legs",
+  "Build up through progressions before attempting the full hold"
+ ],
+ "common_mistakes": [
+  "Bending the elbows to make the hold easier",
+  "Letting the shoulders shrug up towards the ears",
+  "Letting the hips sag or the legs drop below the body line",
+  "Attempting the full hold before having the strength for the progressions"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "front_delts",
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "abs",
+   "serratus"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "rectus_abdominis",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "front shoulder muscles",
+   "back wing muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "stomach muscles",
+   "muscles along the side of the ribs"
+  ],
+  "stabilizers": [
+   "deep shoulder cuff muscles",
+   "front stomach muscles",
+   "forearm muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "back",
+  "core",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "gymnastic_rings"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 10,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 3,
+  "basis": "per_minute",
+  "notes": "Counted by time held. Very high static load on shoulders, chest and core; a maltese is held with arms straight and body horizontal, so effort rises sharply with a wider or lower hold. Counts as a short hold, so calories accumulate slowly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.49
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 5,
+  "rest_seconds": 120,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injuries, or any history of rotator cuff or labrum problems",
+   "Anyone who cannot already hold a straight-arm ring support for at least 20 seconds",
+   "Recent or current tendon or ligament injury in the upper body",
+   "Uncontrolled high blood pressure or heart conditions without medical clearance"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build up with ring support and planche lean work for months before attempting a maltese.",
+   "Use a stable rig and check the rings and straps before every set.",
+   "Keep shoulders pulled down and away from the ears; do not let the shoulders collapse into the rings.",
+   "Lower to the ground or into a safe support if form breaks or the shoulders start to hurt.",
+   "Hold with a controlled breath, do not hold your breath, and avoid bouncing in or out of the position.",
+   "Work with a qualified coach when learning; this is an elite skill."
+  ]
+ },
+ "progressions": [
+  "Longer holds of 10 to 30 seconds with perfect form",
+  "Maltese with rings turned out wider or lower with control",
+  "Maltese transitions from a support position on rings"
+ ],
+ "regressions": [
+  "Straight-arm ring support hold",
+  "Ring support with the body leaned forward slightly",
+  "Planche lean on rings with the body held in a partial lean",
+  "Tuck or band-assisted maltese hold"
+ ],
+ "alternatives": [
+  "Ring support hold",
+  "Planche lean on rings",
+  "L-sit on rings",
+  "Ring dip hold"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "gymnastics",
+  "rings",
+  "isometric",
+  "straight arm",
+  "advanced",
+  "shoulders",
+  "chest",
+  "core",
+  "hold",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

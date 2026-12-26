@@ -1,0 +1,159 @@
+{
+ "id": "0455",
+ "schema": "afitapp.movement/1",
+ "slug": "finger_curls_0455",
+ "name": "Finger curls",
+ "aliases": [
+  "barbell finger curl"
+ ],
+ "summary": "A seated grip exercise where you curl a barbell with your fingers to build finger and forearm strength.",
+ "description": "You sit with your forearms resting on your thighs and let the barbell roll down to your fingertips, then curl it back up using your fingers. It targets the muscles that close the hand and support grip, which helps with holding and gripping tasks. It suits anyone wanting to strengthen grip, usually as an accessory to other pulling or forearm work.",
+ "instructions": [
+  "Sit on a bench with your feet flat on the floor.",
+  "Hold a barbell with an underhand grip, palms facing up.",
+  "Rest your forearms on your thighs with your wrists hanging just past the edge of your knees.",
+  "Let the bar roll down into your fingertips while keeping your wrists relaxed.",
+  "Curl your fingers back toward your palms, squeezing the bar firmly.",
+  "Pause briefly at the top, then slowly open your fingers back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep the movement in the fingers, not the wrists.",
+  "Let the bar roll down slowly under control.",
+  "Squeeze hard at the top and pause briefly."
+ ],
+ "common_mistakes": [
+  "Using the wrists or forearms to swing the bar instead of the fingers.",
+  "Letting the bar drop fast to the fingertips without control.",
+  "Using a weight too heavy to keep a full range of motion."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "forearm_extensors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles on the underside of the forearm that bend the fingers and wrist"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "the muscles on the top of the forearm that keep the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells, bar bells and hand weights)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Light load and small range of motion, so energy cost stays low. Heavier loads raise the cost only slightly, since the forearms are small muscles.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.286
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist or forearm tendon pain such as tendinitis",
+   "Recent wrist, hand or forearm injury or surgery",
+   "Carpal tunnel symptoms such as numbness or tingling in the hand"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light barbell or a weight you can control, since grip work tires quickly",
+   "Keep the movement slow and controlled; do not jerk or swing the bar",
+   "Stop if you feel sharp pain in the wrist or elbow"
+  ]
+ },
+ "progressions": [
+  "Use a heavier barbell or add weight plates",
+  "Use a thicker bar or a fat grip to make the hold harder",
+  "Add a longer pause at the fingertips before curling back up"
+ ],
+ "regressions": [
+  "Use a lighter barbell or a dumbbell",
+  "Use a shorter range of motion with the bar held closer to the palm",
+  "Do the movement with a light towel or rubber band instead of a bar"
+ ],
+ "alternatives": [
+  "wrist curl",
+  "reverse wrist curl",
+  "plate pinch hold",
+  "farmer carry",
+  "dead hang"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "finger flexors",
+  "wrist flexors",
+  "beginner",
+  "strength",
+  "barbell"
+ ],
+ "source": "exercise-library"
+}

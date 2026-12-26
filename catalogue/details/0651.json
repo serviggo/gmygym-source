@@ -1,0 +1,176 @@
+{
+ "id": "0651",
+ "schema": "afitapp.movement/1",
+ "slug": "pull_up_neutral_grip_0651",
+ "name": "Pull up (neutral grip)",
+ "aliases": [
+  "neutral grip pull-up",
+  "hammer grip pull-up",
+  "parallel grip pull-up"
+ ],
+ "summary": "A bodyweight vertical pull where you hang from a bar with palms facing each other and lift your chin over it, training the lats and biceps.",
+ "description": "You hang from a pull-up bar with your palms facing each other and pull your body up until your chin clears the bar, then lower under control. The neutral grip is easier on the shoulders and wrists than a wide overhand grip, which makes it a good choice for many lifters. It builds back width and pulling strength and suits anyone who can hang from a bar, with assistance or band help if needed.",
+ "instructions": [
+  "Grip the pull-up bar with a neutral grip (palms facing each other) and let your arms fully extend.",
+  "Brace your core and pull your shoulder blades down and back.",
+  "Pull your elbows down towards your hips until your chin is above the bar.",
+  "Pause briefly at the top without swinging.",
+  "Lower your body slowly until your arms are fully extended again.",
+  "Repeat for the planned number of reps."
+ ],
+ "cues": [
+  "Pull your elbows down towards your hips",
+  "Start each rep by drawing the shoulder blades down",
+  "Keep your chest tall and move with control",
+  "Lower for about two to three seconds"
+ ],
+ "common_mistakes": [
+  "Kicking or swinging the legs to get the chin over the bar",
+  "Shrugging the shoulders up towards the ears at the start",
+  "Stopping short of the chin clearing the bar",
+  "Dropping quickly on the way down instead of controlling the lowering"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rhomboids",
+   "lower_traps",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the wide muscles of the upper back that run down under the armpits"
+  ],
+  "secondary": [
+   "the front muscles of the upper arm",
+   "the muscles of the forearms"
+  ],
+  "stabilizers": [
+   "the muscles between the shoulder blades",
+   "the deep muscles of the core"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort (pull-ups)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so cost rises with body weight. Adding a weight vest or dip belt raises the cost. Slow reps with a pause at the top cost less per rep than fast reps but take longer. Rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder, rotator cuff or elbow injury or pain, until cleared by a professional",
+   "Recent elbow tendon problems such as tendinopathy",
+   "Anyone who cannot yet hang and control their body weight, who should start with a regression"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start from a full dead hang with arms straight and do not swing or kip.",
+   "Lower slowly under control rather than dropping.",
+   "Keep the shoulders packed down and back so the shoulder blades move before the elbows bend.",
+   "Stop if you feel sharp pain in the shoulder or elbow.",
+   "Check that the bar is secure and at a safe height before hanging."
+  ]
+ },
+ "progressions": [
+  "Weighted pull-up with a weight vest or dip belt",
+  "Slower tempo pull-up with a longer lowering phase",
+  "Pause pull-up holding the top position for several seconds",
+  "Single-arm assisted pull-up"
+ ],
+ "regressions": [
+  "Band-assisted pull-up using a resistance band under the feet or knees",
+  "Assisted machine pull-up",
+  "Negative pull-up, jumping or stepping to the top and lowering slowly",
+  "Neutral grip lat pulldown"
+ ],
+ "alternatives": [
+  "Neutral grip lat pulldown",
+  "Chin-up",
+  "Neutral grip seated row",
+  "Straight arm pulldown"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "calisthenics",
+  "neutral grip",
+  "pull up",
+  "bodyweight",
+  "shoulder friendly",
+  "upper body pull"
+ ],
+ "source": "exercise-library"
+}

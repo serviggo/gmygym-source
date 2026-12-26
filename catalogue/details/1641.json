@@ -1,0 +1,177 @@
+{
+ "id": "1641",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_seated_curl_1641",
+ "name": "Cable seated curl",
+ "aliases": [
+  "Seated cable bicep curl",
+  "Seated cable biceps curl"
+ ],
+ "summary": "A seated cable elbow curl that isolates the biceps while the seat keeps the body steady.",
+ "description": "You sit at a cable machine and curl a cable attachment toward your shoulders while your upper arms stay still. Because the seat supports your torso, the biceps do most of the work and the lower back is not needed to swing the weight. It suits anyone building arm size and strength with steady, controlled reps, including beginners learning elbow curls.",
+ "instructions": [
+  "Sit on the seat of a cable machine with your feet flat on the floor and your back straight.",
+  "Set the cable at a low height and grasp the attachment with an underhand grip, palms facing up.",
+  "Extend your arms fully so the cable is taut and your elbows are close to your sides.",
+  "Exhale and curl the attachment toward your shoulders, keeping your upper arms still.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and slowly lower the attachment back to full arm extension."
+ ],
+ "cues": [
+  "Keep your upper arms pinned to your sides",
+  "Curl with the biceps, not by leaning back",
+  "Lower slowly, taking about three seconds",
+  "Keep your chest tall and your back against the pad"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the elbows drift forward as the curl rises",
+  "Stopping short of full extension at the bottom",
+  "Using a load so heavy that the reps become fast and uncontrolled"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the muscle on the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis, a muscle under the biceps that also bends the elbow",
+   "the muscles of the forearm that help grip and bend the wrist"
+  ],
+  "stabilizers": [
+   "the core muscles that keep the torso upright"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable attachment, such as a straight bar or handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or universal gym",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Cost rises with stack weight and slower lowering. Light loads and quick reps sit near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.494,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.426,
+   "per_minute": 6.39
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent elbow, wrist or biceps tendon injury: ask a professional first",
+   "Pain at the front of the elbow during curls: stop and seek advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep upper arms still against the body and do not swing or lean back to lift the load.",
+   "Use a stack weight you can control on the way down.",
+   "Keep wrists straight and avoid bending them backwards under load.",
+   "Sit tall with feet flat and back supported to avoid lower back strain."
+  ]
+ },
+ "progressions": [
+  "Single arm seated cable curl",
+  "Heavier stack with strict form",
+  "Longer pause at the top and slower lowering"
+ ],
+ "regressions": [
+  "Lighter stack with full range of motion",
+  "Seated resistance band curl"
+ ],
+ "alternatives": [
+  "Seated dumbbell curl",
+  "Barbell curl",
+  "Hammer curl",
+  "Incline dumbbell curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "cable",
+  "seated",
+  "isolation",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

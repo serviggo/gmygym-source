@@ -1,0 +1,183 @@
+{
+ "id": "2414",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_concentration_curl_2414",
+ "name": "Barbell standing concentration curl",
+ "aliases": [
+  "One-arm barbell curl",
+  "Single-arm barbell curl"
+ ],
+ "summary": "A standing single-arm barbell curl that isolates the biceps by bending the elbow while the upper arm stays still.",
+ "description": "You curl a barbell held in one hand up toward the shoulder while the other hand rests on the thigh for support. Keeping the upper arm fixed takes the shoulder and body out of the lift, so the biceps does most of the work. It suits lifters who want focused arm work and can control a single-arm curl without swinging.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a barbell in one hand with your palm facing up.",
+  "Rest your opposite hand on your thigh for support.",
+  "Keep your upper arm still against your side and exhale as you curl the weight toward your shoulder.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and lower the weight slowly until your arm is straight.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Keep your upper arm still",
+  "Curl slowly and lower under control",
+  "Squeeze at the top",
+  "Stay tall and avoid leaning back"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the elbow drift forward or away from the body",
+  "Dropping the weight on the way down instead of lowering it slowly",
+  "Using a load too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "Brachialis, a muscle under the biceps that bends the elbow",
+   "Brachioradialis, a muscle in the upper forearm that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "Forearm muscles that grip the bar and keep the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and with fast reps. Rest periods between sets add little to total burn, so count the working reps.",
+  "met_base": 3,
+  "load": {
+   "equipment": "landmine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.467,
+   "measured": "held",
+   "note": "the pivot carries part of the bar: count the plates and about half the bar"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.351,
+   "per_minute": 6.19
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon or distal biceps injury",
+   "Elbow or wrist pain during curling",
+   "Shoulder problems that make the arm hard to hold still"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still and avoid swinging the torso to lift the weight.",
+   "Choose a load you can control on the way down, since the lowering phase protects the tendon.",
+   "Keep the wrist straight and do not let it bend backwards under load.",
+   "Do not lock out hard at the bottom; keep a slight bend in the elbow.",
+   "Switch arms only after finishing all sets on one side to keep the work even."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping strict form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Use a longer pause at the top of each rep",
+  "Perform the curl seated with the elbow braced on the thigh to remove body help"
+ ],
+ "regressions": [
+  "Use a lighter barbell or dumbbell",
+  "Do the curl with both arms at once using a lighter load",
+  "Perform the curl with the back supported against a wall"
+ ],
+ "alternatives": [
+  "dumbbell concentration curl",
+  "preacher curl",
+  "seated dumbbell curl",
+  "cable curl",
+  "hammer curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "isolation",
+  "arms",
+  "curl",
+  "beginner",
+  "strength",
+  "single arm",
+  "free weight"
+ ],
+ "source": "exercise-library"
+}

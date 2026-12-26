@@ -1,0 +1,168 @@
+{
+ "id": "0283",
+ "schema": "afitapp.movement/1",
+ "slug": "diamond_push_up_0283",
+ "name": "Diamond push-up",
+ "aliases": [
+  "Close-grip push-up",
+  "Triangle push-up"
+ ],
+ "summary": "A push-up with the hands close together under the chest that mainly trains the triceps.",
+ "description": "The diamond push-up is a bodyweight press done in a high plank with the thumbs and index fingers touching to form a diamond under the chest. Bending the elbows lowers the body and pressing back up works the triceps hard, with the chest and front shoulders helping. It suits people who already do standard push-ups well and want more arm work without equipment.",
+ "instructions": [
+  "Start in a high plank with your palms on the floor under your chest and your thumbs and index fingers touching to form a diamond.",
+  "Set your feet slightly apart and brace your core and squeeze your glutes so your body forms a straight line from head to heels.",
+  "Bend your elbows and lower your chest towards your hands, keeping your elbows close to your sides.",
+  "Pause briefly when your chest is just above your hands.",
+  "Press through your palms to straighten your arms and return to the starting position.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Keep the diamond under your sternum, not under your chin.",
+  "Keep elbows tucked close to your ribs.",
+  "Move the body as one straight line from head to heels."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up.",
+  "Flaring the elbows out to the sides, which shifts load to the shoulders.",
+  "Stopping the rep too early without lowering the chest near the hands.",
+  "Placing the hands too far forward so the wrists take excess strain."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "Chest (pecs)",
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Core and abdominals",
+   "Muscles along the side of the ribs (serratus)"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "push-ups, calisthenics, moderate to vigorous effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with slower lowering, more reps and shorter rest. Adding a weight vest or plate on the back raises the cost per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.327
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Wrist, elbow or shoulder pain or recent injury; ask a physiotherapist or doctor first",
+   "Past triceps tendon problems",
+   "Anyone who cannot hold a straight plank for the full set"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hands tight under the chest so the wrists stack under the hands and the elbows stay close to the ribs.",
+   "Do not let the hips sag or pike; keep one straight line from head to heels.",
+   "Stop the set if the elbows or wrists sharpen in pain rather than burn.",
+   "Lower under control and avoid bouncing off the bottom."
+  ]
+ },
+ "progressions": [
+  "Feet-elevated diamond push-up",
+  "Weighted diamond push-up with a weight vest or plate on the upper back",
+  "Diamond push-up on gymnastic rings"
+ ],
+ "regressions": [
+  "Incline diamond push-up with hands on a bench",
+  "Diamond push-up from the knees",
+  "Close-grip push-up with hands wider than a diamond"
+ ],
+ "alternatives": [
+  "Close-grip bench press",
+  "Triceps pushdown on a cable machine",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bodyweight",
+  "push",
+  "calisthenics",
+  "upper body",
+  "no equipment"
+ ],
+ "source": "exercise-library"
+}

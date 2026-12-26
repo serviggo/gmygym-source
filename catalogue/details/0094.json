@@ -1,0 +1,186 @@
+{
+ "id": "0094",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_seated_twist_0094",
+ "name": "Barbell seated twist",
+ "aliases": [
+  "Seated barbell torso twist",
+  "Seated barbell trunk rotation"
+ ],
+ "summary": "A seated trunk rotation done with a barbell held across the chest, which trains the obliques and the rotating muscles of the waist.",
+ "description": "You sit on a flat bench and rotate your upper body from side to side while holding a barbell in front of your chest. The movement works the obliques and abs to control and produce twisting through the trunk. It suits people who already have solid trunk control and want to add rotational strength, but it is not a substitute for building a stable base first.",
+ "instructions": [
+  "Sit on the end of a flat bench with your feet flat on the floor and your knees bent.",
+  "Hold the barbell with both hands in front of your chest, elbows slightly bent.",
+  "Brace your core and keep your spine tall.",
+  "Slowly rotate your torso to one side, moving from your waist while your hips stay facing forward.",
+  "Pause briefly at the end of the turn, then rotate slowly back through the centre.",
+  "Rotate to the other side with the same controlled pace.",
+  "Keep alternating sides for the set."
+ ],
+ "cues": [
+  "Turn from the waist, not the arms",
+  "Keep the bar close to the chest",
+  "Move slowly and pause at each end"
+ ],
+ "common_mistakes": [
+  "Swinging the bar to build momentum",
+  "Rounding the lower back during the turn",
+  "Rotating the hips and knees instead of the torso",
+  "Using a load too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "rectus_abdominis",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side abdominal muscles that twist the torso"
+  ],
+  "secondary": [
+   "Front abdominal wall muscles",
+   "Lower back muscles"
+  ],
+  "stabilizers": [
+   "Deep abdominal corset muscle",
+   "Muscles along the spine that keep the back upright"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 2.8,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, abdominal, crunches",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load is light, so the energy cost is close to bodyweight core work. Heavier bar or faster twisting raises the cost somewhat. Count each side as one rep or log both sides together, and add rest time between sets.",
+  "met_base": 2.8,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.138,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.273,
+   "per_minute": 4.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current or recent low back pain, disc problems or spinal surgery: ask a physiotherapist or doctor first",
+   "Shoulder injury or limited shoulder rotation",
+   "Recent abdominal or rib injury",
+   "Pregnancy: check with a doctor before loading the trunk"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use an empty or very light bar. Rotating under load strains the spine.",
+   "Turn from the upper back and ribs while keeping the hips and pelvis still on the bench.",
+   "Keep the back tall and avoid rounding or leaning back at the end of the twist.",
+   "Move slowly with no bouncing or jerking, and stop if you feel sharp pain in the lower back.",
+   "Keep the bar close to the chest and control it at all times."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate instead of the bar",
+  "Lift the feet off the floor in a seated twist with a medicine ball",
+  "Use a slightly heavier bar with slower tempo",
+  "Add a pause at the end of each twist"
+ ],
+ "regressions": [
+  "Seated twist with hands clasped and no weight",
+  "Seated twist with arms crossed over the chest",
+  "Standing cable woodchop with light resistance"
+ ],
+ "alternatives": [
+  "Cable woodchop",
+  "Seated russian twist with a medicine ball",
+  "Seated cable rotation",
+  "Bicycle crunch"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "abs",
+  "core",
+  "rotation",
+  "seated",
+  "barbell",
+  "trunk",
+  "twist"
+ ],
+ "source": "exercise-library"
+}

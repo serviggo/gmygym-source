@@ -1,0 +1,190 @@
+{
+ "id": "0374",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_prone_incline_curl_0374",
+ "name": "Dumbbell prone incline curl",
+ "aliases": [
+  "Prone incline dumbbell curl",
+  "Face-down incline curl",
+  "Incline bench dumbbell curl"
+ ],
+ "summary": "A seated-free, face-down dumbbell curl on an incline bench that trains the elbow flexors, mainly the biceps, with the arms hanging for a stretch at the bottom.",
+ "description": "You lie chest-down on a bench set at about 45 degrees and curl a dumbbell in each hand while your upper arms stay still against the bench. Because the arms hang behind the body, the biceps start from a stretched position, which makes this a strong isolation option for arm size and strength. It suits lifters who want to build the biceps with strict form and limit cheating from the back or hips.",
+ "instructions": [
+  "Set the bench to about a 45-degree incline and lie face down with your chest against the pad.",
+  "Hold a dumbbell in each hand with your arms hanging straight down and your palms facing forward.",
+  "Keep your upper arms still and curl both weights up toward your shoulders.",
+  "Stop when your forearms are near vertical and your biceps are fully contracted.",
+  "Pause briefly and squeeze the biceps.",
+  "Lower the dumbbells slowly back to full arm extension under control, then repeat."
+ ],
+ "cues": [
+  "Keep your upper arms pinned to the bench.",
+  "Let the arms hang fully straight at the bottom.",
+  "Curl with the biceps, not by lifting the chest.",
+  "Lower slowly, taking about three seconds."
+ ],
+ "common_mistakes": [
+  "Lifting the elbows or chest off the bench to swing the weights up.",
+  "Cutting the bottom short instead of stretching the arms fully.",
+  "Rushing the lowering phase and losing the stretch.",
+  "Using weights too heavy to control, which turns the curl into a jerk."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis under the biceps",
+   "the brachioradialis on the upper forearm",
+   "the forearm flexors that help grip"
+  ],
+  "stabilizers": [
+   "the rotator cuff muscles around the shoulder",
+   "the back of the shoulders"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), light or moderate effort",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier dumbbells, slower lowering and longer rest periods shorten the session but add little. Use the lower MET for light loads and the higher for heavy sets.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.446,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.311,
+   "per_minute": 5.65
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon or elbow injury",
+   "Shoulder pain or instability when the arms are hanging overhead",
+   "Anyone with a history of biceps tendon rupture should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still against the bench and do not swing the weights up.",
+   "Lower slowly into the stretch and stop short of pain at the bottom, since the stretched position loads the biceps tendon hard.",
+   "Keep the neck relaxed and the head in line with the spine, resting the forehead or face on the bench.",
+   "Use a load you can control through the full range; do not jerk the weights at the top.",
+   "Choose an incline that lets you lie down comfortably without straining the lower back."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled tempo",
+  "Longer lowering phase, such as 4 to 5 seconds",
+  "Single arm prone incline curl",
+  "Add a one second hold at the top with a firm squeeze"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Shallower bench incline to reduce the stretch",
+  "Seated dumbbell curl with a full range of motion",
+  "Partial range curls that stop before the bottom of the movement"
+ ],
+ "alternatives": [
+  "Seated dumbbell curl",
+  "Standing dumbbell curl",
+  "Incline dumbbell curl",
+  "Preacher curl with dumbbells",
+  "Concentration curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "incline",
+  "isolation",
+  "dumbbell",
+  "upper arms",
+  "strength",
+  "stretch"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,175 @@
+{
+ "id": "0628",
+ "schema": "afitapp.movement/1",
+ "slug": "monster_walk_0628",
+ "name": "Monster walk",
+ "aliases": [
+  "banded lateral walk",
+  "banded side step",
+  "monster walks"
+ ],
+ "summary": "A band-resisted sideways stepping drill that trains the glutes and outer hips.",
+ "description": "The monster walk is a sideways step performed in a slight squat with a resistance band around the ankles or lower legs. The band pulls the legs together, so each step works the outer hip muscles against resistance. It suits anyone building hip stability, glute strength, or knee control, and it is often used as a warm-up or activation exercise before heavier lower body work.",
+ "instructions": [
+  "Place a resistance band around both ankles or just above the feet.",
+  "Stand with feet about shoulder-width apart, knees slightly bent, and hips pushed back into a shallow squat.",
+  "Keep your chest up and your weight centred over your feet.",
+  "Step sideways with one foot, keeping the band taut and your feet from crossing.",
+  "Bring the trailing foot back to shoulder width, keeping tension on the band.",
+  "Repeat the steps for the set, then walk back the other way or switch to the other side as the program directs."
+ ],
+ "cues": [
+  "Keep tension on the band the whole time",
+  "Stay low in a shallow squat",
+  "Push the knees out over the toes",
+  "Take small, controlled steps"
+ ],
+ "common_mistakes": [
+  "Standing too upright, which removes most of the glute work",
+  "Letting the knees cave inward",
+  "Rocking the upper body from side to side",
+  "Taking steps so wide that the band goes slack or the stance is lost"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "hip_abduction",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_medius",
+   "gluteus_minimus"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "quads",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "adductors",
+   "core",
+   "tensor_fasciae_latae"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the outer hip muscles that pull the leg away from the body and keep the hip steady"
+  ],
+  "secondary": [
+   "the big buttock muscle, the front of the thigh, and the back of the thigh"
+  ],
+  "stabilizers": [
+   "the inner thigh muscles, the trunk muscles, and the outer thigh muscle near the hip"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "resistance_band"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "band",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "One rep is one side step. Calories rise with a heavier band, a deeper squat and longer sets. Light band work burns little energy, so it suits warm-ups and activation.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.286
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "knees",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent hip, knee or ankle injury until cleared by a physiotherapist",
+   "Acute hip flexor or groin strain",
+   "Anyone who finds the band pulls the ankle or hip painfully"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep knees tracking over the toes and do not let them cave inward.",
+   "Keep the band tension steady and avoid letting it snap the feet together.",
+   "Do not sit back into a deep squat that strains the lower back.",
+   "Choose a band that gives tension without forcing the feet wide or the hips to rock."
+  ]
+ },
+ "progressions": [
+  "Use a stronger band",
+  "Lower into a deeper squat while stepping",
+  "Band just above the knees instead of at the ankles",
+  "Add a pause at the end of each step"
+ ],
+ "regressions": [
+  "Use a lighter band",
+  "Stand with a wider stance and less squat",
+  "Hold a wall or chair for balance",
+  "Step without the band to learn the pattern"
+ ],
+ "alternatives": [
+  "Lateral band walk",
+  "Side lunge",
+  "Standing hip abduction with band",
+  "Lateral step-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "hips",
+  "abductors",
+  "band",
+  "activation",
+  "warm-up",
+  "beginner",
+  "lateral"
+ ],
+ "source": "exercise-library"
+}

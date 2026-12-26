@@ -1,0 +1,176 @@
+{
+ "id": "0675",
+ "schema": "afitapp.movement/1",
+ "slug": "reverse_hyper_extension_on_stability_ball_0675",
+ "name": "Reverse hyper extension (on stability ball)",
+ "aliases": [
+  "Stability ball reverse hyper",
+  "Ball reverse hyperextension"
+ ],
+ "summary": "A prone hip extension where you lift straight legs off a stability ball to train the glutes and lower back.",
+ "description": "You lie face down with your hips on a stability ball and raise your straight legs behind you until they are in line with your torso. It builds glute and hamstring strength and works the lower back to hold the position. It suits people who want a gentle way to strengthen the posterior chain before heavier hinge work.",
+ "instructions": [
+  "Lie face down on a stability ball with your hips resting on top of it and your torso supported.",
+  "Place your hands on the floor in front of you for balance.",
+  "Keep your legs straight and squeeze your glutes and hamstrings to lift your legs toward the ceiling.",
+  "Raise your legs until they are in line with your torso, without arching your lower back.",
+  "Pause briefly at the top.",
+  "Lower your legs slowly back to the starting position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Lead with the heels and squeeze the glutes",
+  "Keep the ribs down on the ball",
+  "Lift only as high as the lower back stays neutral",
+  "Lower under control"
+ ],
+ "common_mistakes": [
+  "Swinging the legs up with momentum",
+  "Arching the lower back to lift the legs higher than the hips allow",
+  "Letting the ball roll or shift out from under the hips",
+  "Dropping the legs quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the largest buttock muscle"
+  ],
+  "secondary": [
+   "the back of the thigh muscles",
+   "the lower back muscles"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Back extension (back exercises, lower back)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. The ball is unstable, so balance work adds a little effort. Holding a weight plate or dumbbell at the chest raises the cost. Slow tempo and longer pauses at the top raise it too.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain, disc problems or sciatica",
+   "Recent hip or glute injury",
+   "Pregnancy, unless cleared by a doctor or physiotherapist",
+   "Anyone who has been told to avoid spinal extension"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift the legs only as high as you can without arching the lower back or pinching the glutes into the back.",
+   "Move slowly. Do not swing the legs or use momentum.",
+   "Keep the ball steady and keep your hips centred on it. Place your hands firmly on the floor.",
+   "Stop if you feel sharp or pinching pain in the lower back and seek advice before continuing."
+  ]
+ },
+ "progressions": [
+  "Hold the top position for 2 to 3 seconds per rep",
+  "Add light ankle weights",
+  "Hold a light weight plate behind the head or at the chest",
+  "Slow the lowering phase to 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Lift the legs through a smaller range of motion",
+  "Perform the movement with both hands supporting the upper body on the floor",
+  "Do glute bridges on the floor as a warm up before trying the ball version"
+ ],
+ "alternatives": [
+  "Back extension on a hyperextension bench",
+  "Glute bridge",
+  "Cable pull through",
+  "Prone hip extension on the floor",
+  "Good morning with light dumbbell"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "lower back",
+  "hamstrings",
+  "bodyweight",
+  "stability ball",
+  "posterior chain",
+  "hip extension",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

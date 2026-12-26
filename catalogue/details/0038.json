@@ -1,0 +1,179 @@
+{
+ "id": "0038",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_drag_curl_0038",
+ "name": "Barbell drag curl",
+ "aliases": [
+  "Drag curl",
+  "Barbell drag curl with elbows back"
+ ],
+ "summary": "A barbell curl where the bar is pulled up close to the body with the elbows moving back, mainly training the biceps.",
+ "description": "The drag curl is a standing barbell curl in which the bar stays close to the torso and the elbows travel back as the bar rises, rather than staying pinned at the sides. This shifts more of the work onto the biceps and helps build the upper arm through a long range of motion. It suits lifters who already know a standard curl and want a variation that lets them lift a little more load while keeping the bar tight to the body.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a barbell with an underhand grip, palms facing up, hands about shoulder-width apart.",
+  "Let the bar hang at arm's length in front of your thighs with your shoulders relaxed and back upright.",
+  "Pull the bar up along your torso by bending your elbows, letting the elbows move back and slightly behind your body as the bar rises.",
+  "Continue until the bar is near your upper chest or lower chest and your biceps are fully contracted.",
+  "Pause briefly at the top while keeping your torso still.",
+  "Lower the bar slowly under control, letting the elbows return forward, until your arms are fully extended again.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep the bar close to your body throughout",
+  "Drive the elbows back as the bar rises",
+  "Squeeze the biceps at the top",
+  "Lower slowly, resisting the bar on the way down"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the bar",
+  "Letting the bar drift away from the body",
+  "Using too much load and cutting the range of motion short",
+  "Dropping the bar quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The biceps, the front of the upper arm, which bends the elbow"
+  ],
+  "secondary": [
+   "The brachialis, a muscle under the biceps that also bends the elbow",
+   "The forearm flexors, which help hold the grip"
+  ],
+  "stabilizers": [
+   "The core muscles, which keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, free weight, bicep curl",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier load and slower lowering. Light loads with a steady tempo sit near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.428,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.417,
+   "per_minute": 7.36
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow or biceps tendon injury, ask a professional first",
+   "Wrist pain or limited wrist mobility, ask a professional first",
+   "Recent shoulder or lower back injury, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a load you can control with strict form, the drag should come from the elbows moving back, not from swinging the torso.",
+   "Keep wrists straight and in line with the forearms throughout.",
+   "Lower the bar slowly to the start position, do not let it drop.",
+   "Keep the lower back neutral and avoid leaning back to lift the bar."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell load with strict form",
+  "Slower lowering tempo, such as 3 to 4 seconds down",
+  "Longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Lighter barbell load with a slower tempo",
+  "Dumbbell drag curl with a light weight in each hand",
+  "Drag curl with an EZ bar for a more comfortable wrist angle"
+ ],
+ "alternatives": [
+  "Barbell curl",
+  "EZ bar curl",
+  "Incline dumbbell curl",
+  "Cable curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "curl",
+  "barbell",
+  "upper arms",
+  "drag curl",
+  "arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

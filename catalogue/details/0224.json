@@ -1,0 +1,167 @@
+{
+ "id": "0224",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_back_wrist_curl_0224",
+ "name": "Cable standing back wrist curl",
+ "aliases": [
+  "Standing cable wrist extension",
+  "Cable back wrist curl",
+  "Cable reverse wrist curl"
+ ],
+ "summary": "A standing cable exercise where the wrist lifts the hand against resistance, training the back of the forearm and grip.",
+ "description": "Stand facing a cable machine and hold the handle with palms facing down while the forearm rests on the thigh or stays relaxed at the side. Lift the back of the hand toward the ceiling against the cable, pause briefly, then lower slowly. It builds forearm strength and endurance that supports grip and wrist stability, and suits anyone who wants to train the forearms in isolation.",
+ "instructions": [
+  "Stand facing a cable machine with your feet shoulder-width apart and a slight bend in your knees.",
+  "Set the cable to a light weight and hold the handle with an overhand grip, palm facing down.",
+  "Keep your arm straight and your elbow close to your side, with the forearm supported or relaxed.",
+  "Lift the back of your hand upward by bending at the wrist, moving the handle toward the ceiling.",
+  "Pause briefly at the top while keeping the forearm still.",
+  "Lower the handle slowly under control back to the starting position, then repeat for the set."
+ ],
+ "cues": [
+  "Move only the wrist, not the elbow or shoulder",
+  "Lower slowly, taking about three seconds",
+  "Keep the forearm steady and the elbow still"
+ ],
+ "common_mistakes": [
+  "Swinging the arm or using the shoulder to move the weight",
+  "Using too much weight and losing control of the wrist",
+  "Letting the wrist drop past neutral without control on the way down",
+  "Bending the elbow so the curl turns into a biceps movement"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_extensors"
+  ],
+  "secondary": [],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the back of the forearm that lift the back of the hand"
+  ],
+  "secondary": [],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 4,
+  "compendium_activity": "resistance training, light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light load on a cable and small range of motion, so energy cost stays low. A heavier stack raises the MET only slightly.",
+  "met_base": 2.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.041,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.199,
+   "per_minute": 3.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist pain, tendinopathy or carpal tunnel symptoms, so ask a professional first",
+   "Recent wrist or forearm injury until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light weight and increase slowly, since forearm tendons adapt more slowly than muscles",
+   "Keep elbows still and close to the sides so the wrists do the work",
+   "Move slowly and avoid jerking the cable",
+   "Stop if you feel sharp pain in the wrist or elbow"
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight in small steps",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Use one arm at a time",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use a lighter cable weight",
+  "Do the movement with a resistance band instead of a cable",
+  "Use a light dumbbell with the forearm resting on a bench"
+ ],
+ "alternatives": [
+  "dumbbell wrist curl",
+  "reverse wrist curl with an ez bar",
+  "resistance band wrist curl",
+  "behind the back wrist roller"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "wrist extension",
+  "cable",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

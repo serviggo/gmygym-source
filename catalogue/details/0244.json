@@ -1,0 +1,192 @@
+{
+ "id": "0244",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_twisting_pull_0244",
+ "name": "Cable twisting pull",
+ "aliases": [
+  "Standing cable twisting pull",
+  "Cable rotational pull"
+ ],
+ "summary": "A single-arm cable pull that combines a lat pulldown-style pull with a torso twist, training the lats and the obliques together.",
+ "description": "You stand side-on to a low cable pulley and pull the handle toward your hip while rotating your torso, so the pull and the twist happen as one movement. It builds back and core strength and teaches you to resist rotation while pulling. It suits intermediate lifters who already control a basic cable row, and beginners should use a light weight.",
+ "instructions": [
+  "Set a single handle on a low pulley of the cable machine and choose a light weight.",
+  "Stand side-on to the machine with feet shoulder-width apart and knees slightly bent.",
+  "Grasp the handle with one hand and extend the arm fully in front of you, keeping the torso upright.",
+  "Brace the core and keep the spine neutral.",
+  "Pull the handle toward your hip while rotating the torso slightly away from the working arm.",
+  "Pause briefly when the hand is near the hip, squeezing the lat.",
+  "Return slowly to the start under control, keeping tension on the cable.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Pull with the back, not the arm",
+  "Rotate from the ribcage, not the lower back",
+  "Keep hips square to the stack",
+  "Control the return"
+ ],
+ "common_mistakes": [
+  "Using too much weight and swinging the torso",
+  "Rounding the lower back during the pull",
+  "Letting the arm bend early instead of pulling from the lat",
+  "Rotating the hips instead of the upper body"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "obliques",
+   "erectors",
+   "rectus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back wing muscles (lats)"
+  ],
+  "secondary": [
+   "Biceps at the front of the upper arm",
+   "Rear shoulder muscles"
+  ],
+  "stabilizers": [
+   "Side abdominal muscles (obliques)",
+   "Muscles along the spine",
+   "Front abdominal wall"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "core",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort, free weights or weight machines",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per pull on each side. Load on the cable, tempo and rest between sets change the energy cost. Heavier loads and faster sets push the MET toward the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.368,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.378,
+   "per_minute": 6.66
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent or current low back injury or disc problems",
+   "Shoulder impingement or rotator cuff injury",
+   "Anyone with a history of back surgery should check with a physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light to moderate load and let the rotation come from the torso, not from a jerk of the arm.",
+   "Keep the spine neutral and avoid rounding the lower back when twisting.",
+   "Do not twist fast or under a heavy load; the cable can pull you off balance.",
+   "Let the cable return slowly to control the stretch at the shoulder.",
+   "Keep the feet planted and the knees soft to avoid losing balance during the rotation."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load gradually while keeping clean form",
+  "Slow the lowering phase to 3 or 4 seconds",
+  "Perform the pull from a half-kneeling stance to add core demand",
+  "Add a pause at the end of the pull to squeeze the lats"
+ ],
+ "regressions": [
+  "Use a lighter cable weight",
+  "Perform the movement with less torso rotation, as a single-arm low cable pulldown",
+  "Use a straight-arm cable pulldown with no rotation",
+  "Shorten the range of motion while keeping the back straight"
+ ],
+ "alternatives": [
+  "Single arm cable lat pulldown",
+  "Straight arm cable pulldown",
+  "Single arm dumbbell row",
+  "Cable woodchop"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "core",
+  "rotation",
+  "cable",
+  "single arm",
+  "pull",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

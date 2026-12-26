@@ -1,0 +1,174 @@
+{
+ "id": "1689",
+ "schema": "afitapp.movement/1",
+ "slug": "push_and_pull_bodyweight_1689",
+ "name": "Push and pull bodyweight",
+ "aliases": [
+  "Push-up"
+ ],
+ "summary": "A bodyweight floor exercise that uses a push-up style press with your own body weight to train the chest, triceps and front shoulders.",
+ "description": "You start in a straight-body push-up position and lower and press your body using your own weight. The movement builds pressing strength in the chest, triceps and front of the shoulders, and it needs no equipment. It suits beginners who need a scalable upper body push and anyone building pressing strength without weights.",
+ "instructions": [
+  "Get into a high plank with your hands slightly wider than shoulder width and your body in a straight line from head to heels.",
+  "Brace your core and squeeze your glutes so your hips do not sag or pike.",
+  "Bend your elbows and lower your chest towards the floor while keeping your body straight.",
+  "Pause briefly when your chest is close to the floor without letting your hips drop.",
+  "Press through your palms to straighten your arms and return to the starting plank.",
+  "Repeat for the set, then rest and reset your plank position before the next set."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Think of pushing the floor away from you",
+  "Keep your elbows at a comfortable angle, not flared straight out",
+  "Breathe in on the way down and out as you press up"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag towards the floor",
+  "Piking the hips up so the body makes a V shape",
+  "Flaring the elbows out wide, which strains the shoulders",
+  "Stopping with a partial range of motion without control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arm muscles"
+  ],
+  "secondary": [
+   "front of the shoulder muscles"
+  ],
+  "stabilizers": [
+   "abs",
+   "muscles along the ribs at the side of the chest",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "One rep is a push-up followed by a controlled pull back to the floor position. Calories rise with slower tempo and fewer rest breaks. Body weight drives the load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.327
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury without clearance from a professional",
+   "Wrist pain when loading the hands",
+   "Later pregnancy, where a bench or wall version is safer"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line and do not let the hips sag or pike up.",
+   "Hands slightly wider than shoulders is fine, but much wider places more strain on the shoulders.",
+   "Stop if you feel sharp pain in the shoulders or elbows rather than normal muscle fatigue.",
+   "Control the lowering phase instead of dropping to the floor."
+  ]
+ },
+ "progressions": [
+  "Feet raised on a bench or box for a decline version",
+  "Weighted vest or dip belt added to the body",
+  "Slower tempo such as 3-1-1-0 with a pause at the bottom",
+  "Push-up to a pull-back on a stability ball or suspension trainer"
+ ],
+ "regressions": [
+  "Hands on a bench for an incline push-up",
+  "Hands on a wall for a wall push-up",
+  "Knees on the floor for a modified push-up, keeping the body in a straight line from knees to head"
+ ],
+ "alternatives": [
+  "push-up",
+  "incline push-up",
+  "wall push-up",
+  "decline push-up",
+  "suspension trainer push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "push and pull bodyweight",
+  "push-up",
+  "bodyweight",
+  "chest",
+  "triceps",
+  "calisthenics",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

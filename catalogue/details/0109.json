@@ -1,0 +1,179 @@
+{
+ "id": "0109",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_overhead_triceps_extension_0109",
+ "name": "Barbell standing overhead triceps extension",
+ "aliases": [
+  "Standing barbell overhead extension",
+  "Barbell overhead triceps extension",
+  "Standing barbell French press"
+ ],
+ "summary": "A standing overhead elbow extension done with a barbell held in both hands that trains the triceps.",
+ "description": "You hold a barbell overhead with both hands, lower it behind your head by bending the elbows, then press it back up to full arm extension. The upper arms stay close to the head so the triceps do the work. It suits lifters who want direct triceps volume with a heavier load than a dumbbell allows, and it is best kept controlled with a moderate weight.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and hold the barbell with an overhand grip.",
+  "Raise the barbell overhead until the arms are fully extended.",
+  "Keep the upper arms close to the head and lower the bar behind the head by bending the elbows.",
+  "Pause briefly at the bottom with the triceps stretched.",
+  "Extend the arms to raise the bar back to the starting position."
+ ],
+ "cues": [
+  "Keep elbows pointing up and close to the head",
+  "Move only the forearms",
+  "Brace the core and keep ribs down"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide",
+  "Arching the lower back to finish the rep",
+  "Lowering the bar too far and straining the shoulders"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the midsection"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells, etc)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with barbell weight and slower lowering. Count reps, not minutes, since rest periods are long.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.348,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.39,
+   "per_minute": 6.5
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow pain or prior elbow injury",
+   "Shoulder impingement or limited overhead mobility",
+   "Wrist pain that makes holding the bar overhead uncomfortable",
+   "Recent shoulder or elbow surgery without clearance from a clinician"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Lower the bar only as far as your elbows and shoulders move without pain; do not force it behind the head.",
+   "Keep the upper arms still and close to the head; let only the forearms move.",
+   "Keep the ribs down and do not arch the lower back to lift the bar.",
+   "Use safety bars or a spotter when the load is heavy, because the bar sits above your head.",
+   "Control the bar on the way down; do not let it drop into the bottom position.",
+   "If the bar is hard to hold overhead, lower the weight or switch to a dumbbell or cable version."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping the same controlled tempo",
+  "Add a longer pause at the bottom of each rep",
+  "Move to a heavier barbell with safety bars set up",
+  "Perform the exercise seated on a bench with back support for stricter form under load"
+ ],
+ "regressions": [
+  "Use an EZ bar or an empty barbell",
+  "Perform the movement with a single dumbbell held in both hands overhead",
+  "Use a cable overhead triceps extension with a rope attachment",
+  "Lower the bar only to the forehead rather than behind the head"
+ ],
+ "alternatives": [
+  "Dumbbell overhead triceps extension",
+  "Cable overhead triceps extension",
+  "EZ bar overhead triceps extension",
+  "Single-arm dumbbell overhead triceps extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "overhead",
+  "barbell",
+  "strength",
+  "upper arms",
+  "standing"
+ ],
+ "source": "exercise-library"
+}

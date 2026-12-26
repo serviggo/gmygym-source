@@ -1,0 +1,178 @@
+{
+ "id": "0454",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_spider_curl_0454",
+ "name": "EZ barbell spider curl",
+ "aliases": [
+  "spider curl",
+  "EZ bar spider curl",
+  "chest supported EZ bar curl"
+ ],
+ "summary": "A chest-supported EZ bar curl that isolates the biceps by fixing the upper arms and letting the forearms hang.",
+ "description": "You lie chest down on an incline bench and let the arms hang straight down, then curl an EZ bar up toward the shoulders. Hanging the arms removes most help from the shoulders and lower back, so the biceps does nearly all the work through a long, strict range. It suits anyone who wants to build the biceps with clean form and reduce cheating.",
+ "instructions": [
+  "Set an incline bench to a moderate angle and lie chest down on it with your arms hanging straight down beside the bench.",
+  "Hold the EZ bar with an underhand grip, palms facing up, and let your arms fully extend.",
+  "Keep your upper arms still and curl the bar up toward your shoulders.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Lower the bar slowly until your arms are fully straight.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Let the arms hang fully straight at the bottom",
+  "Keep the elbows pinned and still",
+  "Curl up with the biceps, not the chest or hips",
+  "Lower slowly over about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or lifting the chest off the bench to start the rep",
+  "Cutting the range short by not straightening the arms at the bottom",
+  "Letting the elbows drift forward or out during the curl",
+  "Using a weight too heavy to control the lowering"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "brachialis, the muscle under the biceps that bends the elbow",
+   "forearms"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine exercise",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier load and a slower lowering phase. Light loads with strict form sit at the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.355,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.365,
+   "per_minute": 5.22
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Biceps tendon or distal biceps injury",
+   "Elbow tendinopathy or pain on curling",
+   "Shoulder injury that makes a chest-supported position uncomfortable",
+   "Recent elbow or wrist surgery until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight first and build up slowly, since the elbows take the full load with no help from the body.",
+   "Keep the chest firmly on the incline pad and the upper arms still; do not swing or lift the torso.",
+   "Lower the bar under control, stopping just short of full extension to protect the elbows.",
+   "Use a stable bench and a secure grip, and stop if you feel sharp elbow pain."
+  ]
+ },
+ "progressions": [
+  "Increase the EZ bar load gradually while keeping strict form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Perform single-arm spider curls with a dumbbell",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use a lighter EZ bar or an empty bar",
+  "Perform spider curls with dumbbells held in each hand",
+  "Use a cable machine with the chest supported on an incline bench"
+ ],
+ "alternatives": [
+  "Preacher curl with an EZ bar",
+  "Incline dumbbell curl",
+  "Cable curl",
+  "Concentration curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arm",
+  "isolation",
+  "strict curl",
+  "preacher",
+  "upper arms",
+  "ez bar"
+ ],
+ "source": "exercise-library"
+}

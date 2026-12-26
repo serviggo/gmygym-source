@@ -1,0 +1,190 @@
+{
+ "id": "0289",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_bench_press_0289",
+ "name": "Dumbbell bench press",
+ "aliases": [
+  "Flat dumbbell press",
+  "Dumbbell chest press"
+ ],
+ "summary": "A pressing exercise done lying on a flat bench with a dumbbell in each hand, training the chest, front shoulders and triceps.",
+ "description": "The dumbbell bench press is the classic horizontal push for the chest. Lying on a flat bench, you press two dumbbells up from the sides of your chest until your arms are straight. Because each arm works on its own path, it allows a fuller stretch across the chest than a barbell and helps correct strength imbalances between sides. It suits most lifters, from beginners learning the press to experienced trainees building chest and arm strength.",
+ "instructions": [
+  "Sit at one end of a flat bench holding a dumbbell on each thigh, then lie back with the dumbbells at the sides of your chest.",
+  "Plant your feet flat on the floor and keep your back and head in contact with the bench.",
+  "Press the dumbbells up over your chest until your arms are straight, with palms facing your feet or each other.",
+  "Lower the dumbbells slowly until your upper arms are about 45 to 75 degrees from your torso and your elbows are below the bench line.",
+  "Pause briefly at the bottom with your chest open and shoulder blades pulled back.",
+  "Press the dumbbells back up to the top, keeping the weights moving in a controlled path, then return them to your thighs to finish."
+ ],
+ "cues": [
+  "Pull your shoulder blades back and down before you press",
+  "Lower the dumbbells under control over about three seconds",
+  "Press up and slightly in so the weights finish above your chest",
+  "Keep your feet planted and your core tight"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out to 90 degrees, which strains the shoulders",
+  "Bouncing the dumbbells off the chest instead of pausing",
+  "Lifting the hips or arching the lower back off the bench",
+  "Lowering the dumbbells unevenly so one side drifts higher"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "serratus",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Back of the upper arms",
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles",
+   "Serratus muscles along the ribs",
+   "Core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), moderate effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the cost. Heavier dumbbells and slower lowering raise it. Count reps, not minutes, for strength work.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.391,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.345,
+   "per_minute": 5.92
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or a history of shoulder impingement or rotator cuff injury, ask a professional first",
+   "Recent chest or shoulder surgery or injury, get clearance first",
+   "Uncontrolled high blood pressure, ask a doctor first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Lower the dumbbells under control and keep elbows at about 45 to 75 degrees from the torso rather than flaring them out.",
+   "Keep feet flat and back pressed to the bench, do not arch the lower back to lift more weight.",
+   "Dumbbells can drop onto the chest or face, so use a spotter when going heavy and set them down carefully.",
+   "Do not bounce the weights off the chest or let the bench shift during the set."
+  ]
+ },
+ "progressions": [
+  "Incline dumbbell bench press",
+  "Decline dumbbell bench press",
+  "Dumbbell bench press with a slow three to four second lowering and pause",
+  "Single-arm dumbbell bench press"
+ ],
+ "regressions": [
+  "Dumbbell floor press",
+  "Push-up on knees against a wall or bench",
+  "Lighter dumbbells with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Barbell bench press",
+  "Chest press",
+  "Pec deck",
+  "Cable crossover"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "triceps",
+  "shoulders",
+  "dumbbell",
+  "bench",
+  "push",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

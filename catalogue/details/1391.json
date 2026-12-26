@@ -1,0 +1,167 @@
+{
+ "id": "1391",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_calf_press_on_leg_press_1391",
+ "name": "Sled calf press on leg press",
+ "aliases": [
+  "Leg press calf raise",
+  "Seated calf press",
+  "Calf press on sled"
+ ],
+ "summary": "A seated-style leg press variation where you push the sled with the balls of your feet, training the calf muscles under a supported load.",
+ "description": "You sit in a leg press machine and press the sled away using only the ball of your foot and your ankle, while your knees stay mostly straight. The movement builds the calves through a full range of ankle motion with the back supported, so the load stays steady and controlled. It suits lifters who want to load the calves heavily without balance demands, and it works well as a finishing exercise after leg training.",
+ "instructions": [
+  "Adjust the leg press seat so your knees are slightly bent when your feet rest on the sled.",
+  "Place your feet shoulder-width apart on the lower part of the sled with your toes pointing forward.",
+  "Release the safety handles and straighten your ankles to push the sled away from you.",
+  "Pause briefly at the top with your calves fully contracted.",
+  "Slowly lower the sled by bending your ankles until your heels are below the platform, keeping your knees nearly still.",
+  "Repeat for the set, then return the sled to the safety catches before getting out."
+ ],
+ "cues": [
+  "Keep knees soft and nearly still, the ankle does the work",
+  "Pause at the top for a second",
+  "Lower slowly until you feel a full stretch in the calves"
+ ],
+ "common_mistakes": [
+  "Bending and straightening the knees instead of only moving the ankles",
+  "Bouncing at the bottom of the rep",
+  "Placing feet too high on the sled, which shifts the work toward the hamstrings and glutes",
+  "Locking the knees at the top with too much force"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quads"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the big calf muscle at the back of the lower leg",
+   "the flatter calf muscle under it"
+  ],
+  "secondary": [
+   "the back of the thigh",
+   "the front of the thigh"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "calves",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "leg_press"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the sled and with slower lowering. Rest between sets adds little to the total.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.243
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury, or ask a professional first",
+   "Knee pain under load, or ask a professional first",
+   "Anyone who finds the leg press seat or sled uncomfortable on the back, or ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Release the safety handles only when your feet are set and the sled is ready to move.",
+   "Keep your lower back and hips pressed against the seat throughout. Do not let them lift off the pad to push a heavier load.",
+   "Do not lock out your knees hard at the top. Keep a slight bend.",
+   "Lower under control and let the heels drop fully to stretch the calves, without bouncing at the bottom.",
+   "Use a load you can control through the full range. Pausing on the sled is safer than dropping it.",
+   "Reset the sled's safety handles before each set so it cannot slide or drop unexpectedly."
+  ]
+ },
+ "progressions": [
+  "Increase the load on the sled in small steps while keeping the full range and pause.",
+  "Lengthen the pause at the top and at the bottom of each rep.",
+  "Move to single-leg sled calf presses.",
+  "Use a slower lowering phase of 3 to 4 seconds."
+ ],
+ "regressions": [
+  "Reduce the load and focus on a full stretch and a controlled pause.",
+  "Do standing calf raises on the floor or a step, holding support lightly.",
+  "Do seated calf raises with a light load."
+ ],
+ "alternatives": [
+  "standing calf raise on a step",
+  "seated calf raise machine",
+  "single-leg calf raise with support",
+  "standing calf raise with dumbbells"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "large",
+  "noise": "moderate"
+ },
+ "tags": [
+  "calves",
+  "leg press",
+  "sled",
+  "strength",
+  "lower legs",
+  "machine",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

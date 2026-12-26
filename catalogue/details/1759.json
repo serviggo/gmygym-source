@@ -1,0 +1,183 @@
+{
+ "id": "1759",
+ "schema": "afitapp.movement/1",
+ "slug": "single_leg_squat_pistol_male_1759",
+ "name": "Single leg squat (pistol) male",
+ "aliases": [
+  "Pistol squat",
+  "Single leg squat",
+  "One leg squat"
+ ],
+ "summary": "A full-depth squat performed on one leg with the other leg held straight out in front, training leg strength, balance and mobility.",
+ "description": "The pistol squat is a bodyweight squat done on one leg while the other leg stays extended in front. You lower until the hips are at or below the knee, then stand back up on the same leg. It builds single-leg strength, balance and ankle and hip mobility, and suits people who already have solid control in a regular squat. Beginners can hold a support or sit to a box to build up to it.",
+ "instructions": [
+  "Stand tall on your left leg with your right leg straight out in front, arms extended forward for balance.",
+  "Keep your weight over the middle of your left foot and your chest up.",
+  "Bend your left knee and push your hips back and down, lowering under control.",
+  "Keep your heel flat and your knee tracking over your toes as you descend.",
+  "Lower until your left thigh is at or near parallel to the floor, or as low as you can comfortably go.",
+  "Pause briefly at the bottom.",
+  "Push through your left heel to stand back up to the start.",
+  "Complete the set, then switch legs."
+ ],
+ "cues": [
+  "Reach the front leg forward and keep it long",
+  "Sit down and back, not straight down",
+  "Keep your chest up and back flat",
+  "Drive up through the whole foot, mostly the heel"
+ ],
+ "common_mistakes": [
+  "Letting the heel lift off the floor",
+  "Knee caving inward during the descent",
+  "Rounding the lower back to get deeper",
+  "Dropping down quickly and losing control at the bottom"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "core",
+   "abductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "calf muscle"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "outer hip muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5.5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Slower lowering and balance effort raise the cost. Holding a weight in front adds load and raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.74,
+   "per_rep": 0.472
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "ankles",
+   "hips"
+  ],
+  "contraindications": [
+   "Knee, ankle or hip pain or recent injury",
+   "Previous knee ligament or meniscus injury",
+   "Achilles tendon problems",
+   "Poor balance or dizziness",
+   "Limited ankle or hip mobility",
+   "Anyone who cannot squat to parallel with two legs under control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Build up with assisted and box versions before attempting the full movement.",
+   "Keep the standing heel flat and the knee tracking over the toes; do not let the knee cave inward.",
+   "Use a wall, pole or suspension strap for support until balance is reliable.",
+   "Stop if you feel sharp joint pain; mild muscle burn is expected.",
+   "Keep the free leg moving slowly so it does not swing you off balance."
+  ]
+ },
+ "progressions": [
+  "Goblet pistol squat holding a dumbbell or kettlebell at the chest",
+  "Pistol squat to a lower box, then to floor level",
+  "Deficit pistol squat standing on a low step",
+  "Pistol squat with a weight vest",
+  "Slow-tempo pistol squat with a longer pause at the bottom"
+ ],
+ "regressions": [
+  "Assisted pistol squat holding a pole, door frame or suspension strap",
+  "Box pistol squat sitting down on a box or bench behind you",
+  "Single-leg leg press or single-leg split squat",
+  "Reverse lunge with the rear foot on a bench",
+  "Bodyweight squat with a longer lowering phase"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Single-leg leg press",
+  "Step-up",
+  "Shrimp squat",
+  "Hack squat with one leg"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "pistol squat",
+  "single leg squat",
+  "unilateral",
+  "bodyweight",
+  "balance",
+  "quads",
+  "legs",
+  "mobility"
+ ],
+ "source": "exercise-library"
+}

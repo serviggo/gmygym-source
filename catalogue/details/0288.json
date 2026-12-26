@@ -1,0 +1,190 @@
+{
+ "id": "0288",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_around_pullover_0288",
+ "name": "Dumbbell around pullover",
+ "aliases": [
+  "Dumbbell pullover",
+  "Dumbbell pullover on bench"
+ ],
+ "summary": "A bench exercise where you swing a dumbbell in a wide arc overhead, training the chest and lats through a long stretch.",
+ "description": "You lie on a flat bench and hold one dumbbell with both hands above your chest, then lower it in a wide arc behind your head and bring it back up. The movement stretches the chest and lats under load and is often used to build upper body width and chest size. It suits lifters with shoulders that move comfortably overhead, and lighter loads are a better start for beginners.",
+ "instructions": [
+  "Lie flat on a bench with your head at one end and your feet flat on the floor.",
+  "Hold one dumbbell with both hands above your chest with your arms straight.",
+  "Keep your arms straight and lower the dumbbell slowly behind your head in a wide arc.",
+  "Stop when you feel a comfortable stretch across your chest and lats, without letting your lower back arch sharply.",
+  "Pause briefly at the bottom.",
+  "Raise the dumbbell back along the same arc to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep a slight bend in the elbows throughout",
+  "Move the weight along a smooth arc",
+  "Keep your ribs down and your core braced",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Lowering the weight too far and straining the shoulders",
+  "Bending the elbows and turning the movement into a press",
+  "Letting the lower back arch off the bench",
+  "Using a load that is too heavy and swinging the dumbbell"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lats"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Wide back muscles under the armpits"
+  ],
+  "secondary": [
+   "Back of the upper arm"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting (free weight, bench, nautilus or universal-type), light or moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Heavier dumbbell, slower lowering or longer pause at the stretch raises the cost; light load with quick reps lowers it.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.538,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.323,
+   "per_minute": 4.61
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability, rotator cuff injury or shoulder impingement",
+   "Recent pectoral muscle or tendon injury",
+   "Elbow pain or tendon problems",
+   "Anyone with a history of shoulder dislocation should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until the movement feels controlled; the shoulders are in a vulnerable position at the stretch.",
+   "Keep a slight bend in the elbows and do not lower the weight past a comfortable range.",
+   "Hold the dumbbell with both hands, cupped at one end, to avoid dropping it on your face or head.",
+   "Keep your lower back relaxed and your feet planted; do not arch to lift the weight.",
+   "Lower and raise slowly; never bounce the weight off the stretch.",
+   "Lie on a stable bench and set the dumbbell down before standing up."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell with the same controlled tempo",
+  "Add a longer pause at the bottom of the stretch",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Switch to a cable pullover for constant tension"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Shorten the arc and only lower as far as is comfortable",
+  "Perform the movement with a bent-knee, feet-flat bench position",
+  "Do fewer reps with a longer rest"
+ ],
+ "alternatives": [
+  "Cable straight-arm pulldown",
+  "Dumbbell bench press",
+  "Lat pulldown",
+  "Seated cable pullover"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "lats",
+  "pullover",
+  "dumbbell",
+  "bench",
+  "stretch",
+  "upper body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

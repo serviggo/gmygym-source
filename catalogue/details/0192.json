@@ -1,0 +1,173 @@
+{
+ "id": "0192",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_lateral_raise_0192",
+ "name": "Cable one arm lateral raise",
+ "aliases": [
+  "Single arm cable lateral raise",
+  "One arm cable side raise",
+  "Cable side raise"
+ ],
+ "summary": "A single arm shoulder raise done against a cable that lifts the arm out to the side, mainly training the side delts.",
+ "description": "You raise one straight arm out to the side against a low cable, lifting until the arm is level with the shoulder, then lower it under control. Working one side at a time lets you correct imbalances and keeps steady tension on the side delt through the whole range, which the cable provides better than a dumbbell at the bottom of the lift. It suits anyone building shoulder width who can keep the torso still.",
+ "instructions": [
+  "Set the cable pulley to its lowest position and attach a single handle.",
+  "Stand side-on to the machine with feet shoulder-width apart, holding the handle in the hand farther from the machine so the cable crosses in front of your body.",
+  "Keep the arm straight with a slight bend at the elbow and palm facing down or slightly forward.",
+  "Raise the arm out to the side, leading with the elbow, until it is level with the shoulder.",
+  "Pause briefly at the top without shrugging.",
+  "Lower the arm slowly back across the front of the body to the start.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep the shoulder down, away from the ears",
+  "Stop at shoulder height",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Shrugging the shoulder up to lift the weight",
+  "Swinging the torso to get the arm moving",
+  "Raising the arm above shoulder height",
+  "Locking the elbow and jerking the handle"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts"
+  ],
+  "secondary": [
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The side of the shoulder muscle that lifts the arm out to the side"
+  ],
+  "secondary": [
+   "The upper trapezius muscle at the top of the back and shoulders"
+  ],
+  "stabilizers": [
+   "The small muscles around the shoulder joint that keep it steady"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light cable load and slow tempo keep the cost near the low end. Heavier loads and rest-free sets raise it toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.847,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.53,
+   "per_minute": 8.84
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with shoulder impingement or a recent rotator cuff injury should check with a professional first",
+   "Anyone with recent shoulder surgery should not use this exercise without medical clearance"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight. Momentum from a heavy cable load can strain the shoulder.",
+   "Keep the elbow slightly bent and do not lift above shoulder height.",
+   "Do not shrug the shoulder toward the ear or lean the torso away from the cable to lift the weight.",
+   "Stand far enough from the machine to keep tension on the cable through the whole movement."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load gradually while keeping strict form",
+  "Add a longer pause at the top of each rep",
+  "Slow the lowering phase to three or four seconds"
+ ],
+ "regressions": [
+  "Dumbbell lateral raise with a light weight",
+  "Seated lateral raise with a dumbbell",
+  "Reduce the cable load and shorten the range of motion"
+ ],
+ "alternatives": [
+  "Dumbbell lateral raise",
+  "Cable lateral raise with both arms",
+  "Machine lateral raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lateral raise",
+  "side delts",
+  "shoulders",
+  "cable",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

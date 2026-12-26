@@ -1,0 +1,183 @@
+{
+ "id": "0088",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_seated_calf_raise_0088",
+ "name": "Barbell seated calf raise",
+ "aliases": [
+  "Seated barbell calf raise",
+  "Seated calf raise with barbell",
+  "Barbell soleus raise"
+ ],
+ "summary": "A seated calf raise done with a barbell resting across the thighs, which mainly trains the calf muscles and especially the soleus.",
+ "description": "You sit on a bench with a barbell across your thighs and raise your heels by extending your ankles, then lower them under control. Because the knees are bent, the soleus gets more of the work than in a standing calf raise, so this suits anyone building calf size or strength. Start with a light bar and a steady range of motion, since the load sits on the thighs and can be uncomfortable.",
+ "instructions": [
+  "Sit on a bench with your feet flat on the floor and your knees bent around 90 degrees.",
+  "Place the balls of your feet on a raised block or step so your heels can drop below the platform.",
+  "Rest the barbell across your thighs just above the knees and hold it with both hands to keep it steady.",
+  "Keep your back straight and your core braced, then raise your heels as high as you can by extending your ankles.",
+  "Pause briefly at the top with your calves fully contracted.",
+  "Lower your heels slowly until you feel a full stretch in the calves, then repeat for the desired reps."
+ ],
+ "cues": [
+  "Push through the balls of your feet.",
+  "Pause at the top for a moment.",
+  "Lower slowly for a full stretch.",
+  "Keep the movement at the ankles, not the hips."
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the stretch.",
+  "Cutting the range short by not lowering the heels fully.",
+  "Rocking the upper body or leaning forward to lift the load.",
+  "Using a bar so heavy that the reps lose their form."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "quadriceps",
+   "hamstrings"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calves",
+   "the twin calf muscle",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "front thigh muscles",
+   "back thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "calves"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "raised block or step for the balls of the feet"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or bar bell",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Load and pause at the top raise the cost. Light, high-rep sets with short rest sit at the low end; heavy sets with longer rest sit higher.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.046,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.267,
+   "per_minute": 4.01
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent Achilles tendon or calf injury",
+   "Ankle or knee pain under load",
+   "Anyone who finds loading the bar on the thighs uncomfortable without a pad"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a thigh pad or towel under the bar and keep the bar centred so it cannot roll off.",
+   "Raise and lower slowly; do not bounce at the bottom.",
+   "Keep the balls of the feet on a stable, raised block with heels free to drop below it.",
+   "Build load gradually, as this exercise loads the calves and soleus heavily."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the full range and pause",
+  "Lengthen the pause at the top to 2 seconds",
+  "Move to single-leg seated calf raises"
+ ],
+ "regressions": [
+  "Use a lighter bar or none, with bodyweight pressing the thighs",
+  "Reduce the range to a shorter, controlled motion",
+  "Do standing calf raises with light support"
+ ],
+ "alternatives": [
+  "seated calf raise",
+  "standing calf raise",
+  "single leg calf raise",
+  "calf press on leg press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "soleus",
+  "seated",
+  "barbell",
+  "strength",
+  "lower legs",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

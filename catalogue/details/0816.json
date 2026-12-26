@@ -1,0 +1,169 @@
+{
+ "id": "0816",
+ "schema": "afitapp.movement/1",
+ "slug": "triceps_press_0816",
+ "name": "Triceps press",
+ "aliases": [
+  "Bodyweight triceps press",
+  "Bench triceps dip"
+ ],
+ "summary": "A bodyweight pressing movement that bends and straightens the elbows to lower and raise the body, mainly training the triceps.",
+ "description": "The triceps press uses your own body weight to load the back of the upper arm. You support yourself with your hands and bend your elbows to lower your body, then press back up to straight arms. It suits people building pressing strength and triceps size who can control their shoulders, and it works best when the feet stay on the floor and the body stays close to the support.",
+ "instructions": [
+  "Sit on the edge of a sturdy bench or chair with your hands beside your hips, fingers pointing forward.",
+  "Slide your hips off the front edge so your arms hold your body weight, keeping your elbows pointing straight back.",
+  "Bend your elbows to lower your body until your upper arms are about parallel to the floor, keeping your back close to the support.",
+  "Pause briefly at the bottom without letting your shoulders drop forward.",
+  "Press through your palms to straighten your elbows and return to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your elbows pointing back, not flaring out.",
+  "Keep your back close to the bench.",
+  "Lower under control and press up smoothly."
+ ],
+ "common_mistakes": [
+  "Standing with arms forward and bending the elbows, which does not lower the body and strains the elbows and shoulders.",
+  "Letting the shoulders shrug up toward the ears.",
+  "Dropping too low and stressing the front of the shoulders.",
+  "Locking the elbows hard at the top with each rep."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the back of the upper arm that straighten the elbow"
+  ],
+  "secondary": [
+   "The front and top of the shoulders that help press the body"
+  ],
+  "stabilizers": [
+   "The small muscles around the shoulder blade and the deep shoulder joint",
+   "The abdominal muscles that keep the trunk steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "sturdy chair"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so load is the body weight. Calories rise with a slower lowering phase, a longer pause at the bottom, or added weight from a dip belt. Rest between sets does not add to the count.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow or shoulder pain or recent injury; ask a physiotherapist or doctor first",
+   "Wrist pain or limited wrist mobility",
+   "Anyone unsure whether the movement suits their joints"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms close to the sides and avoid letting the elbows flare out.",
+   "Lower only as far as you can control, and stop if you feel sharp pain in the elbow or shoulder.",
+   "Keep the back and core braced so the lower back does not arch.",
+   "The catalogue description is unclear on the exact start position, so check form with a coach before loading the movement."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to about 3 seconds",
+  "Add a longer pause at the bottom",
+  "Add load with a dip belt once bodyweight reps are easy"
+ ],
+ "regressions": [
+  "Keep the range of motion shorter and stop at a comfortable depth",
+  "Support the hands on a sturdy chair or bench to reduce the load"
+ ],
+ "alternatives": [
+  "Close grip push-up",
+  "Bench dip",
+  "Triceps pushdown",
+  "Overhead triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bodyweight",
+  "calisthenics",
+  "arms",
+  "beginner",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

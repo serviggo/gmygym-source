@@ -1,0 +1,194 @@
+{
+ "id": "0438",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_w_press_0438",
+ "name": "Dumbbell w-press",
+ "aliases": [
+  "W press",
+  "Dumbbell W press",
+  "Seated dumbbell W-press"
+ ],
+ "summary": "A seated dumbbell overhead press where the arms travel through a W-shaped path, training the shoulders and triceps.",
+ "description": "The W-press is a seated dumbbell overhead press. You start with the dumbbells at shoulder height, press them overhead, then lower them while bringing the elbows back and out so the arms trace a W shape. It builds shoulder strength and size and suits lifters who want a controlled overhead press with dumbbells, though the rotation at the bottom needs some shoulder mobility.",
+ "instructions": [
+  "Sit on a bench with your back supported and a dumbbell in each hand at shoulder height, palms facing forward and elbows bent.",
+  "Brace your core and keep your feet flat on the floor.",
+  "Press the dumbbells straight up until your arms are fully extended overhead.",
+  "Lower the dumbbells in a controlled way, bending the elbows and bringing them back and out to the sides so the arms form a W shape.",
+  "Return the dumbbells to the start position at shoulder height.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your chest up and your back against the pad.",
+  "Press in a smooth, controlled arc.",
+  "Let the elbows travel back and out on the way down.",
+  "Keep the wrists stacked over the elbows."
+ ],
+ "common_mistakes": [
+  "Arching the lower back to get the weights up.",
+  "Dropping the dumbbells quickly instead of controlling the way down.",
+  "Letting the elbows flare too far forward or collapse inward.",
+  "Locking out with a jerk instead of a steady press."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "upper_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front shoulder muscles",
+   "Side shoulder muscles"
+  ],
+  "secondary": [
+   "Back of the upper arm",
+   "Upper chest"
+  ],
+  "stabilizers": [
+   "Deep shoulder rotator muscles",
+   "Upper trapezius muscles at the top of the back"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and with a faster or less controlled tempo. Rest between sets is not counted in the per-rep figure.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.529,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.358,
+   "per_minute": 6.71
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Recent shoulder, elbow or wrist surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone with pain when lifting arms overhead"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light weight to learn the path and to check that the shoulders feel comfortable.",
+   "Keep the back supported against the bench and avoid arching the lower back to push the weight up.",
+   "Lower the dumbbells under control to shoulder height. Do not drop them or let the elbows flare sharply.",
+   "Do not lock the elbows hard at the top. Keep the wrists straight and stacked over the elbows.",
+   "Warm up the shoulders with light sets before working sets.",
+   "Stop if you feel sharp pain, pinching or numbness in the arm."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled tempo",
+  "Standing dumbbell W-press with core bracing",
+  "Alternating single-arm W-press",
+  "Half-kneeling dumbbell W-press to challenge core stability"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Seated bench with a fully upright backrest for support",
+  "Seated dumbbell press with a neutral grip",
+  "Half-range press that stops at shoulder height"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Arnold press",
+  "Landmine press",
+  "Standing barbell overhead press",
+  "Dumbbell lateral raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "dumbbell",
+  "press",
+  "overhead",
+  "upper body",
+  "strength",
+  "bench"
+ ],
+ "source": "exercise-library"
+}

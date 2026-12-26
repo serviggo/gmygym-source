@@ -1,0 +1,188 @@
+{
+ "id": "0427",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_palms_in_press_0427",
+ "name": "Dumbbell standing palms in press",
+ "aliases": [
+  "Dumbbell neutral grip overhead press",
+  "Standing palms in dumbbell press"
+ ],
+ "summary": "A standing overhead press with dumbbells held palms facing each other, training the shoulders and triceps.",
+ "description": "You press two dumbbells overhead from shoulder height while standing, with palms facing inward. The neutral grip is often easier on the shoulder joints than a straight-bar press and suits lifters who want a comfortable overhead pressing option. It builds the front and side of the shoulders, with the triceps and upper chest helping at the top of the lift.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart, holding a dumbbell in each hand at shoulder height with palms facing each other.",
+  "Brace your core and keep your ribs down and back upright.",
+  "Press both dumbbells straight up until your arms are fully extended overhead.",
+  "Pause briefly at the top with the weights over your shoulders.",
+  "Lower the dumbbells slowly back to shoulder height, keeping control throughout.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Brace your core before you press",
+  "Keep palms facing each other throughout",
+  "Press the weights straight up over your shoulders"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to push the weights up",
+  "Letting the elbows drift too far forward or flare out wide",
+  "Lowering the dumbbells too fast without control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_chest"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core",
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles (front and side)"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper chest"
+  ],
+  "stabilizers": [
+   "rotator cuff",
+   "core muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), moderate to vigorous effort",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and rest time is not counted. Heavier loads and shorter rests raise the effort toward the high MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.51,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.36,
+   "per_minute": 6.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or recent shoulder surgery; ask a physiotherapist or doctor first",
+   "Uncontrolled high blood pressure",
+   "Current neck or upper back problems that make overhead loading painful",
+   "Recent elbow or wrist injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells and learn the path before adding weight.",
+   "Lower under control to shoulder level rather than letting the dumbbells drop.",
+   "Keep the core braced and avoid arching the lower back as the weights rise.",
+   "Do not slam the elbows into full lockout; finish the press with the arms straight but the shoulders stable.",
+   "Stop if you feel sharp pain in the shoulder, especially when lowering or at the top of the press."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells over time",
+  "Single-arm standing neutral-grip press",
+  "Alternating neutral-grip press",
+  "Standing press with a slow three-second lowering phase"
+ ],
+ "regressions": [
+  "Seated neutral-grip dumbbell press with back support",
+  "Half-kneeling neutral-grip press for better trunk control",
+  "Light dumbbells or a resistance band press"
+ ],
+ "alternatives": [
+  "Dumbbell standing overhead press",
+  "Seated dumbbell shoulder press",
+  "Barbell overhead press",
+  "Dumbbell Arnold press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "triceps",
+  "overhead press",
+  "dumbbell",
+  "neutral grip",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,183 @@
+{
+ "id": "0308",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_fly_0308",
+ "name": "Dumbbell fly",
+ "aliases": [
+  "Dumbbell chest fly",
+  "Flat bench dumbbell fly",
+  "Chest fly"
+ ],
+ "summary": "A flat bench isolation exercise where the arms open in a wide arc to stretch and then squeeze the chest.",
+ "description": "The dumbbell fly is a flat bench movement that trains the chest through shoulder horizontal adduction, with the arms moving in a wide arc rather than pressing straight up. It is useful for building chest size and stretching the pecs under control. Because the elbows stay mostly fixed, the load sits heavily on the shoulder joint, so it suits lifters with healthy shoulders who use moderate weight.",
+ "instructions": [
+  "Lie flat on a bench with a dumbbell in each hand, palms facing each other.",
+  "Press the dumbbells up over your chest with arms straight and a slight bend in the elbows.",
+  "Lower the arms out to the sides in a wide arc until you feel a stretch across the chest.",
+  "Pause briefly at the bottom with the chest open.",
+  "Squeeze the chest to bring the dumbbells back up in the same arc to the start position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep a soft, fixed bend in the elbows",
+  "Move in a wide arc, like hugging a tree",
+  "Stop when you feel a stretch, not pain"
+ ],
+ "common_mistakes": [
+  "Bending the elbows too much so it turns into a press",
+  "Lowering the weights too far and stressing the shoulder",
+  "Letting the dumbbells drift apart at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front shoulder muscles"
+  ],
+  "stabilizers": [
+   "Rotator cuff muscles of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Flies use light loads, so energy cost stays low. Heavier dumbbells, slower tempo and shorter rest raise the cost. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.554,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.368,
+   "per_minute": 5.81
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent chest, pectoral or shoulder injury",
+   "Shoulder instability or a history of shoulder dislocation",
+   "Painful shoulder impingement",
+   "Anyone who finds the deep stretch at the bottom painful should ask a physiotherapist or coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a slight, fixed bend in the elbows throughout. Straight arms put strain on the shoulders and elbows.",
+   "Lower only as far as a comfortable stretch in the chest. Do not force the arms below shoulder level.",
+   "Bring the dumbbells up in the same arc, squeezing the chest, rather than pressing them up.",
+   "Set the dumbbells down on the floor before getting up from the bench, and only lift them into position with control.",
+   "Use a stable, flat bench. Keep the head, shoulder blades and hips on the bench throughout."
+  ]
+ },
+ "progressions": [
+  "Incline dumbbell fly with the bench set at 30 degrees",
+  "Slow tempo flies with a longer pause at the stretch",
+  "Heavier dumbbells while keeping strict form",
+  "Cable crossover fly for constant tension"
+ ],
+ "regressions": [
+  "Floor dumbbell fly, lying on the floor with a lighter load",
+  "Lighter dumbbells with a smaller arc",
+  "Dumbbell fly with a shorter range of motion and no pause"
+ ],
+ "alternatives": [
+  "Cable crossover",
+  "Pec deck fly",
+  "Dumbbell bench press",
+  "Push-up",
+  "Chest press machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "fly",
+  "isolation",
+  "dumbbell",
+  "bench",
+  "hypertrophy",
+  "upper body",
+  "stretch"
+ ],
+ "source": "exercise-library"
+}

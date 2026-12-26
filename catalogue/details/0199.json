@@ -1,0 +1,179 @@
+{
+ "id": "0199",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_pushdown_straight_arm_v_2_0199",
+ "name": "Cable pushdown (straight arm) v. 2",
+ "aliases": [
+  "Straight arm lat pushdown",
+  "Straight bar cable pushdown",
+  "Cable straight arm pulldown"
+ ],
+ "summary": "A cable exercise where you pull a straight bar from overhead down to the thighs with straight arms, training the lats.",
+ "description": "Stand facing a high pulley cable and hold a straight bar overhead with straight arms. Keep the elbows locked and drive the bar down in an arc to the thighs by moving the arms at the shoulders. It isolates the lats and suits anyone learning to feel the back muscles work before adding heavier pulling exercises.",
+ "instructions": [
+  "Attach a straight bar to a high pulley on a cable machine and set a light weight.",
+  "Stand facing the machine with feet shoulder-width apart and a slight bend in the knees.",
+  "Grasp the bar with an overhand grip, arms straight and palms facing down.",
+  "Brace the core and keep the back straight as you push the bar down toward the thighs while exhaling.",
+  "Pause briefly at the bottom with the arms still straight.",
+  "Slowly return the bar overhead while inhaling, keeping tension on the lats."
+ ],
+ "cues": [
+  "Keep the elbows locked and move from the shoulders",
+  "Think of pulling the bar down with your back, not your arms",
+  "Keep the chest up and the torso still",
+  "Control the bar on the way back up"
+ ],
+ "common_mistakes": [
+  "Bending the elbows, which turns the movement into a triceps pushdown",
+  "Leaning forward or swinging the body to move the weight",
+  "Letting the shoulders shrug up at the top",
+  "Using too much weight and losing the stretch at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "teres_major"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Lats, the broad muscles of the back"
+  ],
+  "secondary": [
+   "Teres major, a small muscle under the shoulder blade"
+  ],
+  "stabilizers": [
+   "Abs, the front core muscles",
+   "Erectors, the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Light cable load and controlled pace keep the cost low. Heavier loads or faster reps raise the MET toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 1.061,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.584,
+   "per_minute": 10.95
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or recent shoulder injury, unless cleared by a professional",
+   "Anyone with lower back pain who cannot keep the torso steady under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep arms straight but not locked, and move only at the shoulders.",
+   "Keep the torso still and do not lean forward or drop the weight with the back.",
+   "Choose a load you can control on the way up; do not let the cable pull the bar back.",
+   "Stop if you feel pinching or pain in the front or top of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Single-arm straight-arm pushdown with a cable",
+  "Add a slow 3-second lowering phase and a 2-second pause at the thighs"
+ ],
+ "regressions": [
+  "Use a lighter cable load",
+  "Perform the movement with a resistance band anchored overhead",
+  "Reduce the range of motion to the middle of the movement"
+ ],
+ "alternatives": [
+  "lat pulldown",
+  "cable pullover",
+  "dumbbell pullover",
+  "straight-arm band pulldown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "lats",
+  "isolation",
+  "cable",
+  "straight arm",
+  "back",
+  "beginner",
+  "pulldown"
+ ],
+ "source": "exercise-library"
+}

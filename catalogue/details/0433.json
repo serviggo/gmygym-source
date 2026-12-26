@@ -1,0 +1,184 @@
+{
+ "id": "0433",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_straight_arm_pullover_0433",
+ "name": "Dumbbell straight arm pullover",
+ "aliases": [
+  "Dumbbell pullover",
+  "Straight arm dumbbell pullover",
+  "Lying dumbbell pullover"
+ ],
+ "summary": "A lying exercise where you move one dumbbell in an arc over the head with straight arms, training the chest and lats.",
+ "description": "You lie on a flat bench and hold a dumbbell with both hands above your chest, then lower it in a smooth arc behind your head and bring it back up. The straight arms keep the work mainly at the shoulders, stretching and loading the chest and the wide back muscles. It suits lifters who want a stretch-focused upper body exercise and have healthy shoulders.",
+ "instructions": [
+  "Lie flat on a bench with your head at one end and your feet planted firmly on the floor.",
+  "Hold one dumbbell with both hands, arms straight above your chest.",
+  "Keep your elbows nearly straight and lower the dumbbell in an arc behind your head until you feel a stretch across your chest and sides.",
+  "Pause briefly at the bottom without letting the weight pull your shoulders forward.",
+  "Raise the dumbbell back over your chest to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep elbows soft but mostly straight",
+  "Move in one smooth arc",
+  "Keep ribs down and back flat on the bench",
+  "Lower only as far as the shoulders stay comfortable"
+ ],
+ "common_mistakes": [
+  "Bending the elbows so the exercise turns into a triceps press",
+  "Lowering the weight too far and straining the front of the shoulders",
+  "Arching the lower back and letting the ribs flare",
+  "Swinging the weight instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "teres_major"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "wide back muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "muscle under the shoulder blade"
+  ],
+  "stabilizers": [
+   "shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight, light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load and tempo raise the cost. A slow lowering phase adds a little. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.287,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.243,
+   "per_minute": 4.29
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability or a history of dislocation",
+   "Rotator cuff or pectoral injury, or recent shoulder or chest surgery",
+   "Anyone with unmanaged high blood pressure should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a dumbbell you can control. A dropped weight near the head or face is a real risk.",
+   "Hold the dumbbell with both hands, cupping the top plate, and keep a firm grip throughout.",
+   "Keep your lower back in contact with the bench. Do not arch it to get more range.",
+   "Lower slowly until you feel a stretch, not pain. Stop if you feel pinching or sharp pain in the shoulder.",
+   "Keep a tight core and feet planted so the bench does not shift."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell with control",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the stretched position"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Shorten the range of motion",
+  "Perform the movement with a cable or lighter load first to learn control"
+ ],
+ "alternatives": [
+  "cable straight arm pulldown",
+  "lat pulldown",
+  "bench dumbbell press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "lats",
+  "pullover",
+  "dumbbell",
+  "bench",
+  "strength",
+  "upper body",
+  "hypertrophy"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,100 @@
+/* The coach agent's screens: your profile (views/Profile.jsx) and the chat (views/AgentChat.jsx).
+   The chat's bubbles are the Coach chat's own (.msg, .bub in coach.css). */
+.prof-top{display:flex;flex-direction:column;align-items:center;gap:8px;margin:4px 0 22px}
+.prof-photo-btn{position:relative;border-radius:50%}
+.prof-photo{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;overflow:hidden;
+  background:var(--surface-3);color:var(--label);font-weight:700}
+.prof-photo img{width:100%;height:100%;object-fit:cover;display:block}
+/* Home's header (views/Home.jsx): the photo, or the initial, fills the round profile button */
+.home-prof{padding:0;overflow:hidden}
+.home-prof .prof-photo{flex:none}
+.prof-photo-edit{position:absolute;bottom:0;inset-inline-end:0;width:30px;height:30px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;background:var(--acc);color:var(--on-acc,#000);border:2px solid var(--bg)}
+.prof-name{font-size:var(--fs-title3);font-weight:700}
+.ag-note{display:flex;gap:6px;align-items:center;margin:0 0 12px;padding:6px 10px;border-radius:10px;
+  font-size:var(--fs-caption);color:var(--label-2);background:var(--surface)}
+.ag-note svg{color:var(--yellow);flex:none}
+.ag-day-h{text-align:center;font-size:var(--fs-caption);color:var(--label-2);margin:10px 0 6px}
+.ag-day{display:flex;flex-direction:column;gap:10px}
+.ag-via{display:block;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--label-2);margin:0 0 3px}
+.ag-text{white-space:pre-wrap;overflow-wrap:anywhere}
+.ag-time{font-size:10px;color:var(--label-2);margin:2px 6px 0}
+.ag-imgs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+.ag-img{display:block;width:150px;max-width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;background:var(--surface-3)}
+.ag-typing{display:flex;gap:4px;padding:12px 14px}
+.ag-typing span{width:7px;height:7px;border-radius:50%;background:var(--label-2);animation:ag-dot 1.2s infinite ease-in-out}
+.ag-typing span:nth-child(2){animation-delay:.15s}
+.ag-typing span:nth-child(3){animation-delay:.3s}
+@keyframes ag-dot{0%,80%,100%{opacity:.3;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+/* Pinned to the bottom of the screen, where the tabs would be (App.jsx hides them on this route),
+   like the Coach's own composer (coach.css .composer). The page leaves room for it below. */
+.ag-compose{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:8px var(--pad) calc(10px + var(--sab));
+  background:var(--bg);background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:saturate(180%) blur(12px);backdrop-filter:saturate(180%) blur(12px)}
+.ag-compose>*{max-width:560px;margin-inline:auto}
+:root[data-native-kb] .ag-compose{bottom:var(--native-kb);padding-bottom:10px}
+.chat.ag{padding-bottom:calc(84px + var(--sab))}
+.chat.ag.with-pics{padding-bottom:calc(150px + var(--sab))}
+@media (prefers-reduced-transparency: reduce){.ag-compose{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}}
+.ag-row{display:flex;align-items:flex-end;gap:6px}
+.ag-in{flex:1;min-width:0;resize:none;max-height:140px;padding:9px 12px;border-radius:14px;border:0;background:var(--surface);color:var(--label);font:inherit}
+.ag-send{width:38px;height:38px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;background:var(--acc);color:var(--on-acc,#000)}
+.ag-send:disabled{opacity:.4}
+.ag-pics{display:flex;gap:6px;margin:0 0 6px;flex-wrap:wrap}
+.ag-pic{position:relative}
+.ag-pic img{width:56px;height:56px;object-fit:cover;border-radius:10px;display:block}
+.ag-pic button{position:absolute;top:-6px;inset-inline-end:-6px;width:22px;height:22px;border-radius:50%;background:var(--surface-3);color:var(--label);display:flex;align-items:center;justify-content:center;font-size:12px}
+.prof-todo{border:1.5px solid var(--orange)}
+.prof-todo.done{border-color:var(--acc)}
+.prof-time{max-width:120px;text-align:end}
+.prof-weekend{flex-wrap:wrap;gap:6px}
+.prof-weekend .chips{flex-wrap:wrap;overflow:visible;padding:0}
+.prof-chips{flex-wrap:wrap;overflow:visible;padding:0;justify-content:flex-end}
+
+/* The coach's steps: live while it works, folded under the answer afterwards. */
+.ag-steps{font-size:13px;color:var(--label-2)}
+.ag-steps.live{margin-bottom:6px;padding:10px 12px}
+details.ag-steps{margin-bottom:6px}
+details.ag-steps summary{cursor:pointer;font-weight:600}
+.ag-step-list{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px}
+.ag-steps.live .ag-step-list{margin:0}
+.ag-step-list li{display:flex;gap:8px;align-items:flex-start;line-height:1.35}
+.ag-step-dot{flex:none;width:7px;height:7px;margin-top:6px;border-radius:50%;background:var(--green)}
+.ag-step-list li.now{color:var(--label)}
+.ag-step-list li.now .ag-step-dot{background:var(--acc);animation:ag-dot 1.2s infinite ease-in-out}
+
+/* One window per coach, and the shared plan's versions. */
+.ag-coaches{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 8px;scrollbar-width:none}
+.ag-coaches::-webkit-scrollbar{display:none}
+.ag-coaches button{flex:none;display:flex;align-items:center;gap:6px;padding:4px 12px 4px 4px;border:1px solid var(--line,rgba(127,127,127,.25));border-radius:999px;background:none;color:var(--label-2);font-size:13px;font-weight:600}
+.ag-coaches button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.ag-plan-change{display:flex;align-items:center;gap:8px;margin-top:6px;padding:8px 10px;border-radius:12px;background:var(--fill,rgba(127,127,127,.12));font-size:13px;max-width:100%}
+.ag-plan-change .grow{min-width:0}
+.ag-versions{display:grid;gap:8px}
+.ag-version{display:flex;align-items:center;gap:10px}
+.ag-version .grow{min-width:0}
+.chat.ag .chat-hdr .grow{min-width:0}
+.chat.ag .chat-st{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ag-version b{display:block;font-size:15px;line-height:1.25}
+.ag-version .chip{flex:none}
+
+/* A coach's action in the chat. */
+.ag-card{margin-top:6px;padding:10px 12px;border-radius:14px;background:var(--fill,rgba(127,127,127,.12));border:1px solid var(--line,rgba(127,127,127,.2));font-size:14px;width:100%;box-sizing:border-box}
+.ag-card.pending{border-color:var(--acc)}
+.ag-card.rejected,.ag-card.reverted,.ag-card.replaced{opacity:.62}
+.ag-card-h{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;font-size:13px}
+.ag-card-h b{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ag-card-st{margin-left:auto;flex:none;font-size:12px;color:var(--label-2)}
+.ag-card-sum{margin-top:6px;line-height:1.35}
+.ag-card-list{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--label-2)}
+.ag-card-btns{display:flex;gap:8px;margin-top:10px}
+.ag-card .chips-row{margin:8px 0 0}
+.ag-version.flagged{opacity:.7}
+.chat.ag.with-chips .msgs{padding-bottom:calc(150px + var(--native-sab, 0px))}
+
+/* The weight sheet's link to Apple Health (components/AppleWeight.jsx). */
+.apple-weight{display:flex;align-items:center;gap:10px;margin:10px 0;padding:10px;border-radius:14px;background:var(--surface)}
+.apple-weight .grow{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.apple-weight b{font-size:14px}
+.apple-weight small{font-size:12px;color:var(--label-2);line-height:1.3}
+.apple-weight-ic{flex:none;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:9px;background:var(--red);color:#fff}
+.apple-weight-btns{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:4px}

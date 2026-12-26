@@ -1,0 +1,178 @@
+{
+ "id": "1773",
+ "schema": "afitapp.movement/1",
+ "slug": "one_arm_towel_row_1773",
+ "name": "One arm towel row",
+ "aliases": [
+  "Towel row",
+  "Single arm towel row",
+  "One arm towel pull"
+ ],
+ "summary": "A single-arm pulling exercise that uses a towel as a handle to train the upper back and grip.",
+ "description": "Hold one end of a towel that is anchored to a fixed point, lean forward from the hips with a flat back, and pull the towel toward your ribs while keeping the torso still. It builds upper back strength and grip, and suits people who want a simple row without machines. Choose an anchor that will not slip, and use a light load until the pull feels controlled.",
+ "instructions": [
+  "Anchor a towel to a fixed point that will not move, such as a sturdy door or rack, and stand facing it.",
+  "Stand with feet shoulder-width apart and knees slightly bent.",
+  "Hold the towel with one hand and bend forward at the hips until the torso is near parallel to the floor, keeping the back flat.",
+  "Let the arm reach fully forward so the towel hangs straight, with the shoulder relaxed.",
+  "Pull the towel toward your ribs by driving the elbow back and squeezing the shoulder blade toward the spine.",
+  "Pause briefly, then lower the arm slowly to the start position.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Pull the elbow back past the body, not up",
+  "Keep the back flat and the core braced",
+  "Lead with the shoulder blade",
+  "Lower slowly for a full stretch"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to reach the towel",
+  "Turning the torso to pull instead of rowing straight back",
+  "Shrugging the shoulder up toward the ear",
+  "Using momentum to jerk the towel instead of a controlled pull"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the broad muscles of the back"
+  ],
+  "secondary": [
+   "the front of the upper arm",
+   "the muscles that bend the wrist and fingers"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "towel"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "a fixed anchor point such as a sturdy door or rack"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight only, so cost is low. Effort rises with slower tempo, more sets, or a heavier pull through a resistance band.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Acute low back pain or a recent back injury, until cleared by a professional",
+   "Recent shoulder or elbow injury, or pain in these joints during pulling",
+   "Anyone whose towel anchor cannot be secured to a fixed point"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Secure the towel to a fixed, stable anchor such as a door or sturdy pole before pulling; a slipping anchor can cause a fall.",
+   "Keep the spine neutral and hinge from the hips rather than rounding the back.",
+   "Pull with the back, not by jerking with the torso or lower back.",
+   "Hold the towel firmly; a slipping grip can cause the arm to snap back."
+  ]
+ },
+ "progressions": [
+  "Slower tempo with a longer pause at the top",
+  "Single arm row using a resistance band anchored to a fixed point",
+  "Single arm cable row on a cable machine"
+ ],
+ "regressions": [
+  "Two arm towel row with both hands on the towel",
+  "Supported one arm row with the free hand on a bench"
+ ],
+ "alternatives": [
+  "One arm dumbbell row",
+  "Single arm cable row",
+  "Seated row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "towel",
+  "grip",
+  "beginner",
+  "body weight",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

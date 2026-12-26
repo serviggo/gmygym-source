@@ -1,0 +1,170 @@
+{
+ "id": "0397",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_neutral_wrist_curl_0397",
+ "name": "Dumbbell seated neutral wrist curl",
+ "aliases": [
+  "Seated dumbbell wrist curl",
+  "Neutral grip dumbbell wrist curl",
+  "Seated neutral grip wrist curl"
+ ],
+ "summary": "A seated isolation exercise where you flex the wrists against a dumbbell to train the forearm muscles that close the hand and control grip.",
+ "description": "Sit on a bench with your forearms resting on your thighs and your palms facing each other, so the hands hang past the knees holding a dumbbell in each hand. Bend your wrists to lift the weights upward, then lower them slowly under control. It builds forearm strength and grip endurance, and suits anyone who wants stronger wrists for lifting, climbing or sport. Use a light weight at first and keep the movement to the wrists alone.",
+ "instructions": [
+  "Sit on a bench with your feet flat on the floor and a dumbbell in each hand.",
+  "Rest your forearms on your thighs with your palms facing each other, and let your hands hang past your knees.",
+  "Keep your elbows and forearms still on your thighs throughout the set.",
+  "Bend your wrists to raise the dumbbells as high as you can with a slow, steady motion.",
+  "Pause briefly at the top of the movement.",
+  "Slowly lower the dumbbells back down by straightening your wrists until you feel a stretch in your forearms.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep the forearms anchored on the thighs",
+  "Move only the wrists",
+  "Lower slowly and feel the stretch",
+  "Keep the grip relaxed until the top"
+ ],
+ "common_mistakes": [
+  "Lifting the forearms off the thighs or swinging the elbows to cheat the weight up",
+  "Using a weight so heavy that the range of motion shortens",
+  "Dropping the weights quickly instead of controlling the lowering phase",
+  "Turning the palms away from each other, which changes the movement and strains the wrists"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors"
+  ],
+  "secondary": [
+   "forearm_extensors"
+  ],
+  "stabilizers": [
+   "biceps",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the underside of the forearm that bend the wrist"
+  ],
+  "secondary": [
+   "The muscles on the top of the forearm that straighten the wrist as you lower the weight"
+  ],
+  "stabilizers": [
+   "The upper arm muscle that keeps the forearm still on the thigh",
+   "The forearm muscles that hold the grip steady"
+  ]
+ },
+ "body_parts": [
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3,
+  "met_low": 2.5,
+  "met_high": 3.5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells) (3.0)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light dumbbells and small wrist range of motion mean the energy cost is low. Heavier dumbbells raise it only slightly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 3.67,
+   "per_rep": 0.221
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist or hand injury, including recent fracture or sprain",
+   "Carpal tunnel syndrome or tendinitis in the wrist or forearm",
+   "Elbow tendon pain, such as tennis or golfer's elbow"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the forearms fully supported on the thighs and move only the wrists, not the elbows or shoulders.",
+   "Use a light weight and control the lowering. Do not let the dumbbells drop.",
+   "Stop if you feel sharp or numbing pain in the wrist or hand.",
+   "The catalogue text asks for a curl up toward the shoulders, which would not be a wrist movement. Keep the motion to wrist flexion and extension only."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping good wrist control",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top and bottom of each rep",
+  "Move to the dumbbell reverse wrist curl with palms facing down"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or an empty wrist roller weight",
+  "Perform the movement with one wrist at a time",
+  "Hold the dumbbell by the end of the handle to shorten the lever"
+ ],
+ "alternatives": [
+  "Dumbbell reverse wrist curl",
+  "Wrist roller",
+  "Farmer's carry",
+  "Dead hang from a pull up bar"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "wrist curl",
+  "seated",
+  "dumbbell",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,172 @@
+{
+ "id": "0221",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_side_bend_crunch_bosu_ball_0221",
+ "name": "Cable side bend crunch (bosu ball)",
+ "aliases": [
+  "Standing cable side bend",
+  "Cable oblique side bend",
+  "Standing cable side crunch"
+ ],
+ "summary": "A standing one-arm cable side bend that trains the obliques and abs by bending the torso sideways against a cable.",
+ "description": "You stand side-on to a low cable, hold the handle in one hand, and bend your torso sideways toward that hand while the cable resists. It builds strength in the side abdominal wall and supports trunk control in sports and daily lifting. It suits people who can brace their core and keep the spine steady, and it is usually done with light to moderate load.",
+ "instructions": [
+  "Stand side-on to a low cable pulley with your feet shoulder-width apart.",
+  "Hold the cable handle in the hand nearest the machine, and place your other hand on your hip.",
+  "Brace your core and keep your chest facing forward.",
+  "Slowly bend sideways toward the handle hand, keeping your back straight and your hips still.",
+  "Pause briefly at the bottom of the movement.",
+  "Slowly return to the starting position under control.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Move only through the side of the torso.",
+  "Keep the hips square and still.",
+  "Exhale as you bend, then control the return."
+ ],
+ "common_mistakes": [
+  "Leaning forward or backward instead of straight to the side.",
+  "Using momentum or a fast swing to lift the weight.",
+  "Letting the hips shift toward the cable to borrow range."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs"
+  ],
+  "stabilizers": [
+   "core",
+   "quadratus_lumborum"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The side abdominal muscles that bend the torso"
+  ],
+  "secondary": [
+   "The front abdominal muscles"
+  ],
+  "stabilizers": [
+   "The deep core muscles and the muscle on the side of the lower back"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training, general, light or moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Light cable load keeps the cost near the low end. Count each side separately. Heavier loads raise the cost somewhat.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.036,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.209,
+   "per_minute": 3.92
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent or current back injury or pain; ask a professional first",
+   "Anyone with a history of spinal problems should check with a doctor or physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the bend strictly sideways. Do not lean forward or rotate the torso.",
+   "Use a light weight and move slowly. Do not jerk the cable.",
+   "Keep the hips level and the standing leg steady."
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight in small steps",
+  "Add a longer pause at the end of the bend",
+  "Use a single-arm standing cable side bend with a slower lowering phase"
+ ],
+ "regressions": [
+  "Standing bodyweight side bend without the cable",
+  "Seated cable side bend with back support",
+  "Reduce the cable weight and range of motion"
+ ],
+ "alternatives": [
+  "Standing dumbbell side bend",
+  "Side plank",
+  "Suspension trainer side bend"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "obliques",
+  "abs",
+  "core",
+  "side bend",
+  "cable",
+  "standing",
+  "waist"
+ ],
+ "source": "exercise-library"
+}

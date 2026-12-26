@@ -1,0 +1,180 @@
+{
+ "id": "0696",
+ "schema": "afitapp.movement/1",
+ "slug": "self_assisted_inverse_leg_curl_on_floor_0696",
+ "name": "Self assisted inverse leg curl (on floor)",
+ "aliases": [
+  "Floor inverse leg curl",
+  "Lying heel slide hamstring curl",
+  "Bodyweight inverse leg curl"
+ ],
+ "summary": "A lying bodyweight move where you lift the hips and draw the heels toward the glutes, training the hamstrings.",
+ "description": "You lie on your back and lift your hips off the floor, then slide your heels toward your glutes and back out. It uses only body weight and is a useful way to build hamstring strength and knee control without machines. It suits beginners and anyone who needs a simple hamstring exercise, and the difficulty can rise by slowing the lowering phase.",
+ "instructions": [
+  "Lie on your back on a mat or the floor with your legs extended and your arms by your sides.",
+  "Bend your knees and place your heels flat on the floor, hip-width apart.",
+  "Press through your heels and lift your hips off the floor until your body forms a straight line from shoulders to knees.",
+  "Slowly slide your heels toward your glutes by bending your knees while keeping your hips lifted.",
+  "Pause briefly at the top of the curl.",
+  "Slowly straighten your legs back to the starting position.",
+  "Lower your hips to the floor and repeat for the set."
+ ],
+ "cues": [
+  "Press through your heels, not your toes.",
+  "Keep your hips high and level throughout.",
+  "Slide the heels in slowly, as if pulling the floor toward you.",
+  "Lower under control over a slow count of three."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag toward the floor during the curl.",
+  "Using momentum or jerking the hips up and down.",
+  "Pushing through the toes instead of the heels.",
+  "Arching the lower back to lift the hips higher than the hamstrings can control."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "knee_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "erectors",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the thighs (hamstrings)",
+   "the outer hamstring muscle",
+   "the inner hamstring muscles"
+  ],
+  "secondary": [
+   "the buttock muscles",
+   "the calf muscle"
+  ],
+  "stabilizers": [
+   "the lower back muscles",
+   "the deep abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. A slower tempo or a longer hold at the top raises the cost somewhat.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "knees",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current low back pain or a history of disc problems",
+   "Recent hamstring strain or tear",
+   "Hip or knee pain that is aggravated by bridging or lying leg work",
+   "Pregnancy in later stages, unless cleared by a clinician, since lying flat on the back may not suit everyone"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hip lift controlled and avoid overarching the lower back at the top.",
+   "Keep the neck relaxed and the shoulders on the floor.",
+   "Do not bounce the heels or swing the legs; slide them in and out slowly.",
+   "Stop if you feel sharp pain in the hamstring, back or knee."
+  ]
+ },
+ "progressions": [
+  "Single leg version, one leg at a time with the hips still lifted",
+  "Place the heels on a stability ball and curl it toward the glutes",
+  "Use a slider under the heels to make the curl slide smoothly",
+  "Add a short pause with the hips fully lifted and a slower lowering phase"
+ ],
+ "regressions": [
+  "Keep the hips on the floor and slide only the heels in and out",
+  "Shorten the range by curling only part of the way toward the glutes",
+  "Perform fewer reps with a slower tempo and rest between sets"
+ ],
+ "alternatives": [
+  "Lying leg curl",
+  "Stability ball leg curl",
+  "Glute bridge",
+  "Glute ham raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "bodyweight",
+  "floor",
+  "leg curl",
+  "bridge",
+  "beginner",
+  "home"
+ ],
+ "source": "exercise-library"
+}

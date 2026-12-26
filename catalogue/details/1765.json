@@ -1,0 +1,188 @@
+{
+ "id": "1765",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_upright_row_back_pov_1765",
+ "name": "Dumbbell upright row (back POV)",
+ "aliases": [
+  "Dumbbell upright row",
+  "Dumbbell upright pull",
+  "Dumbbell high pull"
+ ],
+ "summary": "A standing pull of two dumbbells up the front of the body toward chest height, with the elbows leading, that trains the shoulders and upper back.",
+ "description": "The dumbbell upright row lifts both weights straight up along the front of the body, with the elbows leading and out to the sides. It mainly works the side of the shoulders, with the upper traps and biceps helping. It suits lifters who want a simple shoulder and upper back builder, though those with shoulder pain should keep the range modest or choose another exercise.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold a dumbbell in each hand with an overhand grip.",
+  "Let the dumbbells hang in front of your thighs with your arms straight and your palms facing your body.",
+  "Keep your back straight and your core braced, then breathe out and lift the dumbbells up close to your body toward your chin, leading with your elbows.",
+  "Stop when the elbows are about shoulder height, with the elbows higher than the hands.",
+  "Pause briefly at the top, then breathe in and lower the dumbbells slowly back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead with the elbows",
+  "Keep the weights close to the body",
+  "Stop at shoulder height",
+  "Lower with control"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows above shoulder height, which can irritate the shoulder joint",
+  "Swinging the torso or leaning back to lift the weights",
+  "Rushing the lowering phase instead of controlling it",
+  "Using weights too heavy for clean form"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "traps",
+   "upper_traps",
+   "biceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side of the shoulders (deltoids)"
+  ],
+  "secondary": [
+   "the upper back and shoulder blade muscles (trapezius)",
+   "the front of the upper arm (biceps)"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (dumbbells, barbells)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Heavier loads and fast sets push the cost toward the high end. Slow lowering increases time under tension but adds little energy cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.452,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.331,
+   "per_minute": 5.51
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury: avoid, or use a wide grip and stop below shoulder height",
+   "Recent shoulder, elbow or neck injury: check with a physiotherapist or doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a grip no narrower than shoulder width if the shoulders pinch or feel tight",
+   "Stop the pull around chest height if the elbows rise above shoulder level with discomfort",
+   "Keep the dumbbells close to the body and do not swing or use momentum",
+   "Keep the back straight and do not lean back to lift the weight",
+   "Choose a weight you can control through the full range; the load should not pull you forward"
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same controlled tempo",
+  "Slower lowering phase, such as 3 to 4 seconds",
+  "Single-arm dumbbell upright row",
+  "Pause for 2 seconds at the top of each rep"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Wider grip on a barbell or band to reduce shoulder strain",
+  "Resistance band upright row",
+  "Seated dumbbell upright row with back supported"
+ ],
+ "alternatives": [
+  "cable upright row",
+  "barbell upright row",
+  "dumbbell lateral raise",
+  "cable face pull",
+  "dumbbell shoulder press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "traps",
+  "upright row",
+  "dumbbell",
+  "delts",
+  "strength",
+  "back view"
+ ],
+ "source": "exercise-library"
+}

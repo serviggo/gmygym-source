@@ -1,0 +1,17 @@
+/* Trends of one exercise (components/ExerciseTrends.jsx): a two-column grid of small charts, each
+   with its metric, its latest value and its reading in words. */
+.xtrends{margin-top:4px}
+.xtrends-win{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.xtrends-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.xtrend{background:var(--surface-2);border-radius:var(--r-sm);padding:9px 10px 8px;min-width:0;display:flex;flex-direction:column}
+.xtrend:last-child:nth-child(odd){grid-column:1 / -1}
+.xtrend-n{font-size:var(--fs-caption);color:var(--label-2);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xtrend-v{font-size:var(--fs-callout);font-weight:700;font-variant-numeric:tabular-nums;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xtrend-c{margin:4px -2px 2px}
+/* One height for every tile, the wide last one too: the chart stretches to it (LineChart draws
+   with preserveAspectRatio none) rather than keeping its own aspect ratio. */
+.xtrend-c svg{display:block;width:100%;height:48px;aspect-ratio:auto !important}
+.xtrend-c .empty{padding:8px 0}
+.xtrend-r{font-size:var(--fs-caption);line-height:1.3;color:var(--label-2);margin-top:auto}
+.xtrend-r.good{color:var(--green-ink)}
+.xtrend-r.bad{color:var(--red-ink)}

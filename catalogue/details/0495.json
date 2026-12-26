@@ -1,0 +1,175 @@
+{
+ "id": "0495",
+ "schema": "afitapp.movement/1",
+ "slug": "incline_twisting_sit_up_0495",
+ "name": "Incline twisting sit-up",
+ "aliases": [
+  "Incline bench twisting sit-up",
+  "Incline bench twist crunch",
+  "Decline-free twisting sit-up on incline"
+ ],
+ "summary": "A sit-up on a raised bench that adds a twist toward each side, training the front abs and side abs.",
+ "description": "You lie back on an incline bench with your feet held under the foot pads, then curl your upper body up while rotating your torso so each elbow moves toward the opposite knee. Lower slowly and alternate sides. It builds trunk flexion and rotational strength and suits people who can already do basic crunches with control. Start with a shallow incline and light effort if your lower back or neck is sensitive.",
+ "instructions": [
+  "Set an adjustable bench to an incline of about 45 degrees.",
+  "Lie back on the bench and hook your feet under the foot pads.",
+  "Place your hands lightly behind your head or across your chest.",
+  "Brace your abs and curl your upper body up and forward.",
+  "As you rise, rotate your torso so one elbow moves toward the opposite knee.",
+  "Pause briefly at the top, then lower slowly back to the start.",
+  "Repeat, twisting to the other side, and alternate for the set."
+ ],
+ "cues": [
+  "Lead with the ribs, not the chin.",
+  "Rotate from the waist, not the neck.",
+  "Exhale as you curl up and twist.",
+  "Lower with control for a slow count of three."
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands.",
+  "Using momentum and swinging up instead of curling.",
+  "Twisting only the shoulders while the hips stay square.",
+  "Arching the lower back at the bottom of each rep."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side belly muscles",
+   "six-pack muscle"
+  ],
+  "secondary": [
+   "front hip muscles"
+  ],
+  "stabilizers": [
+   "deep belly wrap muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Body weight only. Holding a weight plate on the chest or a faster, harder pace raises the cost toward the high MET. The incline and twist add effort compared with a plain sit-up.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.322
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 16,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or injury",
+   "Recent abdominal or hernia surgery, or an abdominal hernia",
+   "Neck problems that make lifting the head uncomfortable",
+   "Pregnancy, or diastasis recti, until cleared by a professional",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the feet firmly under the pads and the bench stable before every set.",
+   "Do not pull on the neck or yank the head up with the hands; let the abs do the lifting.",
+   "Twist from the ribcage and move slowly, avoiding bouncing or momentum.",
+   "Lower under control rather than dropping back onto the bench.",
+   "Stop if you feel sharp back or neck pain, or numbness or tingling."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or medicine ball on the chest",
+  "Use a steeper incline or a decline bench",
+  "Add a pause and a longer lowering phase",
+  "Use a cable or weighted version held across the chest"
+ ],
+ "regressions": [
+  "Perform the twist on the floor with the knees bent and feet anchored",
+  "Keep the hands across the chest instead of behind the head",
+  "Use a shallower incline",
+  "Perform a seated or standing torso twist with the abs braced"
+ ],
+ "alternatives": [
+  "Cable woodchop",
+  "Russian twist",
+  "Hanging knee raise",
+  "Bicycle crunch",
+  "Standing cable oblique crunch"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "incline",
+  "sit-up",
+  "twist",
+  "bench",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

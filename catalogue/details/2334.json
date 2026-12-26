@@ -1,0 +1,162 @@
+{
+ "id": "2334",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_lying_calf_press_2334",
+ "name": "Sled lying calf press",
+ "aliases": [
+  "Sled calf press",
+  "Lying calf press"
+ ],
+ "summary": "A machine calf press done reclined on a sled, which trains the calf muscles by extending the ankles against resistance.",
+ "description": "You push a weighted sled platform away from you using only your ankles while reclined against the pad. The movement isolates the calves and suits anyone building calf size or strength, as well as people who want a controlled, supported alternative to standing calf raises.",
+ "instructions": [
+  "Set the sled to a comfortable starting weight.",
+  "Sit back against the pad with your feet flat on the platform.",
+  "Place the balls of your feet on the edge of the platform with your heels hanging off.",
+  "Push the platform away by extending your ankles, keeping your knees slightly bent.",
+  "Press until your calves are fully contracted and hold briefly.",
+  "Slowly lower the platform until your heels are below the edge and your calves are stretched.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep knees slightly bent and fixed throughout",
+  "Drive through the balls of the feet",
+  "Pause at the top and feel the calves squeeze",
+  "Lower slowly and fully stretch at the bottom"
+ ],
+ "common_mistakes": [
+  "Bending and straightening the knees to help the push",
+  "Bouncing off the bottom of the stretch",
+  "Cutting the range short at the top or bottom",
+  "Using so much weight that the heels cannot drop"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the big calf muscle",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "legs",
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "sled"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight, body building",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the sled and with longer pauses at the top. Calf work is small, so calories per set are modest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.378
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles or ankle injury",
+   "Knee pain when the knee bends under load",
+   "Anyone with a history of Achilles tendon problems should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the safety stops before loading the sled so the platform cannot travel too far.",
+   "Keep the knees slightly bent and do not lock them at the top.",
+   "Lower slowly and keep control of the platform; do not let the heels drop so far that the ankles are stretched hard.",
+   "Do not bounce at the bottom of the press.",
+   "Start with a light load to learn the movement and check ankle comfort.",
+   "Release the sled and get your feet clear before it is reset."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping full range.",
+  "Add a longer pause at the top of each rep.",
+  "Move to a single-leg sled calf press.",
+  "Use a slower lowering phase of 4 seconds."
+ ],
+ "regressions": [
+  "Reduce the load and focus on full range.",
+  "Use a seated calf raise with a light load.",
+  "Do standing calf raises on the floor with body weight."
+ ],
+ "alternatives": [
+  "seated calf raise",
+  "standing calf raise",
+  "calf press on leg press",
+  "single leg calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "large",
+  "noise": "moderate"
+ },
+ "tags": [
+  "calves",
+  "lower legs",
+  "sled",
+  "calf press",
+  "strength",
+  "machine",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

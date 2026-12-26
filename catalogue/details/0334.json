@@ -1,0 +1,177 @@
+{
+ "id": "0334",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lateral_raise_0334",
+ "name": "Dumbbell lateral raise",
+ "aliases": [
+  "Side raise",
+  "Dumbbell side raise",
+  "Standing lateral raise"
+ ],
+ "summary": "A standing isolation exercise where you raise dumbbells out to the sides to train the side shoulder muscles.",
+ "description": "The dumbbell lateral raise lifts the arms out to the sides from the hips to about shoulder height. It mainly builds the side of the shoulder, which gives the shoulders their width. Because the load is light and the movement is controlled, it suits beginners and anyone adding shoulder volume to a training plan.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand at your sides, palms facing your body.",
+  "Brace your core and keep your chest up and back straight.",
+  "With a slight bend in your elbows, raise both arms out to the sides until they are roughly parallel to the floor.",
+  "Pause briefly at the top without shrugging your shoulders.",
+  "Lower the dumbbells slowly back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the thumbs slightly pointed toward the ceiling",
+  "Lower for about twice as long as you lift",
+  "Keep the shoulders down away from the ears"
+ ],
+ "common_mistakes": [
+  "Swinging the body or using momentum to lift the weights",
+  "Shrugging the shoulders up toward the ears",
+  "Lifting above shoulder height, which shifts load to the traps",
+  "Using weights too heavy to keep strict form"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lateral_deltoid",
+   "side_delts"
+  ],
+  "secondary": [
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side of the shoulder muscle (lateral deltoid)"
+  ],
+  "secondary": [
+   "the upper trapezius, the upper back and neck muscle"
+  ],
+  "stabilizers": [
+   "the rotator cuff muscles around the shoulder joint",
+   "the core muscles of the abdomen and lower back"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal, Nautilus)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light dumbbells with a controlled tempo. Heavier loads or faster reps raise the cost only a little, since the working muscles are small.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.552,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.343,
+   "per_minute": 6.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent shoulder injury, shoulder impingement or rotator cuff problems: ask a physiotherapist or doctor first",
+   "Pain at the top of the movement that does not settle with light loads"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control. Swinging the dumbbells or using momentum shifts the load to the back and shoulders.",
+   "Keep a slight bend in the elbows and raise only to shoulder height. Going higher often causes shoulder pinching.",
+   "Keep the back upright and do not lean or shrug. Stop if the traps take over.",
+   "Lower slowly. Dropping the weights stresses the shoulders."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells while keeping strict form",
+  "Cable lateral raise",
+  "Lateral raise with a longer pause at the top",
+  "Leaning lateral raise with the working side against a wall or post"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Resistance band lateral raise",
+  "Lateral raise with a shorter range, stopping below shoulder height"
+ ],
+ "alternatives": [
+  "Cable lateral raise",
+  "Machine lateral raise",
+  "Resistance band lateral raise",
+  "Lean-away dumbbell lateral raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "side delts",
+  "lateral raise",
+  "dumbbell",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

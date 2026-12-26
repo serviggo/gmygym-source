@@ -1,0 +1,180 @@
+{
+ "id": "1645",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_two_arm_curl_on_incline_bench_1645",
+ "name": "Cable two arm curl on incline bench",
+ "aliases": [
+  "Incline cable curl",
+  "Seated incline cable bicep curl"
+ ],
+ "summary": "A seated two-arm cable curl performed on an incline bench that trains the biceps through a long stretch.",
+ "description": "This exercise uses a cable machine to curl both arms together while lying back on an incline bench. The incline places the biceps in a stretched position at the start, which adds tension through the lower part of the curl. It suits lifters at any level who want steady, controlled elbow work for the biceps.",
+ "instructions": [
+  "Set the bench to an incline and sit with your back against the pad and feet flat on the floor.",
+  "Set the cable at a low position and grasp both handles with an underhand grip, palms facing up.",
+  "Let your arms hang fully extended with your upper arms resting against your sides.",
+  "Exhale and curl both handles toward your shoulders while keeping your upper arms still.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and slowly lower the handles back to full extension."
+ ],
+ "cues": [
+  "Keep your upper arms still against your sides",
+  "Curl up with control and lower slower than you lift",
+  "Squeeze the biceps at the top",
+  "Keep your back against the pad throughout"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the elbows drift forward or away from the body",
+  "Stopping short of full extension at the bottom",
+  "Using a load too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the large muscle at the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis, a muscle under the biceps that bends the elbow",
+   "the brachioradialis, a muscle in the forearm that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "the forearm flexors, muscles on the inside of the forearm that hold the grip"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 4.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with stack weight and slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.237,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.368,
+   "per_minute": 4.81
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy, unless cleared by a clinician",
+   "Elbow pain during curling, which should be checked before continuing"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep upper arms still against the pad so the shoulders do not take over the work.",
+   "Do not swing or lean back to lift the stack.",
+   "Use a stack weight that lets you control the lowering through the full stretch.",
+   "Stop if you feel sharp pain in the elbow or front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase the stack weight in small steps while keeping strict form.",
+  "Use a slower lowering tempo, such as 3 to 4 seconds, to add time under load.",
+  "Switch to single-arm cable curls to add a stability demand.",
+  "Add a longer pause at the top of each rep."
+ ],
+ "regressions": [
+  "Lower the stack weight until every rep is smooth.",
+  "Use a more upright bench angle to reduce the stretch.",
+  "Do seated cable curls with a shorter range of motion.",
+  "Perform light dumbbell curls seated on a bench."
+ ],
+ "alternatives": [
+  "Incline dumbbell curl",
+  "Barbell curl",
+  "Hammer curl",
+  "Preacher curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "cable",
+  "incline",
+  "isolation",
+  "upper arms",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

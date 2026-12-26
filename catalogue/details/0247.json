@@ -1,0 +1,183 @@
+{
+ "id": "0247",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_wrist_curl_0247",
+ "name": "Cable wrist curl",
+ "aliases": [
+  "Cable wrist flexion",
+  "Cable forearm curl"
+ ],
+ "summary": "A seated or standing wrist flexion exercise on a low cable that trains the muscles on the palm side of the forearm.",
+ "description": "You rest your forearms on a bench or pad with your wrists over the edge and curl a bar upward using only the wrists. The movement isolates the forearm flexors, which helps grip strength and wrist stability. It suits anyone building forearm size or strength, and the load is light enough to keep the work controlled.",
+ "instructions": [
+  "Attach a straight bar to a low pulley on a cable machine.",
+  "Stand facing the machine with your feet shoulder-width apart.",
+  "Grasp the bar with an underhand grip, palms up, hands shoulder-width apart.",
+  "Rest your forearms on a bench or pad with your wrists hanging just off the edge.",
+  "Keep your forearms still and curl your wrists up as far as possible while breathing out.",
+  "Pause briefly at the top, then slowly lower the bar until your wrists are fully extended."
+ ],
+ "cues": [
+  "Keep your forearms fixed on the pad",
+  "Move only at the wrists",
+  "Lower slowly under control"
+ ],
+ "common_mistakes": [
+  "Lifting the forearms off the pad to cheat the weight",
+  "Using a load too heavy to control",
+  "Dropping the bar quickly on the way down",
+  "Bending the elbows and moving the whole arm"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_flexors"
+  ],
+  "secondary": [
+   "biceps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "forearm_extensors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the palm side of the forearm that bend the wrist"
+  ],
+  "secondary": [
+   "The front upper arm muscle that bends the elbow",
+   "The muscle under the biceps that bends the elbow"
+  ],
+  "stabilizers": [
+   "The muscles on the back of the forearm that hold the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "forearms",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, body building",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light cable load and small range of motion make this a low energy cost. Heavier loads or slower reps raise the MET slightly.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.127,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.267,
+   "per_minute": 4.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist or forearm tendon pain such as tendinitis or tennis elbow flare-ups, until cleared by a professional",
+   "Carpal tunnel symptoms, unless a doctor or physiotherapist has approved training",
+   "Recent wrist fracture or surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the forearms fully supported on the pad so only the wrists move.",
+   "Use a light load and avoid jerking the bar, which can strain the wrist and elbow.",
+   "Move only through a comfortable range and stop if you feel sharp pain in the wrist or elbow.",
+   "Let the wrists lower under control rather than letting the weight drop."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form.",
+  "Slow the lowering phase to 4 to 5 seconds.",
+  "Use a single-arm version to add load and improve control.",
+  "Add reverse wrist curls to train the back of the forearm."
+ ],
+ "regressions": [
+  "Use a lighter cable weight or reduce the number of sets.",
+  "Perform the movement with a light dumbbell while seated with forearms on the thighs or a bench."
+ ],
+ "alternatives": [
+  "dumbbell wrist curl",
+  "barbell wrist curl",
+  "reverse wrist curl",
+  "reverse cable wrist curl",
+  "hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "wrist flexors",
+  "cable",
+  "isolation",
+  "beginner",
+  "low impact",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

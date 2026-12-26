@@ -1,0 +1,190 @@
+{
+ "id": "0766",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_shoulder_press_0766",
+ "name": "Smith shoulder press",
+ "aliases": [
+  "Smith machine overhead press",
+  "Seated smith press"
+ ],
+ "summary": "A seated overhead press done on a smith machine, where the bar travels on fixed rails, and it trains the shoulders and triceps.",
+ "description": "This press moves a barbell straight up and down on the rails of a smith machine, pushing from shoulder height to full arm extension overhead. The fixed path makes it easier to control than a free barbell press, so it suits people building shoulder and arm strength who want a stable, supported movement. Start light to set the bar height and path before adding load.",
+ "instructions": [
+  "Set the bench or seat height so the bar sits at about shoulder level when you sit or stand under it.",
+  "Sit or stand under the bar with feet shoulder-width apart and your back against the support.",
+  "Grip the bar overhand, a little wider than shoulder width.",
+  "Unhook the bar and bring it to the front of your shoulders with elbows bent and palms facing forward.",
+  "Press the bar up until your arms are straight overhead, without shrugging.",
+  "Pause briefly at the top.",
+  "Lower the bar slowly back to shoulder level and repeat."
+ ],
+ "cues": [
+  "Brace your core and keep your ribs down.",
+  "Press the bar in a straight line over your head.",
+  "Keep your wrists stacked over your elbows.",
+  "Lower with control rather than letting the bar drop."
+ ],
+ "common_mistakes": [
+  "Arching the lower back to push the bar up.",
+  "Leaning the head forward instead of moving the bar past the face.",
+  "Shrugging the shoulders up at the top of the press.",
+  "Letting the elbows flare out wide and stressing the shoulders."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the rounded muscles of the shoulders"
+  ],
+  "secondary": [
+   "the muscles at the back of the upper arm",
+   "the upper part of the back and neck base"
+  ],
+  "stabilizers": [
+   "the deep core muscles",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and shorter rest. The fixed bar path makes it easier to push hard with less stabilising work than a free-weight press.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.4,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.404,
+   "per_minute": 6.73
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Neck or lower back problems, unless cleared by a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the safety catches just below the lowest point of the bar so you can stop the bar safely.",
+   "Start with a light bar to check the height and path before loading it.",
+   "Keep your wrists stacked over your elbows and the bar over mid-foot.",
+   "Do not arch your lower back or lean back to finish a rep.",
+   "Stop the lowering at a depth your shoulders tolerate comfortably.",
+   "Do not lock your elbows hard at the top; finish with control.",
+   "Do not press the bar behind your neck."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping form.",
+  "Slow the lowering phase to 3 seconds.",
+  "Move to a standing barbell overhead press to add balance and core demand.",
+  "Move to a seated dumbbell shoulder press for greater range and stabiliser work."
+ ],
+ "regressions": [
+  "Lower the load and keep the same range.",
+  "Press seated with back support to reduce core and leg involvement.",
+  "Use a shorter range of motion while you build confidence."
+ ],
+ "alternatives": [
+  "dumbbell shoulder press",
+  "barbell overhead press",
+  "landmine press",
+  "machine shoulder press",
+  "seated dumbbell shoulder press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "overhead press",
+  "delts",
+  "triceps",
+  "smith machine",
+  "strength",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

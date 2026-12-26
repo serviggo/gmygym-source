@@ -1,0 +1,181 @@
+{
+ "id": "0161",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_forward_raise_0161",
+ "name": "Cable forward raise",
+ "aliases": [
+  "Cable front raise",
+  "Standing cable front raise"
+ ],
+ "summary": "A standing single-arm cable lift that raises the arm in front of the body to shoulder height, mainly training the front shoulder muscles.",
+ "description": "You stand facing a low cable and raise the handle forward and up with a straight arm, one arm at a time. It targets the front of the shoulder and assists the triceps and forearms in holding the handle. It suits lifters who want controlled front delt work with steady tension through the whole range, and it can be trained lighter than a dumbbell front raise.",
+ "instructions": [
+  "Set the cable pulley at a low position and attach a single handle.",
+  "Stand facing away from the machine with the handle in one hand, arm straight and palm facing down.",
+  "Brace your core and keep a slight bend in the knees.",
+  "Raise the arm forward and up in front of you, keeping the elbow straight, until the hand reaches shoulder height.",
+  "Pause briefly at the top.",
+  "Lower the handle slowly back to the starting position without letting the weight stack touch down.",
+  "Complete the set on one side, then switch arms."
+ ],
+ "cues": [
+  "Lead with the hand, not the shoulder.",
+  "Keep the torso still and tall.",
+  "Lower slower than you lift."
+ ],
+ "common_mistakes": [
+  "Swinging the torso to get the weight up.",
+  "Raising the arm above shoulder height.",
+  "Shrugging the shoulder toward the ear.",
+  "Letting the stack drop quickly on the way down."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "forearms"
+  ],
+  "stabilizers": [
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable stack weight and slower tempo. Light loads and short rest keep the cost near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.644,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.456,
+   "per_minute": 7.6
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Recent shoulder surgery",
+   "Anyone with an unexplained shoulder or elbow pain should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight and control the handle both up and down.",
+   "Do not swing or lean back to lift the weight; keep the torso still.",
+   "Stop at about shoulder height; raising higher shifts the load onto the neck and upper traps.",
+   "Keep the shoulders relaxed and down rather than shrugging.",
+   "Keep the elbows soft and the wrists neutral."
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack weight in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Single-arm cable front raise",
+  "Cable front raise with a rope attachment at the top of the range"
+ ],
+ "regressions": [
+  "Resistance band front raise",
+  "Light dumbbell front raise",
+  "Partial range front raise up to about 45 degrees"
+ ],
+ "alternatives": [
+  "Dumbbell front raise",
+  "Weight plate front raise",
+  "Landmine front raise",
+  "Dumbbell lateral raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "cable",
+  "front raise",
+  "shoulders",
+  "front delts",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

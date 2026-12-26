@@ -1,0 +1,183 @@
+{
+ "id": "0630",
+ "schema": "afitapp.movement/1",
+ "slug": "mountain_climber_0630",
+ "name": "Mountain climber",
+ "aliases": [
+  "Running plank",
+  "High plank knee drive",
+  "Plank knee drive"
+ ],
+ "summary": "A high plank exercise where you drive the knees toward the chest in turn, training the core and shoulders while raising heart rate.",
+ "description": "You start in a high plank and run in place by bringing one knee toward the chest, then the other, while the hands and shoulders hold the body steady. It builds core control and shoulder stability and raises heart rate, so it suits people who want a bodyweight conditioning exercise. Keep the pace controlled so the hips and trunk stay still.",
+ "instructions": [
+  "Get into a high plank with hands directly under the shoulders, arms straight, and body in a straight line from head to heels.",
+  "Brace the core and draw the right knee toward the chest.",
+  "Return the right foot back to the start position as you drive the left knee toward the chest.",
+  "Keep alternating legs in a running motion while the hips stay low and the trunk stays still.",
+  "Keep a steady pace and breathe evenly throughout.",
+  "Stop when the set is complete and lower the feet to the floor."
+ ],
+ "cues": [
+  "Keep shoulders stacked over wrists",
+  "Drive knees in a controlled rhythm, not a sprint",
+  "Keep the hips level with the shoulders",
+  "Breathe out on each knee drive"
+ ],
+ "common_mistakes": [
+  "Letting the hips rise into a pike or sag toward the floor",
+  "Bouncing the hips or rushing the reps and losing form",
+  "Placing the hands too far forward or back of the shoulders",
+  "Holding the breath for the whole set"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "iliopsoas",
+   "hip_flexors"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front abs",
+   "hip flexors at the front of the hips",
+   "deep hip muscles"
+  ],
+  "secondary": [
+   "front shoulder muscles",
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "deep core wall",
+   "side waist muscles",
+   "shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "arms",
+  "cardio"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 1.5,
+  "basis": "per_minute",
+  "notes": "Counted by minutes of continuous alternating knee drives. Pace and knee height change the cost a lot, so a slow controlled set burns less than a fast one.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.245
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Wrist, elbow or shoulder injury",
+   "Lower back pain",
+   "Uncontrolled high blood pressure or heart problems",
+   "Pregnancy without medical advice",
+   "Recent abdominal or hernia surgery"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in one straight line from head to heels and do not let the hips pike up or sag.",
+   "Keep the hands directly under the shoulders and the shoulders stacked over the wrists.",
+   "Keep the hips low and avoid bouncing up onto the toes.",
+   "Stop if you feel sharp wrist, shoulder or back pain.",
+   "Use a non-slip surface and keep the pace controlled so you do not lose form."
+  ]
+ },
+ "progressions": [
+  "Increase speed while keeping the hips low and the core braced",
+  "Place the feet on sliders or a towel and drive the knees in with control",
+  "Cross-body mountain climbers that bring each knee toward the opposite elbow",
+  "Longer intervals of 45 to 60 seconds per set"
+ ],
+ "regressions": [
+  "Hands raised on a bench or wall to reduce the load on the wrists and core",
+  "Slow mountain climbers with one knee driven at a time and a pause in the plank",
+  "Shorter sets of 10 to 15 seconds with longer rest"
+ ],
+ "alternatives": [
+  "Plank hold",
+  "Bird dog",
+  "Dead bug",
+  "Plank jacks"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "cardio",
+  "core",
+  "conditioning",
+  "bodyweight",
+  "plank",
+  "full body",
+  "no equipment",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

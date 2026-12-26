@@ -1,0 +1,169 @@
+/* The admin cockpit (views/AdminCockpit.jsx, views/AdminCockpitAI.jsx): the one part of the app
+   laid out for a desktop. The rest of the app is a 560 px column; this page takes the window. */
+body.cockpit #app{max-width:none;padding:0}
+.cpt{
+  /* The chart's two series: income and AI cost. Validated for colour-blind separation and 3:1
+     against each theme's card surface (dataviz validate_palette.js); do not swap for brand
+     green and coral, which fail the deutan check side by side. */
+  --cpt-in:#4f6bff;--cpt-out:#f0492b;
+  --cpt-line:var(--sep-op);--cpt-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100dvh;font-size:14px;line-height:1.4;color:var(--label);background:var(--bg)
+}
+:root[data-theme="light"] .cpt{--cpt-in:#2f4bff}
+.cpt *{box-sizing:border-box}
+.cpt-side{position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;gap:2px;padding:calc(var(--sat) + 18px) 12px 16px;background:var(--surface);border-inline-end:1px solid var(--cpt-line)}
+.cpt-brand{display:flex;align-items:baseline;gap:8px;padding:0 10px 16px;font-size:17px;font-weight:800;letter-spacing:-.01em}
+.cpt-brand i{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--label-2)}
+.cpt-nav{display:flex;align-items:center;gap:10px;width:100%;padding:9px 10px;border:0;border-radius:9px;background:none;color:var(--label-2);font:inherit;font-weight:600;text-align:start;cursor:pointer}
+.cpt-nav .icn{font-size:17px;flex:none}
+.cpt-nav:hover{background:var(--surface-2);color:var(--label)}
+.cpt-nav.on{background:var(--acc);color:var(--on-acc)}
+.cpt-side-end{margin-top:auto;display:flex;flex-direction:column;gap:2px}
+.cpt-main{min-width:0;padding:calc(var(--sat) + 24px) 32px 72px}
+.cpt-wrap{max-width:1480px;margin:0 auto}
+.cpt-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0 0 18px}
+.cpt-head h1{margin:0;font-size:26px;font-weight:800;letter-spacing:-.02em}
+.cpt-head p{margin:4px 0 0;color:var(--label-2);font-size:13px;max-width:70ch}
+.cpt-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cpt-card{background:var(--surface);border-radius:14px;padding:16px 18px;margin:0 0 16px}
+.cpt-card>h2{margin:0 0 12px;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cpt-card>h2 small{font-size:12px;font-weight:500;color:var(--label-2)}
+.cpt-note{color:var(--label-2);font-size:12.5px;margin:8px 0 0}
+.cpt-empty{padding:26px 8px;text-align:center;color:var(--label-2)}
+.cpt-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cpt-two>.cpt-card{margin:0 0 16px}
+
+/* stat tiles: the number in text ink, never in a series colour */
+.cpt-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:0 0 16px}
+.cpt-tile{display:flex;flex-direction:column;gap:3px;padding:13px 15px;border-radius:14px;background:var(--surface)}
+.cpt-tile span{font-size:12px;color:var(--label-2)}
+.cpt-tile b{font-size:24px;font-weight:650;letter-spacing:-.02em;line-height:1.15}
+.cpt-tile i{font-style:normal;font-size:12px;color:var(--label-2)}
+.cpt-tile i.up::before{content:"▲ ";color:#0ca30c}
+.cpt-tile i.down::before{content:"▼ ";color:#d03b3b}
+
+/* controls */
+.cpt-inp,.cpt-sel{height:34px;padding:0 10px;border-radius:9px;border:1px solid var(--cpt-line);background:var(--surface-2);color:var(--label);font:inherit;font-size:13.5px;min-width:0;color-scheme:dark}
+:root[data-theme="light"] .cpt-inp,:root[data-theme="light"] .cpt-sel{color-scheme:light}
+.cpt-inp:focus,.cpt-sel:focus{outline:2px solid var(--acc);outline-offset:-1px}
+.cpt-inp.num{width:92px;text-align:end;font-variant-numeric:tabular-nums}
+.cpt-inp.sm{width:70px}
+.cpt-inp.wide{width:260px}
+.cpt-inp.mono{font-family:var(--cpt-mono);font-size:12.5px}
+.cpt-btn{height:34px;padding:0 13px;border-radius:9px;border:1px solid var(--cpt-line);background:var(--surface-2);color:var(--label);font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;white-space:nowrap}
+.cpt-btn:hover{background:var(--surface-3)}
+.cpt-btn.pri{background:var(--acc);border-color:transparent;color:var(--on-acc)}
+.cpt-btn.danger{color:#ff6b61}
+:root[data-theme="light"] .cpt-btn.danger{color:#c0271f}
+.cpt-btn:disabled{opacity:.45;cursor:default}
+.cpt-btn.xs{height:28px;padding:0 9px;font-size:12.5px}
+.cpt-field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.cpt-field>span{font-size:12px;color:var(--label-2)}
+.cpt-form{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}
+.cpt-check{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--label-2);cursor:pointer}
+
+/* tables */
+.cpt-scroll{overflow-x:auto;margin:0 -18px;padding:0 18px}
+.cpt-table{width:100%;border-collapse:collapse;font-size:13px}
+.cpt-table th{position:sticky;top:0;padding:7px 10px;text-align:start;font-size:11.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--label-2);border-bottom:1px solid var(--cpt-line);white-space:nowrap;background:var(--surface)}
+.cpt-table th.n,.cpt-table td.n{text-align:end;font-variant-numeric:tabular-nums}
+.cpt-table th button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+.cpt-table th button:hover,.cpt-table th.sorted{color:var(--label)}
+.cpt-table td{padding:9px 10px;border-bottom:1px solid var(--cpt-line);vertical-align:middle;white-space:nowrap}
+.cpt-table tr:last-child td{border-bottom:0}
+.cpt-table tbody tr.tap{cursor:pointer}
+.cpt-table tbody tr.tap:hover td,.cpt-table tbody tr.on td{background:var(--surface-2)}
+.cpt-table td.wrap{white-space:normal}
+.cpt-table td .sub{display:block;font-size:12px;color:var(--label-2)}
+.cpt-mono{font-family:var(--cpt-mono);font-size:12.5px}
+.cpt-dim{color:var(--label-2)}
+/* a share of the column's total, as a thin bar behind nothing: one hue, magnitude only */
+.cpt-share{display:block;height:4px;margin-top:5px;border-radius:2px;background:var(--surface-3)}
+.cpt-share b{display:block;height:100%;border-radius:2px;background:var(--cpt-in)}
+
+/* pills: state is said in words, with a glyph, not by colour alone */
+.cpt-pill{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:10px;background:var(--surface-3);font-size:12px;font-weight:600;color:var(--label);white-space:nowrap}
+.cpt-pill.ok::before{content:"●";font-size:9px;color:#0ca30c}
+.cpt-pill.bad::before{content:"✕";font-size:10px;color:#e0473f}
+.cpt-pill.warn::before{content:"!";font-weight:800;color:#d98f00}
+.cpt-pill.plan{background:var(--acc);color:var(--on-acc)}
+.cpt-pill.free{background:var(--surface-3)}
+
+/* the chart: income and AI cost per period, one dollar axis */
+.cpt-chart{position:relative;margin:6px 0 4px}
+.cpt-plot{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);height:220px}
+.cpt-yaxis{position:relative}
+.cpt-yaxis span{position:absolute;inset-inline-end:8px;transform:translateY(50%);font-size:11.5px;color:var(--label-2);font-variant-numeric:tabular-nums}
+.cpt-area{position:relative;border-bottom:1px solid var(--cpt-line)}
+.cpt-grid{position:absolute;inset-inline:0;height:1px;background:var(--cpt-line)}
+.cpt-cols{position:absolute;inset:0;display:flex;align-items:flex-end}
+.cpt-col{position:relative;flex:1;min-width:0;height:100%;display:flex;align-items:flex-end;justify-content:center;gap:2px;border:0;background:none;padding:0;cursor:default}
+.cpt-col:hover,.cpt-col:focus-visible{background:var(--surface-2);outline:0}
+.cpt-col b{display:block;flex:0 1 24px;max-width:24px;min-width:3px;border-radius:4px 4px 0 0}
+.cpt-col b.in{background:var(--cpt-in)}
+.cpt-col b.out{background:var(--cpt-out)}
+.cpt-xaxis{display:grid;grid-template-columns:52px minmax(0,1fr);margin-top:5px}
+.cpt-xaxis div{display:flex}
+.cpt-xaxis span{flex:1;min-width:0;text-align:center;font-size:11.5px;color:var(--label-2);white-space:nowrap;overflow:visible}
+.cpt-legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:var(--label-2)}
+.cpt-legend span{display:inline-flex;align-items:center;gap:6px}
+.cpt-legend span::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--cpt-in)}
+.cpt-legend span.out::before{background:var(--cpt-out)}
+.cpt-legend em{font-style:normal}
+.cpt-tip{position:absolute;z-index:3;top:4px;min-width:150px;padding:9px 11px;border-radius:10px;background:var(--surface-3);box-shadow:0 6px 22px rgba(0,0,0,.35);pointer-events:none;font-size:12.5px}
+.cpt-tip h4{margin:0 0 5px;font-size:12px;font-weight:600;color:var(--label-2)}
+.cpt-tip p{margin:2px 0;display:flex;align-items:center;gap:7px;color:var(--label-2)}
+.cpt-tip p b{color:var(--label);font-variant-numeric:tabular-nums}
+.cpt-tip p::before{content:"";width:12px;height:3px;border-radius:2px;background:transparent}
+.cpt-tip p.in::before{background:var(--cpt-in)}
+.cpt-tip p.out::before{background:var(--cpt-out)}
+.cpt-mini{display:flex;align-items:flex-end;gap:2px;height:46px;margin:6px 0 4px}
+.cpt-mini b{flex:1;min-width:2px;max-width:14px;border-radius:3px 3px 0 0;background:var(--cpt-out)}
+
+/* the side panel: one account, or one request */
+.cpt-shade{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.45)}
+.cpt-drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;z-index:61;width:min(680px,100vw);display:flex;flex-direction:column;background:var(--surface);border-inline-start:1px solid var(--cpt-line);box-shadow:-18px 0 40px rgba(0,0,0,.3)}
+.cpt-drawer-h{display:flex;align-items:flex-start;gap:12px;padding:calc(var(--sat) + 16px) 20px 14px;border-bottom:1px solid var(--cpt-line)}
+.cpt-drawer-h h2{margin:0;font-size:19px;font-weight:750}
+.cpt-drawer-h p{margin:3px 0 0;font-size:12.5px;color:var(--label-2);word-break:break-all}
+.cpt-drawer-b{flex:1;overflow-y:auto;padding:16px 20px 40px}
+.cpt-sec{margin:0 0 20px}
+.cpt-sec>h3{margin:0 0 8px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--label-2)}
+.cpt-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px 16px}
+.cpt-kv div{display:flex;flex-direction:column;gap:1px;min-width:0}
+.cpt-kv span{font-size:12px;color:var(--label-2)}
+.cpt-kv b{font-weight:600;overflow-wrap:anywhere}
+.cpt-line{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--cpt-line);font-size:13px}
+.cpt-line:last-child{border-bottom:0}
+.cpt-line.off{opacity:.5}
+.cpt-msg{margin:0 0 8px;padding:9px 11px;border-radius:10px;background:var(--surface-2)}
+.cpt-msg h4{margin:0 0 4px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--label-2)}
+/* The plain fill first: Safari before 16.2 has no color-mix() and would drop the whole declaration. */
+.cpt-msg.user{background:var(--surface-3);background:color-mix(in srgb,var(--cpt-in) 16%,var(--surface-2))}
+.cpt-msg pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:13px}
+.cpt-msg pre.mono{font-family:var(--cpt-mono);font-size:12px}
+.cpt-msg details summary{cursor:pointer;color:var(--label-2);font-size:12.5px}
+
+/* plans */
+.cpt-plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:16px;margin:0 0 16px;align-items:start}
+.cpt-plan{background:var(--surface);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:14px}
+.cpt-plan.off{opacity:.6}
+.cpt-plan-h{display:flex;align-items:center;gap:10px}
+.cpt-plan-h .cpt-inp{font-size:16px;font-weight:700;flex:1}
+.cpt-rows{display:flex;flex-direction:column}
+.cpt-row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:6px 0;border-bottom:1px solid var(--cpt-line)}
+.cpt-row:last-child{border-bottom:0}
+.cpt-row>span{display:flex;flex-direction:column;min-width:0}
+.cpt-row>span small{font-size:12px;color:var(--label-2)}
+.cpt-row .cpt-right{display:flex;flex-direction:row;align-items:center;gap:8px;flex:none}
+
+@media (max-width:980px){
+  .cpt{grid-template-columns:1fr}
+  .cpt-side{position:static;height:auto;flex-direction:row;align-items:center;gap:4px;padding:calc(var(--sat) + 10px) 10px 10px;overflow-x:auto;border-inline-end:0;border-bottom:1px solid var(--cpt-line)}
+  .cpt-brand{padding:0 8px 0 4px}
+  .cpt-nav{width:auto;white-space:nowrap}
+  .cpt-side-end{margin:0 0 0 auto;flex-direction:row}
+  .cpt-main{padding:18px 14px 60px}
+  .cpt-two{grid-template-columns:1fr}
+  .cpt-plans{grid-template-columns:1fr}
+}

@@ -1,0 +1,172 @@
+{
+ "id": "3640",
+ "schema": "afitapp.movement/1",
+ "slug": "knee_touch_crunch_3640",
+ "name": "Knee touch crunch",
+ "aliases": [
+  "Alternating knee touch crunch",
+  "Crunch with opposite hand to knee",
+  "Alternating reach crunch"
+ ],
+ "summary": "A bodyweight crunch where you alternate reaching each hand toward the opposite knee, training the abs and obliques.",
+ "description": "You lie on your back with knees bent and lift your shoulder blades off the floor while reaching one hand toward the opposite knee. It builds trunk flexion and rotational control in the abs and obliques, and suits beginners and intermediate trainees who want a simple core exercise. Keep the movement slow and controlled, since the neck and hip flexors can take over if you rush.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Place your fingertips lightly behind your head with your elbows pointing out to the sides.",
+  "Brace your abs and lift your shoulder blades off the floor, turning your torso toward your left side.",
+  "Reach your right hand toward your left knee and hold briefly.",
+  "Lower slowly back to the starting position.",
+  "Repeat on the other side, reaching your left hand toward your right knee.",
+  "Continue alternating sides for the set."
+ ],
+ "cues": [
+  "Lift with your abs, not your neck.",
+  "Keep your lower back gently pressed toward the floor.",
+  "Exhale as you crunch up.",
+  "Move slowly on the way down."
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands.",
+  "Lifting too high so the lower back leaves the floor.",
+  "Rushing the reps and using momentum.",
+  "Letting the hip flexors do most of the work instead of the abs."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "obliques"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall (six-pack muscles)",
+   "the side waist muscles (obliques)"
+  ],
+  "secondary": [
+   "the hip flexors at the front of the hip"
+  ],
+  "stabilizers": [
+   "the deep abdominal wrap muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Slower reps and a longer pause at the top raise the cost slightly. Calories rise a little with each rep, and the total is small.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Neck pain or neck injury",
+   "Lower back pain or disc problems",
+   "Recent abdominal or hernia surgery",
+   "Pregnancy, or diastasis recti, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not pull on the head with the hands. Keep the hands light behind the head or across the chest.",
+   "Lift only the shoulder blades off the floor. Do not sit all the way up.",
+   "Keep the lower back gently in contact with the floor and the movement controlled.",
+   "Exhale as you lift and rotate, and keep the reach smooth rather than jerky.",
+   "Stop if you feel pain in the neck or lower back."
+  ]
+ },
+ "progressions": [
+  "Hold the top position for 2 seconds on each rep",
+  "Add a weight plate or medicine ball held on the chest",
+  "Perform on a decline bench",
+  "Bicycle crunch with a slower tempo"
+ ],
+ "regressions": [
+  "Reduce the range and lift only the shoulder blades a few centimetres",
+  "Place the hands across the chest instead of behind the head",
+  "Reach the hands toward the thighs rather than the knees"
+ ],
+ "alternatives": [
+  "Bicycle crunch",
+  "Cable crunch",
+  "Dead bug",
+  "Reverse crunch",
+  "Side plank"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "bodyweight",
+  "beginner",
+  "crunch",
+  "floor"
+ ],
+ "source": "exercise-library"
+}

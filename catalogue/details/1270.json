@@ -1,0 +1,182 @@
+{
+ "id": "1270",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_upper_chest_crossovers_1270",
+ "name": "Cable upper chest crossovers",
+ "aliases": [
+  "High cable crossovers",
+  "Upper chest cable fly",
+  "Low-to-high cable fly"
+ ],
+ "summary": "A standing cable fly that pulls the arms across the body at chest height to train the upper chest.",
+ "description": "You stand between two cable stacks set at chest height and bring the handles together in front of the upper chest with a slight elbow bend. The movement emphasises the upper part of the pectoral muscles, with the front shoulders and triceps assisting. It suits lifters who want to add chest work with constant tension and controlled loading, and it is a good accessory after pressing.",
+ "instructions": [
+  "Set the pulleys on the cable crossover machine at chest height or slightly above.",
+  "Take a handle in each hand and stand in the middle with one foot a half step in front of the other.",
+  "Bring your arms out to the sides with palms facing down and a slight bend in the elbows.",
+  "Brace your core and keep your torso still as you draw the handles together in front of your upper chest.",
+  "Squeeze your chest at the point where your hands meet, then pause briefly.",
+  "Let the handles return slowly to the starting position with control until you feel a stretch across the chest."
+ ],
+ "cues": [
+  "Think of hugging a large tree",
+  "Keep the elbow bend fixed throughout",
+  "Move the hands towards the upper chest, not the belly",
+  "Control the return and avoid letting the weight stack slam"
+ ],
+ "common_mistakes": [
+  "Turning the movement into a press by bending the elbows more as you go",
+  "Leaning far forward or swinging the torso to move heavier weight",
+  "Setting the pulleys too low so the path drifts toward the stomach",
+  "Letting the shoulders roll forward at the bottom of the movement"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the chest muscles, upper part"
+  ],
+  "secondary": [
+   "the front of the shoulders",
+   "the back of the upper arms"
+  ],
+  "stabilizers": [
+   "the deep core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_crossover"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and slower lowering. Light loads and short rest keep the cost near the low end, heavy loads with long rest near the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.364,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.354,
+   "per_minute": 5.89
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent pectoral or rotator cuff injury",
+   "Shoulder impingement or instability",
+   "Anyone with pain when bringing the arms across the body",
+   "Anyone with a history of shoulder dislocation should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a slight, fixed bend in the elbows throughout so the elbows do not take the load.",
+   "Set the cables at chest height or just above for the upper chest focus, and pull in a controlled arc.",
+   "Do not let the shoulders roll forward or the torso swing to move the weight.",
+   "Return the handles slowly and stop short of a stretch that pulls the shoulders forward.",
+   "Choose a weight you can control; jerking the handles risks strain at the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase cable weight in small steps while keeping form",
+  "Add a one-second pause with the hands together at the peak",
+  "Perform single-arm crossovers to challenge stability",
+  "Use a split stance with more forward lean for a tougher base"
+ ],
+ "regressions": [
+  "Reduce the cable weight and shorten the range of motion",
+  "Perform the movement kneeling for better trunk support",
+  "Use a lighter resistance band version with the same arm path"
+ ],
+ "alternatives": [
+  "Cable low-to-high crossover",
+  "Incline dumbbell press",
+  "Incline dumbbell fly",
+  "Pec deck machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "pectorals",
+  "cable",
+  "crossover",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

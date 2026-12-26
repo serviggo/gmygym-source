@@ -1,0 +1,184 @@
+{
+ "id": "0803",
+ "schema": "afitapp.movement/1",
+ "slug": "superman_push_up_0803",
+ "name": "Superman push-up",
+ "aliases": [
+  "Superman push up",
+  "Superman pushup",
+  "Push-up with alternating arm and leg lift"
+ ],
+ "summary": "A push-up with an alternating arm and opposite leg lift at the top, training the chest, triceps and shoulders while challenging the core and back for stability.",
+ "description": "The superman push-up starts like a standard push-up. At the top, you lift one arm and the opposite leg off the floor and hold briefly, then lower them and switch sides on the next rep. It builds pressing strength and trunk stability, and it suits people who can already perform a solid push-up with good form. Beginners should master regular push-ups first.",
+ "instructions": [
+  "Start in a high plank with hands slightly wider than shoulder-width and feet together, body in a straight line from head to heels.",
+  "Brace your core and lower your chest towards the floor, keeping your elbows at roughly 45 degrees to your body.",
+  "Press back up to the top of the push-up while keeping your hips level.",
+  "At the top, lift your right arm and left leg off the floor, extending them straight and level with your body.",
+  "Hold briefly while keeping your hips square and your core braced, then lower the arm and leg back to the floor.",
+  "Repeat the push-up, then lift the left arm and right leg at the top and continue alternating sides."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels.",
+  "Lift only as high as you can hold your hips level.",
+  "Brace your core before you start each rep.",
+  "Keep your hands under your shoulders and your elbows tucked."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up when the arm and leg lift.",
+  "Lifting the arm and leg too high and twisting the torso.",
+  "Rushing the reps and losing control on the way down.",
+  "Flaring the elbows out wide, which strains the shoulders."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "serratus",
+   "rear_delts",
+   "erectors"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "obliques",
+   "glutes",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "muscles along the side of the ribs",
+   "back of the shoulders",
+   "lower back muscles that run along the spine"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side abdominal muscles",
+   "buttock muscles",
+   "deep shoulder rotator muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), vigorous effort",
+  "rep_seconds": 6,
+  "basis": "per_rep",
+  "notes": "Counted per full rep with one arm and opposite leg lifted. Balance and core work add effort beyond a standard push-up, so the value sits near the vigorous end. Adding a pause at the top or extra reps raises the total.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.98
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder or wrist injuries",
+   "Lower back pain or disc problems",
+   "Recent abdominal or spinal surgery",
+   "Anyone who cannot yet do a full push-up with good form"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips level and do not let the lower back sag or arch when lifting a limb.",
+   "Lift the arm and leg only as high as you can hold steady, then return them before the next rep.",
+   "Keep the elbows tucked and the shoulders away from the ears.",
+   "Stop if the wrists or shoulders hurt or if form breaks down."
+  ]
+ },
+ "progressions": [
+  "Hold the top position for a longer pause before lowering.",
+  "Raise the feet onto a bench to make the push-up harder before adding the limb lift.",
+  "Hold a light weight plate or use a slower tempo on the way down."
+ ],
+ "regressions": [
+  "Do the push-up on the knees while lifting the opposite arm and leg.",
+  "Do the push-up with hands on a bench to reduce the load.",
+  "Practice the limb lift alone in a bird dog position on a mat."
+ ],
+ "alternatives": [
+  "push-up",
+  "bird dog",
+  "plank with arm lift",
+  "incline push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "push-up",
+  "core stability",
+  "chest",
+  "calisthenics",
+  "balance"
+ ],
+ "source": "exercise-library"
+}

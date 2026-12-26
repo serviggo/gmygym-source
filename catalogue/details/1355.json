@@ -1,0 +1,180 @@
+{
+ "id": "1355",
+ "schema": "afitapp.movement/1",
+ "slug": "one_arm_against_wall_1355",
+ "name": "One arm against wall",
+ "aliases": [
+  "Wall press isometric",
+  "Single arm wall press",
+  "One arm wall lean"
+ ],
+ "summary": "A standing isometric in which you press one straight arm into a wall, using no equipment, to build tension through the chest, front shoulder, and upper back.",
+ "description": "You stand facing a wall and press one straight arm into it while leaning slightly forward, holding the pressure without moving. It is a low-intensity isometric that suits beginners, people building shoulder and trunk stability, and anyone who wants a no-equipment option at home or in a warm-up. Because the body is still, the work comes from holding tension rather than moving load.",
+ "instructions": [
+  "Stand facing a wall with your feet shoulder-width apart and a short distance from it.",
+  "Extend one arm straight out in front of you and place your palm flat against the wall at shoulder height.",
+  "Brace your core and lean your body gently toward the wall, keeping your back flat and your arm straight.",
+  "Press your palm into the wall steadily without letting the arm bend or the shoulder shrug.",
+  "Hold the pressure for 20 to 30 seconds while breathing normally.",
+  "Release slowly, rest, and repeat on the other arm."
+ ],
+ "cues": [
+  "Press into the wall as if trying to push it away, without moving your feet.",
+  "Keep your shoulder down and away from your ear.",
+  "Brace your trunk so the lean comes from the ankles, not the lower back.",
+  "Breathe steadily throughout the hold."
+ ],
+ "common_mistakes": [
+  "Letting the back arch or the hips sag during the lean.",
+  "Shrugging the shoulder up toward the ear while pressing.",
+  "Holding the breath, which spikes blood pressure and reduces control.",
+  "Standing too close, so the lean is excessive and the wrist or shoulder is strained."
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "lats"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "front of the shoulder"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "the broad muscles of the back"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side trunk muscles",
+   "muscles that hold the shoulder blade against the ribs",
+   "rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "wall"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 4.5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), light effort",
+  "rep_seconds": 4.6,
+  "basis": "per_minute",
+  "notes": "Isometric hold with no load moving, so the energy cost is low and rises only with how hard you press into the wall. Counted by minutes held, with rest between holds not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.329
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 20,
+  "rest_seconds": 30,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or recent shoulder injury, until cleared by a physiotherapist or doctor",
+   "Wrist or elbow pain when bearing weight through the arm",
+   "Neck or lower back problems that make leaning forward uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Press firmly but do not shove; the push should be a steady isometric effort, not a bounce.",
+   "Keep the elbow soft rather than locked hard, and keep the wrist stacked under the palm.",
+   "Keep the spine long and the neck neutral while leaning in.",
+   "Stand far enough from the wall that the feet stay planted and the body does not slide.",
+   "Stop if you feel sharp pain in the shoulder, elbow or wrist."
+  ]
+ },
+ "progressions": [
+  "Hold for longer, building toward 45 to 60 seconds per side",
+  "Step further from the wall to increase the lean and the lat and shoulder demand",
+  "Press a stability ball against the wall with one hand to add a small balance challenge"
+ ],
+ "regressions": [
+  "Stand closer to the wall with a smaller lean",
+  "Shorten the hold to 5 to 10 seconds and build up gradually",
+  "Use both hands flat on the wall as a simpler press"
+ ],
+ "alternatives": [
+  "resistance band straight arm pulldown",
+  "lat pulldown",
+  "straight arm pulldown",
+  "wall push up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "isometric",
+  "lats",
+  "wall",
+  "no equipment",
+  "beginner",
+  "unilateral",
+  "home",
+  "shoulder activation"
+ ],
+ "source": "exercise-library"
+}

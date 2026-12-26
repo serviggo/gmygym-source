@@ -1,0 +1,193 @@
+{
+ "id": "1257",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_reverse_grip_incline_bench_press_1257",
+ "name": "Barbell reverse grip incline bench press",
+ "aliases": [
+  "Reverse grip incline barbell press",
+  "Reverse grip incline bench press"
+ ],
+ "summary": "A pressing movement done lying on an inclined bench with the palms facing you, which trains the upper chest, front shoulders and triceps.",
+ "description": "You lie on an incline bench and press a barbell held with an underhand grip up from the upper chest. The reverse grip shifts more of the work onto the upper chest and biceps side of the arms, with the triceps finishing each rep. It suits lifters who want extra upper chest work and have comfortable shoulders with this grip.",
+ "instructions": [
+  "Set the bench to a low incline, about 30 to 45 degrees, and set the bar in the rack at chest height.",
+  "Lie back on the bench with your feet flat on the floor and your back pressed into the pad.",
+  "Grip the bar with palms facing you, hands slightly wider than shoulder width.",
+  "Unrack the bar and hold it above your upper chest with arms straight.",
+  "Lower the bar slowly to the upper chest while keeping your elbows tucked at roughly 45 degrees to your body.",
+  "Pause briefly when the bar touches your chest.",
+  "Press the bar back up until your arms are straight, then rack it."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down on the bench",
+  "Lower the bar under control, about two to three seconds",
+  "Press the bar up and slightly back toward your face",
+  "Keep your wrists stacked over your elbows"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out wide, which strains the shoulders",
+  "Bouncing the bar off the chest",
+  "Lifting the hips or back off the bench to press",
+  "Using too steep an incline, which shifts work to the front shoulders",
+  "Letting the wrists bend back under the load"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper part of the chest"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "forearms"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench",
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the cost. Heavier sets with longer rests raise the total energy spent per session, though the MET stays close to resistance training values.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.462,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.483,
+   "per_minute": 8.04
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent chest, shoulder or elbow injury",
+   "Uncontrolled high blood pressure",
+   "Anyone without an experienced spotter when lifting heavy"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety bars just below chest height and use a spotter for heavy sets.",
+   "Lower the bar under control to the upper chest and never bounce it off the chest.",
+   "The reverse grip shifts strain onto the wrists and biceps tendon, so keep wrists straight and stacked over the forearms.",
+   "Keep the elbows tucked at roughly 45 degrees rather than flared out.",
+   "Keep feet flat and back supported on the bench throughout the set.",
+   "Start with a light weight to learn the grip and path before adding load."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping the same controlled tempo",
+  "Add a 2-second pause on the chest before pressing",
+  "Perform pin or paused reps from the safety bars at a heavier load"
+ ],
+ "regressions": [
+  "Dumbbell reverse grip incline press",
+  "Smith machine incline press",
+  "Standard grip barbell incline bench press with a lighter load"
+ ],
+ "alternatives": [
+  "Incline dumbbell press",
+  "Incline barbell bench press",
+  "Incline smith machine press",
+  "Close grip bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "triceps",
+  "incline press",
+  "reverse grip",
+  "barbell",
+  "strength",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

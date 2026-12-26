@@ -1,0 +1,176 @@
+{
+ "id": "0678",
+ "schema": "afitapp.movement/1",
+ "slug": "rocky_pull_up_pulldown_0678",
+ "name": "Rocky pull-up pulldown",
+ "aliases": [
+  "Rocky pull-up",
+  "Pull-up with controlled pulldown"
+ ],
+ "summary": "A bodyweight pull-up with a slow, controlled lowering that builds the lats and upper back, with the arms and forearms helping.",
+ "description": "This is a pull-up on a fixed bar where you pull your body up with an overhand grip and lower yourself under control. The slow descent adds time under tension for the back and arms. It suits people who can already do a few strict pull-ups and want to build pulling strength, and it can be scaled with a band or by using a lower bar.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with an overhand grip, hands slightly wider than shoulder-width.",
+  "Lift your feet off the floor or step into position so your arms are fully extended and your body hangs straight.",
+  "Brace your core and pull your shoulder blades down and back to engage your back.",
+  "Pull your body up until your chin is over the bar, leading with your chest.",
+  "Pause briefly at the top.",
+  "Lower yourself slowly until your arms are fully extended again.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Pull your elbows down toward your hips",
+  "Lead with your chest, not your chin",
+  "Control the lowering for two to three seconds",
+  "Keep your ribs down and body still"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking to get the body up",
+  "Stopping short of full extension at the bottom",
+  "Shrugging the shoulders up toward the ears at the start of the pull",
+  "Dropping quickly on the way down instead of lowering under control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "lower_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles of the back that pull the arms down and in"
+  ],
+  "secondary": [
+   "The front of the upper arms",
+   "The forearms that grip the bar"
+  ],
+  "stabilizers": [
+   "The abdominal muscles that keep the body straight",
+   "The lower part of the upper back that steadies the shoulder blades"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push-ups, sit-ups, pull-ups, jumping jacks), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so cost rises with the lifter's weight. Pause at the top and slow lowering add time under load but little extra calorie burn. Adding a dip belt or weight vest increases the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder, rotator cuff or elbow injury",
+   "Shoulder instability or history of dislocation",
+   "Elbow tendinopathy",
+   "Anyone who cannot yet hang from the bar with control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start from a full dead hang and do not kip or swing.",
+   "Keep the lowering slow and controlled rather than dropping into the hang.",
+   "Stop the set before form breaks down or grip gives out.",
+   "Use a grip wider than shoulder width only if the shoulders feel comfortable.",
+   "Check that the bar is secure and at a safe height before hanging."
+  ]
+ },
+ "progressions": [
+  "Add a dip belt or weight vest",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Pause for 2 seconds at the top and bottom of each rep",
+  "Work toward one-arm assisted pull-ups"
+ ],
+ "regressions": [
+  "Band-assisted pull-ups using a resistance band",
+  "Negative pull-ups, lowering slowly from the top",
+  "Lat pulldown on a cable machine",
+  "Scapular pull-ups, shrugging the shoulder blades while hanging"
+ ],
+ "alternatives": [
+  "lat_pulldown",
+  "pull-ups",
+  "chin-ups",
+  "seated row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "pull-up",
+  "bodyweight",
+  "upper body",
+  "biceps",
+  "forearms",
+  "pulldown",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

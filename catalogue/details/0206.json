@@ -1,0 +1,186 @@
+{
+ "id": "0206",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_reverse_curl_0206",
+ "name": "Cable reverse curl",
+ "aliases": [
+  "Reverse cable curl",
+  "Overhand cable curl",
+  "Pronated cable curl"
+ ],
+ "summary": "A standing elbow-flexion exercise done with an overhand grip on a low cable, training the forearms and upper arms under steady tension.",
+ "description": "The cable reverse curl is a standing pull with the elbows bent, using a straight bar on a low pulley with palms facing down. The overhand grip shifts more work onto the brachioradialis and forearm muscles than a standard curl does, while the biceps and brachialis still assist. The cable keeps tension on the muscles through the full range, which suits lifters building forearm strength, grip, and arm size.",
+ "instructions": [
+  "Attach a straight bar to a low pulley on a cable machine.",
+  "Stand facing the machine with feet shoulder-width apart and knees slightly bent.",
+  "Grasp the bar with an overhand grip, palms facing down, hands shoulder-width apart.",
+  "Keep your elbows close to your sides and your upper arms still.",
+  "Exhale and curl the bar up toward your shoulders by bending the elbows.",
+  "Pause briefly at the top while squeezing the forearms and upper arms.",
+  "Inhale and slowly lower the bar until the arms are fully straight."
+ ],
+ "cues": [
+  "Keep the wrists firm and straight",
+  "Move only the forearms, not the shoulders",
+  "Lower the bar slowly, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the elbows drift forward or away from the sides",
+  "Switching to an underhand grip, which changes the exercise to a standard curl",
+  "Letting the wrists bend back during the lift"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "brachioradialis",
+   "brachialis"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_extensors"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the thick forearm muscle on the thumb side that bends the elbow",
+   "the muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "the front upper arm muscle",
+   "the muscles on the top of the forearm that hold the wrist steady"
+  ],
+  "stabilizers": [
+   "the muscles on the underside of the forearm that hold the wrist and grip steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell, universal or Nautilus)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with stack weight and slower lowering. Light loads with controlled reps sit near the low value, heavy sets near the high value. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.354,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.372,
+   "per_minute": 6.57
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow tendinopathy or tennis elbow flare-ups",
+   "Wrist pain or recent wrist injury",
+   "Anyone with a recent biceps tendon injury should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still and do not swing the body to move the weight.",
+   "Use a load you can control through the full lowering phase.",
+   "Stop the lowering short of a hard lock at the bottom to protect the elbows.",
+   "Keep the wrists straight and avoid bending them backwards under load.",
+   "Check that the cable attachment and bar are secure before each set."
+  ]
+ },
+ "progressions": [
+  "Increase the stack weight in small steps while keeping form",
+  "Slow the lowering phase to 4 seconds",
+  "Use a single-arm version with a handle to train each side alone",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Reduce the stack weight and focus on a smooth range",
+  "Use a light resistance band in place of the cable",
+  "Perform the curl with the bar held in a shorter range of motion"
+ ],
+ "alternatives": [
+  "Dumbbell reverse curl",
+  "EZ bar reverse curl",
+  "Reverse wrist curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "forearms",
+  "reverse curl",
+  "cable",
+  "arm training",
+  "isolation",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

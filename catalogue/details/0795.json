@@ -1,0 +1,172 @@
+{
+ "id": "0795",
+ "schema": "afitapp.movement/1",
+ "slug": "standing_single_leg_curl_0795",
+ "name": "Standing single leg curl",
+ "aliases": [
+  "Standing one-leg hamstring curl",
+  "Standing single leg hamstring curl"
+ ],
+ "summary": "A bodyweight knee curl done on one leg while standing, which trains the hamstrings and balance.",
+ "description": "You stand on one leg and bend the other knee to bring the heel toward the glutes, using only your body weight. It builds hamstring strength and knee control, and it also challenges balance on the standing leg. It suits people who want a simple hamstring exercise without equipment, or who are preparing for heavier leg curls.",
+ "instructions": [
+  "Stand tall with your feet hip-width apart and your hands on your hips.",
+  "Shift your weight onto your left leg, keeping a slight bend in the standing knee.",
+  "Lift your right foot off the ground and bend your right knee.",
+  "Curl your right heel toward your glutes, squeezing the hamstring at the top.",
+  "Pause briefly, then lower your right foot slowly back to the start.",
+  "Complete the set, then switch legs."
+ ],
+ "cues": [
+  "Keep your hips level and your standing knee soft",
+  "Drive the heel up with the hamstring, not by leaning forward",
+  "Lower the foot slowly, taking about three seconds",
+  "Keep your thighs side by side rather than letting the knee drift out"
+ ],
+ "common_mistakes": [
+  "Leaning the torso forward to make the curl easier",
+  "Letting the hips rotate or tilt to one side",
+  "Swinging the leg instead of controlling it",
+  "Locking the standing knee and losing balance"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "knee_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "biceps_femoris"
+  ],
+  "secondary": [
+   "gluteus_maximus"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the thigh (hamstrings)",
+   "Outer back of the thigh (biceps femoris)"
+  ],
+  "secondary": [
+   "Buttock (gluteus maximus)"
+  ],
+  "stabilizers": [
+   "Side of the hip (gluteus medius)",
+   "Calf muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so no added load. Balance demands make slow, controlled reps more costly than fast ones. Calories rise a little with a light ankle weight or band.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.272
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent hamstring strain or tear",
+   "Knee or hip injury that causes pain when bending the knee",
+   "Balance disorders or dizziness",
+   "Anyone who cannot stand on one leg safely; ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold a wall, rail or the back of a chair for balance until control is good.",
+   "Keep hips level and the standing knee soft, not locked.",
+   "Curl the heel up without swinging the thigh forward or arching the lower back.",
+   "Do not hop or bounce on the standing leg.",
+   "Stop if you feel sharp pain behind the knee."
+  ]
+ },
+ "progressions": [
+  "Add a light ankle weight or loop band around the ankle",
+  "Use a dumbbell or cable at the ankle for more load",
+  "Slow the lowering phase to 4 seconds",
+  "Single leg curl lying face down on a leg curl machine"
+ ],
+ "regressions": [
+  "Hold a wall or chair with both hands while curling",
+  "Seated leg curl on a leg curl machine",
+  "Lying leg curl with both legs on a bench or mat",
+  "Glute bridge with the heels on the floor"
+ ],
+ "alternatives": [
+  "Lying leg curl",
+  "Seated leg curl",
+  "Stability ball leg curl",
+  "Nordic hamstring curl (regression version with support)"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "bodyweight",
+  "unilateral",
+  "balance",
+  "beginner",
+  "knee-curl",
+  "home"
+ ],
+ "source": "exercise-library"
+}

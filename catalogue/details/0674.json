@@ -1,0 +1,174 @@
+{
+ "id": "0674",
+ "schema": "afitapp.movement/1",
+ "slug": "reverse_grip_pull_up_0674",
+ "name": "Reverse grip pull-up",
+ "aliases": [
+  "Chin-up",
+  "Supinated pull-up"
+ ],
+ "summary": "A bodyweight vertical pull done with palms facing you, which trains the lats and biceps.",
+ "description": "You hang from a bar with an underhand grip and pull your body up until your chin clears the bar, then lower under control. It builds back and arm strength and is a good step toward heavier pulling work. The narrower underhand grip shifts more work onto the biceps than a standard pull-up, so it suits anyone who can already hang and pull with control.",
+ "instructions": [
+  "Grip the pull-up bar with palms facing you, hands about shoulder-width apart.",
+  "Hang with arms fully extended and your body straight, feet off the floor.",
+  "Brace your core and draw your shoulder blades down and back.",
+  "Pull your body up by driving your elbows down toward your sides until your chin is above the bar.",
+  "Pause briefly at the top without swinging.",
+  "Lower slowly until your arms are fully extended again."
+ ],
+ "cues": [
+  "Pull the elbows down to the ribs",
+  "Lead with the chest toward the bar",
+  "Lower for a slow three count"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking to get momentum",
+  "Stopping short of chin over the bar",
+  "Dropping quickly on the way down",
+  "Shrugging the shoulders up toward the ears at the start"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rhomboids",
+   "lower_traps",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Broad muscles of the upper back"
+  ],
+  "secondary": [
+   "Front of the upper arm",
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Muscles between the shoulder blades",
+   "Lower trapezius of the upper back",
+   "Core muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Adding a dip belt or weight vest raises the cost, and slower lowering or pauses add a little more.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder or rotator cuff injury",
+   "Elbow tendinopathy such as golfer's or tennis elbow",
+   "Wrist pain under load",
+   "Anyone who cannot yet control a bodyweight hang; ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start from a full dead hang with arms straight, and avoid kipping or swinging.",
+   "Pull until the chin clears the bar, then lower under control rather than dropping.",
+   "Underhand grip loads the biceps and elbows more than an overhand grip, so build up volume gradually.",
+   "Use a bar that is secure and at a height that allows a safe hang and dismount."
+  ]
+ },
+ "progressions": [
+  "Add load with a dip belt or weight vest",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Use a pause at the bottom of each rep",
+  "Work toward a single-arm assisted variation"
+ ],
+ "regressions": [
+  "Band-assisted reverse grip pull-up",
+  "Negative reverse grip pull-up, jumping or stepping to the top and lowering slowly",
+  "Inverted row under a bar or table",
+  "Assisted pull-up machine"
+ ],
+ "alternatives": [
+  "Reverse grip lat pulldown",
+  "Seated row with underhand grip",
+  "Inverted row",
+  "Chin-up with a neutral grip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "pull-up",
+  "chin-up",
+  "back",
+  "lats",
+  "biceps",
+  "bodyweight",
+  "underhand grip",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

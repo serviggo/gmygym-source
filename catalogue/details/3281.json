@@ -1,0 +1,191 @@
+{
+ "id": "3281",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_full_squat_3281",
+ "name": "Smith full squat",
+ "aliases": [
+  "Smith machine squat",
+  "Smith machine full squat",
+  "Smith squat"
+ ],
+ "summary": "A full-depth squat performed on a smith machine, where the fixed bar path adds stability, that trains the quads and glutes.",
+ "description": "The smith machine guides the barbell on a fixed vertical path, so you can focus on squatting deep without balancing the bar yourself. You lower until the thighs are at or near parallel, then drive up through the heels. It suits lifters who want a controlled squat pattern, or who are building leg strength before moving to a free barbell.",
+ "instructions": [
+  "Set the bar on the smith machine at about shoulder height, then load the plates and check the safety stops.",
+  "Stand under the bar with feet about shoulder-width apart and toes turned slightly out.",
+  "Grip the bar a little wider than shoulder-width and rest it across your upper back on the traps.",
+  "Unlock the bar and step back so your feet sit in a stable position.",
+  "Keep your chest up and core braced, then push your hips back and bend your knees to lower.",
+  "Descend until your thighs are parallel to the floor, or only as low as your mobility allows while keeping your heels down.",
+  "Pause briefly at the bottom, then drive through your heels to stand back up.",
+  "Rack the bar on the safety stops when the set is finished."
+ ],
+ "cues": [
+  "Brace your core before you lower",
+  "Sit the hips back and down",
+  "Keep your heels pressed into the floor",
+  "Drive up through the middle of your feet"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward as you rise",
+  "Rising onto the toes instead of driving through the heels",
+  "Rounding the lower back at the bottom of the squat",
+  "Stepping too far forward so the bar path feels awkward and the hips fail to load properly"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of the thigh muscles",
+   "inner thigh muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and shorter rest. Heavier sets with 2 minutes rest cost more per minute than light sets with short rest. Counting by reps is a rough estimate.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.538,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.447,
+   "per_minute": 7.66
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Acute knee, hip or lower back injury until cleared by a professional",
+   "Uncontrolled high blood pressure",
+   "Recent hip or knee surgery unless a physiotherapist has approved squatting"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below the lowest depth you plan to reach so you can rest the bar safely.",
+   "Keep your heels down and your back neutral. Stop the set if your lower back rounds.",
+   "Do not bounce out of the bottom of the squat.",
+   "Unrack and re-rack with control, and check the bar is locked on the hooks before you let go.",
+   "Stop at the depth your flexibility and control allow. Forcing extra depth stresses the knees and lower back."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping the 3-1-1-0 tempo",
+  "Pause at the bottom for 2 to 3 seconds",
+  "Lower the safety stops to a deeper position as mobility improves",
+  "Move to a free barbell back squat in a squat rack once form is solid"
+ ],
+ "regressions": [
+  "Smith squat to a box at knee height",
+  "Goblet squat holding a dumbbell at the chest",
+  "Leg press with a controlled range of motion"
+ ],
+ "alternatives": [
+  "Barbell back squat in a squat rack",
+  "Goblet squat with a dumbbell",
+  "Hack squat",
+  "Leg press",
+  "Box squat with a barbell"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "loud"
+ },
+ "tags": [
+  "squat",
+  "smith machine",
+  "quads",
+  "glutes",
+  "hamstrings",
+  "lower body",
+  "strength",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

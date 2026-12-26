@@ -1,0 +1,175 @@
+{
+ "id": "0826",
+ "schema": "afitapp.movement/1",
+ "slug": "vertical_leg_raise_on_parallel_bars_0826",
+ "name": "Vertical leg raise (on parallel bars)",
+ "aliases": [
+  "Captain's chair leg raise",
+  "Parallel bar leg raise",
+  "Hanging leg raise"
+ ],
+ "summary": "A hanging or supported leg raise between parallel bars that trains the lower abs and hip flexors by lifting straight legs in front of the body.",
+ "description": "You support your body between parallel bars and lift straight legs up in front of you until they reach about hip height or higher. The movement mainly works the abdominals, with the hip flexors helping to bring the legs up. It suits people who already have solid grip and core control and want a harder core exercise than floor crunches.",
+ "instructions": [
+  "Stand between the parallel bars and grip them with your arms straight and your hands under your shoulders.",
+  "Lift your body so your feet leave the floor and your torso is held steady.",
+  "Engage your core and keep your legs straight with your toes pointed forward.",
+  "Lift your legs in front of you until they are parallel to the floor or slightly higher.",
+  "Pause briefly at the top while keeping your torso still.",
+  "Lower your legs slowly under control back to the starting position without swinging.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Pull your belly button toward your spine",
+  "Keep your legs straight and together",
+  "Lift with your abs, not by swinging"
+ ],
+ "common_mistakes": [
+  "Swinging the body to generate momentum",
+  "Bending the knees heavily or letting the legs drop fast",
+  "Shrugging the shoulders up toward the ears"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "forearms",
+   "lats",
+   "serratus",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front stomach muscles",
+   "Front stomach muscles (abs)"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hip",
+   "Deep hip flexor muscle"
+  ],
+  "stabilizers": [
+   "Forearm muscles",
+   "Back wing muscles",
+   "Side rib muscles",
+   "Side belly muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Straight legs and a pause at the top raise the load. Bent knees or swinging lower it. Ankle weights or a dip belt add load and energy cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Recent shoulder injury or shoulder impingement",
+   "Current lower back pain or disc problems",
+   "Hip flexor or groin strain",
+   "Wrist or grip pain, since the body hangs from the bars"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the movement controlled and avoid swinging.",
+   "Do not let the lower back arch hard at the bottom; lower only as far as you can keep the back steady.",
+   "Stop if you feel pinching or pain in the front of the shoulders.",
+   "Start with bent knees if straight legs are too hard, and keep the shoulders pulled down rather than hanging into the joint."
+  ]
+ },
+ "progressions": [
+  "Raise the legs higher, past parallel, toward the bar.",
+  "Add ankle weights or a dip belt with a weight plate.",
+  "Slow the lowering phase to 4 to 5 seconds.",
+  "Hanging toes-to-bar raise."
+ ],
+ "regressions": [
+  "Hanging knee raise.",
+  "Captain's chair knee raise with the back supported.",
+  "Lying leg raise on a mat.",
+  "Reverse crunch on a mat."
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Lying leg raise",
+  "Reverse crunch",
+  "Ab wheel rollout"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "hip flexors",
+  "bodyweight",
+  "core",
+  "parallel bars",
+  "leg raise",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,186 @@
+{
+ "id": "0349",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_supination_0349",
+ "name": "Dumbbell lying supination",
+ "aliases": [
+  "Lying dumbbell forearm supination",
+  "Lying forearm rotation",
+  "Dumbbell supination on bench"
+ ],
+ "summary": "A bench-based forearm rotation that turns the palm from down to up against a light dumbbell, training the muscles that supinate the forearm.",
+ "description": "You lie on a bench holding a dumbbell in each hand with the elbows bent and the upper arms resting on the bench. You then turn the forearms so the palms rotate upward and return them under control. It isolates forearm rotation and builds the supinator and biceps, along with wrist and elbow control. It suits lifters who want to strengthen forearm rotation for grip, tennis or throwing, and it works best with light loads.",
+ "instructions": [
+  "Lie face up on a flat bench with your feet flat on the floor.",
+  "Hold a light dumbbell in each hand with your elbows bent to about 90 degrees and your upper arms resting on the bench at your sides.",
+  "Let the forearms hang with the palms facing down or in a neutral position.",
+  "Keeping the upper arms still, rotate both forearms so the palms turn up toward the ceiling.",
+  "Pause briefly at the top, then slowly rotate the palms back down to the start.",
+  "Repeat for the set, keeping the movement only at the forearms."
+ ],
+ "cues": [
+  "Keep the upper arms still against the bench",
+  "Turn the palms, do not lift the weights",
+  "Use a light load and move slowly",
+  "Pause at the top before returning"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows or shoulders off the bench to swing the weight",
+  "Using a load that is too heavy and rocking the wrists",
+  "Rushing the return instead of controlling the rotation back to the start"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "other",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "supinator",
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "front_delts",
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscle that turns the forearm palm up",
+   "The biceps at the front of the upper arm"
+  ],
+  "secondary": [
+   "The thick forearm muscle that bends the elbow"
+  ],
+  "stabilizers": [
+   "The front of the shoulder",
+   "The muscles on the inside of the forearm that hold the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (dumbbell, barbell)",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the energy cost low. Cost rises only slightly with heavier weight or faster reps. Rest between sets adds little.",
+  "met_base": 2.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.088,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.236,
+   "per_minute": 3.37
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent wrist, elbow or forearm injury without clearance from a physiotherapist or doctor",
+   "Pain or numbness in the wrist or hand, such as carpal tunnel symptoms, until checked by a professional",
+   "Anyone unsure whether their elbow or wrist can take load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and build up slowly, since the forearm muscles are small.",
+   "Keep the upper arms still and move only the forearms, so the shoulders and elbows do not do the work.",
+   "Do not lock the elbows hard at the bottom and do not jerk the weight.",
+   "Stop if you feel sharp pain in the wrist or elbow."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Hold the top position for 2 to 3 seconds",
+  "Perform the movement one arm at a time on the bench"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a light water bottle",
+  "Perform the movement seated with the forearms resting on the thighs",
+  "Reduce to one set with fewer reps and build up gradually"
+ ],
+ "alternatives": [
+  "dumbbell hammer curl",
+  "dumbbell wrist curl",
+  "dumbbell reverse wrist curl",
+  "dumbbell seated supination curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "supination",
+  "wrists",
+  "elbows",
+  "bench",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "low impact",
+  "forearm strength"
+ ],
+ "source": "exercise-library"
+}

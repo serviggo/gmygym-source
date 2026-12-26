@@ -1,0 +1,177 @@
+{
+ "id": "0496",
+ "schema": "afitapp.movement/1",
+ "slug": "inverse_leg_curl_bench_support_0496",
+ "name": "Inverse leg curl (bench support)",
+ "aliases": [
+  "Bench leg curl",
+  "Prone bench leg curl",
+  "Bench-supported hamstring curl"
+ ],
+ "summary": "A bodyweight knee bend performed face down on a bench that works mainly the hamstrings.",
+ "description": "You lie face down on a bench with your hips at the edge and your legs straight out behind you, then bend your knees to bring your heels toward your glutes while keeping your upper body still. It is a direct way to train the hamstrings through knee flexion, and it suits anyone who wants to build hamstring strength without added weight. Beginners should start with a small range and a slow tempo.",
+ "instructions": [
+  "Lie face down on a bench with your hips at the edge and your legs extended straight behind you.",
+  "Hold the bench with both hands to stay steady.",
+  "Keeping your upper body and hips still, bend your knees and curl your heels toward your glutes.",
+  "Pause briefly at the top of the movement.",
+  "Slowly lower your legs back to the starting position and repeat."
+ ],
+ "cues": [
+  "Keep your hips pressed into the bench.",
+  "Lead with the heels, not the hips.",
+  "Lower slowly for about three seconds.",
+  "Squeeze the hamstrings at the top."
+ ],
+ "common_mistakes": [
+  "Lifting the hips off the bench to get the legs up.",
+  "Swinging the legs or using momentum.",
+  "Cutting the range short and not lowering fully.",
+  "Arching the lower back to finish the curl."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "knee_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "secondary": [
+   "gastrocnemius",
+   "gluteus_maximus"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the hamstrings at the back of the thigh",
+   "biceps femoris, semitendinosus and semimembranosus, the parts of the hamstrings"
+  ],
+  "secondary": [
+   "the calf muscle",
+   "the largest buttock muscle"
+  ],
+  "stabilizers": [
+   "the muscles along the spine that keep the back steady",
+   "the side hip muscle that keeps the hips level"
+  ]
+ },
+ "body_parts": [
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the cost is modest. Slower lowering or added ankle weight raises the energy cost. Rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.295
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent hamstring strain or tear until cleared by a professional",
+   "Knee or hip pain during bending",
+   "Lower back pain, since arching the back to lift the legs puts strain on it",
+   "Anyone who cannot lie prone on a bench comfortably"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips pressed into the bench and do not arch the lower back.",
+   "Do not swing or jerk the legs; use a slow, controlled lift and lowering.",
+   "Hold the bench firmly and keep the upper body still throughout.",
+   "Stop if you feel sharp pain behind the knee or in the hamstring."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights or hold a light dumbbell between the feet",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform one leg at a time",
+  "Use a leg curl machine with heavier load"
+ ],
+ "regressions": [
+  "Reduce the range of motion and curl only part way",
+  "Perform the movement with a towel looped around the feet to assist",
+  "Use fewer reps and sets while building control"
+ ],
+ "alternatives": [
+  "Lying leg curl",
+  "Seated leg curl",
+  "Stability ball leg curl",
+  "Glute ham raise",
+  "Nordic hamstring curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "bodyweight",
+  "bench",
+  "leg curl",
+  "isolation",
+  "beginner",
+  "hamstring strength"
+ ],
+ "source": "exercise-library"
+}

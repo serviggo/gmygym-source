@@ -1,0 +1,172 @@
+{
+ "id": "2398",
+ "schema": "afitapp.movement/1",
+ "slug": "close_grip_push_up_on_knees_2398",
+ "name": "Close-grip push-up (on knees)",
+ "aliases": [
+  "Knee close-grip push-up",
+  "Kneeling close-grip push-up",
+  "Knee triceps push-up"
+ ],
+ "summary": "A bodyweight push-up performed on the knees with the hands close together, mainly training the triceps.",
+ "description": "This is an easier version of the close-grip push-up that keeps the knees on the floor to reduce the load. Bringing the hands close together shifts more work onto the triceps, with the chest and front shoulders assisting. It suits beginners or anyone building pressing strength before progressing to full push-ups.",
+ "instructions": [
+  "Get on your hands and knees with your hands shoulder-width apart and your knees hip-width apart.",
+  "Walk your hands forward slightly so they sit a little narrower than shoulder width, with fingers pointing forward.",
+  "Brace your abs and keep your back flat from head to hips.",
+  "Bend your elbows and lower your upper body toward the floor, keeping elbows close to your sides.",
+  "Pause briefly when your chest is just above the floor.",
+  "Push through your palms to straighten your arms and return to the start.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep elbows tucked close to your ribs",
+  "Push the floor away with your palms",
+  "Keep your body in one straight line from head to knees",
+  "Lower with control"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out wide, which stresses the shoulders",
+  "Letting the hips sag or pike up",
+  "Dropping the chest to the floor with a bounce",
+  "Hands placed too narrow, causing wrist discomfort"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "quadruped"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm"
+  ],
+  "secondary": [
+   "The chest muscles",
+   "The shoulder muscles"
+  ],
+  "stabilizers": [
+   "The abdominal muscles",
+   "The muscles along the ribs under the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the energy cost depends mainly on repetitions and pace. Slower lowering or pauses at the bottom raise the cost slightly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Wrist, elbow or shoulder pain or recent injury; check with a physiotherapist or doctor first",
+   "Anyone who cannot kneel comfortably or keep hands under the shoulders with a neutral spine"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in a straight line from head to knees and do not let the hips sag or lift.",
+   "Keep the elbows close to the sides so the shoulders stay comfortable.",
+   "Stop if you feel sharp pain in the wrists, elbows or shoulders.",
+   "Place hands directly under or just inside the shoulders; a very narrow grip can strain the wrists and elbows."
+  ]
+ },
+ "progressions": [
+  "Close-grip push-up on toes",
+  "Close-grip push-up with a slower lowering tempo of 3 to 4 seconds",
+  "Close-grip push-up with feet raised on a plyo box or chair",
+  "Diamond push-up on toes"
+ ],
+ "regressions": [
+  "Wall close-grip push-up with hands on a wall",
+  "Close-grip incline push-up with hands on a bench or sturdy chair at a steep angle"
+ ],
+ "alternatives": [
+  "Triceps dip on a bench",
+  "Bench close-grip press with a barbell",
+  "Triceps pushdown on a cable machine",
+  "Diamond push-up on knees"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "chest",
+  "calisthenics",
+  "beginner",
+  "bodyweight",
+  "push",
+  "upper body",
+  "knees"
+ ],
+ "source": "exercise-library"
+}

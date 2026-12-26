@@ -1,0 +1,177 @@
+{
+ "id": "0762",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_rear_delt_row_0762",
+ "name": "Smith rear delt row",
+ "aliases": [
+  "Chest supported rear delt row",
+  "Machine rear delt row",
+  "Reverse pec deck row"
+ ],
+ "summary": "A chest supported horizontal pull that trains the rear delts and upper back.",
+ "description": "You sit or lean chest first against a pad and pull two handles back toward the upper chest, keeping the elbows wide. The pad supports the torso, so the work stays in the shoulders and upper back rather than the lower back. It suits anyone building posture, shoulder balance, or upper back strength, and beginners can use it to learn a pulling pattern safely.",
+ "instructions": [
+  "Set the seat or pad height so your chest rests against the pad with your arms reaching forward.",
+  "Plant your feet flat on the floor and brace your core.",
+  "Grip the handles with an overhand grip, slightly wider than shoulder width.",
+  "Pull the handles back and out toward your upper chest while squeezing your shoulder blades together.",
+  "Pause briefly when your elbows are level with your shoulders or slightly behind.",
+  "Slowly return the handles to the starting position with control, stopping short of a full stretch.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the chest on the pad",
+  "Squeeze the shoulder blades together at the end",
+  "Lower slowly and keep tension"
+ ],
+ "common_mistakes": [
+  "Lifting the chest off the pad to swing the weight",
+  "Pulling with the biceps instead of the rear delts and upper back",
+  "Shrugging the shoulders up toward the ears",
+  "Using a load too heavy to control and jerking the handles",
+  "Letting the arms fully straighten and losing tension at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts",
+   "rhomboids"
+  ],
+  "secondary": [
+   "mid_traps",
+   "biceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the shoulders",
+   "Muscles between the shoulder blades"
+  ],
+  "secondary": [
+   "Middle upper back",
+   "Front of the upper arm"
+  ],
+  "stabilizers": [
+   "Deep shoulder cuff muscles",
+   "Lower back muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "leverage_machine"
+  ],
+  "optional": [],
+  "other": [
+   "chest supported row pad"
+  ]
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights or machines",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Fixed bar path on the smith machine keeps effort steady. Heavier load, slower lowering or longer pauses raise the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.243
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Acute low back pain",
+   "Anyone who cannot keep a neutral spine while bent forward"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the pad and bar height so the start position is comfortable and the handles are reachable without reaching.",
+   "Set the safety stops just below the lowest point you will reach.",
+   "Pull with the rear delts and upper back, not by jerking the torso or shrugging the shoulders up.",
+   "Keep the neck neutral and do not let the head drop forward.",
+   "Use a load you can control through the whole range on the way back."
+  ]
+ },
+ "progressions": [
+  "Add a 1 to 2 second pause with the handles squeezed at the top.",
+  "Increase the load while keeping the same strict form and tempo.",
+  "Move to a single-arm cable rear delt row or dumbbell rear delt row once the pattern is solid."
+ ],
+ "regressions": [
+  "Use a lighter load and focus on the squeeze at the top.",
+  "Use a reverse pec deck fly with light weight, which removes the rowing pull from the lower back."
+ ],
+ "alternatives": [
+  "reverse pec deck fly",
+  "cable face pull",
+  "dumbbell rear delt fly",
+  "chest-supported dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "rear delts",
+  "upper back",
+  "smith machine",
+  "shoulders",
+  "back",
+  "row",
+  "posterior deltoid"
+ ],
+ "source": "exercise-library"
+}

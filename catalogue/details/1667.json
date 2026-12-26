@@ -1,0 +1,183 @@
+{
+ "id": "1667",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_reverse_spider_curl_1667",
+ "name": "Dumbbell one arm reverse spider curl",
+ "aliases": [
+  "One arm reverse spider curl",
+  "Reverse spider curl"
+ ],
+ "summary": "A single-arm elbow curl done with an overhand grip that trains the biceps, brachialis and forearms.",
+ "description": "The dumbbell is held in one hand with the palm facing down, and the elbow bends to lift the weight toward the shoulder while the upper arm stays still. The overhand grip shifts more of the work onto the brachialis and forearms than a standard curl. It suits lifters who want to build arm size and grip strength with a simple, controlled movement, and it can be done standing or with the forearm supported on a bench.",
+ "instructions": [
+  "Stand upright holding a dumbbell in one hand with the palm facing down and the arm fully extended.",
+  "Keep the upper arm still against your side.",
+  "Bend the elbow to curl the dumbbell toward the shoulder.",
+  "Pause briefly at the top of the movement.",
+  "Lower the dumbbell slowly back to the starting position with the arm fully extended.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep the upper arm still",
+  "Turn the knuckles up as the weight rises",
+  "Lower the weight slowly"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the upper arm drift forward or away from the body",
+  "Dropping the weight on the way down instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm",
+   "the brachialis under the biceps"
+  ],
+  "secondary": [
+   "the muscle along the outer forearm that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "the forearm muscles that hold the wrist and grip steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Light load, one arm at a time, so count reps for each arm. Calories rise only slightly with heavier dumbbells or slower lowering.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.439,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.299,
+   "per_minute": 4.48
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear",
+   "Elbow tendinopathy or pain at the elbow",
+   "Wrist or forearm pain when gripping",
+   "Anyone with a history of elbow or wrist surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still and do not swing the body to lift the weight.",
+   "Use a light dumbbell, since the reverse grip puts more load on the forearms and wrists than a standard curl.",
+   "Keep the wrist straight and in line with the forearm throughout.",
+   "Lower the weight under control rather than letting it drop.",
+   "Stop if you feel sharp pain at the elbow or wrist."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of each rep",
+  "Perform the curl with the upper arm supported on a bench for a stricter version"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Do the movement with both arms together",
+  "Use a shorter range of motion while keeping the elbow still",
+  "Perform the curl seated with the arm resting on a thigh"
+ ],
+ "alternatives": [
+  "Dumbbell reverse curl",
+  "EZ bar reverse curl",
+  "Dumbbell hammer curl",
+  "Barbell reverse curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "forearms",
+  "brachialis",
+  "one arm",
+  "dumbbell",
+  "reverse grip",
+  "arm isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

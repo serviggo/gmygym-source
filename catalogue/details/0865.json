@@ -1,0 +1,168 @@
+{
+ "id": "0865",
+ "schema": "afitapp.movement/1",
+ "slug": "lying_leg_hip_raise_0865",
+ "name": "Lying leg-hip raise",
+ "aliases": [
+  "Lying leg raise with hip lift",
+  "Reverse crunch with hip lift",
+  "Leg-hip raise"
+ ],
+ "summary": "A floor exercise where you raise your straight legs and lift your hips off the floor, training the lower abs.",
+ "description": "You lie on your back and lift your legs toward the ceiling, then curl the hips up off the floor at the top. The movement is mainly a reverse crunch that brings the pelvis toward the ribs. It suits people building lower ab strength and hip flexor control, and it needs no equipment.",
+ "instructions": [
+  "Lie flat on your back with your legs straight and your arms resting by your sides.",
+  "Place your hands under your glutes for support.",
+  "Brace your core and lift your legs toward the ceiling.",
+  "Curl your hips up off the floor as the legs reach the top.",
+  "Pause briefly at the top.",
+  "Lower your hips and legs slowly back to the start without letting them drop."
+ ],
+ "cues": [
+  "Press your lower back gently into the floor",
+  "Lead with the hips, not the knees",
+  "Lower slowly with control"
+ ],
+ "common_mistakes": [
+  "Swinging the legs for momentum",
+  "Letting the lower back arch off the floor on the way down",
+  "Bending the knees excessively"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Lower and upper abdominal muscles"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "Deep core muscles and side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Slow lowering and a pause at the top raise the cost a little. Adding ankle weights increases the load and the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain",
+   "Recent abdominal or groin surgery or a known abdominal hernia",
+   "Hip flexor or groin strain",
+   "Late pregnancy or diastasis recti; ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Press the lower back into the floor and keep it there; stop the set if it arches off the floor.",
+   "Lower the legs slowly and stop above the point where the back starts to lift.",
+   "Do not swing the legs or use momentum.",
+   "Keep the neck relaxed and do not pull on the head with the hands.",
+   "Stop if you feel pain in the lower back or a pinch in the hip."
+  ]
+ },
+ "progressions": [
+  "Hanging leg raise",
+  "Weighted lying leg raise with ankle weights",
+  "Lying leg raise with a slower lowering phase of 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Bent-knee lying leg raise",
+  "Reverse crunch with a short range of motion",
+  "Lying leg raise with the legs lowered only to a comfortable height"
+ ],
+ "alternatives": [
+  "Lying leg raise",
+  "Reverse crunch",
+  "Hanging knee raise",
+  "Dead bug"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "core",
+  "hip flexors",
+  "bodyweight",
+  "floor",
+  "calisthenics",
+  "beginner-friendly variations"
+ ],
+ "source": "exercise-library"
+}

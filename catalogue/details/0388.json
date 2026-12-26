@@ -1,0 +1,187 @@
+{
+ "id": "0388",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_alternate_press_0388",
+ "name": "Dumbbell seated alternate press",
+ "aliases": [
+  "Seated alternating dumbbell press",
+  "Alternating seated dumbbell shoulder press"
+ ],
+ "summary": "A seated overhead press where you lift one dumbbell at a time, which builds the shoulders and works the triceps.",
+ "description": "You sit on a bench and press one dumbbell overhead while the other stays at shoulder height, then switch arms. Because each arm works alone, it challenges shoulder stability and balance more than a two-arm press. It suits lifters who want shoulder and triceps strength with a seated, supported setup.",
+ "instructions": [
+  "Sit upright on a bench with your back supported and feet flat on the floor.",
+  "Hold a dumbbell in each hand at shoulder height, palms facing forward and elbows bent.",
+  "Press one dumbbell straight up until the arm is fully extended overhead.",
+  "Lower that dumbbell under control back to shoulder height.",
+  "Press the other dumbbell overhead in the same way.",
+  "Keep alternating arms until you complete the set."
+ ],
+ "cues": [
+  "Brace your core and keep your back against the pad",
+  "Press in a straight line over your shoulder",
+  "Keep the other dumbbell steady at shoulder height",
+  "Lower with control rather than letting the weight drop"
+ ],
+ "common_mistakes": [
+  "Arching the lower back or leaning backward to get the weight up",
+  "Letting the elbows flare too wide or drop below shoulder height at the bottom",
+  "Rushing the reps and bouncing the dumbbell off the shoulder",
+  "Using momentum from the legs or torso instead of the shoulders"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "chest"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles",
+   "side shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "chest"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell, universal, bench press, curl, dead lift, flies)",
+  "rep_seconds": 5.6,
+  "basis": "per_rep",
+  "notes": "Each arm press counts as one rep. Heavier dumbbells, faster pace or rests under 60 seconds raise the cost toward the high MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.464,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.513,
+   "per_minute": 5.5
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Sit upright with your back supported by the bench and avoid arching the lower back to push the weight up.",
+   "Keep the dumbbells over the shoulders and the wrists stacked over the elbows.",
+   "Lower under control to shoulder height rather than letting the weight drop.",
+   "Do not lock the elbows hard at the top; keep a soft bend.",
+   "Choose a weight you can press with clean form for every rep before adding load."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same rep range",
+  "Standing alternating dumbbell press",
+  "Slower lowering tempo such as 3 seconds down",
+  "Half-kneeling alternating dumbbell press"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Seated dumbbell press with both arms pressing together",
+  "Seated neutral grip dumbbell press, palms facing each other"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Dumbbell arnold press",
+  "Landmine press",
+  "Seated barbell overhead press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "triceps",
+  "dumbbell",
+  "seated",
+  "press",
+  "unilateral",
+  "beginner",
+  "overhead"
+ ],
+ "source": "exercise-library"
+}

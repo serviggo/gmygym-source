@@ -1,0 +1,173 @@
+{
+ "id": "3523",
+ "schema": "afitapp.movement/1",
+ "slug": "glute_bridge_two_legs_on_bench_male_3523",
+ "name": "Glute bridge two legs on bench (male)",
+ "aliases": [
+  "Bench glute bridge",
+  "Two leg glute bridge with shoulders on bench",
+  "Elevated shoulder glute bridge"
+ ],
+ "summary": "A bodyweight hip extension where the upper back rests on a bench and the hips drive up, mainly training the glutes and hamstrings.",
+ "description": "With the shoulders on a flat bench and both feet flat on the floor, you lift the hips until the body forms a straight line from knees to shoulders. The raised upper back lets you lower the hips farther than a floor bridge, which increases glute range of motion. It suits people building glute and hamstring strength, and those who want a progression from floor bridges.",
+ "instructions": [
+  "Sit on the floor with your upper back resting against the edge of a flat bench, feet flat on the floor about hip width apart and knees bent.",
+  "Keep your shoulders on the bench and let your hips lower toward the floor.",
+  "Drive through your heels to lift your hips until your body forms a straight line from knees to shoulders.",
+  "Squeeze your glutes at the top and pause briefly.",
+  "Lower your hips slowly back toward the floor without letting them fully rest.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Push through your heels",
+  "Squeeze your glutes at the top",
+  "Keep your ribs down and avoid overarching the lower back",
+  "Keep your knees in line with your toes"
+ ],
+ "common_mistakes": [
+  "Pushing up through the lower back instead of the hips",
+  "Letting the knees splay outward",
+  "Hyperextending at the top so the lower back arches",
+  "Feet too far from the bench or too close, which shifts the load onto the hamstrings or lower back"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "glutes",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "biceps_femoris",
+   "semitendinosus"
+  ],
+  "stabilizers": [
+   "core",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Largest glute muscle"
+  ],
+  "secondary": [
+   "Back of the thigh muscles",
+   "Hamstrings"
+  ],
+  "stabilizers": [
+   "Deep belly and core muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, lunges), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the cost is low. Holding a dumbbell or plate on the hips raises the MET noticeably. A slower tempo or longer pause at the top also adds cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Anyone with a recent hip, back or pelvic injury should check with a professional first.",
+   "Anyone who has pain when lifting the hips should stop and seek advice."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the bench firmly in place and the shoulders steady on its edge.",
+   "Drive through the heels and squeeze the glutes at the top. Do not arch the lower back to lift higher.",
+   "Keep the ribs down and the knees in line with the feet.",
+   "Lower under control rather than dropping the hips to the floor."
+  ]
+ },
+ "progressions": [
+  "Single leg glute bridge on the bench",
+  "Glute bridge with a dumbbell or plate held on the hips",
+  "Barbell hip thrust with the back on the bench",
+  "Longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Glute bridge on the floor with knees bent",
+  "Shorter range of motion, lifting only until the hips are level with the knees",
+  "Glute bridge with a slower lowering phase"
+ ],
+ "alternatives": [
+  "Barbell hip thrust",
+  "Single leg glute bridge",
+  "Glute bridge on the floor",
+  "Cable pull through"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "hamstrings",
+  "bodyweight",
+  "bench",
+  "hip extension",
+  "beginner",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

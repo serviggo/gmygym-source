@@ -1,0 +1,179 @@
+{
+ "id": "0677",
+ "schema": "afitapp.movement/1",
+ "slug": "ring_dips_0677",
+ "name": "Ring dips",
+ "aliases": [
+  "Gymnastic ring dips",
+  "Rings dips"
+ ],
+ "summary": "A bodyweight dip performed on gymnastic rings that trains the triceps and chest while the unstable rings demand shoulder stability.",
+ "description": "Ring dips are a bodyweight pressing exercise where you hold yourself up on two gymnastic rings and lower and raise your body by bending and straightening the elbows. Because the rings can move apart and rotate, the shoulders and upper back must work hard to keep you steady, which makes this harder than a bar dip. It suits people who already manage bar dips well and have healthy shoulders, and it is best kept to controlled reps with a shallow range if you are building up to it.",
+ "instructions": [
+  "Grip the rings with your palms facing inward and hang with your arms fully straight and the rings close to your hips.",
+  "Turn the rings out slightly so your hands are in a neutral, stable position and brace your core.",
+  "Lower your body by bending your elbows, keeping your elbows close to your sides, until your shoulders drop below your elbows.",
+  "Pause briefly at the bottom while the rings stay steady and your shoulders remain pulled down away from your ears.",
+  "Press back up by straightening your arms until they are fully locked out at the top.",
+  "Repeat for the target number of repetitions, then lower yourself under control to finish."
+ ],
+ "cues": [
+  "Keep the rings close to your body throughout",
+  "Push the floor away with your hands at the top",
+  "Keep your shoulders down and away from your ears",
+  "Lower slowly and stay in control of the rings"
+ ],
+ "common_mistakes": [
+  "Letting the rings swing out to the sides or drift apart",
+  "Shrugging the shoulders up toward the ears",
+  "Dropping too low and stressing the front of the shoulders",
+  "Flaring the elbows wide instead of keeping them near the body",
+  "Swinging or kipping to generate momentum"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the chest",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep shoulder muscles",
+   "the forearms"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "gymnastic_rings"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "a secure overhead anchor point for the rings"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Unstable rings demand extra stabilising work, so the cost rises with control. Added load from a dip belt raises the cost further. Rest between sets lowers the average per minute.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder instability or a history of shoulder dislocation",
+   "Rotator cuff injury or impingement",
+   "Elbow tendinopathy",
+   "Recent chest, shoulder or elbow surgery",
+   "Beginners who cannot yet hold a straight body on parallel bar dips or bench dips with control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Make sure the rings and their anchor are rated for your bodyweight and are fixed securely before you start.",
+   "Keep the rings close to your body and stop them swinging out before each rep.",
+   "Lower slowly and only as far as your shoulders stay comfortable; do not drop into the bottom.",
+   "Do not let the shoulders shrug up toward the ears or roll forward at the bottom.",
+   "Stop the set if you feel sharp pain in the shoulders, elbows or wrists."
+  ]
+ },
+ "progressions": [
+  "Add load with a dip belt or a weight held between the feet",
+  "Slow the lowering phase to 4 seconds",
+  "Pause for 2 seconds at the bottom of each rep",
+  "Use a wider or deeper range of motion as shoulder mobility allows"
+ ],
+ "regressions": [
+  "Use the rings with feet on the floor or a low box for support",
+  "Loop a resistance band under the feet or knees for assistance",
+  "Perform bench dips with feet on the floor",
+  "Perform ring push-ups with the rings at a low height"
+ ],
+ "alternatives": [
+  "Parallel bar dips",
+  "Bench dips",
+  "Close grip push-ups",
+  "Dip machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rings",
+  "dips",
+  "triceps",
+  "chest",
+  "calisthenics",
+  "bodyweight",
+  "upper body",
+  "stability"
+ ],
+ "source": "exercise-library"
+}

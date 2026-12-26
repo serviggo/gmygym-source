@@ -1,0 +1,181 @@
+{
+ "id": "0637",
+ "schema": "afitapp.movement/1",
+ "slug": "olympic_barbell_triceps_extension_0637",
+ "name": "Olympic barbell triceps extension",
+ "aliases": [
+  "Barbell overhead triceps extension",
+  "Lying or standing overhead barbell extension",
+  "Barbell behind-the-head triceps extension"
+ ],
+ "summary": "A standing overhead elbow extension done with a barbell that isolates the triceps, the muscles on the back of the upper arm.",
+ "description": "You hold a barbell overhead and lower it behind your head by bending the elbows, then straighten the arms back up. The movement loads the triceps through a long stretch, which builds elbow extension strength and size. It suits lifters who already have solid shoulder mobility and control, and it works best with moderate loads because the overhead position puts the shoulders under strain.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and hold an Olympic barbell with an overhand grip, hands a little wider than shoulder width.",
+  "Press the barbell overhead until the arms are fully extended and the bar sits over the head.",
+  "Keep the upper arms close to the head and pointing up, and lower the bar behind the head by bending the elbows.",
+  "Stop when you feel a good stretch in the triceps, without letting the elbows flare wide.",
+  "Pause briefly, then straighten the elbows to return the bar to the starting overhead position.",
+  "Repeat for the set, then lower the bar under control to the floor or rack."
+ ],
+ "cues": [
+  "Keep elbows pointing up and close to the head",
+  "Move only the forearms, with the upper arms still",
+  "Lower slowly, about two to three seconds",
+  "Brace the core and keep the ribs down"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out wide, which shifts work to the shoulders",
+  "Arching the lower back to finish the rep",
+  "Lowering the bar too far behind the head and straining the shoulders",
+  "Using momentum or jerking the bar up instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the core muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": [
+   "Olympic barbell"
+  ]
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, etc.)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and slower tempo. The lowering phase behind the head is controlled, so the effort stays moderate even at heavier weights.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.396,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.438,
+   "per_minute": 6.57
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Elbow pain or tendon problems",
+   "Limited overhead shoulder mobility",
+   "Neck or upper back problems that make overhead loading uncomfortable",
+   "Anyone recovering from a recent upper body injury should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Lowering the bar behind the head puts the shoulders and elbows in a vulnerable position. Use a lighter load than you think you need and keep control throughout.",
+   "Use a squat rack with safety pins set just below the lowest point, or ask a spotter to help with the bar.",
+   "Keep the upper arms close to the head and do not let the elbows flare out wide.",
+   "If the shoulders cannot reach overhead comfortably, switch to a forehead lowering variation or a dumbbell or cable version.",
+   "Stop if you feel sharp pain in the elbow or shoulder."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping strict form",
+  "Slow the lowering phase to a 4 to 5 second count",
+  "Use a pause at the bottom of each rep to remove momentum"
+ ],
+ "regressions": [
+  "Dumbbell overhead triceps extension using one or two hands",
+  "Cable overhead triceps extension",
+  "Light barbell with lowering only to the forehead instead of behind the head"
+ ],
+ "alternatives": [
+  "Dumbbell overhead triceps extension",
+  "Cable overhead triceps extension",
+  "Lying triceps extension",
+  "Close grip bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "overhead extension",
+  "isolation",
+  "barbell",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,185 @@
+{
+ "id": "1659",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_hammer_curl_on_exercise_ball_1659",
+ "name": "Dumbbell hammer curl on exercise ball",
+ "aliases": [
+  "Seated hammer curl on stability ball",
+  "Swiss ball hammer curl"
+ ],
+ "summary": "A seated hammer curl done on an exercise ball that bends the elbows with palms facing in, mainly training the brachialis and biceps.",
+ "description": "This is a hammer curl performed while sitting on an exercise ball, with a dumbbell in each hand and palms facing the body. The neutral grip shifts more work onto the brachialis and forearms than a standard curl. Sitting on the ball asks the core to keep the torso steady, which makes the exercise useful for building arm strength with some trunk control. It suits people who already know basic curls and can sit balanced on the ball.",
+ "instructions": [
+  "Sit on the exercise ball with your feet flat on the floor, knees about hip width apart, and your back straight.",
+  "Hold a dumbbell in each hand with your palms facing your body and your arms fully extended beside you.",
+  "Keep your upper arms still against your sides and breathe out as you curl both dumbbells toward your shoulders.",
+  "Stop when the dumbbells reach about shoulder height, or when your upper arms begin to move.",
+  "Pause briefly at the top while squeezing your upper arms.",
+  "Breathe in and lower the dumbbells slowly back to the starting position with arms fully extended.",
+  "Repeat for the planned number of reps while keeping your torso still on the ball."
+ ],
+ "cues": [
+  "Keep elbows pinned at your sides",
+  "Keep thumbs pointing up throughout",
+  "Lower slowly, taking about three seconds",
+  "Keep the torso tall and still on the ball"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or rocking on the ball to lift the weights",
+  "Letting the elbows drift forward or away from the body",
+  "Using a weight too heavy to control, which cuts the range short",
+  "Rushing the lowering phase and losing tension in the arms"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "brachialis",
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscle under the biceps that bends the elbow",
+   "The front upper arm muscle that bends the elbow and turns the palm"
+  ],
+  "secondary": [
+   "The muscles of the forearm that help hold the grip"
+  ],
+  "stabilizers": [
+   "The deep abdominal and trunk muscles that keep you upright on the ball"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (dumbbell, barbell)",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Load raises the cost only slightly. Sitting on the ball adds some core work, so effort may feel higher than the MET suggests. Slower reps and a pause at the top increase cost a little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.542,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.334,
+   "per_minute": 6.08
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent elbow, biceps tendon or wrist injury: check with a physiotherapist or doctor first",
+   "Balance problems or low back pain that makes sitting on a ball unstable: use a bench or chair instead"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a dumbbell you can curl with strict control. Do not swing or jerk the weight up.",
+   "Keep your feet flat and your back upright. Do not lean back or rock on the ball.",
+   "Make sure the ball is inflated and stable before you start, and sit at the centre of it.",
+   "Stop if you feel sharp pain in the elbow or wrist. Mild muscle burn is normal.",
+   "Keep your upper arms still so the work stays in the elbows and biceps, not the shoulders."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Hold the top position for a longer pause",
+  "Perform the curl unilaterally with alternating arms"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform the same curl seated on a flat bench instead of a ball",
+  "Perform the curl seated on a sturdy chair with the back supported"
+ ],
+ "alternatives": [
+  "Seated dumbbell hammer curl on a bench",
+  "Standing dumbbell hammer curl",
+  "Cable rope hammer curl",
+  "Dumbbell hammer curl on a preacher bench"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "hammer curl",
+  "dumbbell",
+  "stability ball",
+  "arm training",
+  "beginner",
+  "core stability",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,186 @@
+{
+ "id": "0747",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_behind_neck_press_0747",
+ "name": "Smith behind neck press",
+ "aliases": [
+  "Smith machine behind the neck press",
+  "Behind the neck barbell press on a Smith machine"
+ ],
+ "summary": "A seated or standing vertical press where the bar travels from behind the neck to overhead on a Smith machine, training the shoulders and triceps.",
+ "description": "This is a guided overhead press in which the bar starts behind the neck and is pressed up until the arms are straight. The Smith machine's fixed path keeps the bar steady, so the work stays in the shoulders and triceps. It suits lifters who already have good shoulder mobility and can keep the spine upright, and it should be skipped by anyone with shoulder pain or limited overhead range.",
+ "instructions": [
+  "Set the bar on the Smith machine at about shoulder height and load it with plates.",
+  "Stand with your feet shoulder-width apart and your knees slightly bent.",
+  "Grip the bar with an overhand grip slightly wider than your shoulders.",
+  "Unhook the bar, step back from the rack and brace your core.",
+  "Lower the bar slowly to the back of your neck, keeping your elbows pointing forward.",
+  "Press the bar straight up until your arms are fully extended overhead.",
+  "Pause briefly at the top, then lower the bar under control back to the start.",
+  "Re-rack the bar when the set is finished."
+ ],
+ "cues": [
+  "Keep your chest up and ribs down",
+  "Lower the bar only as far as your shoulder mobility allows",
+  "Keep your elbows slightly in front of the bar",
+  "Press in a straight line over your head"
+ ],
+ "common_mistakes": [
+  "Lowering the bar too far behind the neck, which strains the shoulders",
+  "Arching the lower back to push the bar up",
+  "Letting the elbows drift wide or back instead of forward",
+  "Using momentum and bouncing the bar off the neck"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts"
+  ],
+  "secondary": [
+   "triceps",
+   "traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper back and neck muscles that lift the shoulder blades"
+  ],
+  "stabilizers": [
+   "deep shoulder cuff muscles",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Heavier loads and longer pauses at the top raise the cost. Count reps only, since the set-up and bar path add little extra work.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.4,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.404,
+   "per_minute": 6.73
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "neck",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Limited shoulder external rotation or inability to reach behind the head without pain",
+   "Neck problems or recent neck injury",
+   "Recent shoulder surgery",
+   "Anyone who has not already mastered the standard front overhead press"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below chin height so the bar can be caught if you fail.",
+   "Lower the bar only as far as the back of the neck; if the shoulders feel strained, stop there and use the front press instead.",
+   "Keep the head neutral and do not crane the neck forward to meet the bar.",
+   "Start with an empty bar or light load to learn the path before adding weight.",
+   "Do not bounce the bar off the neck or use leg drive to finish the press."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the bottom position in the range of motion"
+ ],
+ "regressions": [
+  "Seated overhead barbell press in front of the head",
+  "Seated dumbbell shoulder press",
+  "Landmine press with light load"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Barbell overhead press",
+  "Landmine press",
+  "Dumbbell arnold press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "overhead press",
+  "smith machine",
+  "delts",
+  "triceps",
+  "strength",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

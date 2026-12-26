@@ -1,0 +1,175 @@
+{
+ "id": "3548",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_single_arm_overhead_carry_3548",
+ "name": "Dumbbell single arm overhead carry",
+ "aliases": [
+  "One arm overhead carry",
+  "Single arm overhead walk",
+  "One arm dumbbell overhead walk"
+ ],
+ "summary": "A one-handed carry where you walk while holding a dumbbell locked overhead, training the shoulders, core and balance.",
+ "description": "You hold one dumbbell straight overhead and walk forward while keeping the arm fully extended and the torso upright. The shoulder muscles work to hold the weight steady, while the core and upper back resist the urge to tilt sideways. It suits anyone building shoulder stability and trunk control, and it can be scaled by using a lighter weight or shorter distance.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold a dumbbell in one hand.",
+  "Press the dumbbell overhead until your arm is fully extended and the weight sits over your shoulder.",
+  "Brace your core and keep your ribs down and your back straight.",
+  "Walk forward slowly for the set distance or time while keeping the dumbbell still overhead.",
+  "Lower the dumbbell with control, then switch hands and repeat."
+ ],
+ "cues": [
+  "Lock the elbow and keep the weight stacked over the shoulder",
+  "Brace the core as if preparing for a light punch",
+  "Take small, steady steps",
+  "Keep the ribs down and avoid leaning away from the weight"
+ ],
+ "common_mistakes": [
+  "Leaning the torso away from the dumbbell",
+  "Letting the arm drift forward or bend at the elbow",
+  "Arching the lower back to keep balance",
+  "Walking too fast before the grip and shoulder feel stable"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "carry",
+  "pattern": "carry",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "core"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "serratus",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Shoulder muscles"
+  ],
+  "secondary": [
+   "Upper back trapezius muscles",
+   "Deep core muscles"
+  ],
+  "stabilizers": [
+   "Rotator cuff muscles",
+   "Serratus muscles along the ribs",
+   "Side belly muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "carrying a load (suitcase, backpack, briefcase), level walking",
+  "rep_seconds": 4,
+  "basis": "per_minute",
+  "notes": "Cost rises with dumbbell weight, walking speed and time spent holding the weight overhead. Counted by minutes of continuous carrying.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.327
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or a recent shoulder injury",
+   "Unstable or recent shoulder dislocation",
+   "Uncontrolled high blood pressure",
+   "Pregnancy or recent surgery, without clearance from a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light dumbbell and build up gradually.",
+   "Keep the wrist straight and the forearm stacked over the dumbbell.",
+   "Keep ribs down and avoid leaning sideways to balance the load.",
+   "Walk on a clear, level surface and keep your gaze forward.",
+   "Lower the dumbbell to the shoulder before switching hands or stopping, and do not drop it."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell",
+  "Walk for longer distances or times",
+  "Add a turn or change of direction every few steps",
+  "Carry on a slightly uneven surface"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell",
+  "Shorten the walk or hold time",
+  "Use a suitcase carry with the weight at your side"
+ ],
+ "alternatives": [
+  "Suitcase carry",
+  "Farmer's carry",
+  "Waiter's carry",
+  "Dumbbell overhead hold"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "overhead carry",
+  "shoulders",
+  "core",
+  "balance",
+  "stability",
+  "single arm",
+  "dumbbell",
+  "carry"
+ ],
+ "source": "exercise-library"
+}

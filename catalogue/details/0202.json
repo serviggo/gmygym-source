@@ -1,0 +1,190 @@
+{
+ "id": "0202",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_rear_delt_row_stirrups_0202",
+ "name": "Cable rear delt row (stirrups)",
+ "aliases": [
+  "One-arm cable rear delt row",
+  "Stirrup cable rear delt row",
+  "Single-arm cable reverse row"
+ ],
+ "summary": "A one-arm cable row with a stirrup handle that trains the rear shoulders and the muscles that pull the shoulder blade back.",
+ "description": "You stand side-on or at a slight angle to a low cable, hinge forward a little, and pull a stirrup handle with one arm toward your ribs or upper chest while the elbow stays bent and the shoulder blade moves back. It builds the rear deltoids and upper back and supports shoulder health and posture. It suits lifters at any level who want more rear shoulder work, but the load should stay light enough to keep the torso still.",
+ "instructions": [
+  "Attach a stirrup handle to a low cable pulley and set the weight to a light starting load.",
+  "Stand facing the machine, grip the handle with your left hand, and step back with your right foot so your body sits at a slight angle.",
+  "Bend your knees slightly, hinge forward at the hips, and keep your back flat and your core braced.",
+  "With your left arm extended and palm facing down, pull the handle toward your chest by drawing your shoulder blade back.",
+  "Pause briefly at the end of the pull and squeeze the shoulder blade.",
+  "Slowly return the handle to the start, then finish the set and switch to the right arm."
+ ],
+ "cues": [
+  "Lead the movement with the elbow, not the hand",
+  "Keep the torso still and avoid rocking",
+  "Squeeze the shoulder blade back at the top",
+  "Control the handle on the way back"
+ ],
+ "common_mistakes": [
+  "Using body swing or leaning back to move the weight",
+  "Shrugging the shoulder up toward the ear",
+  "Pulling with the biceps instead of the rear shoulder",
+  "Rounding the lower back during the hinge"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids",
+   "biceps"
+  ],
+  "stabilizers": [
+   "core",
+   "spinal_erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the shoulders (rear delts)"
+  ],
+  "secondary": [
+   "Middle upper back muscles",
+   "Muscles between the shoulder blades",
+   "Front of the upper arm (biceps)"
+  ],
+  "stabilizers": [
+   "Deep belly and trunk muscles",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Stirrup handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or body weight",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per rep, each arm separately. Cost rises with a heavier stack, a longer pause at the top, or a slower lowering phase.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.601,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.428,
+   "per_minute": 7.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Low back pain or a disc problem without clearance from a professional",
+   "Recent shoulder injury or rotator cuff problem until cleared",
+   "Anyone who cannot hold a hip hinge with a flat back"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips hinged; do not round or twist the spine to pull the weight.",
+   "Use a moderate load and pull with the rear shoulder, not by jerking the torso.",
+   "Avoid shrugging the shoulder up toward the ear as you pull.",
+   "Let the shoulder blade move fully forward at the bottom before the next rep.",
+   "Keep the stance stable and the back leg steady so you do not lose balance."
+  ]
+ },
+ "progressions": [
+  "Increase the stack in small steps while keeping strict form",
+  "Add a longer 2 to 3 second pause at the top of each rep",
+  "Perform the row chest-supported on an incline bench to remove low back load",
+  "Slow the lowering phase to 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Perform the row with both arms together on a cable machine",
+  "Use a lighter stack and a shorter range of motion",
+  "Perform the row seated at a seated row machine with the chest supported",
+  "Use a resistance band anchored at waist height instead of a cable"
+ ],
+ "alternatives": [
+  "Reverse pec deck fly",
+  "Face pull on a cable machine",
+  "Band pull apart",
+  "Dumbbell rear delt row on an incline bench"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "rear delts",
+  "back",
+  "shoulders",
+  "cable",
+  "unilateral",
+  "posterior deltoid",
+  "upper back",
+  "strength",
+  "stirrup handle"
+ ],
+ "source": "exercise-library"
+}

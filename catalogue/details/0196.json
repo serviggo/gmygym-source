@@ -1,0 +1,186 @@
+{
+ "id": "0196",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_pull_through_with_rope_0196",
+ "name": "Cable pull through (with rope)",
+ "aliases": [
+  "Rope pull through",
+  "Cable pull-through",
+  "Cable hip hinge pull through"
+ ],
+ "summary": "A cable hip hinge performed facing away from a low pulley, training the glutes and hamstrings.",
+ "description": "You stand facing away from a low cable with a rope attachment passed between your legs, then hinge at the hips and let the rope pull your hips back. You drive the hips forward to stand tall again, which loads the glutes and hamstrings through a full range of hip extension. It suits beginners learning the hinge pattern and lifters who want a glute and hamstring builder that is easier on the lower back than a loaded deadlift.",
+ "instructions": [
+  "Set a rope attachment on a low cable pulley and stand facing away from the machine with feet about shoulder-width apart.",
+  "Reach back between your legs and grab the rope with both hands, then step forward until the cable is taut.",
+  "Keep a slight knee bend and push the hips back, lowering the upper body while keeping the back flat and the arms straight.",
+  "Stop when the torso is about parallel to the floor or when the hips can no longer move back without rounding the spine.",
+  "Squeeze the glutes and drive the hips forward to return to standing, finishing with the hips fully extended and no leaning back.",
+  "Repeat for the set, keeping tension on the cable throughout."
+ ],
+ "cues": [
+  "Push the hips back, not the knees forward",
+  "Keep the back flat and the chest proud",
+  "Squeeze the glutes hard at the top",
+  "Let the rope pull you, then drive back up"
+ ],
+ "common_mistakes": [
+  "Squatting down instead of hinging at the hips",
+  "Rounding the lower back at the bottom of the rep",
+  "Leaning back and overextending at the top",
+  "Letting the cable go slack between reps"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "erectors",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "core",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "buttock muscles",
+   "muscles at the back of the thigh"
+  ],
+  "secondary": [
+   "lower back muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "rope attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, moderate effort, general",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load, slower lowering, and short rest between sets. Light loads with quick reps sit near the low end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.52,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.505,
+   "per_minute": 6.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain or disc problems, until cleared by a professional",
+   "Recent hamstring or glute strain",
+   "Anyone unsure how to hinge safely should learn the movement with a coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up, never rounding the lower back.",
+   "Push the hips back first and let the knees soften; this is a hinge, not a squat.",
+   "Use a light load to learn the pattern before adding weight.",
+   "Do not yank the rope or use momentum to stand up; the glutes should drive the finish.",
+   "Keep the rope close to the legs throughout so the cable path stays controlled."
+  ]
+ },
+ "progressions": [
+  "Increase cable load while keeping form strict",
+  "Add a 1-2 second pause at the top with glutes squeezed",
+  "Perform single-leg cable pull throughs",
+  "Slow the lowering phase to 4-5 seconds"
+ ],
+ "regressions": [
+  "Bodyweight hip hinge with hands on hips",
+  "Lighter cable weight with a shorter range of motion",
+  "Glute bridge on the floor to learn hip extension first"
+ ],
+ "alternatives": [
+  "Romanian deadlift",
+  "Dumbbell Romanian deadlift",
+  "Hip thrust",
+  "Glute bridge",
+  "Kettlebell swing"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "hip hinge",
+  "glutes",
+  "hamstrings",
+  "posterior chain",
+  "cable",
+  "beginner",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,191 @@
+{
+ "id": "0086",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_seated_behind_head_military_press_0086",
+ "name": "Barbell seated behind head military press",
+ "aliases": [
+  "Seated behind the neck press",
+  "Seated behind neck barbell press"
+ ],
+ "summary": "A seated overhead press where the barbell is lowered behind the head and pressed back up, mainly training the shoulders and triceps.",
+ "description": "You sit upright on a bench and press a barbell overhead from behind your head. It builds strength and size in the shoulders and triceps and is a classic seated overhead press variation. Because the bar path puts the shoulders in deep external rotation, it suits lifters with good shoulder mobility and is best approached with light loads first.",
+ "instructions": [
+  "Set the bar on the rack at about upper chest height and sit on a bench with a tall back and feet flat on the floor.",
+  "Grip the bar overhand, slightly wider than shoulder width.",
+  "Unrack the bar and lower it in a slow, controlled path behind your head until it reaches the upper back at shoulder level.",
+  "Press the bar straight up until your elbows are fully extended.",
+  "Lower the bar under control back to the starting position behind the head.",
+  "Rack the bar once the set is finished."
+ ],
+ "cues": [
+  "Keep your chest up and back tall",
+  "Lower the bar only as far as your shoulder mobility allows",
+  "Move the bar in a straight vertical path",
+  "Brace your core before each rep"
+ ],
+ "common_mistakes": [
+  "Lowering the bar too far behind the head and straining the shoulders",
+  "Arching the lower back to push the bar up",
+  "Letting the elbows drift forward instead of keeping the bar over the upper back",
+  "Using momentum or bouncing the bar off the upper back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Shoulder muscles"
+  ],
+  "secondary": [
+   "Triceps at the back of the upper arm",
+   "Upper back muscles at the top of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep shoulder cuff muscles",
+   "Core muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench",
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, free weight, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Heavier loads and rest under 90 seconds raise the cost. Lighter loads at a slow tempo sit nearer the low end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.674,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.586,
+   "per_minute": 9.77
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "neck",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Limited shoulder external rotation or overhead mobility",
+   "Neck or cervical spine problems",
+   "Recent shoulder or neck surgery",
+   "Anyone who cannot press comfortably overhead with the bar in front"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use safety pins or stops in the rack set just below the bottom of the movement.",
+   "Lower the bar only to upper back level, never down to the neck.",
+   "Start with an empty bar and build load slowly.",
+   "Keep the head still and the bar path close to the body; do not bounce the bar off the back.",
+   "Stop if you feel pinching or sharp pain in the shoulder, or numbness in the arms.",
+   "Most lifters do better with the front press; choose this only if mobility and shoulder health allow it."
+  ]
+ },
+ "progressions": [
+  "Increase load in small steps while keeping the bar path controlled",
+  "Add a slower lowering phase, such as a 3 second descent",
+  "Use a pause at the bottom for one second before pressing"
+ ],
+ "regressions": [
+  "Seated barbell overhead press in front of the head",
+  "Seated dumbbell shoulder press",
+  "Landmine press"
+ ],
+ "alternatives": [
+  "Seated barbell overhead press in front of the head",
+  "Seated dumbbell shoulder press",
+  "Arnold press",
+  "Dumbbell lateral raise",
+  "Landmine press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "triceps",
+  "overhead press",
+  "barbell",
+  "seated",
+  "strength",
+  "advanced",
+  "behind the neck"
+ ],
+ "source": "exercise-library"
+}

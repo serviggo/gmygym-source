@@ -1,0 +1,159 @@
+{
+ "id": "1397",
+ "schema": "afitapp.movement/1",
+ "slug": "standing_calves_1397",
+ "name": "Standing calves",
+ "aliases": [
+  "standing calf raise",
+  "calf raise",
+  "bodyweight calf raise"
+ ],
+ "summary": "A bodyweight exercise that raises you onto the balls of your feet to train the calf muscles.",
+ "description": "You stand tall and rise up onto the balls of your feet, then lower slowly under control. It builds strength and size in the calves, which help with walking, running, jumping and steadying the ankle. It suits anyone who wants stronger lower legs, and it can be made harder by adding load or doing it on one leg.",
+ "instructions": [
+  "Stand with your feet hip-width apart, toes pointing forward, near a wall or rack for balance if needed.",
+  "Brace lightly and keep your legs straight without locking the knees.",
+  "Raise your heels as high as you can, rising up onto the balls of your feet.",
+  "Pause briefly at the top while squeezing the calves.",
+  "Lower your heels slowly until you feel a stretch in the calves.",
+  "Repeat for the set, keeping the same slow pace on every rep."
+ ],
+ "cues": [
+  "Push through the big toe and the balls of the feet",
+  "Rise high, pause, then lower slowly",
+  "Keep the knees straight but not locked",
+  "Move only at the ankle, keeping the body tall"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the lower",
+  "Leaning forward or letting the hips shift to get the heels up",
+  "Rising only partway and cutting the range of motion short",
+  "Bending the knees, which takes load off the calves"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "tibialis_anterior"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large calf muscle at the back of the lower leg",
+   "the flat calf muscle under the large calf muscle"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "the muscle along the front of the shin that steadies the ankle"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, light or moderate intensity",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Body weight only. Load rises with a dumbbell in each hand, slow tempo, or single-leg work. Pauses at the top add little energy.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.295
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles tendon or ankle injury; ask a professional before starting",
+   "Ankle instability or balance problems; hold a wall or chair for support"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lower the heels slowly and fully to feel the stretch at the bottom; do not bounce.",
+   "Keep the knees straight but not locked and keep weight over the balls of the feet.",
+   "Stop if you feel sharp pain in the Achilles tendon or the back of the ankle."
+  ]
+ },
+ "progressions": [
+  "Single-leg standing calf raise",
+  "Hold a dumbbell in each hand or wear a weight vest",
+  "Raise from the edge of a step so the heels drop below the step for a longer range",
+  "Add a pause of 2 seconds at the top"
+ ],
+ "regressions": [
+  "Stand with hands on a wall or chair for balance",
+  "Seated calf raise with weight on the thighs",
+  "Two-leg raise with a slower tempo and fewer reps"
+ ],
+ "alternatives": [
+  "Seated calf raise",
+  "Leg press calf raise",
+  "Donkey calf raise",
+  "Single-leg calf raise on a step"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "lower legs",
+  "calf raise",
+  "beginner",
+  "bodyweight",
+  "home workout",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

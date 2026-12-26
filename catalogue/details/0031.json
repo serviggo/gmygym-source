@@ -1,0 +1,186 @@
+{
+ "id": "0031",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_curl_0031",
+ "name": "Barbell curl",
+ "aliases": [
+  "standing barbell curl",
+  "biceps curl",
+  "barbell biceps curl"
+ ],
+ "summary": "A standing curl with a barbell held in both hands that bends the elbows to lift the weight and trains the front of the upper arm.",
+ "description": "The barbell curl is the standard standing arm exercise for building the biceps. You hold a barbell with an underhand grip and bend your elbows to raise the bar toward your shoulders, then lower it under control. It suits anyone who wants to build arm size and strength, and it is a simple way to load the elbow flexors with a heavier weight than dumbbells often allow.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold the barbell with an underhand grip, palms facing forward, at arm's length.",
+  "Keep your upper arms still against your sides and your elbows close to your torso.",
+  "Exhale and curl the bar up by bending your elbows until your biceps are fully contracted and the bar is at about shoulder height.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and slowly lower the bar back to the starting position with control, stopping before your arms fully straighten if needed to keep tension.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Curl with your biceps, not by swinging your back",
+  "Lower the bar slowly, taking about three seconds",
+  "Squeeze at the top before lowering"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the bar",
+  "Letting the elbows drift forward so the shoulders take over",
+  "Using a load so heavy that the lowering phase is rushed",
+  "Dropping the bar to the bottom without controlling the descent"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearms",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps (front of the upper arm)",
+   "brachialis (muscle under the biceps)"
+  ],
+  "secondary": [
+   "forearm muscles",
+   "brachioradialis (forearm muscle on the thumb side)"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell or dumbbell)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and pace. Heavier loads and faster sets push the MET toward the high end. Rest periods lower the average per-minute cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.522,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.463,
+   "per_minute": 8.17
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy, ask a professional first",
+   "Elbow or wrist pain, reduce load or consult a clinician",
+   "Shoulder impingement when lifting overhead to shoulder level"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing the bar or arch the lower back to lift the weight.",
+   "Keep elbows pinned close to the torso throughout.",
+   "Keep wrists straight and do not let them bend back under load.",
+   "Choose a weight you can control on the lowering phase.",
+   "Lower the bar slowly rather than letting it drop."
+  ]
+ },
+ "progressions": [
+  "Increase the barbell load gradually while keeping strict form",
+  "Slow the lowering phase to three or four seconds",
+  "Add a pause at the top with a full squeeze",
+  "Use drop sets at the end of the workout"
+ ],
+ "regressions": [
+  "Use a lighter barbell or an ez_bar",
+  "Perform the curl with a resistance_band anchored under the feet",
+  "Use seated dumbbell curls with lighter weights"
+ ],
+ "alternatives": [
+  "dumbbell curl",
+  "hammer curl",
+  "cable curl",
+  "preacher curl",
+  "ez bar curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "strength",
+  "barbell",
+  "isolation",
+  "upper body",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

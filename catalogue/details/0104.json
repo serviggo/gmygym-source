@@ -1,0 +1,162 @@
+{
+ "id": "0104",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_back_wrist_curl_0104",
+ "name": "Barbell standing back wrist curl",
+ "aliases": [
+  "Behind the back wrist curl",
+  "Standing reverse wrist curl with barbell"
+ ],
+ "summary": "A standing wrist extension done with a barbell resting on the backs of the hands behind the body, which trains the forearm extensors and grip.",
+ "description": "The bar rests on the backs of the hands behind the body, and the wrists lift it by extending upward through a controlled range. Because the forearm extensors work against the bar, the movement builds forearm strength and supports grip and wrist stability for lifts that depend on the hands. It suits lifters who want targeted forearm work and can be loaded lightly, since the range is short and the wrists are sensitive to heavy loads.",
+ "instructions": [
+  "Stand upright with feet shoulder-width apart and hold a barbell with an overhand grip behind your back.",
+  "Rest the bar on the backs of your hands with palms facing down and fingers pointing toward your body.",
+  "Keep your upper arms still and exhale as you lift the bar by extending your wrists upward as far as comfortable.",
+  "Pause briefly at the top while the forearms stay fully contracted.",
+  "Inhale and slowly lower the bar back to the starting position under control.",
+  "Repeat for the set, then return the barbell to the rack or floor."
+ ],
+ "cues": [
+  "Move only the hands, keeping elbows and upper arms still",
+  "Lift with the wrists, not the shoulders",
+  "Lower slowly for the full stretch",
+  "Start light and build gradually"
+ ],
+ "common_mistakes": [
+  "Swinging the upper body or arms to lift the bar",
+  "Using too much weight, which strains the wrists and elbows",
+  "Cutting the range short instead of using a full controlled motion",
+  "Holding the bar with too much tension in the grip"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_extensors"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "forearm_flexors",
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the back of the forearm that lift the wrist"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "The muscles on the front of the forearm that hold the wrist steady",
+   "The shoulder muscles that keep the arms in place"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light load and small range of motion make this a low-cost movement. Cost rises only slightly with a heavier bar or longer rest is not counted in the rep time.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.257
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist or hand injury, sprain or fracture until cleared by a clinician",
+   "Carpal tunnel syndrome or other nerve symptoms in the wrist",
+   "Wrist arthritis or pain on wrist extension",
+   "Anyone with recent elbow or shoulder problems should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light barbell or an empty bar and build load slowly.",
+   "Keep the upper arms still and move only the wrists.",
+   "Holding the bar behind the back loads the wrists into extension; stop if you feel sharp pain, tingling or numbness.",
+   "Do not bounce the bar at the bottom or swing the body to lift it.",
+   "Lower under control rather than letting the bar drop."
+  ]
+ },
+ "progressions": [
+  "Add small weight increments with the barbell while keeping strict form",
+  "Use a thicker bar or a fat grip attachment to increase grip demand",
+  "Increase sets and add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use a light dumbbell or an empty bar and seat yourself with forearms supported on a bench",
+  "Perform the wrist curl with a dumbbell held in one hand at a time, forearm resting on the thigh"
+ ],
+ "alternatives": [
+  "Dumbbell standing wrist curl",
+  "Seated dumbbell wrist curl",
+  "Barbell reverse wrist curl",
+  "Wrist roller"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "wrist extension",
+  "barbell",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

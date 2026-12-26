@@ -1,0 +1,193 @@
+{
+ "id": "1328",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_rear_delt_row_1328",
+ "name": "Dumbbell lying rear delt row",
+ "aliases": [
+  "Prone rear delt row",
+  "Lying dumbbell rear delt raise",
+  "Face down dumbbell rear fly row"
+ ],
+ "summary": "A bench-supported pulling movement that lifts two dumbbells out to the sides to train the rear shoulders and upper back.",
+ "description": "You lie face down on a flat bench and row two dumbbells up and out from your sides, squeezing the shoulder blades together at the top. The bench supports your chest and removes body swing, so the rear shoulders and upper back do the work. It suits lifters who want to build posture-supporting shoulder strength and balance out pressing work.",
+ "instructions": [
+  "Lie face down on a flat bench with a dumbbell in each hand, palms facing in and arms hanging toward the floor.",
+  "Keep a slight bend in the elbows and let the shoulders stretch forward at the bottom.",
+  "Lift both dumbbells out to the sides and up toward the ribcage by driving the elbows back.",
+  "Squeeze the shoulder blades together and pause briefly at the top.",
+  "Lower the dumbbells slowly back to the starting position without letting them drop."
+ ],
+ "cues": [
+  "Lead with the elbows",
+  "Squeeze the shoulder blades together at the top",
+  "Keep the chest pressed into the bench",
+  "Control the lowering phase"
+ ],
+ "common_mistakes": [
+  "Using momentum or lifting the head and chest off the bench",
+  "Shrugging the shoulders toward the ears",
+  "Bending the elbows too much so the movement becomes a biceps curl",
+  "Letting the dumbbells drop quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts",
+   "posterior_deltoid",
+   "mid_traps"
+  ],
+  "secondary": [
+   "rhomboids",
+   "upper_traps",
+   "biceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the shoulders",
+   "middle of the upper back"
+  ],
+  "secondary": [
+   "between the shoulder blades",
+   "upper back and neck base",
+   "front of the upper arms"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "lower back muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, hand weights)",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier dumbbells, slower lowering and longer rest sets less often than harder sets. Use light loads for shoulder and back control rather than for energy cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.252,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.3,
+   "per_minute": 4.62
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Recent shoulder injury, rotator cuff tear or shoulder impingement, unless cleared by a physiotherapist or doctor",
+   "Neck problems, since holding the head up on the bench can strain it",
+   "Anyone with acute lower back pain"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the neck in line with the spine and look at the floor, not forward.",
+   "Use a light weight to start and avoid swinging or jerking the dumbbells.",
+   "Squeeze the shoulder blades gently rather than shrugging the shoulders up towards the ears.",
+   "Stop if you feel sharp pain in the shoulder or back.",
+   "Set the bench so that your hips and chest are supported without arching the lower back."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Hold the top position for 2 seconds on each rep",
+  "Perform single-arm rear delt rows on a bench",
+  "Use an incline bench set at a low angle for more upper back work"
+ ],
+ "regressions": [
+  "Perform the movement lying face down with no weight to learn the pattern",
+  "Use very light dumbbells or water bottles",
+  "Do the movement with a resistance band anchored at the front"
+ ],
+ "alternatives": [
+  "Reverse pec deck fly",
+  "Cable face pull",
+  "Band pull apart",
+  "Seated dumbbell rear delt fly",
+  "Prone Y raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rear delts",
+  "upper back",
+  "dumbbell",
+  "bench",
+  "back",
+  "posterior shoulder",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

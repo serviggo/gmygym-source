@@ -1,0 +1,188 @@
+{
+ "id": "0174",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_judo_flip_0174",
+ "name": "Cable judo flip",
+ "aliases": [],
+ "summary": "A standing cable rotation where you pull the handle across the body and flip it over the shoulder, training rotational power in the core.",
+ "description": "This is a standing rotational pull on a cable, where you turn the torso and sweep the handle across the body and up over one shoulder. It builds twisting strength and power through the trunk, with the shoulders helping to finish the arc. It suits lifters who already have a stable standing position and want to train rotation under control. Keep the load moderate so the movement stays smooth and controlled.",
+ "instructions": [
+  "Stand side-on to a cable machine with the pulley at about chest height, feet shoulder-width apart.",
+  "Hold the handle with both hands at chest level, palms facing down.",
+  "Brace your core and rotate your torso away from the machine, keeping the arms long.",
+  "Pull the handle across your body, pivoting the back foot as the hips turn.",
+  "Extend the arms fully and flip the handle over the shoulder at the end of the pull.",
+  "Reverse the movement back to the start, then repeat on the other side."
+ ],
+ "cues": [
+  "Brace the core before you turn",
+  "Rotate from the torso and hips, not the arms",
+  "Keep the arms long through the pull",
+  "Control the handle on the way back"
+ ],
+ "common_mistakes": [
+  "Using the arms to yank the handle instead of rotating the torso",
+  "Letting the lower back arch or the hips shoot out",
+  "Using too much load and losing control of the flip",
+  "Rushing the reps so the movement becomes a swing"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "abs"
+  ],
+  "secondary": [
+   "delts"
+  ],
+  "stabilizers": [
+   "glutes",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles that twist the torso",
+   "the front abdominal muscles that brace the trunk"
+  ],
+  "secondary": [
+   "the shoulder muscles that help finish the flip"
+  ],
+  "stabilizers": [
+   "the buttock muscles that steady the hips",
+   "the muscles along the spine that keep the back upright"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance (weight) training, moderate effort, nearest match for cable rotational work",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and speed. Light loads with slow, controlled reps cost less than fast, heavy swings. Rest between sides and sets is not counted in the rep time.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.513,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.42,
+   "per_minute": 6.64
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or current low back pain, disc problems or spinal injury: ask a physiotherapist or doctor first",
+   "Shoulder impingement or rotator cuff injury: avoid the overhead flip or keep it well below shoulder height",
+   "Recent abdominal or oblique strain or hernia",
+   "Anyone who cannot control rotation under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light cable weight and learn the rotation before adding load.",
+   "Rotate through the hips and torso together. Do not twist the lower back hard to finish the arc.",
+   "Keep the movement controlled. Do not let the cable snap the body around at the end of the flip.",
+   "Keep knees soft and feet planted; do not lock the knees or lift the heel violently.",
+   "Check that the cable anchor and handle are secure before each set.",
+   "Stop if you feel sharp pain in the lower back, shoulder or neck."
+  ]
+ },
+ "progressions": [
+  "Increase cable weight in small steps while keeping the rotation controlled.",
+  "Slow the lowering phase to 3 to 4 seconds to increase time under tension.",
+  "Perform from a half-kneeling or split stance to add balance demand.",
+  "Add a pause at the end of each flip before returning to centre."
+ ],
+ "regressions": [
+  "Use a lighter cable weight or a resistance band anchored at a similar height.",
+  "Shorten the arc: stop the flip at shoulder height instead of taking it over the shoulder.",
+  "Use a wider stance for more stability while learning the rotation.",
+  "Perform the anti-rotation Pallof press with the cable at chest height to build the same trunk control first."
+ ],
+ "alternatives": [
+  "cable woodchopper",
+  "Pallof press",
+  "standing cable rotation",
+  "medicine ball rotational throw",
+  "landmine rotation",
+  "side plank with rotation"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "cable",
+  "core",
+  "obliques",
+  "rotation",
+  "abs",
+  "strength",
+  "gym",
+  "rotational power"
+ ],
+ "source": "exercise-library"
+}

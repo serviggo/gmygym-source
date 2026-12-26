@@ -1,0 +1,185 @@
+{
+ "id": "0338",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_elbow_press_0338",
+ "name": "Dumbbell lying elbow press",
+ "aliases": [
+  "Dumbbell skull crusher",
+  "Lying dumbbell triceps extension",
+  "Dumbbell skullcrusher"
+ ],
+ "summary": "A lying triceps exercise where you bend and straighten the elbows while holding a dumbbell in each hand, training the back of the upper arm.",
+ "description": "You lie on a bench and hold a dumbbell in each hand above your chest, then lower the weights by bending the elbows while the upper arms stay still. You straighten the elbows to return to the start. It isolates the triceps and suits lifters who want to build elbow extension strength and arm size, with the chest and shoulders assisting.",
+ "instructions": [
+  "Lie flat on a bench with a dumbbell in each hand, palms facing each other.",
+  "Press the dumbbells up so your arms are straight above your chest.",
+  "Keep your upper arms still and bend your elbows to lower the dumbbells towards the sides of your head.",
+  "Pause briefly when the dumbbells are near your shoulders or forehead level.",
+  "Straighten your elbows to press the dumbbells back up to the starting position.",
+  "Repeat for the set, then return the dumbbells to the floor one at a time."
+ ],
+ "cues": [
+  "Keep your upper arms fixed in place",
+  "Move only at the elbows",
+  "Lower under control",
+  "Squeeze the triceps at the top"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift back over the head",
+  "Swinging the weights or using momentum",
+  "Lowering too far and stressing the elbows",
+  "Moving the upper arms instead of the forearms"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The chest muscles",
+   "The front of the shoulders"
+  ],
+  "stabilizers": [
+   "The muscles around the shoulder joint",
+   "The forearms"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Heavier dumbbells and slower lowering raise the cost. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.438,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.327,
+   "per_minute": 5.46
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain or recent elbow injury or surgery",
+   "Shoulder impingement or rotator cuff problems",
+   "Wrist pain, since the grip loads the wrists",
+   "Anyone who cannot lower the weight under control; ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Keep the upper arms still and pointed toward the ceiling; do not let the elbows flare out wide.",
+   "Lower the dumbbells slowly toward the forehead or just behind the head, and stop short if the elbows feel strain.",
+   "Start with a light weight to learn the path; a dropped dumbbell can hit your face or head.",
+   "Hold the dumbbells firmly with both hands at the start and finish, and bring them up and down together.",
+   "Use a stable bench and keep your feet flat on the floor."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells across the same rep range",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Lower the bench to a decline to increase load",
+  "Perform one arm at a time"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform the movement with the upper arms supported on a lower incline",
+  "Use a cable triceps pushdown with a rope attachment"
+ ],
+ "alternatives": [
+  "Dumbbell overhead triceps extension",
+  "Ez bar lying triceps extension",
+  "Cable triceps pushdown",
+  "Close grip bench press",
+  "Bench dip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "dumbbell",
+  "bench",
+  "isolation",
+  "strength",
+  "elbow extension"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,196 @@
+{
+ "id": "0167",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_high_row_kneeling_0167",
+ "name": "Cable high row (kneeling)",
+ "aliases": [
+  "Kneeling high cable row",
+  "Kneeling cable high row",
+  "Kneeling high pulley row"
+ ],
+ "summary": "A kneeling cable pull that draws a straight bar from high in front of you toward your upper abdomen, training the upper back and lats.",
+ "description": "This is a seated-style row performed on your knees with the cable set at chest height, so the pull travels across and back. It builds the upper back, lats and rear shoulders and suits anyone learning to row with control, or who wants a row that keeps the lower body out of the work. Keep the weight moderate so the back, not the arms, does the pulling.",
+ "instructions": [
+  "Set the cable to chest height and attach a straight bar.",
+  "Kneel facing the machine and grip the bar overhand, hands about shoulder-width apart.",
+  "Sit back on your heels with your back straight and your core braced.",
+  "Pull the bar toward your upper abdomen while squeezing your shoulder blades together.",
+  "Pause briefly at the end of the pull.",
+  "Slowly return the bar until your arms are straight and your shoulder blades have relaxed forward."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep your chest tall and your back still",
+  "Squeeze the shoulder blades together at the finish",
+  "Let the shoulder blades protract fully on the way back"
+ ],
+ "common_mistakes": [
+  "Rocking the torso back and forth to move the weight",
+  "Shrugging the shoulders up toward the ears",
+  "Pulling the bar too low, into the lap, instead of toward the upper abdomen",
+  "Letting the lower back round at the start of each rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "kneeling"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "mid_traps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back that pull the arms down and back",
+   "the muscles between the shoulder blades",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the front of the upper arms",
+   "the middle of the upper back",
+   "the muscle that bends the elbow"
+  ],
+  "stabilizers": [
+   "the abdominal wall",
+   "the muscles along the spine",
+   "the muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "straight bar attachment for the cable"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "wall"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance training (weight lifting, free weight, nautilus or universal-type), moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Load, slow lowering and the pause at the top raise the energy cost. Kneeling is light on the body, so effort depends mostly on the weight used.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.195,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.386,
+   "per_minute": 5.26
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury: ask a physiotherapist before loading overhead-to-chest pulling",
+   "Recent shoulder or elbow surgery",
+   "Painful knees, since kneeling on a hard floor loads them; use a mat"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the chest up and the lower back neutral; do not lean back to move the weight.",
+   "Pull with the shoulder blades, not by shrugging the shoulders up towards the ears.",
+   "Release the bar under control; do not let the weight snap the arms straight.",
+   "Use a weight that lets you finish every rep with clean form."
+  ]
+ },
+ "progressions": [
+  "Standing single-arm cable row with a rotation through the torso",
+  "Heavier load with the same rep range",
+  "Longer lowering phase and a longer pause at the top"
+ ],
+ "regressions": [
+  "Seated cable row with the feet braced",
+  "Lighter load with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "Lat pulldown",
+  "Single-arm dumbbell row",
+  "Chest-supported row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "upper back",
+  "rear delts",
+  "cable",
+  "kneeling",
+  "row",
+  "pulling",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

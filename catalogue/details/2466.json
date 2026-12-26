@@ -1,0 +1,181 @@
+{
+ "id": "2466",
+ "schema": "afitapp.movement/1",
+ "slug": "bridge_mountain_climber_cross_body_2466",
+ "name": "Bridge - mountain climber (cross body)",
+ "aliases": [
+  "Cross-body mountain climber",
+  "Cross-body mountain climbers"
+ ],
+ "summary": "A plank-position mountain climber where each knee is driven across the body toward the opposite elbow, training the abs, obliques and hip flexors with a cardio effect.",
+ "description": "Start in a high plank and alternate driving each knee toward the opposite elbow, so the rotation is added to the usual mountain climber knee drive. It builds core stability and rotational control while raising your heart rate. It suits anyone who can hold a stable plank and wants a dynamic core exercise with no equipment.",
+ "instructions": [
+  "Get into a high plank with your hands directly under your shoulders and your body in a straight line from head to heels.",
+  "Brace your core and keep your hips level.",
+  "Lift your right foot and drive your right knee toward your left elbow.",
+  "Return the right foot to the start position.",
+  "Lift your left foot and drive your left knee toward your right elbow.",
+  "Keep alternating sides at a controlled pace and breathe steadily throughout.",
+  "Stop when you have completed the target number of repetitions."
+ ],
+ "cues": [
+  "Keep your shoulders stacked over your hands.",
+  "Rotate through the torso, not just the knee.",
+  "Keep the hips level and the body in one line.",
+  "Move with control rather than speed."
+ ],
+ "common_mistakes": [
+  "Letting the hips rise too high or sag toward the floor.",
+  "Rushing the reps and losing the plank position.",
+  "Holding the breath through the set.",
+  "Bringing the knee only forward instead of across the body."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_rotation",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "obliques",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "shoulders",
+   "triceps",
+   "glutes"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Abdominal muscles",
+   "Side abdominal muscles"
+  ],
+  "secondary": [
+   "Hip front muscles",
+   "Shoulders",
+   "Back of the upper arms",
+   "Buttocks"
+  ],
+  "stabilizers": [
+   "Deep core muscles",
+   "Lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 1.5,
+  "basis": "per_minute",
+  "notes": "Continuous cardio at a steady pace. Easy pace is closer to 3.8 MET, a fast pace with full knee drive is near 8 MET. Calories rise with speed and with body weight.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.245
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 20,
+  "reps_high": 30,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Wrist or shoulder injury",
+   "Lower back pain or recent back injury",
+   "Uncontrolled high blood pressure",
+   "Heart conditions without medical clearance"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips level, avoiding both raised hips and sagging lower back.",
+   "Keep hands directly under shoulders and keep the wrists stacked under the hands.",
+   "Move at a controlled pace rather than rushing, to protect the lower back and keep form.",
+   "Stop if you feel sharp wrist, shoulder or back pain."
+  ]
+ },
+ "progressions": [
+  "Slider mountain climber, with feet on sliders for a sliding knee drive",
+  "Mountain climber with feet elevated on a bench",
+  "Faster tempo with a longer set"
+ ],
+ "regressions": [
+  "Incline mountain climber with hands on a bench",
+  "Slow mountain climber, stepping the knee in rather than driving it",
+  "Plank shoulder taps"
+ ],
+ "alternatives": [
+  "Plank shoulder tap",
+  "Dead bug",
+  "Bicycle crunch",
+  "Russian twist"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "cardio",
+  "bodyweight",
+  "plank",
+  "calisthenics",
+  "cross body"
+ ],
+ "source": "exercise-library"
+}

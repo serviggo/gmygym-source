@@ -1,0 +1,177 @@
+{
+ "id": "3699",
+ "schema": "afitapp.movement/1",
+ "slug": "shoulder_tap_3699",
+ "name": "Shoulder tap",
+ "aliases": [
+  "Plank shoulder tap",
+  "Alternating shoulder tap"
+ ],
+ "summary": "A high plank exercise where you alternate tapping each shoulder with the opposite hand to train the abs and shoulder stability.",
+ "description": "The shoulder tap is a body-weight plank variation done from a high plank position. Each rep moves one hand off the floor to touch the opposite shoulder while the hips and torso stay still, so the anti-rotation demand of the core is high. It suits people who already hold a solid plank and want to build core control and shoulder stability without equipment.",
+ "instructions": [
+  "Set up in a high plank with hands directly under the shoulders, feet hip-width apart and the body in a straight line.",
+  "Brace the core and squeeze the glutes to keep the hips level.",
+  "Lift the right hand off the floor and tap the left shoulder.",
+  "Return the right hand to the floor under the shoulder.",
+  "Lift the left hand and tap the right shoulder.",
+  "Return the left hand to the floor and continue alternating for the set."
+ ],
+ "cues": [
+  "Keep hips still, like a tray of water on your back",
+  "Widen feet slightly for more stability",
+  "Tap, do not swing the hand across"
+ ],
+ "common_mistakes": [
+  "Hips rocking side to side as the hand lifts",
+  "Shoulders sagging or hips rising high",
+  "Rushing reps without bracing the core"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "anti_rotation",
+  "planes": [
+   "transverse",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis",
+   "obliques"
+  ],
+  "secondary": [
+   "delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "serratus",
+   "transversus_abdominis",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "abs",
+   "the front stomach muscles",
+   "the side stomach muscles"
+  ],
+  "secondary": [
+   "shoulder muscles",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "muscles along the ribs at the side of the chest",
+   "deep core muscles",
+   "buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, light or moderate intensity",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Each tap counts as one rep. Energy cost rises with faster tapping and a wider stance, and falls with slower, controlled taps and more rest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.294
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Wrist pain or wrist injury",
+   "Shoulder injury or recent shoulder surgery",
+   "Late pregnancy or abdominal discomfort in a plank position",
+   "Anyone who cannot hold a high plank with straight arms"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips still; do not rock or twist the pelvis to reach the opposite shoulder.",
+   "Tap slowly and keep the shoulders square to the floor.",
+   "Stop if the lower back sags or the wrists hurt.",
+   "Widen the feet for more stability."
+  ]
+ },
+ "progressions": [
+  "Slow the tempo to two seconds per tap with a one second pause on the shoulder.",
+  "Walk the feet wider apart to increase stability demand.",
+  "Raise the feet on a bench to make the plank more demanding.",
+  "Increase the number of reps per set or add a third set."
+ ],
+ "regressions": [
+  "Perform the taps from a knee plank.",
+  "Place the hands on a raised surface such as a bench to reduce load through the shoulders.",
+  "Perform a shorter set and rest longer between sets."
+ ],
+ "alternatives": [
+  "plank",
+  "dead bug",
+  "bird dog",
+  "push up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "abs",
+  "plank",
+  "anti rotation",
+  "shoulder stability",
+  "bodyweight",
+  "calisthenics",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

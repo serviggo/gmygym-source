@@ -1,0 +1,175 @@
+{
+ "id": "1411",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_palms_down_wrist_curl_over_a_bench_1411",
+ "name": "Barbell palms down wrist curl over a bench",
+ "aliases": [
+  "Palms down wrist curl",
+  "Reverse wrist curl",
+  "Barbell reverse wrist curl"
+ ],
+ "summary": "A seated forearm exercise where you raise a barbell by extending the wrists with palms facing down, training the back of the forearms.",
+ "description": "Sit on a bench with your forearms resting on your thighs or the bench, palms facing down, and hold a barbell with an overhand grip. Lower the bar by bending your wrists, then lift it by straightening them, using only the wrists. It builds wrist and forearm strength, which supports grip and gripping tasks, and suits lifters who want to train the back of the forearms in isolation.",
+ "instructions": [
+  "Sit on the bench with your feet flat on the floor and your forearms resting on your thighs or the bench, wrists just past the edge, palms facing down.",
+  "Hold the barbell with an overhand grip, hands about shoulder-width apart, with the bar resting across your fingertips.",
+  "Let the bar roll down into your fingers by bending your wrists, keeping your forearms still.",
+  "Pause briefly at the bottom of the movement.",
+  "Raise the bar by straightening your wrists as far as you can, keeping the forearms in place.",
+  "Repeat for the set, then rest the bar on the floor between sets."
+ ],
+ "cues": [
+  "Keep the forearms pinned to the thighs",
+  "Move only the wrists",
+  "Control the bar on the way down"
+ ],
+ "common_mistakes": [
+  "Lifting the forearms off the thighs to swing the bar",
+  "Using momentum or jerking the weight",
+  "Letting the bar drop too fast on the way down",
+  "Gripping the bar too tightly with the thumbs"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_extensors"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the back of the forearm that straighten the wrist"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "The muscles on the front of the forearm that hold the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Load is light, so the energy cost is mostly set by reps and rest. Heavier bars or fewer rest breaks raise the MET toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.031,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.272,
+   "per_minute": 3.89
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist pain or recent wrist injury",
+   "Carpal tunnel syndrome or tendinitis in the wrist or forearm",
+   "Anyone with elbow pain should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light barbell first, since the wrists take the load and tolerate little weight.",
+   "Move only the wrists and keep the forearms fully supported on the thighs or bench.",
+   "Do not swing or bounce the bar; use a slow, controlled pace in both directions.",
+   "Stop if you feel sharp pain in the wrist or elbow rather than a steady burn in the forearm."
+  ]
+ },
+ "progressions": [
+  "Add small weight increments to the barbell over several weeks",
+  "Slow the lowering phase and add a longer pause at the bottom",
+  "Switch to a single-arm dumbbell palms-down wrist curl with the same control"
+ ],
+ "regressions": [
+  "Use a lighter barbell or an empty bar",
+  "Do the movement with one dumbbell at a time",
+  "Do the movement without weight for the first sessions to learn the range"
+ ],
+ "alternatives": [
+  "Dumbbell palms-down wrist curl",
+  "Reverse wrist curl with a dumbbell",
+  "Wrist roller",
+  "Hand grip training with a grip trainer"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "wrist extension",
+  "forearm extensors",
+  "grip",
+  "barbell",
+  "bench",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

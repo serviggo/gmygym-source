@@ -1,0 +1,174 @@
+{
+ "id": "1466",
+ "schema": "afitapp.movement/1",
+ "slug": "twist_hip_lift_1466",
+ "name": "Twist hip lift",
+ "aliases": [
+  "Lying hip lift with twist",
+  "Supine hip lift twist",
+  "Hip thrust twist"
+ ],
+ "summary": "A lying hip lift where the hips rotate side to side, training the glutes and obliques.",
+ "description": "You lie on your back, lift your hips into a straight line from knees to shoulders, and rotate your lower body from side to side while keeping the hips raised. It builds glute strength and trains the obliques to control rotation through the hips and trunk. It suits beginners and anyone building hip and core control, and it needs only floor space.",
+ "instructions": [
+  "Lie on your back with your knees bent, feet flat on the floor, and hands by your sides.",
+  "Squeeze your glutes and lift your hips until your body forms a straight line from knees to shoulders.",
+  "Keep your hips lifted and rotate your lower body to one side, lowering your knees towards the floor.",
+  "Return your knees to the centre while keeping your hips lifted.",
+  "Rotate your lower body to the other side, lowering your knees towards the floor.",
+  "Continue alternating sides for the set, then lower your hips to the floor."
+ ],
+ "cues": [
+  "Drive through your heels to lift.",
+  "Keep your shoulders pinned to the floor.",
+  "Rotate from the hips, not the lower back.",
+  "Pause briefly at the top of each lift."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag at the top of the lift.",
+  "Twisting from the lower back instead of the hips.",
+  "Lifting so high that the lower back arches.",
+  "Rushing the twists and losing control."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "obliques",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "rectus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The big muscles of the buttocks that straighten the hip"
+  ],
+  "secondary": [
+   "The side muscles of the waist that rotate the trunk",
+   "The muscles at the back of the thigh that help extend the hip"
+  ],
+  "stabilizers": [
+   "The deep belly muscle that keeps the trunk firm",
+   "The front belly muscles that hold the pelvis steady",
+   "The muscles along the spine that keep the back straight"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Counted per twist, alternating sides. Slower tempo or a pause at the top raises the cost slightly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent or current lower back injury, unless cleared by a professional",
+   "Recent hip or groin injury",
+   "Late pregnancy or discomfort lying flat on the back, where a side-lying or standing alternative is better"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ribs down and avoid arching the lower back at the top of the lift.",
+   "Twist slowly from the hips and keep the shoulders on the floor.",
+   "Keep the feet flat and the knees in line with the hips; stop if the knees cave in.",
+   "Do not force the twist; a small range is fine."
+  ]
+ },
+ "progressions": [
+  "Single-leg hip lift with twist",
+  "Weighted hip lift with a dumbbell or weight plate resting on the hips",
+  "Banded hip lift with twist, using a resistance band above the knees"
+ ],
+ "regressions": [
+  "Glute bridge without the twist",
+  "Glute bridge with a short hold at the top"
+ ],
+ "alternatives": [
+  "Glute bridge",
+  "Hip thrust",
+  "Single-leg glute bridge"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "obliques",
+  "hamstrings",
+  "hip lift",
+  "twist",
+  "core",
+  "bodyweight",
+  "floor exercise",
+  "beginner friendly"
+ ],
+ "source": "exercise-library"
+}

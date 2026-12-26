@@ -1,0 +1,201 @@
+{
+ "id": "1732",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_forward_lunge_triceps_extension_1732",
+ "name": "Dumbbell forward lunge triceps extension",
+ "aliases": [
+  "Forward lunge overhead triceps extension",
+  "Lunge with overhead dumbbell extension",
+  "Lunge triceps extension"
+ ],
+ "summary": "A forward lunge combined with an overhead dumbbell triceps extension, training the triceps and legs together.",
+ "description": "You step forward into a lunge while holding two dumbbells overhead, then bend and straighten the elbows to lower and raise the weights behind the head. It builds triceps strength and leg strength at the same time, and suits lifters who already have a steady lunge and good shoulder mobility. Keep the weights light at first because holding them overhead while balancing adds a lot of demand.",
+ "instructions": [
+  "Stand tall with your feet hip-width apart and hold one dumbbell in each hand.",
+  "Press both dumbbells overhead with your arms straight and your elbows close to your ears.",
+  "Step forward with your right foot and lower into a lunge, keeping your torso upright.",
+  "Bend your elbows to lower the dumbbells behind your head, keeping your upper arms still.",
+  "Straighten your arms to bring the dumbbells back overhead.",
+  "Push through your right foot to return to standing, then repeat on the left leg."
+ ],
+ "cues": [
+  "Keep your upper arms still and move only the forearms",
+  "Stack the dumbbells over your shoulders",
+  "Keep your front knee tracking over your toes",
+  "Brace your core to stay upright"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide instead of staying close to the ears",
+  "Arching the lower back to keep the torso balanced",
+  "Stepping too short or too long so the front knee caves in",
+  "Lowering the weights too far and straining the shoulders"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps",
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "shoulders",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm",
+   "the front of the thigh",
+   "the buttock muscle"
+  ],
+  "secondary": [
+   "the shoulders",
+   "the back of the thigh"
+  ],
+  "stabilizers": [
+   "the deep trunk muscles",
+   "the belly muscles",
+   "the side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "legs",
+  "glutes",
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "medium",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance (weight) training, free weight, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and with the number of lunges. Each side is counted as its own set of reps. Slow lowering increases the cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.776,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.446,
+   "per_minute": 7.44
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Knee or hip pain or recent injury to either",
+   "Shoulder impingement or limited overhead mobility",
+   "Elbow pain, especially at the triceps tendon",
+   "Poor balance or dizziness when standing on one leg",
+   "Anyone with low back pain who cannot keep a neutral spine under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight until the overhead position feels stable and controlled.",
+   "Keep the front knee tracking over the middle of the foot and the front shin fairly upright.",
+   "Keep the ribs down and do not arch the lower back when the arms go overhead.",
+   "Lower the dumbbells only as far as shoulder mobility allows, for example to the sides of the head, rather than forcing them behind the head.",
+   "Keep the elbows pointing up and close to the head throughout, and do not let them flare out.",
+   "Do not lock the elbows hard at the top; straighten them with control."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight in small steps while keeping clean form",
+  "Walking dumbbell lunge with the overhead extension on each step",
+  "Deficit lunge, standing on a low step to increase knee and hip range",
+  "Add a pause of 2 seconds at the bottom of each lunge",
+  "Slow the lowering phase to 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Bodyweight forward lunge with the arms overhead and no dumbbells",
+  "Stationary split squat holding a light dumbbell in one hand for balance",
+  "Lunge holding a wall or a sturdy chair for balance",
+  "Seated dumbbell overhead triceps extension without the lunge",
+  "Shorter step and smaller range of motion at the lunge"
+ ],
+ "alternatives": [
+  "Seated dumbbell overhead triceps extension",
+  "Lying dumbbell triceps extension",
+  "Bulgarian split squat with dumbbells",
+  "Dumbbell reverse lunge with overhead triceps extension",
+  "Cable overhead triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lunge",
+  "triceps",
+  "legs",
+  "dumbbell",
+  "unilateral",
+  "overhead",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

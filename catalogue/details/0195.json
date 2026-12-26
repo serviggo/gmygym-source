@@ -1,0 +1,184 @@
+{
+ "id": "0195",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_preacher_curl_0195",
+ "name": "Cable preacher curl",
+ "aliases": [
+  "Preacher cable curl",
+  "Cable preacher biceps curl"
+ ],
+ "summary": "A seated cable curl with the upper arms supported on a preacher pad, which isolates the biceps.",
+ "description": "The cable preacher curl is a biceps isolation exercise done seated at a preacher bench with the upper arms resting on the pad. The pad stops the upper arms from swinging, so the biceps do most of the work through the full range. It suits anyone who wants controlled arm training with steady tension, from beginners to advanced lifters.",
+ "instructions": [
+  "Set the cable pulley low and attach a straight bar or rope to the cable.",
+  "Sit at the preacher bench and rest your upper arms on the pad with your chest close to it.",
+  "Grip the attachment with an underhand grip, arms extended and elbows near the bottom of the pad.",
+  "Curl the attachment up toward your shoulders while keeping your upper arms on the pad.",
+  "Squeeze your biceps at the top, then pause briefly.",
+  "Lower the attachment slowly back to full arm extension, then repeat for the set."
+ ],
+ "cues": [
+  "Keep your upper arms planted on the pad",
+  "Curl up with control and squeeze at the top",
+  "Lower slowly, feeling the stretch at the bottom",
+  "Keep your wrists straight and your elbows in"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the pad to swing the weight up",
+  "Using too much weight and rocking the torso back",
+  "Letting the weight drop quickly on the way down",
+  "Cutting the range short instead of fully extending the arms at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The biceps, the front of the upper arm, which bend the elbow"
+  ],
+  "secondary": [
+   "The brachialis, a muscle under the biceps that also bends the elbow",
+   "The brachioradialis, a muscle in the forearm that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "The forearm flexors, the muscles on the inside of the forearm that keep the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": [
+   "straight bar or rope attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell, universal or Nautilus-type machine)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with cable load and slower lowering. The supported upper arms keep the effort small, so calories per set stay modest. Rest between sets changes totals more than the load does.",
+  "met_base": 2.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.46,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.342,
+   "per_minute": 6.03
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a current or recent biceps tendon injury, including the distal or proximal tendon",
+   "Anyone with elbow pain, tendinopathy or a recent elbow injury, who should ask a physiotherapist or doctor first",
+   "Anyone with shoulder problems who finds the arm position uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a weight you can control on the way down. Do not swing or jerk the cable up.",
+   "Do not lock out the elbows hard at the bottom of each rep. Stop the lowering short of a full straight-arm position.",
+   "Set the pad height so the pad rests on the upper arms and does not press into the armpit or the inside of the elbow.",
+   "Keep the upper arms on the pad throughout. Lifting them off turns the set into a standing curl and removes the point of the exercise.",
+   "Stop if you feel sharp pain at the front of the elbow or along the biceps tendon."
+  ]
+ },
+ "progressions": [
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of each rep",
+  "Use a heavier cable setting while keeping strict form",
+  "Perform single-arm reps to remove side-to-side imbalance"
+ ],
+ "regressions": [
+  "Lower the cable weight and focus on a full, slow range of motion",
+  "Use a light resistance band in place of the cable",
+  "Perform seated dumbbell curls with the upper arms supported on the thighs"
+ ],
+ "alternatives": [
+  "Dumbbell preacher curl",
+  "Ez bar preacher curl",
+  "Incline dumbbell curl",
+  "Standing cable curl",
+  "Hammer curl with dumbbells"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "isolation",
+  "cable",
+  "preacher",
+  "strength",
+  "upper arms",
+  "hypertrophy"
+ ],
+ "source": "exercise-library"
+}

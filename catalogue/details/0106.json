@@ -1,0 +1,181 @@
+{
+ "id": "0106",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_close_grip_curl_0106",
+ "name": "Barbell standing close grip curl",
+ "aliases": [
+  "Narrow grip barbell curl",
+  "Close grip barbell curl",
+  "Standing close grip barbell curl"
+ ],
+ "summary": "A standing barbell curl with a narrow underhand grip that bends the elbow to work the biceps.",
+ "description": "You stand and curl a barbell up toward your shoulders with your hands close together, keeping your upper arms still. The narrow grip shifts more of the work onto the inner biceps and the muscles that bend the elbow. It suits anyone who wants to build arm size and strength with a simple, free-weight elbow exercise.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold a barbell with an underhand grip, hands close together.",
+  "Keep your elbows close to your sides and your upper arms still.",
+  "Curl the bar up by bending your elbows until it reaches about shoulder height and your biceps are fully contracted.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Lower the bar slowly back to the starting position with your arms straight.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Pin your elbows to your sides",
+  "Squeeze at the top",
+  "Lower slowly for two to three seconds",
+  "Keep your wrists straight"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the bar",
+  "Letting the elbows drift forward or out from the body",
+  "Stopping short of full contraction",
+  "Dropping the bar on the way down instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "Brachialis, a muscle under the biceps that bends the elbow",
+   "Brachioradialis, a muscle in the forearm that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "Forearm muscles that grip the bar and keep the wrists steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load the barbell to a weight that allows strict form for the target reps. Heavier loads and slower lowering raise the energy cost. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.523,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.463,
+   "per_minute": 8.18
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendon repair without medical clearance",
+   "Elbow or wrist pain during curling",
+   "Anyone with a history of distal biceps tendon problems should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the elbows pinned at your sides and do not swing your torso to lift heavier loads.",
+   "Use a weight you can lower under control, since the lowering phase is where tendons take the most strain.",
+   "Keep the wrists straight and stacked over the bar. Stop if the wrists or elbows ache.",
+   "Stand with knees soft and a neutral back so the lift does not strain the lower back."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell load while keeping strict form",
+  "Slow lowering phase of 3 to 4 seconds",
+  "Drop sets on the final set",
+  "Single-arm close grip curl with a dumbbell to add balance demand"
+ ],
+ "regressions": [
+  "EZ bar close grip curl, which is easier on the wrists",
+  "Dumbbell hammer curl with lighter weight",
+  "Cable curl with a light load for steady tension"
+ ],
+ "alternatives": [
+  "dumbbell hammer curl",
+  "ez bar curl",
+  "cable curl",
+  "preacher curl",
+  "dumbbell incline curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "curl",
+  "barbell",
+  "strength",
+  "upper arms",
+  "close grip",
+  "forearms"
+ ],
+ "source": "exercise-library"
+}

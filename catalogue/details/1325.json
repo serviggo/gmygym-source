@@ -1,0 +1,191 @@
+{
+ "id": "1325",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_wide_grip_rear_pulldown_behind_neck_1325",
+ "name": "Cable wide grip rear pulldown behind neck",
+ "aliases": [
+  "Behind the neck lat pulldown",
+  "Wide grip behind neck pulldown",
+  "Rear cable pulldown"
+ ],
+ "summary": "A seated cable pull where a wide grip bar is drawn down behind the head to train the lats and upper back.",
+ "description": "You sit at a cable pulldown station, hold a wide overhand grip bar above your head, and pull it down behind your neck while keeping your torso steady. It builds width in the lats and works the upper back. It suits people with good shoulder mobility and control, and many coaches prefer the front pulldown because the behind neck path loads the shoulders more.",
+ "instructions": [
+  "Set the cable pulldown bar so it sits just above your head when you sit down, and set a light load.",
+  "Sit on the seat, lock your thighs under the pads, and grip the bar wider than shoulder width with palms facing forward.",
+  "Sit tall with your chest up and lean back only slightly.",
+  "Pull the bar down behind your head toward the upper back, driving the elbows down and squeezing the shoulder blades together.",
+  "Pause briefly when the bar reaches the lowest comfortable point, without forcing the shoulders past their range.",
+  "Slowly let the bar return up until the arms are straight and the lats are fully stretched."
+ ],
+ "cues": [
+  "Pull the elbows down and back toward the hips",
+  "Keep the chest up and the torso still",
+  "Lead with the upper back, not the hands",
+  "Stop the bar where the shoulders stay comfortable"
+ ],
+ "common_mistakes": [
+  "Yanking the bar down with momentum and swinging the torso",
+  "Pulling the bar too low behind the neck, which strains the shoulders",
+  "Shrugging the shoulders up toward the ears at the top",
+  "Leaning far back and turning the movement into a row"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back that pull the arms down and in"
+  ],
+  "secondary": [
+   "the front upper arm muscle",
+   "the muscles between the shoulder blades",
+   "the back of the shoulder"
+  ],
+  "stabilizers": [
+   "the deep abdominal and trunk muscles",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "pulldown bar and seat on the cable station"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells) or universal gym",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cable stack load, pace and pause at the bottom change the cost. Heavier loads and slower tempos raise it toward the high MET.",
+  "met_base": 3,
+  "load": {
+   "equipment": "lat_pulldown",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.384,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.361,
+   "per_minute": 6.02
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "neck"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or neck surgery or injury",
+   "Limited shoulder external rotation or overhead mobility",
+   "Neck or cervical spine problems",
+   "Anyone who cannot keep the chest up and back straight with the bar behind the neck"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Behind-neck pulldowns put the shoulders in a loaded, externally rotated position that many people cannot control safely. Consider the front pulldown instead.",
+   "Use a light load and a controlled pace. Do not jerk the bar down or let it swing.",
+   "Do not lean back far. Keep the torso steady and pull with the back, not the neck.",
+   "Stop if you feel pinching, sharp pain or numbness in the shoulder, elbow or neck."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Add a longer pause at the bottom of each rep",
+  "Move to single-arm pulldowns for more lat control"
+ ],
+ "regressions": [
+  "Wide grip front lat pulldown to the upper chest",
+  "Straight arm lat pulldown",
+  "Band assisted pull up"
+ ],
+ "alternatives": [
+  "Wide grip front lat pulldown",
+  "Wide grip pull up",
+  "Straight arm lat pulldown",
+  "Seated cable row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "cable",
+  "pulldown",
+  "behind neck",
+  "upper back",
+  "advanced",
+  "shoulder mobility"
+ ],
+ "source": "exercise-library"
+}

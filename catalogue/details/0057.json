@@ -1,0 +1,185 @@
+{
+ "id": "0057",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_lying_extension_0057",
+ "name": "Barbell lying extension",
+ "aliases": [
+  "Skull crusher",
+  "Lying triceps extension",
+  "EZ bar skull crusher",
+  "Lying barbell triceps extension"
+ ],
+ "summary": "A lying elbow-extension press done with a barbell that isolates the triceps.",
+ "description": "You lie on a bench and lower a barbell toward your forehead by bending only at the elbows, then extend back to the start. It is a direct builder for the triceps and suits lifters who want to add arm size and lockout strength. Keep the load moderate at first so the elbows stay comfortable.",
+ "instructions": [
+  "Lie flat on a bench with your feet planted on the floor and your head at the edge of the bench.",
+  "Hold the barbell with an overhand grip, hands about shoulder-width apart, and press it straight up over your chest with arms extended.",
+  "Keep your upper arms still and pointing toward the ceiling while you bend your elbows to lower the bar toward your forehead.",
+  "Pause briefly when the bar is just above your forehead.",
+  "Extend your elbows to press the bar back up to the starting position.",
+  "Repeat for the set, then rack the bar safely."
+ ],
+ "cues": [
+  "Upper arms stay still",
+  "Elbows point up, not out",
+  "Lower slowly, press firmly"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide",
+  "Moving the upper arms back and forth so the shoulders do the work",
+  "Lowering the bar onto the face or head",
+  "Using too much weight and losing control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "Shoulders"
+  ],
+  "stabilizers": [
+   "Forearms"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and slower lowering. Light loads with a controlled tempo sit near the low end; heavy sets with short rest sit near the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.402,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.453,
+   "per_minute": 7.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow pain or tendinopathy, unless cleared by a professional",
+   "Previous elbow or shoulder surgery",
+   "Shoulder impingement or rotator cuff injury",
+   "Anyone who cannot safely lift a loaded bar over the face without a spotter",
+   "Anyone with uncontrolled high blood pressure should check with a doctor first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use safety pins or a spotter, since a dropped bar can hit the face or head.",
+   "Lower the bar to the forehead or just above the hairline, not onto the nose or throat.",
+   "Keep the upper arms still and bend only at the elbows. Let the elbows point up, not flare out wide.",
+   "Start light to learn the path. Do not bounce the bar off the chest or force the last reps.",
+   "Keep wrists straight and stacked over the bar so the load stays on the forearm and palm.",
+   "Stop if you feel sharp elbow pain or pinching in the front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping the same form",
+  "Add a 2-second pause at the bottom before extending",
+  "Decline bench version to change the angle of the load",
+  "Close grip bench press as a heavier compound variation"
+ ],
+ "regressions": [
+  "Lying triceps extension with an EZ bar, which is easier on the wrists",
+  "Dumbbell lying triceps extension",
+  "Cable triceps pushdown while standing"
+ ],
+ "alternatives": [
+  "Dumbbell lying triceps extension",
+  "Cable overhead triceps extension",
+  "Triceps pushdown",
+  "Close grip bench press",
+  "Dips on dip bars"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "elbow extension",
+  "skull crusher",
+  "barbell",
+  "bench",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

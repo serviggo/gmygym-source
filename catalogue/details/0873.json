@@ -1,0 +1,184 @@
+{
+ "id": "0873",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_reverse_crunch_0873",
+ "name": "Cable reverse crunch",
+ "aliases": [
+  "Cable reverse crunch on a low pulley",
+  "Low cable reverse crunch"
+ ],
+ "summary": "A lying core exercise where you curl the hips up toward the chest against a low cable, mainly training the lower abs.",
+ "description": "You lie on your back and hold a low cable overhead while bending your knees and bringing your thighs toward your chest. From there you curl your pelvis off the mat toward your ribs, which works the lower abs against the cable's resistance. It suits people who want to build abdominal strength with progressive load and control, and beginners should start with light weight and a short range.",
+ "instructions": [
+  "Attach a single handle to a low pulley and lie face up on a mat with your head near the cable.",
+  "Hold the handle with both hands and extend your arms straight up toward the ceiling, keeping the cable taut.",
+  "Bend your knees and lift your legs until your thighs are close to vertical over your hips.",
+  "Keep your upper body stable on the mat and curl your pelvis up toward your chest, lifting your hips off the floor.",
+  "Pause briefly at the top, then lower your hips slowly back to the starting position.",
+  "Repeat for the set, then return the weight to the stack before standing up."
+ ],
+ "cues": [
+  "Lead the movement with your pelvis, not your arms.",
+  "Keep your ribs down and avoid arching your lower back at the bottom.",
+  "Exhale as you curl up and lower with control.",
+  "Let the cable pull your arms back only slightly; do not swing."
+ ],
+ "common_mistakes": [
+  "Using momentum or jerking the hips up instead of controlling the curl.",
+  "Pulling with the arms so the upper body does the work.",
+  "Letting the lower back arch hard off the mat at the start of each rep.",
+  "Using too much weight, which shortens the range and strains the hip flexors."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "abs"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front stomach muscles (the six-pack muscle), mainly the lower part"
+  ],
+  "secondary": [
+   "Hip flexor muscles at the front of the hip that lift the thigh"
+  ],
+  "stabilizers": [
+   "Deep belly wrap muscle",
+   "Side belly muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Body weight alone gives a low cost. Cable load adds effort, so heavier settings and slower tempo raise the cost per rep. Count reps with the pelvis curling up, not the leg swing.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.093,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.248,
+   "per_minute": 4.26
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "neck"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems, unless cleared by a professional",
+   "Recent hip flexor or abdominal injury",
+   "Neck problems, since pulling on the cable can strain the neck",
+   "Pregnancy or recent abdominal surgery, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the cable light enough to hold the arms still and the upper body on the mat.",
+   "Curl the pelvis up with control. Do not swing the legs or jerk the hips.",
+   "Stop if the lower back arches or pinches; reduce the range of motion.",
+   "Keep the neck relaxed and the shoulders down on the mat."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load gradually while keeping form.",
+  "Slow the lowering phase and add a longer pause at the top.",
+  "Move to a decline bench or hold a weight between the feet for a harder version.",
+  "Add a longer hold at the top of each rep."
+ ],
+ "regressions": [
+  "Do the reverse crunch with no cable, arms resting by the sides.",
+  "Reduce the range so only the hips lift a few centimetres off the mat.",
+  "Bend the knees more to shorten the lever."
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Lying leg raise",
+  "Cable crunch",
+  "Ab wheel rollout",
+  "Lying reverse crunch with no equipment"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "reverse crunch",
+  "cable",
+  "core",
+  "hip flexors",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

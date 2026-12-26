@@ -1,0 +1,187 @@
+{
+ "id": "0209",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_reverse_preacher_curl_0209",
+ "name": "Cable reverse preacher curl",
+ "aliases": [
+  "Reverse cable preacher curl",
+  "Cable overhand preacher curl",
+  "Cable reverse curl on preacher bench"
+ ],
+ "summary": "A seated elbow curl with an overhand grip on a cable, done with the upper arms supported on a preacher pad, that trains the forearm-side elbow flexors and the forearms.",
+ "description": "The cable reverse preacher curl is an isolation exercise where you rest your upper arms on a preacher pad and curl a cable handle toward your shoulders with palms facing down. The overhand grip shifts the work away from the biceps and onto the brachialis, brachioradialis and forearm muscles. The pad fixes the upper arms so the elbow does the work, which makes it a strict option for building forearm and arm strength. It suits lifters who want controlled elbow work without swinging the body.",
+ "instructions": [
+  "Set the cable pulley at the bottom and attach a straight bar or handles, then place the preacher bench in front of the cable machine.",
+  "Sit on the bench with your chest against the pad and your upper arms resting flat on the pad.",
+  "Grip the handles with an overhand grip, palms facing down, hands about shoulder-width apart, and let your elbows extend fully.",
+  "Exhale and curl the handles up toward your shoulders while your upper arms stay on the pad.",
+  "Pause briefly at the top, keeping your wrists straight.",
+  "Inhale and lower the handles slowly until your elbows are fully extended again.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your upper arms glued to the pad",
+  "Curl with the elbows, not the shoulders",
+  "Keep wrists straight and neutral",
+  "Lower slowly for about three seconds"
+ ],
+ "common_mistakes": [
+  "Lifting the upper arms off the pad to swing the weight",
+  "Using an underhand grip, which turns it into a standard curl",
+  "Letting the wrists bend back during the curl",
+  "Cutting the range short instead of fully extending the elbows at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "brachialis",
+   "brachioradialis",
+   "forearm_extensors"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscle under the biceps that bends the elbow",
+   "the forearm muscle that runs up to the elbow",
+   "the muscles on the back of the forearm"
+  ],
+  "secondary": [
+   "the biceps on the front of the upper arm",
+   "the muscles on the front of the forearm"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": [
+   "straight bar or handles attached to the cable"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine (general)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with stack weight and slower tempo. The arms are small, so total calories per set are modest.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.309,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.358,
+   "per_minute": 5.37
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow or distal biceps tendon pain or injury, ask a professional first",
+   "Wrist or forearm tendinopathy such as tennis or golfer's elbow, use light weight or skip",
+   "Recent biceps tear or elbow surgery, get clearance first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms fully on the pad and do not lift the elbows or shoulders to cheat the weight up.",
+   "Lower under control and stop just short of locking the elbows hard at the bottom.",
+   "The catalogue lists both an underhand and an overhand grip. For a reverse curl, use an overhand grip with palms facing down, as the name and description say.",
+   "Keep wrists straight and do not let them bend back under load."
+  ]
+ },
+ "progressions": [
+  "Increase the stack in small steps while keeping strict form",
+  "Use a slower lowering phase, about 4 seconds",
+  "Add a longer pause at the top of each rep",
+  "Perform one arm at a time to remove momentum"
+ ],
+ "regressions": [
+  "Lower the stack and use a full range of motion",
+  "Use a shorter range, stopping before full extension",
+  "Perform the same movement seated with a dumbbell and no preacher pad"
+ ],
+ "alternatives": [
+  "Reverse barbell curl",
+  "EZ bar reverse curl",
+  "Dumbbell reverse curl",
+  "Hammer curl with rope attachment",
+  "Wrist curl for forearm work"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "reverse curl",
+  "preacher curl",
+  "brachialis",
+  "forearms",
+  "biceps",
+  "cable",
+  "isolation",
+  "upper arms",
+  "strict curl"
+ ],
+ "source": "exercise-library"
+}

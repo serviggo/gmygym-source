@@ -1,0 +1,189 @@
+{
+ "id": "1317",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_reverse_grip_incline_bench_row_1317",
+ "name": "Barbell reverse grip incline bench row",
+ "aliases": [
+  "Chest supported reverse grip barbell row",
+  "Underhand grip incline barbell row",
+  "Reverse grip bench supported barbell row"
+ ],
+ "summary": "A chest supported barbell row with an underhand grip that trains the upper back and biceps.",
+ "description": "You lie chest down on an incline bench and row a barbell toward your upper abdomen with palms facing up. The bench supports your torso, so momentum and lower back load are reduced and the work stays in the upper back. It suits lifters who want a strict upper back session or who have trouble keeping a hip hinged row stable.",
+ "instructions": [
+  "Set an incline bench to about 30 to 45 degrees and load a barbell to a height you can reach from the bench.",
+  "Lie chest down on the bench with your chest against the pad and your feet planted behind you.",
+  "Grip the barbell with an underhand (palms up) grip, hands slightly wider than shoulder width.",
+  "Let your arms hang straight down with your shoulder blades spread, then keep your chest on the pad.",
+  "Pull the bar toward your upper abdomen, squeezing your shoulder blades together.",
+  "Pause briefly at the top, then lower the bar slowly until your arms are fully extended."
+ ],
+ "cues": [
+  "Pull the elbows back, not up",
+  "Squeeze the shoulder blades together at the top",
+  "Keep the chest on the pad throughout",
+  "Lower the bar under control"
+ ],
+ "common_mistakes": [
+  "Lifting the chest off the bench to swing the weight up",
+  "Shrugging the shoulders up toward the ears",
+  "Using too much load and cutting the range short",
+  "Letting the bar drift away from the body on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "lats",
+   "biceps"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the sides of the back",
+   "the front of the upper arms"
+  ],
+  "stabilizers": [
+   "the muscles that grip the bar",
+   "the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, bench), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load and with short rest. The chest support keeps the effort mostly in the upper back and biceps, so the cost is moderate even at heavy loads.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.713,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.591,
+   "per_minute": 10.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff or biceps tendon injury, unless cleared by a professional first",
+   "Recent lower back surgery or acute back pain, where a supported row should be checked with a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bench angle at about 45 degrees or lower, and keep your chest pinned to the pad throughout.",
+   "Keep the neck neutral and do not crane the head up to lift the bar.",
+   "Pull with the elbows and upper back, not by swinging or jerking the torso.",
+   "Load the bar from a rack or with the bench set up so the bar can be picked up safely, and check the bench is stable before loading.",
+   "Lower the bar under control. Do not let it drop onto the floor or the pad."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping strict form and the full range of motion",
+  "Add a longer pause at the top of each rep",
+  "Use a slower lowering tempo, such as 3 seconds down"
+ ],
+ "regressions": [
+  "Use a lighter barbell load and focus on the squeeze at the top",
+  "Switch to a chest supported dumbbell row with each arm",
+  "Use a resistance band row on the bench with the chest supported"
+ ],
+ "alternatives": [
+  "Chest supported dumbbell row",
+  "Seated cable row with a close underhand grip",
+  "T-bar row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "biceps",
+  "barbell",
+  "incline bench",
+  "row",
+  "reverse grip",
+  "chest supported",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

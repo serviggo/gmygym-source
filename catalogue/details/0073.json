@@ -1,0 +1,194 @@
+{
+ "id": "0073",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_pullover_0073",
+ "name": "Barbell pullover",
+ "aliases": [
+  "Lying barbell pullover",
+  "Bench pullover",
+  "Straight arm barbell pullover"
+ ],
+ "summary": "A bench exercise where you hold a barbell overhead and arc it behind your head and back, mainly training the lats and stretching the chest.",
+ "description": "Lie along a flat bench with a barbell held with straight arms above your chest, then lower it behind your head and return it over the chest. The shoulders move through a large range while the elbows stay mostly straight, which loads the lats through a long stretch. It suits lifters who want to build back width and improve shoulder mobility, and it should be kept light enough to control safely.",
+ "instructions": [
+  "Lie flat on a bench with your head at one end and your feet flat on the floor.",
+  "Grip a barbell with a shoulder-width grip and hold it with straight arms above your chest.",
+  "Keep your arms straight and lower the bar behind your head in a slow, controlled arc until you feel a stretch in your lats.",
+  "Pause briefly at the bottom without letting the bar drop.",
+  "Pull the bar back up over your chest to the starting position, squeezing your lats.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep elbows soft but fixed, not bending or straightening during the move",
+  "Lower the bar slowly and under control",
+  "Pull the bar back over the chest using the lats",
+  "Keep your ribs down and your lower back in contact with the bench"
+ ],
+ "common_mistakes": [
+  "Letting the bar drop too far behind the head and straining the shoulders",
+  "Bending the elbows so the move turns into a triceps press",
+  "Arching the lower back off the bench to lift the weight",
+  "Using a load too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "pecs",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "rectus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The broad muscles of the upper back (lats)"
+  ],
+  "secondary": [
+   "The chest muscles (pecs)",
+   "The back of the upper arm (triceps)"
+  ],
+  "stabilizers": [
+   "The deep shoulder muscles (rotator cuff)",
+   "The abdominal wall muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "chest",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell)",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the cost. Slower lowering and heavier loads raise it. Rest between sets lowers the average.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.554,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.546,
+   "per_minute": 7.28
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Unstable or recently dislocated shoulder",
+   "Lower back problems, since the lying position with a loaded stretch can strain the back",
+   "Anyone with elbow pain under load",
+   "Pregnancy or recent abdominal surgery, unless cleared by a professional"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light load until your shoulders and lats are comfortable with the stretch.",
+   "Keep a slight bend in the elbows to protect them.",
+   "Use collars, and keep the bar path controlled. Never let the bar drop toward your head or face.",
+   "Use a bench with safety bars or a spotter when loading the bar heavily or when you are learning the movement.",
+   "Keep your hips down and the back of the ribs in contact with the bench to avoid arching the lower back.",
+   "Stop if you feel sharp pain in the shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping the full range of motion.",
+  "Lengthen the lowering phase to a 4 to 5 second tempo.",
+  "Use a pause at the stretched position.",
+  "Move to a longer range by lowering further behind the head once shoulder mobility allows."
+ ],
+ "regressions": [
+  "Use a lighter barbell or an empty bar.",
+  "Use a dumbbell held with both hands.",
+  "Reduce the range of motion by stopping before the full stretch.",
+  "Perform the movement with a resistance band anchored overhead."
+ ],
+ "alternatives": [
+  "dumbbell pullover",
+  "cable straight arm pulldown",
+  "lat pulldown",
+  "straight arm pulldown",
+  "dumbbell bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "chest",
+  "triceps",
+  "pullover",
+  "barbell",
+  "bench",
+  "strength",
+  "upper body",
+  "compound stretch"
+ ],
+ "source": "exercise-library"
+}

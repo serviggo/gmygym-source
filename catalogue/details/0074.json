@@ -1,0 +1,193 @@
+{
+ "id": "0074",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_rack_pull_0074",
+ "name": "Barbell rack pull",
+ "aliases": [
+  "Rack deadlift",
+  "Partial deadlift from rack",
+  "Pin pull"
+ ],
+ "summary": "A partial deadlift lifting a barbell from knee-height supports, training the hips, glutes and upper back.",
+ "description": "The rack pull starts with the bar resting on pins or hooks at about knee height, so the range of motion is shorter than a full deadlift. It builds strength in the hip extension and upper back, and lets you handle heavier loads with a reduced range. It suits lifters who already have a solid hinge and want to work on lockout strength, though beginners should use lighter loads to learn bracing first.",
+ "instructions": [
+  "Set the barbell on the safety pins or hooks of a squat rack at about knee height.",
+  "Stand with feet about shoulder-width apart, toes turned slightly outward, and stand close to the bar.",
+  "Hinge at the hips and bend the knees to grip the bar with hands just outside the legs, overhand.",
+  "Take a breath, brace the core and keep the chest up with the back flat.",
+  "Drive through the feet, extend the hips and knees, and pull the shoulders back to stand fully upright.",
+  "Squeeze the glutes at the top, then lower the bar under control back to the pins by hinging at the hips.",
+  "Repeat for the set, resetting your brace before each rep."
+ ],
+ "cues": [
+  "Push the floor away with your feet",
+  "Keep the bar close to your legs",
+  "Squeeze your glutes at lockout",
+  "Keep your back flat and chest up"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back under load",
+  "Leaning back at the top instead of standing tall",
+  "Letting the bar drift away from the legs",
+  "Jerking the bar off the pins instead of pulling smoothly"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "erectors",
+   "lower_back",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "forearm_flexors",
+   "quadriceps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscles",
+   "Back of the thighs"
+  ],
+  "secondary": [
+   "Muscles along the spine",
+   "Lower back",
+   "Upper back and neck muscles"
+  ],
+  "stabilizers": [
+   "Deep abdominal muscles",
+   "Forearm muscles that grip the bar",
+   "Front of the thighs"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "back",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, heavy or power lifting",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and rest is short; lighter loads with longer rest sit nearer the low MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.274,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.419,
+   "per_minute": 6.29
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 4,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 150,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Current or recent low back pain or disc injury, check with a professional first",
+   "Recent hip or knee injury affecting hinging",
+   "Uncontrolled high blood pressure, avoid maximal loads until cleared by a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bar at knee height and keep the back flat and braced before every pull.",
+   "Do not round the lower back to chase a heavier load.",
+   "Use safety pins or straps set just below the bar so you can drop it safely if form breaks.",
+   "Lift with the legs and hips together, do not jerk the bar off the pins.",
+   "Keep the bar close to the shins throughout."
+  ]
+ },
+ "progressions": [
+  "Lower the rack height so the pull starts further from the knee",
+  "Full deadlift from the floor",
+  "Deficit deadlift from a low platform"
+ ],
+ "regressions": [
+  "Rack pull with lighter weight and a higher pin",
+  "Trap bar rack pull",
+  "Kettlebell deadlift from a raised box"
+ ],
+ "alternatives": [
+  "Trap bar deadlift",
+  "Romanian deadlift",
+  "Hip thrust"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "deadlift",
+  "rack pull",
+  "glutes",
+  "hamstrings",
+  "posterior chain",
+  "strength",
+  "barbell"
+ ],
+ "source": "exercise-library"
+}

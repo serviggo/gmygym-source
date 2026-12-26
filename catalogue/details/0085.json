@@ -1,0 +1,190 @@
+{
+ "id": "0085",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_romanian_deadlift_0085",
+ "name": "Barbell Romanian deadlift",
+ "aliases": [
+  "RDL",
+  "Romanian deadlift",
+  "stiff-leg deadlift"
+ ],
+ "summary": "A hip hinge performed with a barbell that lengthens and strengthens the back of the thighs and the glutes.",
+ "description": "The Romanian deadlift keeps the knees only slightly bent while you push the hips back and lower the bar along the front of the legs, then drive the hips forward to stand. It builds hamstring and glute strength and teaches a safe hinge that supports deadlifts, squats and everyday lifting. It suits anyone who can hold a neutral back, from beginners using light loads to experienced lifters seeking hamstring strength.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart, toes pointing forward, with the bar resting in front of your thighs.",
+  "Grip the bar with an overhand grip, hands just outside your legs.",
+  "Brace your core and keep your back flat and chest up.",
+  "Push your hips back while keeping the knees slightly bent, lowering the bar close to your legs.",
+  "Stop when you feel a firm stretch in the hamstrings or when your back would begin to round.",
+  "Drive your hips forward and squeeze your glutes to return to standing tall.",
+  "Repeat for the set, keeping the bar in contact with your legs throughout."
+ ],
+ "cues": [
+  "Push the hips back, not the knees forward",
+  "Keep the bar close to the legs",
+  "Keep a flat back and braced core",
+  "Squeeze the glutes at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back as the bar drops",
+  "Bending the knees into a squat instead of hinging at the hips",
+  "Letting the bar drift away from the body",
+  "Lowering past the point where the hamstring stretch stops and the back begins to round"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lower_back",
+   "erectors"
+  ],
+  "stabilizers": [
+   "abs",
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the thighs (hamstrings)",
+   "the buttocks (glutes)"
+  ],
+  "secondary": [
+   "the lower back",
+   "the muscles along the spine"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscles",
+   "the muscles that grip the bar in the forearms"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), vigorous effort",
+  "rep_seconds": 3.9,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with bar load and shorter rest. Light sets with long rest cost less than heavy sets with short rest.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.374,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.461,
+   "per_minute": 7.09
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Current or recent low back pain or disc problems: ask a professional first",
+   "Recent hamstring strain or tear: wait until cleared",
+   "Anyone who cannot keep a neutral spine while hinging: practise the hip hinge without load first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the bar close to the legs and the back flat throughout. Do not round the lower back.",
+   "Lower only until you feel a firm hamstring stretch, usually mid-shin or a little below the knee. Going lower often means the back is rounding.",
+   "Drive the hips forward to stand. Do not lean back or hyperextend at the top.",
+   "Start with a light load to learn the pattern. Add weight only when form stays clean.",
+   "Keep knees soft, not locked and not bending into a squat."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell load with the same clean form",
+  "Single leg Romanian deadlift",
+  "Slower tempo such as a 4 second lowering phase",
+  "Deficit Romanian deadlift standing on a low platform"
+ ],
+ "regressions": [
+  "Dumbbell Romanian deadlift",
+  "Bodyweight hip hinge with hands on hips or a wall",
+  "Romanian deadlift with a resistance band",
+  "Hip hinge with a dowel along the back"
+ ],
+ "alternatives": [
+  "dumbbell romanian deadlift",
+  "glute ham raise",
+  "lying leg curl",
+  "back extension",
+  "good morning"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "barbell",
+  "romanian deadlift",
+  "hamstrings",
+  "glutes",
+  "hip hinge",
+  "posterior chain",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

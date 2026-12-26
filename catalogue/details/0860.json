@@ -1,0 +1,183 @@
+{
+ "id": "0860",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_kickback_0860",
+ "name": "Cable kickback",
+ "aliases": [
+  "Triceps kickback",
+  "Cable triceps kickback",
+  "Cable triceps extension kickback"
+ ],
+ "summary": "A single-arm cable extension performed in a hinged position that isolates the triceps.",
+ "description": "The cable kickback is a single-arm triceps extension where you hinge forward at the hips and straighten the elbow to push the cable handle back behind you. It builds elbow extension strength and triceps size with the upper arm held still. It suits lifters who want isolated arm work after pressing or who need a controlled triceps exercise with steady tension.",
+ "instructions": [
+  "Stand facing a cable machine with feet shoulder-width apart and set the cable at about shoulder height.",
+  "Hold the handle in one hand, with the upper arm alongside the torso.",
+  "Hinge forward at the hips with a flat back and slightly bent knees until the torso is roughly parallel to the floor.",
+  "Bend the elbow to about 90 degrees so the forearm points toward the machine.",
+  "Extend the elbow to push the handle straight back until the arm is fully straight.",
+  "Pause briefly, then return slowly to the starting bend.",
+  "Complete the set, then switch sides."
+ ],
+ "cues": [
+  "Keep the upper arm still against the ribs",
+  "Move only the forearm",
+  "Squeeze the triceps at lockout",
+  "Keep the back flat and the chest up"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arm or body to move the weight",
+  "Rounding the back during the hinge",
+  "Letting the elbow drift away from the side of the torso",
+  "Using too much load and losing control on the return"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "Shoulders"
+  ],
+  "stabilizers": [
+   "Lower back muscles",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "Cable handle attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight, bicep curl, triceps extension",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost depends mostly on time under tension and rest. A heavier stack raises the cost only slightly because the set is short and the muscle is small.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.307,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.333,
+   "per_minute": 5.55
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Lower back pain or disc problems, since the hinged stance loads the spine",
+   "Elbow or shoulder injuries, especially tendon problems",
+   "Anyone unable to hold a stable hip hinge should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips hinged, not rounded.",
+   "Keep the upper arm still and close to the body. Do not swing the torso to move the weight.",
+   "Use a stack you can control through the full range, especially on the way back.",
+   "Do not lock the elbow hard at the end of the extension.",
+   "Stand with a stable base and keep the cable path clear of people and equipment."
+  ]
+ },
+ "progressions": [
+  "Heavier cable stack while keeping strict form",
+  "Longer pause at full extension",
+  "Single arm cable kickback with a slower tempo",
+  "Kickback with the cable set at a higher angle for a different line of pull"
+ ],
+ "regressions": [
+  "Lighter cable stack",
+  "Kickback with the non-working hand supported on a bench",
+  "Seated or lying triceps extension with light load"
+ ],
+ "alternatives": [
+  "Triceps pushdown on cable machine",
+  "Overhead cable triceps extension",
+  "Dumbbell kickback",
+  "Close grip bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "upper arms",
+  "kickback",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

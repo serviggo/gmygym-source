@@ -1,0 +1,179 @@
+{
+ "id": "0282",
+ "schema": "afitapp.movement/1",
+ "slug": "decline_sit_up_0282",
+ "name": "Decline sit-up",
+ "aliases": [
+  "Decline crunch bench sit-up",
+  "Decline bench sit-up"
+ ],
+ "summary": "A sit-up performed on a decline bench with the feet locked in, which trains the abs and hip flexors through a larger range of motion.",
+ "description": "The decline sit-up curls the upper body up from a bench tilted head-down, with the feet secured under a pad. The slope adds resistance by making the trunk work against gravity over a longer path, which makes it harder than a flat sit-up. It suits people who have built good core control on easier crunches and sit-ups and want more challenge, but it is not a starting point for beginners or for anyone with neck or lower back problems.",
+ "instructions": [
+  "Set the decline bench to a comfortable slope and lie back with your head toward the lower end.",
+  "Hook your feet securely under the foot pad and bend your knees.",
+  "Place your hands behind your head or across your chest, without pulling on your neck.",
+  "Brace your abs, then lift your shoulders and upper back off the bench, curling toward your knees.",
+  "Pause briefly at the top while keeping your hips in contact with the bench.",
+  "Lower your upper body slowly back to the starting position under control.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Curl the ribcage toward the hips",
+  "Keep the neck long and the chin slightly tucked",
+  "Lower slowly, resisting the slope",
+  "Exhale on the way up"
+ ],
+ "common_mistakes": [
+  "Pulling on the neck or head with the hands",
+  "Using momentum to swing up instead of abs",
+  "Lifting the hips off the bench",
+  "Letting the lower back arch hard at the bottom"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "obliques",
+   "lower_back"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front stomach muscles"
+  ],
+  "secondary": [
+   "Hip front muscles"
+  ],
+  "stabilizers": [
+   "Side stomach muscles",
+   "Lower back"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "decline bench with foot pad"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort to vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. The decline angle and any added plate raise the effort. Fast sets push the MET toward the high end.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.347
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck",
+   "hips"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain",
+   "Neck problems or recent neck injury",
+   "Recent abdominal or hernia surgery",
+   "Abdominal hernia",
+   "Uncontrolled high blood pressure",
+   "Pregnancy without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not pull on your neck with your hands. Keep fingers light behind the head or across the chest.",
+   "Start on a shallow decline. A steep slope strains the lower back and hip flexors.",
+   "Lower slowly. Do not drop back onto the bench or bounce at the bottom.",
+   "Exhale as you curl up and keep the lower back controlled.",
+   "Check that the foot pad is locked before you start."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate on the chest while you do the sit-up",
+  "Increase the decline angle one step at a time",
+  "Add a pause of 2 seconds at the top with a slow lowering"
+ ],
+ "regressions": [
+  "Use a shallower decline bench",
+  "Do a bent-knee sit-up on a flat floor",
+  "Do a crunch on a flat floor with hands across the chest"
+ ],
+ "alternatives": [
+  "Cable crunch",
+  "Ab wheel rollout",
+  "Hanging knee raise",
+  "Flat bench sit-up",
+  "Dead bug"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "sit-up",
+  "decline",
+  "calisthenics",
+  "bench",
+  "bodyweight",
+  "hip flexors"
+ ],
+ "source": "exercise-library"
+}

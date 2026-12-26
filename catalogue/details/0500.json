@@ -1,0 +1,174 @@
+{
+ "id": "0500",
+ "schema": "afitapp.movement/1",
+ "slug": "isometric_wipers_0500",
+ "name": "Isometric wipers",
+ "aliases": [
+  "Lying windshield wipers",
+  "Supine leg wipers",
+  "Lying leg wipers"
+ ],
+ "summary": "A lying core exercise where the straight legs swing side to side, training the abdominal muscles to resist and control trunk rotation and side bending.",
+ "description": "You lie on your back with the arms spread out to the sides for support and lift the straight legs together. You then lower them slowly to one side and bring them back over the middle to the other side, like a windshield wiper. Despite the name, the legs move through a controlled range, so this is a dynamic core movement rather than a pure hold. It suits people who already have basic core control and can keep the lower back steady.",
+ "instructions": [
+  "Lie flat on your back on a mat, with your arms straight out to the sides at shoulder height.",
+  "Brace your abdominals and lift both straight legs together until they point toward the ceiling.",
+  "Keep the legs straight and together, and keep the lower back pressed gently into the floor.",
+  "Lower the legs slowly to one side, moving only as far as you can keep the lower back in contact with the floor.",
+  "Use your abdominals to bring the legs back up over the middle, then lower them to the other side.",
+  "Continue alternating sides for the set, moving at a slow, steady pace."
+ ],
+ "cues": [
+  "Keep the lower back pressed into the floor",
+  "Move slowly and under control",
+  "Keep the legs straight and together",
+  "Let the abs guide the legs rather than the hips swinging"
+ ],
+ "common_mistakes": [
+  "Letting the lower back arch off the floor",
+  "Swinging the legs quickly and using momentum",
+  "Bending the knees to make the movement easier",
+  "Lowering the legs too far before the core can control them"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles",
+   "the front abdominal muscles"
+  ],
+  "secondary": [
+   "the hip flexor muscles at the front of the hips",
+   "the deep hip flexor muscle that lifts the thigh"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscle that wraps the waist",
+   "the shoulder muscles that hold the arms in place"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Body weight only. One rep is one lowering of the legs to one side and back to centre. Slower lowering and longer pauses raise the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.349
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems, unless cleared by a professional",
+   "Hip flexor or groin strain",
+   "Recent abdominal surgery or hernia",
+   "Pregnancy, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back pressed into the floor throughout. If it arches, lower the legs less far.",
+   "Lower the legs only as far as you can control, never letting them drop.",
+   "Keep the movement slow and smooth. Avoid swinging the legs to build momentum.",
+   "Stop if you feel neck strain; keep the head relaxed on the mat or bench."
+  ]
+ },
+ "progressions": [
+  "Lower the legs to a wider angle with slower control",
+  "Lengthen the pause at the bottom of each side",
+  "Hold the legs higher above the floor before lowering"
+ ],
+ "regressions": [
+  "Bend the knees slightly while keeping the hips lifted",
+  "Lower the legs only to a shallow angle",
+  "Place the hands under the lower back for support"
+ ],
+ "alternatives": [
+  "lying leg raise",
+  "dead bug",
+  "reverse crunch",
+  "hanging leg raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "abs",
+  "obliques",
+  "chest",
+  "body weight",
+  "lying",
+  "leg lowering",
+  "bodyweight core",
+  "isometric"
+ ],
+ "source": "exercise-library"
+}

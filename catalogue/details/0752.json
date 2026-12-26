@@ -1,0 +1,176 @@
+{
+ "id": "0752",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_deadlift_0752",
+ "name": "Smith deadlift",
+ "aliases": [
+  "Smith machine deadlift",
+  "Smith hip hinge deadlift"
+ ],
+ "summary": "A hip hinge lift done on a smith machine, where the bar travels on a fixed vertical path, that trains the glutes, hamstrings and lower back.",
+ "description": "You stand in front of a smith machine bar set around hip height and hinge at the hips to grip it, then drive through the hips and knees to stand tall. The fixed bar path makes balance easier to manage than a free barbell, so it suits people learning the hinge pattern or those who want a controlled hip-dominant lift. Keep the load moderate and the back flat so the lift stays in the hips and legs.",
+ "instructions": [
+  "Set the smith machine bar at about hip height and load it to a manageable weight.",
+  "Stand facing the bar with feet about shoulder-width apart and toes turned slightly out.",
+  "Hinge at the hips and bend the knees until you can grip the bar with an overhand grip just wider than shoulder-width.",
+  "Brace the core, keep the chest up and the back flat, then drive the hips and knees to stand tall with the bar close to your body.",
+  "Fully extend the hips and knees at the top without leaning back.",
+  "Lower the bar under control by pushing the hips back and bending the knees until the bar returns to the start position.",
+  "Repeat for the set, resetting your brace before each rep."
+ ],
+ "cues": [
+  "Push the floor away with your legs.",
+  "Keep the bar close to your legs throughout.",
+  "Hinge back before you bend the knees.",
+  "Keep your chest up and your back flat."
+ ],
+ "common_mistakes": [
+  "Rounding the lower back as the bar leaves the floor or hip height.",
+  "Squatting down instead of hinging at the hips.",
+  "Leaning back at the top instead of standing tall.",
+  "Letting the bar drift away from the body on the way up or down."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hinge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "secondary": [
+   "quads",
+   "erectors"
+  ],
+  "stabilizers": [
+   "core",
+   "traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large buttock muscle",
+   "the back of the thigh muscles"
+  ],
+  "secondary": [
+   "the front of the thigh muscles",
+   "the muscles along the spine"
+  ],
+  "stabilizers": [
+   "the deep abdominal and trunk muscles",
+   "the upper back muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs",
+  "back",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and shorter rest. Heavier sets at near-max effort push the MET toward the high end.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Disc problems or sciatica",
+   "Recent hip, knee or lower back surgery",
+   "Anyone who has not yet learned a hip hinge with light load; ask a coach or physiotherapist first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up; never round the lower back under load.",
+   "Set the safety stops just below knee height so a failed lift can be caught.",
+   "Keep the bar close to the shins and thighs throughout the lift.",
+   "Lock out by standing tall with the hips, not by leaning back or hyperextending the lower back.",
+   "Start with light weight to groove the pattern before adding load."
+  ]
+ },
+ "progressions": [
+  "Increase load gradually while keeping form",
+  "Switch to a barbell or trap bar deadlift on the floor",
+  "Add pauses at the knee or at the bottom of the lift"
+ ],
+ "regressions": [
+  "Glute bridge",
+  "Hip hinge with a dowel or light dumbbell",
+  "Romanian deadlift with light load"
+ ],
+ "alternatives": [
+  "Romanian deadlift",
+  "Hip thrust",
+  "Kettlebell deadlift",
+  "Trap bar deadlift"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "smith machine",
+  "deadlift",
+  "glutes",
+  "hamstrings",
+  "lower back",
+  "hip hinge",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

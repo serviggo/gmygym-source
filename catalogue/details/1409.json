@@ -1,0 +1,186 @@
+{
+ "id": "1409",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_glute_bridge_1409",
+ "name": "Barbell glute bridge",
+ "aliases": [
+  "Barbell hip bridge",
+  "Barbell glute raise"
+ ],
+ "summary": "A floor exercise where you lift your hips with a barbell across them, training the glutes and the back of the thighs.",
+ "description": "You lie on your back with knees bent and a barbell resting across your hips, then drive your hips up until your body forms a straight line from knees to shoulders. The movement builds hip extension strength and glute size, and it suits people who want a loaded hip exercise without standing or squatting. Lighter loads and a pad on the bar make it more comfortable for beginners.",
+ "instructions": [
+  "Lie flat on your back on the floor with your knees bent and feet flat, about hip width apart.",
+  "Place the barbell across your hips, with a pad on it if needed, and hold it with both hands.",
+  "Brace your core and squeeze your glutes.",
+  "Drive through your heels to lift your hips until your body forms a straight line from knees to shoulders.",
+  "Pause briefly at the top while squeezing your glutes.",
+  "Lower your hips slowly back to the floor under control."
+ ],
+ "cues": [
+  "Drive through your heels",
+  "Squeeze your glutes at the top",
+  "Keep your ribs down and avoid arching the lower back",
+  "Tuck your chin slightly and keep your gaze up at the ceiling"
+ ],
+ "common_mistakes": [
+  "Overarching the lower back instead of extending through the hips",
+  "Pushing through the toes rather than the heels",
+  "Lifting too high so the back rounds or the ribs flare",
+  "Letting the hips drop quickly on the way down",
+  "Feet placed too far from the body or too close, which shifts load to the back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The large muscles of the buttocks, which straighten the hips"
+  ],
+  "secondary": [
+   "The back of the thighs, which help extend the hips",
+   "The lower back, which helps keep the spine steady"
+  ],
+  "stabilizers": [
+   "The deep abdominal muscles, which keep the trunk stable"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": [
+   "Bar pad"
+  ]
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training (free weight), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load raises the cost sharply. A pause at the top and a slow lowering add effort per rep. Bodyweight work costs less than a loaded barbell.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.191,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.35,
+   "per_minute": 5.84
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "lower_back",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent hip, pelvic or lower back injury, until cleared by a professional",
+   "Pregnancy, or any time the bar on the hips is uncomfortable; ask a professional first",
+   "Anyone with a history of lower back pain should start with bodyweight or light load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a barbell pad or a folded towel so the bar does not dig into the hip bones.",
+   "Drive through the heels and squeeze the glutes; do not push up by arching the lower back.",
+   "Stop at a straight line from knees to shoulders. Do not hyperextend at the top.",
+   "Keep the ribs down and the core braced throughout.",
+   "Start with a light bar and add load gradually.",
+   "Lower under control rather than dropping the hips."
+  ]
+ },
+ "progressions": [
+  "Barbell hip thrust with the upper back on a bench",
+  "Single-leg barbell glute bridge",
+  "Paused barbell glute bridge with a longer hold at the top"
+ ],
+ "regressions": [
+  "Bodyweight glute bridge",
+  "Dumbbell glute bridge held across the hips",
+  "Glute bridge with a resistance band above the knees"
+ ],
+ "alternatives": [
+  "Barbell hip thrust",
+  "Dumbbell hip thrust",
+  "Cable pull-through",
+  "Romanian deadlift"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "hamstrings",
+  "lower back",
+  "hip extension",
+  "barbell",
+  "strength",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

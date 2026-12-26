@@ -1,0 +1,171 @@
+{
+ "id": "1683",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_machine_bicep_curl_1683",
+ "name": "Smith machine bicep curl",
+ "aliases": [
+  "Smith bar curl",
+  "Smith machine biceps curl"
+ ],
+ "summary": "A standing elbow-bend exercise done on a fixed Smith machine bar that trains the biceps.",
+ "description": "You curl a bar that moves on a fixed vertical track, so the path stays steady and the load stays on the front of the upper arm. It suits lifters who want to isolate the biceps with less balance demand than a free barbell curl. Choose a weight you can control through the full range without swinging.",
+ "instructions": [
+  "Set the Smith bar at about waist height and stand facing it with feet shoulder-width apart.",
+  "Grip the bar with an underhand grip, hands a little wider than shoulder-width.",
+  "Stand tall with knees soft, elbows at your sides and upper arms still.",
+  "Exhale and curl the bar up toward your shoulders by bending at the elbows.",
+  "Pause briefly at the top while squeezing the biceps.",
+  "Inhale and lower the bar slowly until your arms are fully straight."
+ ],
+ "cues": [
+  "Keep elbows pinned to your sides",
+  "Lift with the biceps, not by leaning back",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to get the bar moving",
+  "Letting the elbows drift forward or flare out",
+  "Dropping the bar on the way down instead of controlling it",
+  "Stopping short of full extension at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front upper-arm muscle that bends the elbow"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow",
+   "the forearm muscles that grip the bar"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells) or Nautilus or universal-type weight machines",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with bar load and slower tempo. Counting reps is a rough guide, so treat the figure as an estimate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.2,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.281,
+   "per_minute": 4.97
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy, or elbow pain, until cleared by a physiotherapist or doctor",
+   "Painful or unstable wrists"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light bar, since the fixed path does not stop the elbows from being overloaded.",
+   "Keep the elbows still and do not swing the torso to lift the bar.",
+   "Keep the wrists straight and do not let them bend back under load.",
+   "Set the safety stops at a height you can reach, and lower the bar under control."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Use a lighter bar or an empty bar",
+  "Perform the curl with a cable machine at low load",
+  "Perform the curl seated with a bench for back support"
+ ],
+ "alternatives": [
+  "dumbbell biceps curl",
+  "ez bar curl",
+  "cable biceps curl",
+  "hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "strength",
+  "machine",
+  "isolation",
+  "beginner",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

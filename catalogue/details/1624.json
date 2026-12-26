@@ -1,0 +1,193 @@
+{
+ "id": "1624",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_reverse_bench_press_1624",
+ "name": "Dumbbell reverse bench press",
+ "aliases": [
+  "Reverse grip dumbbell bench press",
+  "Reverse grip dumbbell press"
+ ],
+ "summary": "A supine pressing movement done with dumbbells held in a reverse (palms-toward-feet) grip, which mainly trains the chest with strong triceps and shoulder involvement.",
+ "description": "You lie on a flat bench and press two dumbbells up from the chest with palms facing your feet. The reverse grip shifts more work toward the upper chest and triceps than a standard grip, and it pairs well with other pressing work for balanced upper body strength. It suits people who already press with control and can keep their shoulders comfortable at the bottom of the movement.",
+ "instructions": [
+  "Sit at one end of a flat bench holding a dumbbell in each hand, then lie back with your feet flat on the floor and knees bent.",
+  "Hold the dumbbells over your chest with an overhand grip, palms facing your feet and elbows at a comfortable angle.",
+  "Press the dumbbells straight up until your arms are extended, keeping a slight bend in the elbows.",
+  "Lower the dumbbells slowly back toward the upper chest, letting the elbows travel out to the sides under control.",
+  "Pause briefly when the dumbbells reach the bottom of the movement without bouncing them off the chest.",
+  "Press the dumbbells back up to the starting position and repeat for the set."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down against the bench",
+  "Lower the weights slowly over about three seconds",
+  "Press the dumbbells up in a slight arc toward your upper chest",
+  "Keep your feet planted and your core braced throughout"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare too wide and stressing the shoulders",
+  "Bouncing the dumbbells off the chest instead of pausing",
+  "Lifting the hips or arching the lower back off the bench",
+  "Using a weight that forces the wrists or elbows out of line"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest",
+   "chest"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Upper part of the chest"
+  ],
+  "secondary": [
+   "Back of the upper arm",
+   "Front of the shoulder"
+  ],
+  "stabilizers": [
+   "Core muscles",
+   "Small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbells, barbells)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Heavier dumbbells, pauses at the bottom and rest periods under 60 seconds raise the effort. Calories rise with body weight and total reps.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.404,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.349,
+   "per_minute": 5.98
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Unstable or dislocating shoulders",
+   "Uncontrolled high blood pressure",
+   "Anyone with elbow or wrist pain under load should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Keep feet planted and back in light contact with the bench throughout",
+   "Lower the dumbbells under control and stop above the chest, not onto it",
+   "Let the elbows flare only as far as is comfortable to protect the shoulders",
+   "Keep wrists straight and stacked over the elbows",
+   "Do not bounce the dumbbells off the chest or lock out with a jerk",
+   "Use a spotter or start light when working near maximal weight"
+  ]
+ },
+ "progressions": [
+  "Incline dumbbell reverse bench press to shift load to the upper chest",
+  "Heavier dumbbells within the rep range",
+  "Add a pause at the bottom of each rep",
+  "Single-arm reverse dumbbell press"
+ ],
+ "regressions": [
+  "Reverse grip dumbbell floor press",
+  "Lighter dumbbells with a slower tempo",
+  "Cable or machine chest press with a neutral grip"
+ ],
+ "alternatives": [
+  "Dumbbell bench press",
+  "Dumbbell floor press",
+  "Close grip barbell bench press",
+  "Incline dumbbell press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "pectorals",
+  "triceps",
+  "dumbbell",
+  "bench press",
+  "reverse grip",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

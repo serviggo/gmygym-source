@@ -1,0 +1,179 @@
+{
+ "id": "0231",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_one_arm_triceps_extension_0231",
+ "name": "Cable standing one arm triceps extension",
+ "aliases": [
+  "One arm cable triceps extension",
+  "Standing one arm cable overhead triceps extension",
+  "Single arm cable triceps extension"
+ ],
+ "summary": "A standing single-arm cable exercise that straightens the elbow against resistance to train the triceps.",
+ "description": "Stand facing a cable machine and hold one handle with the working arm, with the upper arm raised close to the head. Bend the elbow to lower the handle behind the head, then straighten the arm back up while the upper arm stays still. It suits anyone who wants to isolate and build the triceps one side at a time, and it lets each arm work on its own.",
+ "instructions": [
+  "Stand facing the cable machine with feet shoulder-width apart and the cable set at a height above your head.",
+  "Hold the handle in your right hand with your palm facing down.",
+  "Raise your upper arm overhead, close to the side of your head, with the elbow bent and pointing up.",
+  "Keep the upper arm still and bend the elbow to lower the handle behind your head.",
+  "Pause briefly at the bottom, then straighten the elbow to return the handle overhead.",
+  "Complete the set, then switch to your left arm."
+ ],
+ "cues": [
+  "Keep the upper arm still and close to your head",
+  "Move only at the elbow",
+  "Control the handle on the way back up",
+  "Keep your ribs down and trunk steady"
+ ],
+ "common_mistakes": [
+  "Letting the upper arm drift forward or back, which shifts work away from the triceps",
+  "Swinging the torso to move the weight",
+  "Using too much load and losing control at the bottom",
+  "Letting the elbow flare out wide"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the trunk muscles (core)"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "single cable handle"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training, moderate effort, free weight or machine exercise",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost depends on cable load and tempo. Counted per arm, so a full set on both sides doubles the work. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.389,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.363,
+   "per_minute": 6.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain or tendinopathy, ask a physiotherapist first",
+   "Shoulder impingement or recent shoulder injury, use a lighter load or skip",
+   "Anyone with a history of elbow surgery or instability"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still and close to the head. Do not let the shoulder drive the movement.",
+   "Use a light cable load and build up slowly. Heavy loads strain the elbow.",
+   "Lower the handle only as far as the elbow stays comfortable. Stop short of sharp pain.",
+   "Do not lock the elbow hard at the top. Control the return.",
+   "Check the cable pin and attachment before each set."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the fully bent position",
+  "Use a rope or single-arm attachment with a controlled tempo"
+ ],
+ "regressions": [
+  "Two-arm cable triceps pushdown",
+  "Lighter cable load with a shorter range of motion",
+  "Seated single-arm version with the upper arm supported"
+ ],
+ "alternatives": [
+  "Cable triceps pushdown",
+  "Overhead dumbbell triceps extension",
+  "Lying triceps extension with an EZ bar",
+  "Close-grip bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "single arm",
+  "upper arms",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

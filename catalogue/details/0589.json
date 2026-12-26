@@ -1,0 +1,191 @@
+{
+ "id": "0589",
+ "schema": "afitapp.movement/1",
+ "slug": "lever_one_arm_bent_over_row_0589",
+ "name": "Lever one arm bent over row",
+ "aliases": [
+  "One arm lever row",
+  "Single arm lever row",
+  "One arm machine row"
+ ],
+ "summary": "A single-arm row on a lever machine that pulls the handle toward the hip, training the upper back and lats one side at a time.",
+ "description": "You brace your body over the machine and pull one handle toward your hip while keeping the torso still. It builds the lats, mid back and rear shoulders, and working one side at a time helps correct imbalances. It suits anyone who can hold a hinged position with a flat back and wants a controlled back exercise.",
+ "instructions": [
+  "Set the seat or pad so your chest or torso is positioned over the lever, and choose a light weight.",
+  "Stand or sit in the position the machine requires, with feet planted and knees slightly bent.",
+  "Hold the handle with one hand, keeping the other hand on the support or hip for balance.",
+  "Keep your back flat and your head neutral as you start with the arm fully extended.",
+  "Pull the handle toward your hip, keeping the elbow close to your body.",
+  "Squeeze your shoulder blade back at the top, then slowly return to the start.",
+  "Finish all reps on one side before switching arms."
+ ],
+ "cues": [
+  "Pull the elbow back toward the hip, not out to the side.",
+  "Keep the torso still and let only the arm and shoulder blade move.",
+  "Pause briefly at the top and feel the lat stretch at the bottom."
+ ],
+ "common_mistakes": [
+  "Swinging the torso to move the weight instead of pulling with the back.",
+  "Rounding the lower back under load.",
+  "Shrugging the shoulder up toward the ear at the top of the pull."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "mid_traps",
+   "rhomboids"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back that pull the arm down and in",
+   "the middle upper back muscles that pull the shoulder blade together",
+   "the muscles between the shoulder blades that draw it inward"
+  ],
+  "secondary": [
+   "the front upper arm muscle that bends the elbow",
+   "the back of the shoulder",
+   "the forearm muscles that grip the handle"
+  ],
+  "stabilizers": [
+   "the muscles along the spine that keep the back straight",
+   "the side abdominal muscles that keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "leverage_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, hand weights) or universal weight machines",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and slower lowering. Lighter loads with controlled reps sit near the low MET, heavier sets near the high MET. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "leverage_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.034,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.221,
+   "per_minute": 3.89
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Low back pain or a recent back injury, unless cleared by a professional",
+   "Shoulder or rotator cuff injury affecting pulling movements",
+   "Anyone with a disc problem who finds bent-over positions painful"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the chest supported by the pad or the set-up. Do not round the lower back to chase weight.",
+   "Pull with the back, not by jerking the load or swinging the torso.",
+   "Keep the elbow close to the body and avoid shrugging the shoulder up to the ear.",
+   "Set the seat and pad so the handle starts at a full stretch without strain in the shoulder.",
+   "Use a load that lets you control the lowering phase."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping the same form",
+  "Add a one second pause with the handle at the hip before lowering",
+  "Slow the lowering phase to three seconds",
+  "Move to a free weight one arm dumbbell row with the same control"
+ ],
+ "regressions": [
+  "Lower the load and focus on a full stretch and full squeeze",
+  "Use a chest supported row with the torso fully supported",
+  "Use a seated cable row with a lighter weight"
+ ],
+ "alternatives": [
+  "Dumbbell one arm row",
+  "Seated cable row",
+  "Chest supported row",
+  "Lat pulldown",
+  "Inverted row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "upper back",
+  "single arm",
+  "row",
+  "lever machine",
+  "pulling",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

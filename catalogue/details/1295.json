@@ -1,0 +1,186 @@
+{
+ "id": "1295",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_pullover_on_exercise_ball_1295",
+ "name": "Dumbbell pullover on exercise ball",
+ "aliases": [
+  "Stability ball dumbbell pullover",
+  "Swiss ball dumbbell pullover"
+ ],
+ "summary": "A pullover done with your upper back supported on a stability ball, lowering a dumbbell behind the head to stretch and work the chest and lats.",
+ "description": "You lie with your upper back on an exercise ball and hold one dumbbell above your chest with both hands. You lower the weight in an arc behind your head, then bring it back over the chest. The unstable ball adds a stretch through the chest and lats and makes the core work to keep the hips steady. It suits people who already control light dumbbell work and want a deeper stretch through the upper body.",
+ "instructions": [
+  "Sit on the exercise ball, then walk your feet forward so your upper back rests on it with your hips lower than your shoulders.",
+  "Hold one dumbbell with both hands above your chest with your arms straight.",
+  "Keep your elbows slightly bent and lower the dumbbell in an arc behind your head until you feel a stretch in your chest and lats.",
+  "Pause briefly at the lowest point without losing control.",
+  "Raise the dumbbell back along the same arc to the starting position above your chest.",
+  "Repeat for the set, then return the dumbbell to the floor by bending your knees and rolling forward off the ball."
+ ],
+ "cues": [
+  "Keep your hips up and your body in a straight line from knees to shoulders.",
+  "Move the weight in a slow, smooth arc.",
+  "Keep your ribs down and your core braced.",
+  "Let the lats and chest do the work rather than the arms."
+ ],
+ "common_mistakes": [
+  "Letting the hips drop, which strains the lower back.",
+  "Bending the elbows too much and turning the lift into a triceps press.",
+  "Lowering the weight too far before the shoulders can handle it.",
+  "Rushing the rep and using momentum instead of control."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lats"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back muscles under the armpits"
+  ],
+  "secondary": [
+   "Back of the upper arms"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Muscles at the back of the shoulders"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell, or bar bell)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load is the main driver of cost. The slow lowering phase and balancing on the ball raise effort slightly. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.129,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.236,
+   "per_minute": 3.94
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury, or recent shoulder surgery, unless cleared by a professional",
+   "Neck or cervical spine problems",
+   "Anyone with poor balance or who is not comfortable sitting on an unstable ball",
+   "Anyone with uncontrolled high blood pressure should ask a doctor first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with a light dumbbell. A dropped weight near the head or face can cause serious injury.",
+   "Keep hold of the dumbbell with both hands and lower it only as far as you can control with straight arms.",
+   "Do not let the lower back arch hard or the hips sag. Keep the core braced and the ball steady.",
+   "Stop if you feel pinching or sharp pain at the front of the shoulder.",
+   "Set up on the ball with the dumbbell over the chest before lowering, and return it the same way."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Add a 2 second pause with the dumbbell behind the head before lifting",
+  "Move to a dumbbell pullover on a flat bench for heavier loading",
+  "Perform the movement with a slower lowering tempo of 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a light kettlebell held with both hands",
+  "Perform the pullover lying on a flat bench with the upper back supported, which removes the balance demand",
+  "Shorten the range of motion by lowering only as far as is comfortable"
+ ],
+ "alternatives": [
+  "Cable straight arm pulldown",
+  "Lat pulldown",
+  "Dumbbell pullover on a flat bench",
+  "Dumbbell bench press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "pullover",
+  "chest",
+  "lats",
+  "stability ball",
+  "dumbbell",
+  "upper body",
+  "back and chest"
+ ],
+ "source": "exercise-library"
+}

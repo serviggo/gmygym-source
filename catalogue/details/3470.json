@@ -1,0 +1,178 @@
+{
+ "id": "3470",
+ "schema": "afitapp.movement/1",
+ "slug": "forward_lunge_male_3470",
+ "name": "Forward lunge",
+ "aliases": [
+  "Walking lunge step forward",
+  "Front lunge"
+ ],
+ "summary": "A bodyweight lunge where you step forward and push back to standing, alternating legs, to train the glutes and quads.",
+ "description": "The forward lunge steps one leg out in front and lowers the body until both knees bend, then drives back to the start. It builds leg strength, hip control and balance on each side. It suits anyone learning single-leg strength, and the load can be increased later with dumbbells or a barbell.",
+ "instructions": [
+  "Stand tall with feet hip-width apart and hands on your hips.",
+  "Step forward with one foot into a long stride.",
+  "Lower your back knee toward the floor until both knees are bent to about 90 degrees.",
+  "Keep your front knee in line with your ankle and your torso upright.",
+  "Push through the front foot to return to the starting position.",
+  "Repeat on the other leg, alternating sides for the set."
+ ],
+ "cues": [
+  "Keep your front knee over your ankle",
+  "Stay tall through the chest",
+  "Push through the whole front foot"
+ ],
+ "common_mistakes": [
+  "Front knee caving inward",
+  "Leaning the torso too far forward",
+  "Taking a step too short, so the knee travels past the toes"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductor_magnus"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "calves",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Buttock muscle",
+   "Front thigh muscles"
+  ],
+  "secondary": [
+   "Back thigh muscles",
+   "Inner thigh muscle"
+  ],
+  "stabilizers": [
+   "Hip side muscle",
+   "Calf muscles",
+   "Core muscles"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "medium",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 7.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Cost rises with a longer stride, slower lowering, or added load such as dumbbells held at the sides.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee or ankle injury, until cleared by a physiotherapist or doctor",
+   "Balance problems, unless a wall or rail is used for support",
+   "Hip or groin injury that is aggravated by deep stepping"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the front knee tracking over the middle of the foot and do not let it cave inward.",
+   "Use a step long enough that the front shin stays close to vertical, so the knee does not travel far past the toes.",
+   "Keep the torso upright and the pelvis level throughout.",
+   "Push through the whole front foot rather than the toes, and return to standing without bouncing off the back leg."
+  ]
+ },
+ "progressions": [
+  "Walking forward lunge",
+  "Dumbbell forward lunge holding weights at the sides",
+  "Barbell front-rack forward lunge",
+  "Deficit forward lunge standing on a low step",
+  "Forward lunge with a slower lowering phase and a pause at the bottom"
+ ],
+ "regressions": [
+  "Reverse lunge, which is easier on the knee",
+  "Split squat with the back foot on the floor",
+  "Forward lunge holding a wall or sturdy rail for balance",
+  "Shorter-step lunge with a smaller range of motion"
+ ],
+ "alternatives": [
+  "Reverse lunge",
+  "Bulgarian split squat",
+  "Step-up",
+  "Split squat",
+  "Goblet squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lunge",
+  "legs",
+  "glutes",
+  "quads",
+  "bodyweight",
+  "unilateral",
+  "balance",
+  "beginner",
+  "home workout",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

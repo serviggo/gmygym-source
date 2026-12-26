@@ -1,0 +1,170 @@
+{
+ "id": "0491",
+ "schema": "afitapp.movement/1",
+ "slug": "incline_leg_hip_raise_leg_straight_0491",
+ "name": "Incline leg hip raise (leg straight)",
+ "aliases": [
+  "Incline straight leg raise",
+  "Incline lying leg raise",
+  "Bench leg raise"
+ ],
+ "summary": "A bodyweight lower-ab exercise where you lie on an inclined bench and lift straight legs toward the ceiling, training the abs and hip flexors.",
+ "description": "You lie back on an incline bench with straight legs and lift them as high as you can, curling the lower back and pelvis up slightly at the top. The movement mainly trains the lower abdominal muscles and hip flexors. It suits people who already have basic core control and can keep the lower back steady, but beginners may prefer bent knees.",
+ "instructions": [
+  "Lie back on an incline bench with your back flat against the pad and your legs straight out in front of you.",
+  "Rest your hands on the sides of the bench for support.",
+  "Brace your abs, then lift your straight legs off the bench as high as you can without bending the knees.",
+  "Pause briefly at the top while keeping your lower back in contact with the bench.",
+  "Lower your legs slowly back to the starting position without letting them drop.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Brace your abs before you lift.",
+  "Keep the legs straight and lift from the lower abs.",
+  "Lower with control rather than letting the legs drop.",
+  "Keep your lower back in contact with the bench."
+ ],
+ "common_mistakes": [
+  "Swinging the legs up with momentum instead of using the abs.",
+  "Arching the lower back away from the bench as the legs lift.",
+  "Bending the knees to make the movement easier without noticing.",
+  "Lowering the legs too fast and losing control."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "obliques",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lower stomach muscles"
+  ],
+  "secondary": [
+   "hip flexor muscles at the front of the hip"
+  ],
+  "stabilizers": [
+   "side abdominal muscles",
+   "deep abdominal wall muscle"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only, so cost rises with range and tempo. Slow lowering and a pause at the top add time under tension but little extra energy. Ankle weights would raise the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.331
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Low back pain or a history of disc problems, unless cleared by a professional",
+   "Abdominal or inguinal hernia",
+   "Recent abdominal or hip surgery",
+   "Hip flexor strain or groin injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back pressed flat into the bench. If it arches or lifts off, raise the legs less high.",
+   "Lift with the abs rather than swinging the legs or using momentum.",
+   "Keep the legs straight but not locked, and lower them with control.",
+   "Breathe out as the legs rise and keep breathing through the set.",
+   "Stop if you feel sharp pain in the lower back or hips."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights",
+  "Hanging straight leg raise from a pull up bar",
+  "Slower lowering with a longer pause at the top"
+ ],
+ "regressions": [
+  "Bent knee incline leg raise",
+  "Smaller range, lifting only until the lower back starts to lift",
+  "Reverse crunch on a flat bench"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Reverse crunch",
+  "Lying flat leg raise",
+  "Ab wheel rollout"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "hip flexors",
+  "core",
+  "incline bench",
+  "bodyweight",
+  "leg raise"
+ ],
+ "source": "exercise-library"
+}

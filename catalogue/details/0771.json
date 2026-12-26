@@ -1,0 +1,160 @@
+{
+ "id": "0771",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_standing_back_wrist_curl_0771",
+ "name": "Smith standing back wrist curl",
+ "aliases": [
+  "Standing back wrist curl",
+  "Smith machine reverse wrist curl",
+  "Behind-the-back wrist curl"
+ ],
+ "summary": "A standing wrist extension done with a Smith machine bar held behind the body, which trains the muscles on the back of the forearm and grip endurance.",
+ "description": "You hold the Smith bar behind your hips with an overhand grip and let your wrists drop, then lift the bar by straightening your wrists. The movement isolates the forearm extensors and builds wrist strength that supports gripping and pressing. It suits lifters who want direct forearm work, and the fixed bar path makes it easy to control the load.",
+ "instructions": [
+  "Set the Smith bar at about hip height, stand facing the bar with feet about hip-width apart, and grip it with an overhand grip shoulder-width apart.",
+  "Step your feet slightly forward so the bar sits behind your thighs, with your forearms resting on your thighs or hips and your palms facing down.",
+  "Let your wrists drop so the bar sits at the bottom of the movement, keeping your elbows still and your back straight.",
+  "Lift the bar by extending your wrists upward as far as you can without moving your elbows.",
+  "Pause briefly at the top, then slowly lower the bar back to the starting position.",
+  "Complete the set, then rack the bar safely on the Smith machine."
+ ],
+ "cues": [
+  "Move only the wrists, keeping the elbows still",
+  "Keep the bar in the fingertips and lower it slowly",
+  "Pause at the top for a second",
+  "Use a weight you can control through the full range"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or shoulders to lift the bar",
+  "Using a load so heavy that the range shortens",
+  "Dropping the bar quickly on the way down",
+  "Letting the forearms lift off the thighs or hips"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_extensors",
+   "forearms"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles on the back of the forearm that straighten the wrist",
+   "the forearm muscles in general"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "the muscles on the front of the forearm that keep the grip and wrist steady"
+  ]
+ },
+ "body_parts": [
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "resistance training, light or moderate effort, free weights",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Light load on a smith bar; energy cost stays small. Heavier bar or slower tempo raises it slightly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.229
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist or forearm injury, tendinitis or carpal tunnel symptoms: ask a physiotherapist or doctor first",
+   "Recent wrist fracture or surgery until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a very light bar or an empty bar; the wrists adapt more slowly than the big muscles.",
+   "Move only the wrists; keep the forearms still and the elbows close to the body.",
+   "Do not swing or jerk the bar; a slow, controlled range protects the wrist joint.",
+   "Stop if you feel sharp pain, numbness or tingling in the wrist or hand."
+  ]
+ },
+ "progressions": [
+  "Add small weight plates to the bar in steps of 1 to 2.5 kg",
+  "Increase reps toward 20 with a 3-second lowering phase",
+  "Add a pause of 2 seconds at the top of each rep"
+ ],
+ "regressions": [
+  "Use a light dumbbell or no load and do the movement with the forearm resting on the thigh",
+  "Use fewer reps with a slower tempo"
+ ],
+ "alternatives": [
+  "Dumbbell wrist curl",
+  "Reverse wrist curl",
+  "Wrist roller",
+  "Behind-the-back wrist curl with a dumbbell"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "grip",
+  "wrist flexion",
+  "smith machine",
+  "isolation",
+  "beginner",
+  "low impact"
+ ],
+ "source": "exercise-library"
+}

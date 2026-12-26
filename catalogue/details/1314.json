@@ -1,0 +1,180 @@
+{
+ "id": "1314",
+ "schema": "afitapp.movement/1",
+ "slug": "back_extension_on_exercise_ball_1314",
+ "name": "Back extension on exercise ball",
+ "aliases": [
+  "Stability ball back extension",
+  "Swiss ball back extension",
+  "Ball back extension",
+  "Prone ball extension"
+ ],
+ "summary": "A supported bodyweight move where you lift your upper body off a stability ball to extend your spine, training the lower back and glutes.",
+ "description": "You lie face down over a stability ball with your hips on the ball and your feet anchored against a wall or other stable surface. You lift your chest to extend your back until your body is in a straight line, then lower under control. The ball supports your hips so the lower back works through a controlled range, which suits beginners and people rebuilding back strength. Keep the neck neutral and avoid pushing past a straight line.",
+ "instructions": [
+  "Place the stability ball on the floor and lie face down over it with your hips resting on the ball.",
+  "Walk your feet back until they are anchored against a wall or other stable surface.",
+  "Place your hands behind your head or cross them over your chest.",
+  "Brace your core and slowly lift your upper body until it forms a straight line from head to heels.",
+  "Pause briefly at the top without bending the neck back.",
+  "Lower your upper body slowly back to the starting position.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Lift from the upper back and glutes, not the neck",
+  "Keep the body in one straight line at the top",
+  "Lower slowly and keep control on the way down",
+  "Squeeze the glutes at the top"
+ ],
+ "common_mistakes": [
+  "Hyperextending the neck or looking up",
+  "Arching the lower back past a straight line",
+  "Swinging or using momentum to lift",
+  "Letting the hips slide off the ball"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "erectors",
+   "spinal_erectors",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles along the spine that straighten the back",
+   "the main buttock muscle"
+  ],
+  "secondary": [
+   "the muscles at the back of the thigh"
+  ],
+  "stabilizers": [
+   "the front abdominal muscles that keep the trunk steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only, so cost depends on reps and tempo. Slow lowering and the pause at the top raise the cost slightly. Holding a weight plate or medicine ball on the chest would add load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current or recent lower back injury or pain",
+   "Disc problems or sciatica unless cleared by a clinician",
+   "Osteoporosis or spinal fracture risk",
+   "Pregnancy, ask a professional first",
+   "Neck or shoulder problems when hands are behind the head"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ball stable and your feet anchored against a wall or heavy object before you start.",
+   "Lift only to a straight line from head to heels. Do not hyperextend the lower back or throw your head back.",
+   "Keep the neck long and eyes on the floor, not forward.",
+   "Move slowly, with no jerking, to control the ball and protect the spine.",
+   "Stop if you feel sharp or shooting pain in the back or legs."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or medicine ball against the chest",
+  "Add a slower tempo such as a 3-second lowering and a 2-second pause at the top",
+  "Cross the arms over the chest and hold a longer pause at the top",
+  "Move to a hyperextension bench with added load"
+ ],
+ "regressions": [
+  "Perform on the floor as a prone back extension with arms by the sides",
+  "Use a shorter range of motion, lifting only until the torso is level",
+  "Perform the movement with the hips on a bench instead of a ball",
+  "Support the body with a pillow under the hips"
+ ],
+ "alternatives": [
+  "Back extension on hyperextension bench",
+  "Prone superman",
+  "Glute bridge",
+  "Bird dog"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lower back",
+  "glutes",
+  "hamstrings",
+  "stability ball",
+  "bodyweight",
+  "posterior chain",
+  "core",
+  "spinal extension"
+ ],
+ "source": "exercise-library"
+}

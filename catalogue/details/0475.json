@@ -1,0 +1,173 @@
+{
+ "id": "0475",
+ "schema": "afitapp.movement/1",
+ "slug": "hanging_straight_leg_raise_0475",
+ "name": "Hanging straight leg raise",
+ "aliases": [
+  "Hanging leg raise",
+  "Straight leg hanging raise"
+ ],
+ "summary": "A bodyweight core exercise where you raise straight legs while hanging from a bar, training the abs and hip flexors.",
+ "description": "You hang from a pull-up bar and raise your straight legs in front of you, using your abs to bring them up. The movement builds core strength and hip flexor strength, and it suits people who already have a solid grip and can control their body on a bar. Keep the pace slow so the abs do the work rather than momentum.",
+ "instructions": [
+  "Hang from a pull-up bar with your arms fully extended and your palms facing away from you.",
+  "Brace your core and keep your legs straight and together.",
+  "Lift your legs in front of you until they are parallel to the floor or as high as you can control.",
+  "Pause briefly at the top while keeping your torso steady.",
+  "Lower your legs slowly back to the starting position without swinging.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Pull your ribs down toward your hips",
+  "Lift with your abs, not by swinging",
+  "Lower slowly for about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the body to generate momentum",
+  "Letting the lower back arch hard at the bottom",
+  "Dropping the legs quickly instead of controlling the descent",
+  "Bending the knees heavily to make the lift easier"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "forearms",
+   "lats"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Abs (front stomach muscles)",
+   "Rectus abdominis (the six-pack muscle)"
+  ],
+  "secondary": [
+   "Hip flexors (muscles at the front of the hip)",
+   "Iliopsoas (deep hip flexor)"
+  ],
+  "stabilizers": [
+   "Forearms (grip)",
+   "Lats (back muscles under the arms)"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Effort rises sharply with straight legs and a full range to parallel. Bent knees or a partial range lowers the cost toward the moderate value. Ankle weights add load.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder injury or instability",
+   "Lower back pain or a history of disc problems",
+   "Hip flexor or groin strain",
+   "Weak grip or wrist pain",
+   "Recent abdominal or groin surgery or hernia",
+   "Pregnancy, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing or kip; lift with the abs and keep the movement slow.",
+   "Stop if you feel pinching in the lower back or hips.",
+   "If you cannot keep legs straight, bend the knees and continue as a hanging knee raise.",
+   "Keep the shoulders pulled down and away from the ears, not hanging loose."
+  ]
+ },
+ "progressions": [
+  "Hanging straight leg raise with ankle weights",
+  "Hanging straight leg raise with a slower lowering tempo",
+  "Hanging straight leg raise lifting the legs toward a bar overhead"
+ ],
+ "regressions": [
+  "Hanging knee raise",
+  "Lying leg raise",
+  "Reverse crunch"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Lying leg raise",
+  "Ab wheel rollout",
+  "Captain's chair leg raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "hip flexors",
+  "hanging",
+  "bodyweight",
+  "core",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

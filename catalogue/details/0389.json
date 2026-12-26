@@ -1,0 +1,183 @@
+{
+ "id": "0389",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_bench_extension_0389",
+ "name": "Dumbbell seated bench extension",
+ "aliases": [
+  "Seated dumbbell overhead triceps extension",
+  "Dumbbell overhead triceps extension",
+  "Seated triceps extension"
+ ],
+ "summary": "A seated overhead press-style movement where you lower and raise one dumbbell by bending and straightening the elbows, training the triceps.",
+ "description": "You sit on a bench and hold one dumbbell overhead with both hands, then lower it behind your head by bending at the elbows and raise it back up. The movement isolates the triceps, the muscle on the back of the upper arm, and it also loads the shoulders through a stretched position. It suits lifters who want direct triceps work and can control a dumbbell overhead without shoulder pain.",
+ "instructions": [
+  "Sit on a bench with your back supported and feet flat on the floor.",
+  "Hold one dumbbell with both hands and press it straight up above your head with elbows near your ears.",
+  "Keep your upper arms still and bend your elbows to lower the dumbbell slowly behind your head.",
+  "Stop when you feel a stretch in the triceps without losing control of the weight.",
+  "Straighten your elbows to lift the dumbbell back to the starting position overhead.",
+  "Repeat for the set, then rest the dumbbell safely on your lap or the floor."
+ ],
+ "cues": [
+  "Keep your upper arms vertical and still",
+  "Elbows point up, not out to the sides",
+  "Lower slowly for about three seconds",
+  "Move only at the elbows"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide instead of pointing up",
+  "Arching the lower back off the bench",
+  "Swinging the weight or using the shoulders to lift it",
+  "Lowering too far and straining the shoulders"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The shoulder muscles"
+  ],
+  "stabilizers": [
+   "The muscles along the spine that keep your back upright"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (dumbbells)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Load and slow lowering raise the cost. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.438,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.298,
+   "per_minute": 4.48
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with elbow or shoulder pain or a recent injury to either joint",
+   "People with neck problems or pain when the arms are overhead",
+   "Anyone who has trouble lifting a light dumbbell overhead with control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light dumbbell and build up slowly.",
+   "Keep the elbows pointing up and close to the head. Do not let them flare out wide.",
+   "Lower the weight under control and stop short if the elbows start to hurt.",
+   "Hold the dumbbell with both hands by one end of the head so it cannot slip and hit you.",
+   "Keep the lower back against the bench and do not arch it to finish each rep.",
+   "Set the dumbbell down carefully and avoid dropping it near your head."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping good form.",
+  "Do the move one arm at a time to load each side harder.",
+  "Move to a lying dumbbell triceps extension.",
+  "Add a longer pause at the bottom of each rep."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell.",
+  "Shorten the range of motion and lower the weight only as far as is comfortable.",
+  "Do the move with the back supported on a higher bench angle."
+ ],
+ "alternatives": [
+  "cable overhead triceps extension",
+  "ez bar overhead triceps extension",
+  "close grip bench press",
+  "dip bars triceps dip",
+  "lying dumbbell triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "dumbbell",
+  "bench",
+  "upper arms",
+  "overhead extension",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

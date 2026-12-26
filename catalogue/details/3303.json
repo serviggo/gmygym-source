@@ -1,0 +1,179 @@
+{
+ "id": "3303",
+ "schema": "afitapp.movement/1",
+ "slug": "flag_3303",
+ "name": "Flag",
+ "aliases": [
+  "Pole flag",
+  "Gymnastics flag",
+  "Straight body pole hold"
+ ],
+ "summary": "A gymnastics hold on a vertical pole where the body is held out sideways, building static strength through the obliques, lats and shoulders.",
+ "description": "The flag is a body-weight hold in which you grip a vertical pole and hold your straight body out to one side, parallel to the ground. It trains the side core, the lats and the shoulders under a tough static load, and it is mainly used in gymnastics and calisthenics. It suits people who already have strong shoulders, grip and core control, and it is best built up gradually with shorter holds and bent-leg variations first.",
+ "instructions": [
+  "Stand beside a vertical pole and grip it with the hand nearest the pole, then grip it higher with the other hand, palms facing each other.",
+  "Pull your body close to the pole and lift your feet off the ground.",
+  "Press your lower arm down and push your upper arm up to lift your body out sideways, keeping the arms straight.",
+  "Lift your legs and body until they are parallel to the ground, with the body in one straight line.",
+  "Hold the position with your core braced and your shoulders stacked over your hands for the planned time.",
+  "Lower your body slowly back to the starting position and rest before the next set."
+ ],
+ "cues": [
+  "Pull the pole in tight to your body",
+  "Push the bottom shoulder down and away from the pole",
+  "Squeeze your glutes and legs together to keep a straight line",
+  "Breathe steadily during the hold"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or the legs drop below the body line",
+  "Shrugging the shoulders up toward the ears",
+  "Using momentum to swing up instead of lifting with the core and lats",
+  "Holding the breath and losing tension in the core"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "lats"
+  ],
+  "secondary": [
+   "shoulders",
+   "abs"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side abdominal muscles",
+   "back muscles under the arms"
+  ],
+  "secondary": [
+   "shoulder muscles",
+   "front abdominal muscles"
+  ],
+  "stabilizers": [
+   "forearm muscles that grip",
+   "deep shoulder muscles that hold the joint steady"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "back",
+  "shoulders",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "vertical_pole"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 3,
+  "basis": "per_minute",
+  "notes": "Isometric hold on a vertical pole. Energy cost rises with grip effort and time held. Count by minutes held, not by reps.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.306
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 15,
+  "rest_seconds": 120,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder, rotator cuff, elbow or wrist injuries",
+   "Anyone who cannot yet hang from a bar with straight arms for 30 seconds or more",
+   "Anyone with uncontrolled high blood pressure or heart conditions",
+   "Anyone pregnant or recovering from abdominal or back surgery, unless cleared by a professional"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Learn on a low or padded pole with a qualified coach or spotter close by.",
+   "Grip firmly with both hands and keep the arms straight to protect the shoulders.",
+   "Lower the legs slowly and with control. Do not drop out of the hold.",
+   "Stop if you feel sharp pain in the shoulder, elbow or wrist.",
+   "Build up hanging and side plank strength before attempting the full hold."
+  ]
+ },
+ "progressions": [
+  "Longer holds at full horizontal",
+  "Flag with straight legs held for a set time with a coach spotting",
+  "Flag with the legs lifted higher or a single-arm grip variation for advanced athletes"
+ ],
+ "regressions": [
+  "Hanging knee raises from a bar",
+  "Side plank on the floor",
+  "Assisted flag with feet on the floor or a coach supporting the hips",
+  "Half flag with the legs bent and lower body partly supported"
+ ],
+ "alternatives": [
+  "Side plank",
+  "Hanging oblique knee raise",
+  "Suspended side plank",
+  "Copenhagen plank"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "flag",
+  "gymnastics",
+  "pole",
+  "obliques",
+  "lateral core",
+  "isometric",
+  "calisthenics",
+  "bodyweight"
+ ],
+ "source": "exercise-library"
+}

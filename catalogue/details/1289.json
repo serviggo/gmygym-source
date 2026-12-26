@@ -1,0 +1,198 @@
+{
+ "id": "1289",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_incline_chest_press_1289",
+ "name": "Dumbbell one arm incline chest press",
+ "aliases": [
+  "One arm incline dumbbell press",
+  "Single arm incline dumbbell press",
+  "One arm incline dumbbell bench press"
+ ],
+ "summary": "A single-arm dumbbell press performed on an inclined bench that trains the upper chest and front of the shoulder.",
+ "description": "Lie back on an incline bench and press one dumbbell up from shoulder height until the arm is straight. The incline shifts emphasis toward the upper chest and front shoulder. Working one arm at a time builds strength evenly on both sides and suits intermediate lifters who want chest work with less total load.",
+ "instructions": [
+  "Set the bench to an incline of about 30 to 45 degrees.",
+  "Sit on the bench with your back against the pad and feet flat on the floor.",
+  "Hold one dumbbell in one hand with an overhand grip and rest it at shoulder height.",
+  "Press the dumbbell up and slightly toward the midline until the arm is fully extended.",
+  "Pause briefly at the top, keeping the shoulder blade pulled back and down.",
+  "Lower the dumbbell slowly until the upper arm is just below parallel to the floor.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep your shoulder blade pulled back and down against the bench",
+  "Press up and slightly in, not straight out to the side",
+  "Lower under control for a count of about three",
+  "Keep your wrist stacked over your elbow"
+ ],
+ "common_mistakes": [
+  "Setting the incline too steep, which shifts the work to the shoulders",
+  "Letting the elbow flare out wide, stressing the shoulder joint",
+  "Arching the lower back and lifting the hips off the bench",
+  "Bouncing the dumbbell off the chest at the bottom of the rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper chest"
+  ],
+  "secondary": [
+   "front shoulder muscles",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per arm. Heavier dumbbells, slower lowering and fewer rest seconds raise the cost; a light load with long rests lowers it.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.454,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.313,
+   "per_minute": 5.21
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder, rotator cuff or elbow pain or injury",
+   "Recent pectoral muscle or tendon tear",
+   "Uncontrolled high blood pressure",
+   "Anyone new to pressing who has not had form checked by a coach"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back and shoulder blades pressed into the pad throughout.",
+   "Keep the wrist straight over the elbow so the dumbbell does not tilt or drift forward.",
+   "Lower the dumbbell under control to the start position; never let it drop.",
+   "Start with a light dumbbell to learn the path, then add load gradually.",
+   "Do not bounce the weight off the chest or shoulder.",
+   "Set the bench firmly and sit with the dumbbell in your lap before you start.",
+   "Switch arms only after finishing all sets on one side, and keep the working side's load equal."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form.",
+  "Slow the lowering phase to 3 or 4 seconds.",
+  "Add a longer pause at the top or at the bottom.",
+  "Move to a steeper incline only if shoulders feel comfortable.",
+  "Progress to the two-arm incline dumbbell press once the single-arm version is controlled."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a resistance band instead of a dumbbell.",
+  "Perform the two-arm incline dumbbell press with light weight.",
+  "Do the incline push-up with hands on a raised surface.",
+  "Reduce the incline to a flatter angle to reduce shoulder load."
+ ],
+ "alternatives": [
+  "Incline dumbbell press",
+  "Incline barbell bench press",
+  "Incline push-up",
+  "Cable chest press",
+  "Dumbbell floor press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "incline",
+  "dumbbell",
+  "unilateral",
+  "pressing",
+  "strength",
+  "shoulders",
+  "triceps"
+ ],
+ "source": "exercise-library"
+}

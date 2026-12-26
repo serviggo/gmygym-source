@@ -1,0 +1,191 @@
+{
+ "id": "1434",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_low_bar_squat_1434",
+ "name": "Smith low bar squat",
+ "aliases": [
+  "Smith machine low bar squat",
+  "Low bar smith squat"
+ ],
+ "summary": "A squat done on a smith machine with the bar resting low on the upper back, training the quads, glutes and hamstrings along a fixed bar path.",
+ "description": "The bar sits low across the upper back, which shifts more of the work to the hips and posterior chain than a high bar squat. The smith machine guides the bar on a fixed vertical path, so it suits lifters who want a stable, controlled squat or are building lower body strength. It is a common choice for adding leg volume with less balance demand.",
+ "instructions": [
+  "Set the bar on the smith machine at a height that lets you rest it on your upper back, then step under it.",
+  "Place the bar low across the upper back, resting on the traps, and grip it slightly wider than shoulder-width.",
+  "Stand with feet about shoulder-width apart and toes slightly turned out, then unrack the bar by straightening your legs and stepping back.",
+  "Take a deep breath and brace your core.",
+  "Push your hips back and bend your knees to lower until your thighs are parallel to the floor or slightly below.",
+  "Keep your chest up and back straight, then drive through your heels to stand back up.",
+  "Rack the bar once the set is finished."
+ ],
+ "cues": [
+  "Bar low on the upper back",
+  "Hips back and down together",
+  "Brace before you descend",
+  "Drive through the whole foot, especially the heels"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward",
+  "Rounding the lower back at the bottom of the squat",
+  "Lifting the heels or rising onto the toes",
+  "Stepping too far forward, which leaves the bar behind the balance point"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal muscles",
+   "muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": [
+   "barbell on the smith machine"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, power lifting or bodybuilding, vigorous effort",
+  "rep_seconds": 4.3,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and rest is short; heavy sets with long rests burn less per minute than the rep count suggests.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.411,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.458,
+   "per_minute": 6.39
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with an active knee, hip or lower back injury should check with a physiotherapist or doctor first.",
+   "Limited shoulder or wrist mobility can make the low bar position uncomfortable and unsafe.",
+   "Anyone with uncontrolled high blood pressure should ask a doctor before loading heavily."
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below the lowest point you plan to reach before loading the bar.",
+   "Step out from under the bar with your feet set and your torso braced; do not twist while unracking.",
+   "Keep your heels down and knees tracking over your toes; stop the set if the knees cave in or the lower back rounds.",
+   "The fixed bar path can pull you into a poor position, so lower only as deep as you can control."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping the 3-1-1-0 tempo.",
+  "Add a 2-second pause at the bottom of each rep.",
+  "Move to a free barbell low bar back squat once the groove is solid.",
+  "Use a box squat to a fixed height to build control out of the bottom."
+ ],
+ "regressions": [
+  "Goblet squat holding one dumbbell at the chest.",
+  "Bodyweight squat to a bench height with a light, controlled descent.",
+  "Smith squat with a lighter load and shallower depth."
+ ],
+ "alternatives": [
+  "Barbell back squat in a squat rack",
+  "Goblet squat with a dumbbell or kettlebell",
+  "Leg press",
+  "Hack squat",
+  "Safety bar squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "smith machine",
+  "squat",
+  "low bar",
+  "quads",
+  "glutes",
+  "hamstrings",
+  "legs",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

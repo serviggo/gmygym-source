@@ -1,0 +1,190 @@
+{
+ "id": "0035",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_decline_close_grip_to_skull_press_0035",
+ "name": "Barbell decline close grip to skull press",
+ "aliases": [
+  "Decline skull crusher",
+  "Decline lying barbell triceps extension",
+  "Decline close grip skull crusher"
+ ],
+ "summary": "A decline lying triceps extension where you lower a barbell toward the forehead and press it back up, working mainly the triceps.",
+ "description": "You lie on a decline bench with your head lower than your hips and hold a barbell with a close grip over your upper chest. You bend the elbows to lower the bar toward your forehead while keeping the upper arms still, then straighten the arms to press it back up. The decline angle loads the triceps through a longer range and suits lifters who want heavier elbow extension work. Keep the loads moderate and the setup safe, since a dropped bar near the face is a real risk.",
+ "instructions": [
+  "Set a decline bench at a low angle and lie on it with your head lower than your hips.",
+  "Hold a barbell with a close grip, hands about shoulder width apart, and extend your arms over your upper chest.",
+  "Keep your upper arms still and bend your elbows to lower the bar toward your forehead.",
+  "Pause briefly when the bar is just above your forehead.",
+  "Straighten your arms to press the bar back up to the starting position.",
+  "Repeat for the desired number of repetitions, then rack the bar safely."
+ ],
+ "cues": [
+  "Keep your upper arms still and let only the forearms move",
+  "Lower the bar slowly toward the forehead, not onto it",
+  "Press through the triceps to lock out without shrugging"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide, which shifts load to the shoulders",
+  "Moving the upper arms back and forth instead of keeping them fixed",
+  "Using a grip so wide that the wrists and elbows feel strain",
+  "Lowering the bar too far or too fast and losing control near the face"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearms",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the chest (pecs)",
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the shoulder rotator cuff",
+   "the forearms",
+   "the abs"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal weight machine, or hand weights)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with barbell load and slower tempo. Heavier sets at vigorous effort push the MET toward the high end. Rest periods do not add much to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.416,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.46,
+   "per_minute": 7.67
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with elbow pain, tendon problems or a history of elbow surgery",
+   "Anyone with shoulder impingement or rotator cuff injury",
+   "Anyone who cannot safely lie on a decline bench or control a barbell above the face",
+   "Anyone new to lifting heavy, who should start with a flat bench or dumbbells"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a spotter or set the safety bars so a dropped bar cannot land on the face or head.",
+   "Lower the bar to the forehead or just above it, never onto the face.",
+   "Keep the upper arms still and bend only at the elbows, with elbows pointing up rather than flaring out.",
+   "Lock the decline bench in place and confirm the setup before loading the bar.",
+   "Start light to learn the path, and stop if you feel sharp pain in the elbow."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same form and tempo.",
+  "Slow the lowering phase to 4 or 5 seconds.",
+  "Add a 1 to 2 second pause with the bar on the forehead.",
+  "Use a 1.5 rep scheme: half reps, then full reps, without locking out hard."
+ ],
+ "regressions": [
+  "Perform the same movement on a flat bench.",
+  "Use an EZ bar instead of a straight barbell to ease wrist position.",
+  "Use dumbbells, lowering them beside the head with a neutral grip.",
+  "Reduce load and focus on a controlled range of motion."
+ ],
+ "alternatives": [
+  "Lying dumbbell triceps extension",
+  "Cable overhead triceps extension",
+  "Close grip bench press",
+  "Dip bar triceps dip",
+  "Cable pushdown with rope"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "upper arms",
+  "decline",
+  "skull crusher",
+  "barbell",
+  "strength",
+  "isolation",
+  "elbow extension"
+ ],
+ "source": "exercise-library"
+}

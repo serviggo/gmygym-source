@@ -1,0 +1,195 @@
+{
+ "id": "3664",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_side_plank_with_rear_fly_3664",
+ "name": "Dumbbell side plank with rear fly",
+ "aliases": [
+  "Side plank with reverse dumbbell fly",
+  "Side plank reverse fly"
+ ],
+ "summary": "A side plank hold that adds a reverse dumbbell fly, training the rear shoulders and upper back while the obliques hold the body straight.",
+ "description": "You support your body on one forearm in a side plank and hold a dumbbell in the top hand, then raise it out to the side and up while keeping the hips lifted. The movement builds rear shoulder and upper back strength and challenges the side core muscles to stay still under load. It suits lifters who already hold a basic side plank comfortably and want to add upper back work to a core exercise.",
+ "instructions": [
+  "Lie on your side with your legs straight and stacked, with your bottom forearm on the floor under your shoulder and elbow bent to 90 degrees.",
+  "Hold a dumbbell in your top hand with the arm hanging straight down toward the floor.",
+  "Brace your core and lift your hips until your body forms a straight line from head to heels.",
+  "Keeping the hips level, raise the dumbbell out to the side and up toward the ceiling, squeezing your shoulder blades together.",
+  "Lower the dumbbell slowly back to the starting position without letting the hips drop.",
+  "Complete the set, then rest and repeat the work on the other side."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Lead with the elbow and keep the arm long",
+  "Squeeze the shoulder blades together at the top",
+  "Move slowly so the hips stay still"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag toward the floor",
+  "Rolling the torso forward or back to swing the weight",
+  "Using momentum instead of controlled rear shoulder work",
+  "Shrugging the shoulder up toward the ear"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts",
+   "rhomboids"
+  ],
+  "secondary": [
+   "mid_traps",
+   "infraspinatus"
+  ],
+  "stabilizers": [
+   "obliques",
+   "quadratus_lumborum",
+   "gluteus_medius",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the shoulders",
+   "Muscles between the shoulder blades"
+  ],
+  "secondary": [
+   "Middle of the upper back",
+   "Muscle under the shoulder blade that helps rotate the arm"
+  ],
+  "stabilizers": [
+   "Side waist muscles",
+   "Deep side waist muscle",
+   "Side hip muscle",
+   "Front belly muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light dumbbell, controlled tempo. Load adds little; cost is mostly the isometric side plank. Count reps per side.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.332,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.261,
+   "per_minute": 4.35
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current shoulder, rotator cuff or wrist injury",
+   "Recent lower back pain",
+   "Elbow pain when bearing weight on the forearm",
+   "Anyone who cannot hold a plank with a straight line from head to heels"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and build up slowly; the plank is harder than it looks.",
+   "Keep hips lifted in a straight line; do not let them sag or pike.",
+   "Keep the support elbow directly under the shoulder to protect the shoulder joint.",
+   "Lift and lower the dumbbell slowly without swinging it, and keep the raised arm in line with the shoulder.",
+   "Stop if you feel sharp pain in the shoulder or neck."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell",
+  "Raise the top foot onto a bench or stacked feet to make the plank harder",
+  "Increase the hold time before each fly",
+  "Do the fly with a slower lowering phase"
+ ],
+ "regressions": [
+  "Perform the side plank with knees bent on the floor",
+  "Do the reverse fly without a dumbbell or with a very light one",
+  "Hold the side plank without the fly for several seconds before adding the movement"
+ ],
+ "alternatives": [
+  "Reverse dumbbell fly",
+  "Side plank with hip dip",
+  "Face pull",
+  "Bird dog"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "side plank",
+  "rear delts",
+  "upper back",
+  "obliques",
+  "core",
+  "dumbbell",
+  "bodyweight stability",
+  "shoulder health"
+ ],
+ "source": "exercise-library"
+}

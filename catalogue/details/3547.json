@@ -1,0 +1,191 @@
+{
+ "id": "3547",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_biceps_curl_to_shoulder_press_3547",
+ "name": "Dumbbell seated biceps curl to shoulder press",
+ "aliases": [
+  "Seated curl to press",
+  "Dumbbell curl to overhead press",
+  "Curl and press"
+ ],
+ "summary": "A seated dumbbell curl that flows straight into an overhead press, training the biceps and shoulders in one movement.",
+ "description": "You sit on a bench and curl two dumbbells up toward the shoulders, then press them overhead in one continuous rep. The curl works the biceps and the press works the shoulders, so it suits anyone who wants a time-efficient upper body exercise. Choose a weight you can control through both phases, and keep the pace steady rather than rushing the transition.",
+ "instructions": [
+  "Sit on a bench with your back straight and feet flat on the floor, holding a dumbbell in each hand with palms facing forward and arms extended by your sides.",
+  "Keeping your elbows close to your torso, curl both dumbbells up toward your shoulders.",
+  "Once the forearms are near vertical, keep the palms facing forward and press the dumbbells overhead until the arms are nearly straight.",
+  "Lower the dumbbells under control back to the shoulders.",
+  "Lower the dumbbells the rest of the way to the starting position with arms extended.",
+  "Repeat for the desired number of repetitions, then return the dumbbells to the floor."
+ ],
+ "cues": [
+  "Keep elbows tucked near your sides during the curl",
+  "Brace your core and keep your back against the bench",
+  "Press in a smooth arc, not by leaning back",
+  "Control the lowering phase, do not let the weights drop"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weights",
+  "Flaring the elbows out wide during the curl",
+  "Arching the lower back and leaning backward during the press",
+  "Using a weight too heavy to control, which shortens the range of motion"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps",
+   "brachialis",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps (front of the upper arm)",
+   "shoulders"
+  ],
+  "secondary": [
+   "triceps (back of the upper arm)",
+   "brachialis (muscle under the biceps)",
+   "upper traps (top of the back and shoulders)"
+  ],
+  "stabilizers": [
+   "core (abs and lower back)",
+   "rotator cuff (small muscles around the shoulder joint)"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, vigorous effort, general",
+  "rep_seconds": 4.3,
+  "basis": "per_rep",
+  "notes": "Counts one curl-to-press rep as one unit. Heavier dumbbells, slower tempo and shorter rest raise the energy cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 1.163,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.591,
+   "per_minute": 8.24
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a rotator cuff injury, unless cleared by a professional",
+   "Recent elbow or wrist injury",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control through the full curl and press.",
+   "Keep your back against the bench and avoid arching the lower back to lift the weight.",
+   "Do not swing the dumbbells; move slowly through the curl, rotation and press.",
+   "Keep wrist rotation smooth and controlled to protect the wrists and elbows.",
+   "Lower the dumbbells with control rather than dropping them to the start position."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells as the reps become easy.",
+  "Perform the movement standing instead of seated to add core demand.",
+  "Slow the lowering phase to a 3 or 4 second tempo.",
+  "Alternate arms so each arm works on its own."
+ ],
+ "regressions": [
+  "Use lighter dumbbells and focus on smooth control.",
+  "Perform the shoulder press alone with a lighter weight.",
+  "Perform the curl alone and then the press alone in separate sets."
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Standing dumbbell biceps curl",
+  "Dumbbell hammer curl",
+  "Seated dumbbell arnold press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dumbbell",
+  "biceps",
+  "shoulders",
+  "curl",
+  "press",
+  "seated",
+  "compound",
+  "upper body"
+ ],
+ "source": "exercise-library"
+}

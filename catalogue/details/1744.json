@@ -1,0 +1,174 @@
+{
+ "id": "1744",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_dip_1744",
+ "name": "Exercise ball dip",
+ "aliases": [
+  "Stability ball dip",
+  "Swiss ball dip",
+  "Ball dip"
+ ],
+ "summary": "A bodyweight dip performed with the hands on a stability ball, which trains the triceps and challenges the shoulders and core to stay steady.",
+ "description": "You support your body with your hands on a stability ball while your feet stay on the floor, then bend and straighten your elbows to lower and lift your body. The unstable ball makes the shoulders and core work harder than a standard bench dip. It suits people who already have basic triceps strength and good shoulder comfort, and it works as a step up from bench dips or a bodyweight variation before loaded dips.",
+ "instructions": [
+  "Sit on the stability ball with your feet flat on the floor, hip-width apart, and your knees bent at about 90 degrees.",
+  "Place your hands on the top of the ball beside your hips, fingers pointing forward.",
+  "Brace your core and push through your hands to lift your hips off the ball, keeping your arms straight.",
+  "Bend your elbows to lower your body toward the floor, keeping your elbows close to your sides.",
+  "Pause briefly at the bottom without letting the ball shift, then press back up to full arm extension.",
+  "Repeat for the desired number of repetitions, then step your feet forward and set the ball down safely."
+ ],
+ "cues": [
+  "Keep elbows tracking back, not flaring out",
+  "Keep the ball still under your hands",
+  "Stay tall through the torso",
+  "Press until the arms are straight without locking hard"
+ ],
+ "common_mistakes": [
+  "Letting the ball roll forward or sideways under the hands",
+  "Flaring the elbows wide, which stresses the shoulders",
+  "Dropping too low and losing control at the bottom",
+  "Shrugging the shoulders up toward the ears"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "pecs",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "Chest muscles",
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep core muscles",
+   "Small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. The unstable ball adds effort to stabilise. Effort rises with a higher, harder pace or with a weight vest or dip belt. Rest between sets does not change the per-rep cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.312
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or a history of shoulder instability or dislocation",
+   "Elbow or wrist injury",
+   "Recent shoulder or elbow surgery",
+   "Anyone who cannot control their body weight through a slow lowering phase should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep feet flat and planted. Use a ball that is firm and sized to your height so it does not roll.",
+   "Work on a clear, non-slip floor and move the ball away from walls or objects before starting.",
+   "Lower only as far as your shoulders feel comfortable. Stop if you feel pinching in the front of the shoulder or sharp elbow pain.",
+   "Keep elbows close to the sides and avoid letting the shoulders shrug up toward the ears."
+  ]
+ },
+ "progressions": [
+  "Walk the feet further forward so more body weight sits on the arms",
+  "Add a weight vest or dip belt",
+  "Use a bench dip with the feet on a higher surface for a harder variation, once the ball version is comfortable"
+ ],
+ "regressions": [
+  "Keep the feet closer to the ball and the knees more bent to reduce load",
+  "Use a stable chair or bench with the hands behind the hips and the knees bent",
+  "Reduce the range of motion and lower only partway"
+ ],
+ "alternatives": [
+  "bench dip",
+  "triceps pushdown",
+  "close grip push up",
+  "overhead triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "stability ball",
+  "bodyweight",
+  "dip",
+  "home",
+  "core stability"
+ ],
+ "source": "exercise-library"
+}

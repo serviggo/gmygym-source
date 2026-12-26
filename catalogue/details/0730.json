@@ -1,0 +1,179 @@
+{
+ "id": "0730",
+ "schema": "afitapp.movement/1",
+ "slug": "single_leg_platform_slide_0730",
+ "name": "Single leg platform slide",
+ "aliases": [
+  "Single leg slider slide",
+  "Slide board leg slide",
+  "Single leg slider hamstring slide"
+ ],
+ "summary": "A standing balance exercise where one leg slides backward and forward on a slide board, training the hamstrings and glutes while challenging balance.",
+ "description": "You stand on one leg while the other foot rests on a slide board and slides straight back, extending the hip and knee, then returns to the start. It builds hamstring and glute strength through a controlled range and adds a balance demand on the standing leg. It suits people who already have basic single-leg stability and want a low-load way to work the back of the thigh.",
+ "instructions": [
+  "Stand upright on one leg with the other foot on the slide board or platform.",
+  "Keep the standing knee slightly bent and your hips level.",
+  "Slide the free foot straight back, extending the hip and knee without arching your lower back.",
+  "Pause briefly at the end of the slide while keeping your core braced.",
+  "Slide the foot slowly back to the starting position.",
+  "Complete the set, then switch legs."
+ ],
+ "cues": [
+  "Keep your hips square and level",
+  "Slide slowly rather than letting the foot drift",
+  "Brace your core and keep your chest tall",
+  "Keep the standing knee soft, not locked"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to push the foot further back",
+  "Letting the standing hip drop or rotate out to the side",
+  "Rushing the slide so the movement becomes a swing",
+  "Locking the standing knee and losing balance control"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "hamstrings",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "quadriceps"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "abs",
+   "soleus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the thigh (hamstrings)",
+   "buttock muscle (gluteus maximus)"
+  ],
+  "secondary": [
+   "front of the thigh (quadriceps)"
+  ],
+  "stabilizers": [
+   "outer hip muscle (gluteus medius)",
+   "abdominal muscles",
+   "lower calf muscle (soleus)"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "sliders"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Slow, controlled slides with a balance demand raise effort somewhat. Count each leg separately.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.295
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent knee, hip, or ankle injury",
+   "Balance disorders or dizziness",
+   "Low back pain that worsens with hip extension",
+   "Anyone who cannot stand on one leg safely"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a wall, chair, or rail within reach until your balance is good.",
+   "Slide the foot slowly and stop before the leg loses its line with the hip.",
+   "Keep the standing knee slightly soft and the pelvis level; do not arch the lower back.",
+   "Use a smooth, non-slip surface and sliders on socks or a slide board, not bare floor.",
+   "Stop if the hamstring cramps sharply or the standing knee feels unstable."
+  ]
+ },
+ "progressions": [
+  "Slide with a longer range while keeping the hips square",
+  "Hold a light weight vest or dumbbells at the chest",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Close the eyes once the balance is secure"
+ ],
+ "regressions": [
+  "Hold a wall or chair with one hand during the slide",
+  "Use a shorter slide range",
+  "Do the movement with both feet on the board for support"
+ ],
+ "alternatives": [
+  "Stability ball hamstring curl",
+  "Lying leg curl",
+  "Single leg Romanian deadlift",
+  "Glute bridge with leg curl on sliders"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hamstrings",
+  "glutes",
+  "quadriceps",
+  "balance",
+  "bodyweight",
+  "unilateral",
+  "sliders",
+  "home"
+ ],
+ "source": "exercise-library"
+}

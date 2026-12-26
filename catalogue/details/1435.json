@@ -1,0 +1,195 @@
+{
+ "id": "1435",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_low_bar_squat_1435",
+ "name": "Barbell low bar squat",
+ "aliases": [
+  "low bar back squat",
+  "low bar squat",
+  "back squat low bar position"
+ ],
+ "summary": "A back squat with the bar carried low on the rear shoulders, which trains the legs and hips with a more forward torso lean.",
+ "description": "The low bar squat places the barbell lower on the back, across the rear delts below the spine of the shoulder blades, so the torso leans forward more than in a high bar squat. This shifts more load onto the hips, glutes and hamstrings while still working the quads heavily. It suits lifters who want strong hip drive for squatting, powerlifting or general leg strength, and it should be learned with light weight first.",
+ "instructions": [
+  "Set the barbell in the squat rack at about mid-chest height, then step under it and place the bar low across your rear shoulders.",
+  "Grip the bar with your hands wide enough to keep your shoulders tight and your upper back stable.",
+  "Unrack the bar by straightening your legs, then take two or three steps back and set your feet about shoulder-width apart.",
+  "Brace your core, keep your chest up, and slowly bend your knees and push your hips back until your thighs reach parallel or slightly below.",
+  "Pause briefly at the bottom, then drive through your midfoot and heels to stand back up.",
+  "Return the bar to the rack once the set is finished."
+ ],
+ "cues": [
+  "Bar low across the rear delts",
+  "Chest up and core braced",
+  "Sit the hips back and down",
+  "Drive the floor away through the midfoot"
+ ],
+ "common_mistakes": [
+  "Letting the chest drop so the torso leans too far forward",
+  "Letting the knees cave inward as you rise",
+  "Lifting the heels off the floor",
+  "Bouncing out of the bottom instead of controlling the pause"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "spinal_erectors"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "main buttock muscle"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "inner thigh muscles",
+   "lower back muscles along the spine"
+  ],
+  "stabilizers": [
+   "deep core and belly muscles",
+   "back of the shoulders"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "squat_rack"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, power lifting or bodybuilding, vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Heavier loads and near-maximal sets raise the cost toward the high MET. Rest periods add time but little calorie burn, so count sets and reps rather than minutes.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.463,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.469,
+   "per_minute": 8.27
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 180,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Acute or recent lower back injury, ask a professional first",
+   "Current knee or hip pain or recent surgery, ask a professional first",
+   "Uncontrolled high blood pressure",
+   "Recent shoulder injury that makes holding the bar on the upper back painful"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety bars or rack pins just below the bottom of the squat when working near your max.",
+   "Brace the core and keep the lower back neutral. Stop the set if the lower back rounds.",
+   "Keep the whole foot, especially the heels, pressed into the floor.",
+   "Descend under control and do not bounce out of the bottom.",
+   "Use a bar position that stays comfortable on the rear delts and does not pinch the wrists or shoulders."
+  ]
+ },
+ "progressions": [
+  "Pause low bar squat with a 2 to 3 second hold at the bottom",
+  "Heavier load with the same controlled tempo",
+  "Low bar squat with bands or chains added to the top of the lift"
+ ],
+ "regressions": [
+  "Goblet squat with a dumbbell or kettlebell",
+  "Box squat to a bench at a set depth",
+  "Bodyweight squat to the same depth"
+ ],
+ "alternatives": [
+  "High bar back squat",
+  "Front squat",
+  "Leg press",
+  "Hack squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "lower body",
+  "strength",
+  "barbell",
+  "quads",
+  "glutes",
+  "hamstrings",
+  "powerlifting"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "0555",
+ "schema": "afitapp.movement/1",
+ "slug": "kick_out_sit_0555",
+ "name": "Kick out sit",
+ "aliases": [
+  "Seated leg kick out",
+  "Seated leg kick-in and out"
+ ],
+ "summary": "A bodyweight seated core move where you extend and return your legs from a sitting position, training the quads, hip flexors and abs.",
+ "description": "You sit on the edge of a bench or chair, lean back slightly with your hands braced beside you, and straighten your legs out in front before bending them back in. The move mainly works the front of the thigh and the hip flexors, while the abs hold your torso steady. It suits beginners and anyone who wants a simple core and leg drill with no equipment beyond a seat.",
+ "instructions": [
+  "Sit on the edge of a bench or sturdy chair with your feet flat on the floor and knees bent to about 90 degrees.",
+  "Lean back slightly and place your hands on the seat beside your hips for support.",
+  "Brace your abs and lift your feet off the floor as you straighten your legs out in front of you.",
+  "Pause briefly with your legs straight and your torso still.",
+  "Slowly bend your knees and bring your feet back toward the seat without letting your torso swing.",
+  "Repeat for the set of reps you planned."
+ ],
+ "cues": [
+  "Keep your chest up and your back still.",
+  "Lift from the thighs and hold the top position for a beat.",
+  "Lower slowly rather than letting the feet drop."
+ ],
+ "common_mistakes": [
+  "Leaning too far back and rounding the lower back.",
+  "Swinging the legs or using momentum instead of control.",
+  "Gripping the seat so hard that the shoulders hunch up toward the ears."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "knee_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "rectus_femoris"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "abs",
+   "rectus_abdominis",
+   "triceps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles (quads)",
+   "the muscle running down the front of the thigh (rectus femoris)"
+  ],
+  "secondary": [
+   "hip flexors",
+   "deep hip flexor muscle (iliopsoas)"
+  ],
+  "stabilizers": [
+   "abs",
+   "front abdominal wall muscle (rectus abdominis)",
+   "back of the upper arm (triceps)"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "sturdy chair"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 2.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, light or moderate effort, general",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only, so the cost comes from the reps. Faster kicking or a pause at the top raises the effort somewhat. Ankle weights would raise it further.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee injury",
+   "Hip flexor or groin strain",
+   "Lower back pain, especially when leaning back",
+   "Recent abdominal or hip surgery",
+   "Anyone who cannot sit upright without support"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lean back small and keep your back supported by your hands on the seat edge.",
+   "Extend the legs with control and do not swing or jerk them out.",
+   "Stop if you feel sharp pain in the knee or lower back.",
+   "Sit on a stable bench or chair that will not slide or tip."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights to increase the load",
+  "Hold the legs straight at the top for 2 to 3 seconds",
+  "Use a slower lowering phase of 3 to 4 seconds",
+  "Lean back further while keeping the back controlled"
+ ],
+ "regressions": [
+  "Reduce the range by extending the legs only partway",
+  "Keep the lean back minimal and sit upright with a hand on the seat",
+  "Use a shorter set of 5 to 8 reps with rests between sets"
+ ],
+ "alternatives": [
+  "Seated leg extension on a leg extension machine",
+  "Lying leg raise",
+  "Dead bug",
+  "Hanging knee raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "seated",
+  "core",
+  "hip flexors",
+  "quadriceps",
+  "beginner",
+  "home"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,182 @@
+{
+ "id": "0041",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_front_raise_0041",
+ "name": "Barbell front raise",
+ "aliases": [
+  "Straight-arm barbell front raise",
+  "Barbell front delt raise"
+ ],
+ "summary": "A standing straight-arm lift of a barbell in front of the body to shoulder height that trains the front shoulder muscles.",
+ "description": "The barbell front raise lifts a barbell forward and up with the arms kept mostly straight, until the bar reaches about shoulder height. It isolates the front deltoids and gives some secondary work to the arms. It suits lifters who want to build the front of the shoulders and can handle a moderate load with good control.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and hold a barbell in front of your thighs with an overhand grip.",
+  "Keep your arms mostly straight and lift the barbell forward and up in front of you.",
+  "Stop when the bar reaches about shoulder height.",
+  "Pause briefly at the top.",
+  "Lower the barbell slowly back to the starting position under control.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep a soft bend in the elbows",
+  "Lift with the front of the shoulders, not the torso",
+  "Lower slowly for two to three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the bar",
+  "Raising the bar above shoulder height",
+  "Using a load too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front of the shoulders"
+  ],
+  "secondary": [
+   "Front of the upper arms",
+   "Back of the upper arms"
+  ],
+  "stabilizers": [
+   "Deep abdominal muscles",
+   "Muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell, nautilus or universal-type), moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light barbell load keeps the cost near the low end. Heavier loads, longer rest and more sets raise the total. Calories are estimates.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.493,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.449,
+   "per_minute": 7.92
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Current lower back pain",
+   "Recent elbow or wrist injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight and strict form; swinging the bar with the hips or back turns it into a momentum lift.",
+   "Raise only to shoulder height. Going higher pinches the shoulder joint.",
+   "Keep the ribs down and the lower back neutral; do not arch to lift the bar.",
+   "Keep the wrists straight and the elbows slightly soft to protect the joints.",
+   "Stop if you feel sharp pain in the shoulder."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell front raise with strict form",
+  "Barbell front raise with a slower three-second lowering",
+  "Single-arm cable front raise",
+  "Alternating dumbbell front raise with a pause at the top"
+ ],
+ "regressions": [
+  "Dumbbell front raise with light weights",
+  "Front raise with an empty barbell",
+  "Plate front raise held with both hands",
+  "Front raise to just below shoulder height"
+ ],
+ "alternatives": [
+  "Dumbbell front raise",
+  "Cable front raise",
+  "Plate front raise",
+  "Landmine front raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "front delts",
+  "barbell",
+  "raise",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,177 @@
+{
+ "id": "3420",
+ "schema": "afitapp.movement/1",
+ "slug": "v_sit_on_floor_3420",
+ "name": "V-sit on floor",
+ "aliases": [
+  "Seated V-up",
+  "V-hold"
+ ],
+ "summary": "A bodyweight core exercise where you balance on your sit bones with the legs and torso raised into a V shape, training the abs and hip flexors.",
+ "description": "The V-sit lifts the legs and upper body off the floor at the same time, so the abs must hold the trunk and legs in a V while you balance on your sit bones. It builds core strength, hip flexor strength and balance, and suits people with a basic level of trunk control who want a challenging floor exercise. Beginners can bend the knees or keep the upper body lower to reduce the difficulty.",
+ "instructions": [
+  "Sit on the floor with your legs extended in front of you and your hands beside your hips.",
+  "Lean back slightly and lift your legs off the floor, keeping them straight.",
+  "Lift your upper body off the floor and reach your arms towards your legs as the torso and legs form a V.",
+  "Hold the V position for a few seconds while breathing steadily.",
+  "Slowly lower your upper body and legs back down to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lean back only as far as you can keep a straight back.",
+  "Keep the legs straight and the toes pointed.",
+  "Reach the arms forward, in line with the legs.",
+  "Pull the belly button towards the spine to keep the core tight."
+ ],
+ "common_mistakes": [
+  "Rounding the lower back so the spine collapses into the hold.",
+  "Holding the breath during the hold.",
+  "Letting the legs drop or bend to make the hold easier.",
+  "Dropping the upper body quickly instead of lowering with control."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "hip_flexors"
+  ],
+  "secondary": [
+   "iliopsoas",
+   "obliques"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "quadriceps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front abdominal muscles (the six-pack muscles)",
+   "Hip flexors at the front of the hips"
+  ],
+  "secondary": [
+   "Deep hip flexor muscles",
+   "Side abdominal muscles"
+  ],
+  "stabilizers": [
+   "Deep corset-like abdominal muscles",
+   "Front thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_minute",
+  "notes": "Isometric hold counted by time. Effort rises with longer holds, straighter legs and higher arm reach; lower MET applies to short, easier holds with bent knees.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 20,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or disc problems",
+   "Hip flexor or hamstring injury",
+   "Neck or shoulder problems that make reaching forward painful",
+   "Recent abdominal or spinal surgery",
+   "Pregnancy, without a doctor's approval"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back as neutral as possible and do not let the spine slump or round hard.",
+   "Reach the arms forward and keep the neck long rather than pulling on the head or neck.",
+   "Lower slowly and under control instead of dropping back to the floor.",
+   "Breathe steadily during the hold and stop if you feel sharp pain in the back or hips.",
+   "Start with short holds and bent knees before attempting straight legs."
+  ]
+ },
+ "progressions": [
+  "Hold longer, building up to 30 to 45 seconds",
+  "Straighten the legs fully and hold the arms parallel to the floor",
+  "Hold a light weight plate or medicine ball in the arms",
+  "Add a slow lowering phase with the legs and torso returning to the floor in control"
+ ],
+ "regressions": [
+  "Tuck hold with knees bent to the chest and the upper body lifted slightly",
+  "Half V-sit with one knee bent and the other leg straight",
+  "Seated hold with hands on the floor behind for support, legs bent",
+  "Shorter holds of 5 to 10 seconds with the arms reaching only partway"
+ ],
+ "alternatives": [
+  "Boat hold",
+  "Hollow body hold",
+  "Tuck hold",
+  "Dead bug",
+  "Plank"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "hip flexors",
+  "isometric",
+  "balance",
+  "bodyweight",
+  "floor",
+  "advanced"
+ ],
+ "source": "exercise-library"
+}

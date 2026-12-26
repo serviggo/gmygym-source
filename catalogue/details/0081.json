@@ -1,0 +1,187 @@
+{
+ "id": "0081",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_reverse_preacher_curl_0081",
+ "name": "Barbell reverse preacher curl",
+ "aliases": [
+  "Reverse grip preacher curl",
+  "Overhand preacher curl"
+ ],
+ "summary": "A seated elbow curl with an overhand grip on a preacher bench that trains the biceps, with extra work for the brachialis and forearms.",
+ "description": "This is a preacher curl done with a barbell held in an overhand (pronated) grip. The pad fixes the upper arms in front of the body, so the elbow bends without the upper arm swinging. The reversed grip shifts more of the work onto the brachialis and forearm muscles than a standard curl does. It suits lifters who want controlled arm work with less cheating, though the lighter loads it allows are better suited to moderate training than maximal lifting.",
+ "instructions": [
+  "Sit at a preacher bench with your chest against the pad and your upper arms resting on it.",
+  "Hold the barbell with an overhand grip, hands about shoulder-width apart, arms fully extended.",
+  "Keeping your upper arms on the pad, exhale and curl the bar up toward your shoulders.",
+  "Continue until the bar is near shoulder height and your biceps are fully contracted.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Inhale and lower the bar slowly until your arms are straight, without letting the weight drop."
+ ],
+ "cues": [
+  "Keep your upper arms glued to the pad",
+  "Curl with control and lower slowly",
+  "Squeeze at the top without leaning back",
+  "Keep your wrists straight"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the pad to swing the weight up",
+  "Dropping the bar fast at the bottom, which loses control",
+  "Locking the elbows hard at the bottom and straining the joint",
+  "Using too much weight and cutting the range of motion short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "forearm_extensors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps (front of the upper arm)",
+   "brachialis (muscle under the biceps)"
+  ],
+  "secondary": [
+   "brachioradialis (upper forearm muscle)",
+   "forearms"
+  ],
+  "stabilizers": [
+   "forearm muscles on the back of the forearm"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with the load on the barbell and with slower lowering. Resting between sets lowers the average MET over a session.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.364,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.398,
+   "per_minute": 6.63
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent or past distal biceps tendon injury or rupture",
+   "Current elbow or wrist pain, especially with overhand grip loading",
+   "Wrist or forearm conditions that make a palms-down grip painful"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a load you can control through the full range, lowering for about 3 seconds.",
+   "Keep the wrists straight and do not let them bend back under the bar.",
+   "Do not swing or heave the bar up; keep the upper arms fixed against the pad.",
+   "Do not bounce at the bottom; stop short of a hard lock-out to protect the elbow and biceps tendon.",
+   "If the wrists ache, switch to an EZ bar or dumbbells."
+  ]
+ },
+ "progressions": [
+  "Add load to the barbell over time while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Use single-arm dumbbell reverse preacher curls",
+  "Add a 1 to 2 second hold at the top with a hard squeeze"
+ ],
+ "regressions": [
+  "Dumbbell reverse preacher curl with a lighter load",
+  "EZ bar reverse preacher curl to ease wrist strain",
+  "Reverse preacher curl on a cable machine with a light load",
+  "Standing reverse dumbbell curl with the upper arms kept still"
+ ],
+ "alternatives": [
+  "Barbell reverse curl",
+  "Dumbbell reverse curl",
+  "Hammer curl",
+  "Cable reverse curl",
+  "Barbell preacher curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "reverse grip",
+  "preacher bench",
+  "barbell",
+  "arm isolation",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

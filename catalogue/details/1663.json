@@ -1,0 +1,183 @@
+{
+ "id": "1663",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_hammer_preacher_curl_1663",
+ "name": "Dumbbell one arm hammer preacher curl",
+ "aliases": [
+  "One arm hammer preacher curl",
+  "Single arm hammer preacher curl",
+  "Preacher hammer curl"
+ ],
+ "summary": "A single-arm hammer curl performed on a preacher bench that trains the elbow flexors, mainly the brachialis and biceps.",
+ "description": "You curl one dumbbell with a neutral grip while your upper arm rests on the preacher pad, which keeps the shoulder fixed and stops swinging. The neutral grip shifts more work onto the brachialis and forearm muscles, and the bench isolates the elbow. It suits lifters who want strict arm work for size and strength, and it is a sensible choice for anyone who tends to cheat standing curls.",
+ "instructions": [
+  "Sit at a preacher bench and set your upper arm flat on the pad with the elbow near the end of the pad.",
+  "Pick up a dumbbell with your working hand, palm facing your body in a neutral grip.",
+  "Keep your upper arm still on the pad and let the arm fully extend at the bottom.",
+  "Breathe out and curl the dumbbell up toward your shoulder without lifting the elbow off the pad.",
+  "Pause briefly at the top while squeezing the biceps.",
+  "Breathe in and lower the dumbbell slowly until the arm is straight again.",
+  "Finish all reps on one side, then switch arms."
+ ],
+ "cues": [
+  "Keep the upper arm glued to the pad",
+  "Lower slowly, taking about three seconds",
+  "Keep the wrist straight and grip firm",
+  "Curl up, not back"
+ ],
+ "common_mistakes": [
+  "Lifting the elbow off the pad to swing the weight up",
+  "Letting the dumbbell drop fast at the bottom",
+  "Bending the wrist to rock the weight",
+  "Stopping short of full extension at the bottom of each rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "brachialis",
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the brachialis, a muscle under the biceps that bends the elbow",
+   "the biceps, the muscle on the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachioradialis, a forearm muscle that helps bend the elbow",
+   "the forearms, which hold the grip"
+  ],
+  "stabilizers": [
+   "the forearm muscles that keep the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort (free weight)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "One arm at a time, so each set is about half the work of a two-arm curl. A heavier dumbbell raises effort more than energy cost per rep.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.376,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.242,
+   "per_minute": 4.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent distal biceps tendon injury or elbow surgery, ask a professional first",
+   "Current elbow or wrist pain, use a lighter load or skip the exercise until it settles"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm flat on the pad and do not lift the elbow to finish the rep.",
+   "Lower under control. The bottom of a preacher curl puts the biceps under heavy stretch, so do not drop the weight.",
+   "Stop short of a hard lockout at the bottom to protect the elbow.",
+   "Use a weight you can control for the full tempo. Ego loads strain the elbow and wrist."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell at the same reps",
+  "Slower lowering phase, such as 4 to 5 seconds",
+  "Add a one-second squeeze at the top with the same tempo"
+ ],
+ "regressions": [
+  "Lighter dumbbell with full range of motion",
+  "Seated hammer curl without the preacher pad"
+ ],
+ "alternatives": [
+  "dumbbell hammer curl",
+  "ez bar preacher curl",
+  "cable rope hammer curl",
+  "dumbbell incline curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "hammer curl",
+  "preacher bench",
+  "single arm",
+  "isolation",
+  "arm strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

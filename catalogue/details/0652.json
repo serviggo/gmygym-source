@@ -1,0 +1,189 @@
+{
+ "id": "0652",
+ "schema": "afitapp.movement/1",
+ "slug": "pull_up_0652",
+ "name": "Pull-up",
+ "aliases": [
+  "Overhand pull-up",
+  "Pronated pull-up",
+  "Bodyweight pull-up"
+ ],
+ "summary": "A bodyweight vertical pull where you hang from a bar with an overhand grip and raise your body until your chin clears the bar, training the back and arms.",
+ "description": "You hang from a bar with palms facing away and pull your body up until your chin passes the bar, then lower under control. It is one of the best builders for the lats and upper back and suits anyone who can hang from a bar and lift their own bodyweight. Beginners can use a band or assisted machine to reduce the load while they build strength.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with your palms facing away from you, hands slightly wider than shoulder width.",
+  "Let your arms fully extend so you hang, then engage your core and pull your shoulder blades down and back.",
+  "Bend your elbows and pull your body up until your chin is above the bar.",
+  "Pause briefly at the top while keeping your core tight and your body under control.",
+  "Lower yourself slowly until your arms are fully extended again.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Pull your elbows down towards your ribs",
+  "Start each rep by pulling the shoulder blades down",
+  "Keep your chest tall and ribs down",
+  "Lower over about three seconds"
+ ],
+ "common_mistakes": [
+  "Kipping or swinging the legs to gain momentum",
+  "Shrugging the shoulders up towards the ears at the bottom",
+  "Stopping short of full extension at the bottom of each rep",
+  "Dropping quickly on the way down instead of controlling the lowering"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "brachialis",
+   "rhomboids",
+   "mid_traps",
+   "teres_major",
+   "lower_traps"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "abs",
+   "rotator_cuff",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back that pull the arms down and in"
+  ],
+  "secondary": [
+   "the front upper arm muscles that bend the elbow",
+   "the muscles between the shoulder blades",
+   "the lower and upper back muscles that help move the shoulder blades",
+   "the large muscle at the back of the upper arm that helps the lats"
+  ],
+  "stabilizers": [
+   "the muscles of the forearm that grip the bar",
+   "the deep abdominal muscles that keep the body steady",
+   "the small muscles around the shoulder joint",
+   "the muscles along the sides of the ribs that keep the shoulder blades in place"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Strict reps with a slow lowering phase cost more than kipping or partial reps. Added load (dip belt or weight vest) raises the energy cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder or rotator cuff injury",
+   "Elbow tendinopathy",
+   "History of shoulder instability or dislocation",
+   "Anyone who cannot yet hang from the bar with control; start with a regression"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start from a controlled dead hang with shoulders engaged, not from a fully relaxed hang that jolts the joints.",
+   "Avoid swinging or kipping if you are building strength; momentum hides weakness and raises joint stress.",
+   "Pull to chin level or above, then lower until the arms are nearly straight, without bouncing at the bottom.",
+   "Use a sturdy bar that is rated for your bodyweight and check the grip is secure.",
+   "If the movement causes sharp pain in the shoulder or elbow, stop and use a regression or seek professional advice."
+  ]
+ },
+ "progressions": [
+  "Weighted pull-up with a dip belt",
+  "Weight vest pull-up",
+  "Slow eccentric pull-up with a 4 to 5 second lowering phase",
+  "L-sit pull-up",
+  "Archer pull-up",
+  "One-arm pull-up assisted by a band, then unassisted"
+ ],
+ "regressions": [
+  "Lat pulldown on a cable machine",
+  "Assisted pull-up on an assisted machine",
+  "Band-assisted pull-up using a resistance band under the feet",
+  "Negative pull-up: jump or step to the top and lower slowly for 3 to 5 seconds",
+  "Scapular pull-up: hang and depress and retract the shoulder blades to lift the body slightly"
+ ],
+ "alternatives": [
+  "Lat pulldown with an overhand grip",
+  "Chin-up with an underhand grip",
+  "Neutral grip pull-up on gymnastic rings",
+  "Straight-arm pulldown on a cable machine",
+  "Seated row on a seated row machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "pull-up",
+  "back",
+  "lats",
+  "bodyweight",
+  "vertical pull",
+  "calisthenics",
+  "upper back"
+ ],
+ "source": "exercise-library"
+}

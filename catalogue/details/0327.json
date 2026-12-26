@@ -1,0 +1,191 @@
+{
+ "id": "0327",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_row_0327",
+ "name": "Dumbbell incline row",
+ "aliases": [
+  "Chest-supported dumbbell row",
+  "Incline dumbbell row",
+  "Incline bench dumbbell row"
+ ],
+ "summary": "A row performed lying chest-down on an incline bench that pulls dumbbells toward the ribs to train the upper back.",
+ "description": "You sit on a bench set at about 45 degrees with your chest supported and pull two dumbbells up from arms-straight to your sides. Because the chest is supported, the lower back carries little load, so the work stays in the upper back and shoulders. It suits anyone who wants to build upper back strength and posture without loading the spine, including beginners.",
+ "instructions": [
+  "Set an adjustable bench to an incline of about 45 degrees.",
+  "Pick up a dumbbell in each hand and sit on the bench with your chest resting against the pad.",
+  "Let your arms hang straight down with the dumbbells under your shoulders.",
+  "Pull both dumbbells up toward your sides or lower ribs, keeping your elbows close to your body.",
+  "Pause briefly when the dumbbells reach the top and squeeze your shoulder blades together.",
+  "Lower the dumbbells slowly until your arms are fully extended again."
+ ],
+ "cues": [
+  "Keep your chest on the pad the whole time",
+  "Lead with the elbows, not the hands",
+  "Squeeze the shoulder blades together at the top",
+  "Lower slowly for about three seconds"
+ ],
+ "common_mistakes": [
+  "Lifting the chest off the pad to swing the weight up",
+  "Shrugging the shoulders toward the ears",
+  "Using a weight so heavy that the range of motion gets cut short",
+  "Letting the shoulders round forward at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "mid_traps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the muscles between the shoulder blades",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the broad muscles of the back",
+   "the front of the upper arms",
+   "the muscle along the inner upper arm"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight (dumbbell), moderate effort",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier dumbbells, slower lowering and more sets. Rest between sets is not counted per rep, so add rest time separately if you track session energy.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.229,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.258,
+   "per_minute": 4.69
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or biceps tendon injury, ask a physiotherapist or doctor first",
+   "Current elbow tendinopathy, use lighter loads and stop if pain builds",
+   "Shoulder pain when the arms are raised overhead or behind the body"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your chest on the pad throughout, do not lift the torso to cheat the weight up.",
+   "Let the dumbbells hang fully at the bottom to keep the shoulder blades moving freely, but do not drop them.",
+   "Pull with the elbows and shoulder blades, not the wrists or hands.",
+   "Set the bench so you can rest on it comfortably without straining the neck."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping clean form",
+  "Add a 1 to 2 second pause with the weight squeezed at the top",
+  "Single arm incline row, one side at a time, to build more control",
+  "Steepen the bench slightly, within a comfortable range, to shift more load to the upper back"
+ ],
+ "regressions": [
+  "Use lighter dumbbells and focus on the squeeze at the top",
+  "Lower the bench angle so the load is easier to pull",
+  "Use a chest supported row on a flatter bench with a rest between sets",
+  "Practise the movement with a light towel or no weight to learn the shoulder blade pull"
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "Chest supported T-bar row",
+  "Single arm dumbbell row on a bench",
+  "Machine seated row with chest pad"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "rows",
+  "dumbbell",
+  "incline bench",
+  "chest supported",
+  "hypertrophy",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

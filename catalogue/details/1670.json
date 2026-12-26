@@ -1,0 +1,180 @@
+{
+ "id": "1670",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_standing_curl_1670",
+ "name": "Dumbbell one arm standing curl",
+ "aliases": [
+  "One arm standing dumbbell curl",
+  "Standing single arm dumbbell curl",
+  "Unilateral standing dumbbell curl"
+ ],
+ "summary": "A standing curl with one dumbbell that bends the elbow to work the biceps on one arm at a time.",
+ "description": "Stand tall holding a dumbbell in one hand while the other arm rests at your side. Curl the weight up toward your shoulder by bending at the elbow, then lower it under control. Working one arm at a time lets you focus on each side and spot uneven strength. It suits anyone building arm size or strength, including beginners who need a simple, low-load elbow movement.",
+ "instructions": [
+  "Stand upright with feet about hip width apart and hold a dumbbell in one hand, palm facing forward and arm straight.",
+  "Keep your upper arm still against your side and bend the elbow to raise the dumbbell toward your shoulder.",
+  "Keep curling until the forearm is near vertical and the biceps are fully contracted.",
+  "Pause briefly at the top while squeezing the biceps.",
+  "Lower the dumbbell slowly back to the fully extended starting position.",
+  "Complete the set on this arm, then switch hands and repeat."
+ ],
+ "cues": [
+  "Keep the elbow pinned to your side",
+  "Curl with the biceps, not by swinging the torso",
+  "Lower the weight slowly over about three seconds",
+  "Keep the wrist straight and the palm facing forward"
+ ],
+ "common_mistakes": [
+  "Swinging the body or leaning back to lift the weight",
+  "Letting the elbow drift forward or away from the side",
+  "Dropping the weight on the way down instead of lowering it under control",
+  "Using a load too heavy to control, which cuts the range of motion short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Biceps, the front of the upper arm that bends the elbow"
+  ],
+  "secondary": [
+   "Forearms, which help grip the dumbbell"
+  ],
+  "stabilizers": [
+   "Front of the shoulder, which keeps the upper arm steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per arm, so a full set on both sides doubles the reps. A heavier dumbbell changes the energy cost only slightly, since the work is mostly set by the pace and number of reps.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.511,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.283,
+   "per_minute": 4.71
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with a recent biceps tendon injury or tear, or elbow pain, should check with a doctor or physiotherapist first.",
+   "Anyone with a current shoulder problem should keep the load light and the range comfortable."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still and do not swing the torso to lift the weight.",
+   "Lower the dumbbell under control rather than letting it drop.",
+   "Do not lock out hard at the bottom; keep a slight bend in the elbow.",
+   "Choose a weight that lets you finish every rep with good form."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Hold the top position for 2 seconds on each rep.",
+  "Perform the curl on an incline bench to stretch the biceps more at the bottom."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell.",
+  "Perform the curl seated with the back supported to remove torso swing.",
+  "Curl with both arms at once using lighter weights until control improves."
+ ],
+ "alternatives": [
+  "dumbbell alternating curl",
+  "seated dumbbell curl",
+  "incline dumbbell curl",
+  "olympic barbell hammer curl",
+  "cable curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "single arm",
+  "unilateral",
+  "dumbbell",
+  "standing",
+  "arm isolation",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

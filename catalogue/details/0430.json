@@ -1,0 +1,183 @@
+{
+ "id": "0430",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_triceps_extension_0430",
+ "name": "Dumbbell standing triceps extension",
+ "aliases": [
+  "Standing dumbbell overhead triceps extension",
+  "Overhead dumbbell triceps extension",
+  "One-arm overhead dumbbell extension"
+ ],
+ "summary": "A standing overhead elbow extension done with one dumbbell that trains the triceps along the back of the upper arm.",
+ "description": "You hold one dumbbell overhead and bend the elbow to lower it behind the head, then straighten the arm to press it back up. The movement loads the triceps through a long range of motion, with the upper arm held still. It suits anyone building arm size and elbow strength, and it works well as an accessory after pressing movements.",
+ "instructions": [
+  "Stand with feet shoulder-width apart and brace your core.",
+  "Hold one dumbbell in one hand and raise it overhead with the arm straight.",
+  "Keep the upper arm close to the head and bend the elbow to lower the dumbbell behind the head.",
+  "Stop when you feel a stretch in the back of the upper arm, without letting the elbow flare wide.",
+  "Straighten the elbow to press the dumbbell back to the starting position.",
+  "Complete the set on one side, then switch arms."
+ ],
+ "cues": [
+  "Keep the upper arm still and pointing up.",
+  "Move only at the elbow.",
+  "Lower slowly for about two seconds.",
+  "Squeeze the triceps hard at the top."
+ ],
+ "common_mistakes": [
+  "Letting the upper arm drift forward or flare out to the side.",
+  "Arching the lower back to get the weight up.",
+  "Dropping the weight quickly and losing control at the bottom.",
+  "Using a load too heavy to keep the elbow tracking straight."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the triceps, the muscle along the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the core muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Works one arm at a time, so total cost per rep is modest. A heavier dumbbell raises effort more than calories. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.372,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.26,
+   "per_minute": 4.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder pain or impingement, especially when the arm is overhead",
+   "Elbow pain, tendinopathy or recent elbow surgery",
+   "Limited overhead shoulder mobility, until a professional has checked it",
+   "Anyone with a history of shoulder or elbow injury should ask a physiotherapist or doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light dumbbell and learn the path before adding load.",
+   "Keep the upper arm still and close to the head; do not let the elbows flare out wide.",
+   "Lower slowly and control the dumbbell, since the stretch at the bottom is where injuries happen.",
+   "Brace the core and avoid arching the lower back to get the weight up.",
+   "Hold the dumbbell with both hands, or with a firm grip on the handle, to lower heavier weights safely.",
+   "Stop if you feel sharp pain in the elbow or shoulder."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form.",
+  "Slow the lowering phase to a 4 to 5 second tempo.",
+  "Perform the movement seated on a bench with back support to lock the torso in place.",
+  "Move to a two-arm grip with one dumbbell held by both hands.",
+  "Add a pause at the bottom of each rep."
+ ],
+ "regressions": [
+  "Use a light dumbbell or a water bottle to learn the movement.",
+  "Perform the movement seated with back support to reduce balance demands.",
+  "Use a cable overhead triceps extension with a light load.",
+  "Use a resistance band anchored above the head for a smoother, lighter pull."
+ ],
+ "alternatives": [
+  "cable rope overhead triceps extension",
+  "ez bar overhead triceps extension",
+  "lying triceps extension",
+  "close grip bench press",
+  "bench dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "upper arm",
+  "dumbbell",
+  "isolation",
+  "overhead extension",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

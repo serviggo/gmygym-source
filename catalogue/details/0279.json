@@ -1,0 +1,181 @@
+{
+ "id": "0279",
+ "schema": "afitapp.movement/1",
+ "slug": "decline_push_up_0279",
+ "name": "Decline push-up",
+ "aliases": [
+  "Feet-elevated push-up",
+  "Feet-raised push-up"
+ ],
+ "summary": "A push-up performed with the feet raised on a stable surface, which shifts more load onto the upper chest and shoulders.",
+ "description": "The decline push-up is a bodyweight press where your hands stay on the floor and your feet rest on a raised, stable surface, so your body sits at a downward angle. The higher the feet, the more of your weight goes through your arms and upper chest. It builds chest, shoulder and triceps strength and suits people who have outgrown standard push-ups and want a harder version without weights.",
+ "instructions": [
+  "Place your hands on the floor slightly wider than shoulder-width apart.",
+  "Rest your feet on a stable raised surface such as a bench or box.",
+  "Set your body in a straight line from head to heels and brace your core.",
+  "Lower your chest towards the floor by bending your elbows, keeping them at roughly 45 degrees from your body.",
+  "Push through your palms to straighten your arms and return to the start.",
+  "Repeat for the target number of repetitions, then step the feet down to rest."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Lower under control rather than dropping",
+  "Keep elbows tucked, not flared out to the sides",
+  "Push the floor away to finish the rep"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Flaring the elbows out wide, which strains the shoulders",
+  "Raising the feet so high that form breaks down",
+  "Stopping the rep short without reaching a controlled bottom position"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rectus_abdominis",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper chest",
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "core and abdominals",
+   "muscles along the ribs that hold the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "stable raised surface such as a step or box"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate to vigorous effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Raised feet shift more of the body weight onto the arms and shoulders, so effort rises with the height of the surface. Adding a weight vest raises the cost further.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.327
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or recent shoulder injury",
+   "Wrist pain or wrist injury",
+   "Recent shoulder or elbow surgery",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Feet should rest on a stable bench or box that will not slide or tip.",
+   "Raise the feet gradually; a high surface increases load on the shoulders quickly.",
+   "Keep the body in one straight line and do not let the hips sag or pike up.",
+   "Stop if you feel sharp pain in the shoulder or wrist rather than muscle fatigue."
+  ]
+ },
+ "progressions": [
+  "Raise the feet higher on a taller box or bench",
+  "Slow the lowering phase to a 3 to 4 second descent",
+  "Add a weight vest or a backpack load",
+  "Pause for 2 seconds at the bottom of each rep"
+ ],
+ "regressions": [
+  "Lower the feet to a step or low bench",
+  "Feet on the floor as a standard push-up",
+  "Incline push-up with hands on a bench"
+ ],
+ "alternatives": [
+  "Standard push-up",
+  "Pike push-up",
+  "Incline dumbbell press",
+  "Dip on dip bars"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "chest",
+  "upper chest",
+  "shoulders",
+  "triceps",
+  "push",
+  "calisthenics",
+  "home"
+ ],
+ "source": "exercise-library"
+}

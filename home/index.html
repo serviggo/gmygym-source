@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>gmygym: see the muscle, do the rep</title>
+<meta name="description" content="A training app that plans your workouts, guides every set and shows the muscles each exercise works, in 3D. In 20 languages, on phone, web and watch.">
+<meta name="theme-color" content="#0E1330">
+<meta property="og:title" content="gmygym">
+<meta property="og:description" content="See the muscle. Do the rep.">
+<meta property="og:image" content="https://gmygym.com/welcome/og-image.png">
+<link rel="icon" href="/welcome/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<!-- The home page for a visitor who is not signed in. nginx serves it at / when there is no
+     session cookie (web/nginx.conf.template); everything here is under /welcome/. Scripts are
+     files, not inline, for the Content-Security-Policy. -->
+<script src="/welcome/boot.js"></script>
+<link rel="stylesheet" href="/welcome/home.css">
+<link rel="stylesheet" href="/welcome/plans.css">
+</head>
+<body>
+<a class="skip" href="#features" data-t="more">See everything</a>
+<div id="world"></div>
+<footer class="after" id="features">
+  <div class="after__in">
+    <h2 class="after__title" data-t="fTitle">Everything in gmygym</h2>
+    <p class="after__sub" data-t="fSub">One app for the whole of your training.</p>
+    <ul class="grid" id="grid"></ul>
+    <div class="after__cta">
+      <a class="btn btn--primary" href="/?signin" data-t="start" data-enter>Get started free</a>
+      <a class="btn btn--ghost" href="/?signin" data-t="login" data-login>Log in</a>
+    </div>
+    <div class="base">
+      <img src="/welcome/logo.svg" alt="gmygym" width="188" height="40">
+      <p><span data-t="langs">Available in 20 languages</span>: <span id="langlist"></span></p>
+      <p><span data-t="credit">gmygym is built on openGym, free software under the AGPL v3.</span>
+        <a href="https://github.com/DuarteSantos8/openGym" rel="noopener" data-t="source">Source code</a></p>
+      <!-- Who makes gmygym (the app's copy is frontend/src/lib/brand.js COMPANY). -->
+      <p><span data-t="company">gmygym is a serviggo product.</span><br>
+        serviggo Inc. · 213 N Market Street, Wilmington, DE 19801, US · <a href="mailto:support@serviggo.com">support@serviggo.com</a><br>
+        <a href="/privacy">Privacy policy</a> · <a href="/terms">Terms of use</a></p>
+    </div>
+  </div>
+</footer>
+<noscript><p class="nojs"><a href="/?signin">gmygym: Log in</a></p></noscript>
+<script src="/welcome/i18n.js"></script>
+<script src="/welcome/media.js"></script>
+<script src="/welcome/devices.js"></script>
+<script src="/welcome/scroll-world.js"></script>
+<script src="/welcome/home.js"></script>
+<script src="/welcome/plans.js"></script>
+<script type="module" src="/welcome/world3d.js"></script>
+</body>
+</html>

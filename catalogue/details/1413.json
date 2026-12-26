@@ -1,0 +1,185 @@
+{
+ "id": "1413",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_reverse_one_arm_curl_1413",
+ "name": "Cable reverse one arm curl",
+ "aliases": [
+  "One arm reverse cable curl",
+  "Cable overhand one arm curl",
+  "Single arm reverse cable curl"
+ ],
+ "summary": "A single-arm cable curl performed with an overhand grip that trains the elbow flexors and forearm muscles.",
+ "description": "Stand beside a cable machine and hold the handle with your palm facing down while your arm stays close to your side. Curl the handle up toward your shoulder, pause briefly, and lower it under control. The overhand grip shifts more work to the forearms and brachioradialis than a standard curl, and the cable keeps tension on the muscles through the whole range. It suits anyone building grip strength, forearm size, or balanced arm development.",
+ "instructions": [
+  "Stand side-on to a cable machine with the pulley set low and your feet shoulder-width apart.",
+  "Grasp the handle with your palm facing down and your arm straight by your side.",
+  "Brace your core and keep your upper arm still against your side.",
+  "Curl the handle up toward your shoulder by bending only at the elbow.",
+  "Pause briefly at the top while keeping your wrist straight.",
+  "Lower the handle slowly until your arm is fully straight again.",
+  "Complete the set on one side, then switch arms."
+ ],
+ "cues": [
+  "Palm down throughout",
+  "Elbow pinned to your side",
+  "Lower slowly, about three seconds",
+  "Keep your wrist firm, not bent"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the elbow drift forward or away from the body",
+  "Using a grip that is too heavy and cutting the range short",
+  "Rolling the wrist to turn the grip into a standard curl"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "brachioradialis",
+   "brachialis"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_extensors"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the thick muscle on the upper forearm that bends the elbow with the thumb up",
+   "the muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "the front upper arm muscle",
+   "the muscles on the back of the forearm"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint",
+   "the side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and slower lowering. One arm at a time, so counts are per arm and the total is roughly doubled for both arms.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.227,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.291,
+   "per_minute": 5.14
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Elbow tendon pain such as tennis or golfer's elbow, until cleared by a physiotherapist or doctor",
+   "Wrist pain or recent wrist injury",
+   "Recent biceps tendon injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm still and close to the side; do not swing the body to lift the weight.",
+   "Use a load you can control on the way down; do not let the stack drop.",
+   "Keep the wrist straight rather than bent back under load.",
+   "Stand with a stable stance and do not lean away from the machine."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Lengthen the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of each rep",
+  "Move the working side so the cable pulls from a lower or higher angle"
+ ],
+ "regressions": [
+  "Reverse cable curl with both arms together using a bar attachment",
+  "Reverse dumbbell curl seated or standing with light weight",
+  "Lighter cable load with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Reverse dumbbell curl",
+  "Reverse ez bar curl",
+  "Hammer curl",
+  "Concentration curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "cable",
+  "biceps",
+  "forearms",
+  "reverse curl",
+  "arms",
+  "isolation",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

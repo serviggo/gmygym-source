@@ -1,0 +1,172 @@
+{
+ "id": "0277",
+ "schema": "afitapp.movement/1",
+ "slug": "decline_crunch_0277",
+ "name": "Decline crunch",
+ "aliases": [
+  "Decline sit-up crunch",
+  "Decline abdominal crunch"
+ ],
+ "summary": "A crunch performed on a decline bench that curls the torso toward the knees to train the abs.",
+ "description": "The decline crunch is a bodyweight abdominal exercise done on a bench set at a downward slope, with the feet anchored so the torso can curl up. The slope lengthens the range of motion and adds some resistance, which can make the abs work harder than a flat-floor crunch. It suits people who already manage basic crunches with control and want more challenge, though those with neck or lower back problems should start with lighter variations.",
+ "instructions": [
+  "Set a decline bench to a moderate angle and lie back on it with your head at the lower end.",
+  "Hook your feet securely under the foot pad or anchor so they stay in place.",
+  "Bend your knees to about 90 degrees and rest your hands behind your head or across your chest.",
+  "Brace your abs and lift your upper back and shoulders off the bench, curling toward your knees.",
+  "Pause briefly at the top while keeping your lower back in contact with the bench.",
+  "Lower slowly under control until your upper back touches the bench again.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Curl the ribcage toward the hips rather than pulling with the neck",
+  "Keep the movement slow on the way down",
+  "Exhale as you crunch up"
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands",
+  "Using momentum and swinging up quickly",
+  "Lifting too far so the lower back leaves the bench"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "obliques",
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The front stomach muscle that bends the torso forward"
+  ],
+  "secondary": [
+   "The side stomach muscles and the muscles at the front of the hip"
+  ],
+  "stabilizers": [
+   "The deep inner stomach muscle that wraps around the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "decline bench with foot anchor"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only on a decline bench. The slope adds load, so effort rises with a steeper bench, a slower tempo, or a pause at the top. Rest between sets adds time but not per-rep energy.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "neck",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Neck pain or cervical problems",
+   "Lower back pain or disc problems",
+   "Abdominal or inguinal hernia",
+   "Recent abdominal surgery",
+   "Pregnancy, without medical advice",
+   "Dizziness or vertigo when lying head down"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the bench secured and the feet locked in before every set.",
+   "Do not pull on the neck with the hands; keep them light behind the head or across the chest.",
+   "Lower slowly and do not let the torso drop back fast, which strains the lower back.",
+   "Use a moderate decline angle until the movement feels controlled.",
+   "Stop if you feel head pressure, dizziness, or sharp back pain."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or dumbbell across the chest",
+  "Use a steeper decline bench angle",
+  "Add a pause of two to three seconds at the top",
+  "Use a slower lowering tempo of three to four seconds"
+ ],
+ "regressions": [
+  "Use a shallower decline bench angle",
+  "Perform the same crunch on a flat floor with the feet anchored",
+  "Shorten the range of motion and crunch only partway up",
+  "Reduce the set to fewer repetitions with a longer rest"
+ ],
+ "alternatives": [
+  "Cable crunch",
+  "Floor crunch",
+  "Ab wheel rollout",
+  "Hanging knee raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "crunch",
+  "decline bench",
+  "calisthenics",
+  "abdominals",
+  "bodyweight"
+ ],
+ "source": "exercise-library"
+}

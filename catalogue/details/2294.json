@@ -1,0 +1,186 @@
+{
+ "id": "2294",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_zottman_preacher_curl_2294",
+ "name": "Dumbbell Zottman preacher curl",
+ "aliases": [
+  "Zottman preacher curl",
+  "Preacher Zottman curl"
+ ],
+ "summary": "A seated preacher curl where you lift with palms up, rotate to palms down at the top, and lower slowly to train the biceps and forearms.",
+ "description": "The Zottman preacher curl is a seated arm exercise done on a preacher bench with a dumbbell in each hand. You curl the weights up with palms facing up, turn the palms down at the top, and lower them slowly in that grip, which adds work for the forearms. It suits lifters who want more biceps and forearm volume with a fixed upper arm, and it is best kept at a moderate weight so the elbows and wrists stay comfortable.",
+ "instructions": [
+  "Sit on a preacher bench with your upper arms resting on the pad and a dumbbell in each hand, palms facing up.",
+  "Curl both dumbbells up toward your shoulders while keeping your upper arms still on the pad.",
+  "At the top of the curl, rotate your wrists so your palms face down.",
+  "Lower the dumbbells slowly with palms facing down, keeping control through the whole range.",
+  "At the bottom, rotate your wrists back so your palms face up again.",
+  "Repeat for the set, then return the dumbbells to the floor or rack."
+ ],
+ "cues": [
+  "Keep your upper arms pinned to the pad",
+  "Turn the palms over at the top, not during the lift",
+  "Lower slowly with palms down",
+  "Pause briefly at the top before lowering"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or lifting the elbows off the pad",
+  "Using too much weight and cutting the lowering short",
+  "Rushing the palm rotation or dropping the weights on the way down",
+  "Letting the wrists bend sharply at the top"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis",
+   "forearm_flexors",
+   "forearm_extensors"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Biceps (front of the upper arm)"
+  ],
+  "secondary": [
+   "Brachialis (muscle under the biceps)",
+   "Brachioradialis (forearm muscle near the thumb side)",
+   "Forearm flexors (muscles that bend the wrist and fingers)",
+   "Forearm extensors (muscles that straighten the wrist)"
+  ],
+  "stabilizers": [
+   "Forearms"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, universal, bench, etc.)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Cost rises with dumbbell weight and slower rotation at the top and bottom. Count each full curl and lowering as one rep.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.358,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.332,
+   "per_minute": 4.98
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Existing elbow or distal biceps tendon pain or a history of tendon injury",
+   "Wrist pain or instability",
+   "Recent elbow or wrist surgery, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control through the wrist rotation without swinging.",
+   "Keep your upper arms resting on the pad and do not let the elbows lift to drive the weight.",
+   "Lower slowly and keep the dumbbells under control at the bottom, where the elbows are most stretched.",
+   "Rotate the wrists smoothly; stop if you feel sharp pain in the elbow or wrist.",
+   "Use a lighter load than a standard preacher curl, since the rotation adds stress to the forearms and wrists."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Pause for 1 to 2 seconds at the top with palms down",
+  "Perform one arm at a time to add stability demand"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Perform a standard preacher curl without the wrist rotation",
+  "Perform a seated dumbbell hammer curl with neutral grip"
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Dumbbell preacher curl",
+  "Reverse grip barbell curl",
+  "Cable rope hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "forearms",
+  "zottman curl",
+  "preacher bench",
+  "dumbbell",
+  "arm strength",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,185 @@
+{
+ "id": "2143",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_around_world_2143",
+ "name": "Dumbbell standing around world",
+ "aliases": [
+  "Standing dumbbell arm circles",
+  "Weighted arm circles",
+  "Dumbbell world's greatest arm circles"
+ ],
+ "summary": "A standing shoulder exercise where you circle straight arms holding dumbbells through a wide arc, training the shoulders through a full range of motion.",
+ "description": "Hold a light dumbbell in each hand and keep your arms straight while you circle them out to the sides, up overhead, across the front and back down to the hips. The movement warms up and builds control in the shoulders, and it suits people who want shoulder mobility and endurance work with light weight. Keep the load light, because the lever of straight arms puts real strain on the shoulders.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a dumbbell in each hand.",
+  "Raise your arms out to the sides to shoulder height with palms facing down, keeping your elbows straight.",
+  "Slowly circle both arms outward and upward, passing the dumbbells overhead.",
+  "Continue the circle down in front of your body and back to the starting position at your sides.",
+  "Complete the set in one direction, then reverse the direction for the same number of repetitions."
+ ],
+ "cues": [
+  "Keep elbows straight but not locked",
+  "Move slowly and let the shoulders do the work",
+  "Keep the ribs down and do not arch the lower back",
+  "Keep the circle smooth and even on both sides"
+ ],
+ "common_mistakes": [
+  "Swinging the dumbbells with momentum instead of controlling them",
+  "Bending the elbows to make the circle easier",
+  "Arching the lower back when the arms go overhead",
+  "Using a weight too heavy for the shoulders to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal",
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts"
+  ],
+  "secondary": [
+   "triceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the shoulder muscles"
+  ],
+  "secondary": [
+   "the back of the upper arm",
+   "the forearm muscles"
+  ],
+  "stabilizers": [
+   "the deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and with larger, faster circles. Light dumbbells keep it near the lower end of the range.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 1.189,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.535,
+   "per_minute": 8.02
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Unstable or recently dislocated shoulder",
+   "Anyone with uncontrolled high blood pressure should check with a doctor before lifting"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells and build up slowly; this is a mobility and shoulder endurance drill, not a max-load lift.",
+   "Keep the circles controlled and smooth. Do not swing the weights or let them drop behind the body.",
+   "Keep the ribs down and avoid arching the lower back as the arms go overhead.",
+   "Stop if you feel sharp pain in the shoulder, especially in the overhead part of the circle.",
+   "Reverse the direction of the circle halfway through the set to balance the load on both sides."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form",
+  "Add a pause at the overhead position",
+  "Increase the number of repetitions per set"
+ ],
+ "regressions": [
+  "Use lighter dumbbells or no weight",
+  "Make the circles smaller",
+  "Perform the movement seated on a bench with a straight back"
+ ],
+ "alternatives": [
+  "Dumbbell lateral raise",
+  "Dumbbell arnold press",
+  "Cable lateral raise",
+  "Dumbbell front raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "dumbbell",
+  "mobility",
+  "shoulder endurance",
+  "beginner",
+  "warm up",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

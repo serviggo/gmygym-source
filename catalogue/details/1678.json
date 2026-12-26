@@ -1,0 +1,184 @@
+{
+ "id": "1678",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_hammer_curl_1678",
+ "name": "Dumbbell seated hammer curl",
+ "aliases": [
+  "Seated hammer curl",
+  "Seated neutral grip dumbbell curl",
+  "Seated neutral curl"
+ ],
+ "summary": "A seated curl with palms facing each other that builds the upper arm and forearm muscles, mainly the biceps and brachialis.",
+ "description": "You sit on a bench and curl a dumbbell in each hand with your palms facing your body, keeping your upper arms still. The neutral grip shifts more work onto the brachialis and forearms than a standard curl. It suits anyone who wants stronger elbow flexion, better grip support and more arm size, and it can be done with light to moderate weight.",
+ "instructions": [
+  "Sit on the edge of a bench with a dumbbell in each hand, palms facing your torso and arms straight down by your sides.",
+  "Keep your upper arms still against your torso.",
+  "Exhale and curl both dumbbells up toward your shoulders, keeping your wrists neutral.",
+  "Pause briefly at the top while you squeeze your upper arms.",
+  "Inhale and slowly lower the dumbbells back to full arm extension.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Keep the wrists straight, thumbs pointing up",
+  "Lower slowly, taking about three seconds",
+  "Do not swing your torso to lift the weight"
+ ],
+ "common_mistakes": [
+  "Swinging the upper body to move the weight",
+  "Letting the elbows drift forward or out from the body",
+  "Rotating the palms during the curl",
+  "Dropping the weights at the bottom instead of controlling the descent"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "brachialis",
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The upper arm muscle that bends the elbow, and the main muscle on the front of the upper arm underneath it"
+  ],
+  "secondary": [
+   "The muscle on the outer forearm that helps bend the elbow",
+   "The forearm muscles that help hold the weight"
+  ],
+  "stabilizers": [
+   "The muscles on the inside of the forearm that keep the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbells, dumbbells)",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Heavier dumbbells or a slower tempo raise the cost somewhat. Counted per repetition at a controlled pace.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.542,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.316,
+   "per_minute": 6.32
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with elbow or biceps tendon pain should check with a professional first",
+   "Recent biceps tendon or elbow injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still against the sides; swinging the torso turns the set into a cheat curl",
+   "Lower the dumbbells slowly to protect the elbows",
+   "Keep the wrists neutral and do not flick them",
+   "Choose a weight you can control through the full range"
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells",
+  "Standing dumbbell hammer curl",
+  "Slower lowering tempo with a longer pause at the top",
+  "Alternating arms with a brief pause at the top"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Seated hammer curl one arm at a time",
+  "Partial range curls with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Standing dumbbell hammer curl",
+  "Cable rope hammer curl",
+  "Dumbbell reverse curl",
+  "Seated incline dumbbell curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "dumbbell",
+  "seated",
+  "arms",
+  "strength",
+  "hammer curl",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

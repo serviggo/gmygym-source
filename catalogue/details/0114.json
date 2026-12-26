@@ -1,0 +1,198 @@
+{
+ "id": "0114",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_step_up_0114",
+ "name": "Barbell step-up",
+ "aliases": [
+  "Barbell step up",
+  "Bar step-up",
+  "Weighted step-up"
+ ],
+ "summary": "A unilateral step-up done with a barbell on the upper back, training the glutes and quads of the stepping leg.",
+ "description": "You step one foot onto a raised bench or sturdy step, drive up through that leg until the hip and knee are fully extended, then lower under control. It builds leg and glute strength and carries over to climbing stairs and getting up from low surfaces. It suits lifters who can already step-up with good control, and the box height should be low enough to keep the hips level.",
+ "instructions": [
+  "Set a barbell on a rack at upper-chest height, or step under a bar that rests on the upper back, and hold it in place with both hands.",
+  "Stand in front of a bench or sturdy step with the bar resting across your upper back.",
+  "Place one whole foot flat on the bench or step.",
+  "Push through the heel of that foot and stand up onto the step, fully extending the hip and knee.",
+  "Pause briefly at the top with your hips level.",
+  "Lower the back foot slowly to the floor, keeping control on the way down.",
+  "Finish all reps on one leg, then switch sides."
+ ],
+ "cues": [
+  "Drive through the whole foot, mostly the heel",
+  "Keep your chest tall and the bar over mid-foot",
+  "Stand up fully before lowering",
+  "Lower slowly, do not drop onto the floor"
+ ],
+ "common_mistakes": [
+  "Pushing off the back foot instead of driving with the stepping leg",
+  "Leaning the torso far forward to help the lift",
+  "Using a box that is too high, which causes hip rocking",
+  "Letting the knee cave inward as you rise"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors",
+   "gluteus_medius"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Big glute muscle in the buttock",
+   "Front thigh muscles"
+  ],
+  "secondary": [
+   "Back of the thigh muscles",
+   "Calf muscle"
+  ],
+  "stabilizers": [
+   "Deep abdominal and trunk muscles",
+   "Muscles along the spine",
+   "Side hip muscle that keeps the knee and hip steady"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [
+   "plyo_box"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": [
+   "sturdy bench or step"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "medium",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, or bar bell), vigorous effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Counted per step, so each leg's step is one rep. Heavier bar, taller box, or a pause at the top raises the cost. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.45,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.52,
+   "per_minute": 7.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle pain or recent injury; ask a physiotherapist or coach first",
+   "Balance problems or dizziness",
+   "Back injury or pain under load; start with an empty bar or no load",
+   "Beginners who have not yet mastered bodyweight step-ups"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a box or bench at a height where the knee is at or below hip level at the top, not higher.",
+   "Drive through the whole front foot and heel; do not push hard off the back foot.",
+   "Keep the torso upright and the bar steady on the upper back; do not lean forward.",
+   "Set the bar in a squat rack at the right height so you can unrack it safely.",
+   "Stand on a stable, non-slip surface and make sure the box cannot slide."
+  ]
+ },
+ "progressions": [
+  "Increase the load on the bar in small steps",
+  "Use a taller box while keeping good knee and hip alignment",
+  "Add a one-second pause on the box before stepping down",
+  "Slow the lowering phase to three seconds"
+ ],
+ "regressions": [
+  "Bodyweight step-up on a low box",
+  "Dumbbell step-up holding weights at the sides",
+  "Step-up with the bar empty to learn the pattern",
+  "Step-up holding a support rack for balance"
+ ],
+ "alternatives": [
+  "Dumbbell step-up",
+  "Bulgarian split squat",
+  "Goblet squat",
+  "Lunge"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "step-up",
+  "glutes",
+  "quads",
+  "barbell",
+  "unilateral",
+  "leg strength",
+  "single leg"
+ ],
+ "source": "exercise-library"
+}

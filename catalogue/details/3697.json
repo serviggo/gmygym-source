@@ -1,0 +1,188 @@
+{
+ "id": "3697",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_kneeling_rear_delt_row_with_rope_male_3697",
+ "name": "Cable kneeling rear delt row (with rope)",
+ "aliases": [
+  "Kneeling rope rear delt row",
+  "Kneeling cable rear delt pull"
+ ],
+ "summary": "A kneeling cable row with a rope handle that pulls the arms back to train the rear delts and upper back.",
+ "description": "You kneel facing a low cable pulley and pull a rope handle toward your body while keeping the arms straight in front of you. The movement targets the rear shoulders and the muscles between the shoulder blades, and it suits people who want to build upper back strength and posture balance. Keep the load moderate so the shoulder blades do the work rather than the lower back.",
+ "instructions": [
+  "Attach a rope handle to a low cable pulley and kneel facing the machine.",
+  "Grasp the rope with a neutral grip, palms facing each other, and extend the arms fully in front of you.",
+  "Keep the back straight and the core braced, then pull the rope toward your body by drawing the shoulder blades back.",
+  "Pause briefly when the rope reaches the body and squeeze the shoulder blades together.",
+  "Slowly return the arms to the starting position under control.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Squeeze the shoulder blades together at the end",
+  "Keep the torso still and upright"
+ ],
+ "common_mistakes": [
+  "Leaning back to pull the weight",
+  "Shrugging the shoulders up toward the ears",
+  "Letting the arms drop forward at the start instead of staying extended"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "kneeling"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "rear_delts"
+  ],
+  "secondary": [
+   "traps",
+   "rhomboids",
+   "biceps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Upper back muscles",
+   "Biceps"
+  ],
+  "stabilizers": [
+   "Core",
+   "Shoulder rotator cuff"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": [
+   "rope handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting (light or moderate effort)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with a heavier cable stack and longer rest is not counted. Count reps, not time, because the work per rep is small.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.407,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.357,
+   "per_minute": 6.3
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury: ask a physiotherapist or doctor first",
+   "Current low back pain: ask a professional before loading the spine in a kneeling position",
+   "Knee pain on hard floors: use a mat or padding under the knees"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the torso still and upright; do not lean back or use momentum to pull the load",
+   "Pull with the shoulder blades, not by shrugging the shoulders toward the ears",
+   "Do not let the arms round forward at the start; keep the shoulders relaxed but controlled",
+   "Choose a weight that lets you finish every rep with clean form"
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack in small steps while keeping the same form",
+  "Slow the lowering phase and hold the squeeze for two seconds",
+  "Perform the row one arm at a time for more control",
+  "Use a standing version with a split stance for more core demand"
+ ],
+ "regressions": [
+  "Use a lighter weight and a shorter range of motion",
+  "Perform the movement seated on a bench with the cable at chest height",
+  "Use a resistance band anchored at chest height instead of the cable"
+ ],
+ "alternatives": [
+  "Face pull with rope",
+  "Reverse pec deck fly",
+  "Band pull apart",
+  "Dumbbell rear delt fly",
+  "Seated cable row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "rear delts",
+  "upper back",
+  "cable",
+  "kneeling",
+  "posture",
+  "shoulder health",
+  "rope",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

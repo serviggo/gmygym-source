@@ -1,0 +1,183 @@
+{
+ "id": "2355",
+ "schema": "afitapp.movement/1",
+ "slug": "arm_slingers_hanging_bent_knee_legs_2355",
+ "name": "Arm slingers hanging bent knee legs",
+ "aliases": [
+  "Hanging knee raise",
+  "Hanging bent knee raise",
+  "Arm sling knee raise"
+ ],
+ "summary": "A bodyweight core exercise where you hang from a bar or arm slings and raise bent knees toward your chest to train the abs and hip flexors.",
+ "description": "You hang from a pull-up bar or arm slings and bend your knees, then draw them up toward your chest and elbows. The movement flexes the spine and hips, which builds abdominal strength and hip flexor endurance. It suits people who already have a basic grip and shoulder control and want a harder core exercise than floor crunches. Beginners can bend the knees more and shorten the range.",
+ "instructions": [
+  "Set up under a pull-up bar or place your forearms in the arm slings, then grip or rest on them with arms fully extended.",
+  "Let your body hang still and bend your knees to about 90 degrees.",
+  "Brace your core and curl your pelvis up as you lift your knees toward your chest.",
+  "Bring your knees as close to your elbows as you can without swinging.",
+  "Pause briefly at the top, then slowly lower your legs back to the starting position.",
+  "Repeat for the set number of repetitions, keeping the movement controlled throughout."
+ ],
+ "cues": [
+  "Curl the pelvis up, not just the knees",
+  "Keep the upper body still and avoid swinging",
+  "Lower slowly under control",
+  "Exhale as the knees rise"
+ ],
+ "common_mistakes": [
+  "Swinging the body to generate momentum",
+  "Lifting the knees with the hip flexors alone and not rounding the lower back",
+  "Lowering the legs too fast",
+  "Shrugging the shoulders up toward the ears"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "iliopsoas"
+  ],
+  "secondary": [
+   "obliques",
+   "lats"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall muscles",
+   "the deep hip flexor muscles at the front of the hips"
+  ],
+  "secondary": [
+   "the side waist muscles",
+   "the broad muscles of the upper back"
+  ],
+  "stabilizers": [
+   "the muscles that close the grip",
+   "the muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": [
+   "arm slings (padded supports you rest your forearms in, if used instead of a bar)"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Cost rises with a slower tempo, a pause at the top, or added ankle weight. Rest between sets lowers the average MET.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Shoulder injury or instability",
+   "Lower back pain or disc problems",
+   "Hip flexor or groin strain",
+   "Weak grip that cannot hold a hang safely",
+   "Anyone who cannot yet hang from a bar for 20 to 30 seconds"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Avoid swinging. Control the movement and stop each rep before using momentum.",
+   "Keep the shoulders gently engaged rather than fully relaxed at the bottom.",
+   "Raise the knees by curling the pelvis up, not by pulling with the arms.",
+   "Lower slowly and do not drop into the bottom of each rep.",
+   "Stop if you feel pinching in the shoulders or pain in the lower back."
+  ]
+ },
+ "progressions": [
+  "Hanging leg raise with straight legs",
+  "Hanging knee raise with a pause at the top",
+  "Hanging knee raise with a twist to each side",
+  "Toes to bar",
+  "Ankle weights for added load"
+ ],
+ "regressions": [
+  "Captain's chair knee raise with back support",
+  "Lying reverse crunch",
+  "Hanging knee tuck with a shorter range",
+  "Lying knee tuck on a mat"
+ ],
+ "alternatives": [
+  "Captain's chair knee raise",
+  "Lying reverse crunch",
+  "Lying leg raise",
+  "Ab wheel rollout",
+  "Cable crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "hip flexors",
+  "hanging",
+  "bodyweight",
+  "core",
+  "calisthenics",
+  "intermediate"
+ ],
+ "source": "exercise-library"
+}

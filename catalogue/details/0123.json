@@ -1,0 +1,184 @@
+{
+ "id": "0123",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_wide_grip_upright_row_0123",
+ "name": "Barbell wide-grip upright row",
+ "aliases": [
+  "Wide-grip upright row",
+  "Wide grip barbell upright row",
+  "Wide-grip barbell upright row"
+ ],
+ "summary": "A standing barbell pull that lifts the bar up the front of the body, mainly training the side of the shoulders and the upper traps.",
+ "description": "The wide-grip upright row lifts a barbell from in front of the thighs toward the chest, leading with the elbows. The wide grip shifts more work onto the side delts and reduces the inward turn of the arms seen with a narrow grip. It suits lifters who want shoulder width and upper back strength and who have comfortable shoulder range. People with shoulder impingement or pain should choose a lighter load or a different shoulder exercise.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a barbell with an overhand grip, hands wider than shoulder-width.",
+  "Let the bar hang in front of your thighs with your arms straight and your back neutral.",
+  "Exhale and lift the bar up along the front of your body, leading with your elbows and keeping the bar close to you.",
+  "Stop when your elbows reach about shoulder height, or a little higher if your shoulders move comfortably.",
+  "Pause briefly at the top, then inhale and lower the bar slowly to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the bar close to your body",
+  "Stop at shoulder height",
+  "Keep your ribs down and back neutral"
+ ],
+ "common_mistakes": [
+  "Pulling the elbows above shoulder height, which strains the shoulder joint",
+  "Swinging the body or leaning back to lift the weight",
+  "Using a load too heavy to control, so the bar drifts away from the body",
+  "Letting the bar hang with a rounded back at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts",
+   "upper_traps"
+  ],
+  "secondary": [
+   "biceps"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side of the shoulders",
+   "the upper part of the trapezius (upper back and neck)"
+  ],
+  "secondary": [
+   "the biceps (front of the upper arm)"
+  ],
+  "stabilizers": [
+   "the core muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell curl)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with barbell load and slower tempo. Lighter loads with a controlled pace sit near the low end of the range.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.467,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.471,
+   "per_minute": 8.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or current shoulder pain",
+   "Rotator cuff injury or recent shoulder surgery",
+   "Wrist or elbow problems that make a loaded grip painful",
+   "Anyone with a history of shoulder problems should check with a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the bar close to your body on the way up and keep your back straight rather than swinging.",
+   "Stop the lift at about chest or upper-chest height. Pulling higher to the chin can pinch the shoulder joint.",
+   "Use a weight you can control. Do not use momentum from the legs or hips.",
+   "Stop if you feel a pinch at the front or top of the shoulder, and reduce the load or range."
+  ]
+ },
+ "progressions": [
+  "Increase the barbell load gradually while keeping strict form",
+  "Add a pause at the top and a slower lowering phase",
+  "Move to dumbbells for a greater range of motion and stabilisation demand"
+ ],
+ "regressions": [
+  "Cable upright row with a wide grip",
+  "Resistance band upright row",
+  "Lighter barbell load with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Dumbbell upright row",
+  "Cable upright row",
+  "Dumbbell lateral raise",
+  "Cable face pull"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "side delts",
+  "traps",
+  "upright row",
+  "barbell",
+  "strength",
+  "compound pull"
+ ],
+ "source": "exercise-library"
+}

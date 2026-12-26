@@ -1,0 +1,185 @@
+{
+ "id": "1748",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_bar_lying_close_grip_triceps_extension_behind_head_1748",
+ "name": "EZ bar lying close grip triceps extension behind head",
+ "aliases": [
+  "Lying triceps extension behind head",
+  "EZ bar skull crusher behind head",
+  "Lying close grip EZ bar extension",
+  "Overhead triceps extension lying"
+ ],
+ "summary": "A lying elbow extension where you lower an EZ bar behind your head with a close grip to work the triceps.",
+ "description": "You lie on a flat bench with your head at the end, holding an EZ bar over your chest with a close grip. You lower the bar behind your head by bending the elbows, then straighten the arms back up. It builds the triceps, especially the long head, which is worked hardest when the upper arm is held overhead. It suits lifters who want focused arm strength and size, but it puts the elbows under load, so keep the weight moderate and go slowly.",
+ "instructions": [
+  "Lie on a flat bench with your head at the end of the bench and your feet flat on the floor.",
+  "Grip the EZ bar with a close grip, palms up, and hold it straight over your chest with your arms extended.",
+  "Keep your upper arms still and bend your elbows to lower the bar behind your head.",
+  "Pause briefly when the bar is at the bottom of the movement.",
+  "Straighten your elbows to return the bar to the starting position over your chest."
+ ],
+ "cues": [
+  "Keep your upper arms still and move only the forearms",
+  "Lower slowly and control the bar",
+  "Keep your elbows pointing up toward the ceiling",
+  "Stop the lowering when you feel a stretch in the triceps without pain in the elbows"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide or drift backward",
+  "Lowering the bar too far and stressing the elbows or shoulders",
+  "Swinging the bar or using momentum to push it up",
+  "Using a weight too heavy to control, which forces the elbows to bend unevenly"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps), mainly the long head"
+  ],
+  "secondary": [
+   "The shoulder muscles, which help hold the upper arms in place"
+  ],
+  "stabilizers": [
+   "The forearm muscles, which grip the bar"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells, bar bells)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Load is the main driver of cost. Slower lowering and longer pauses raise effort slightly but not much. Calories per rep are small; log sets and reps for progress.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.424,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.374,
+   "per_minute": 5.61
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or shoulder instability",
+   "Elbow pain, tendinopathy or prior elbow surgery",
+   "Neck or spinal problems that make it uncomfortable to lie with the head off the bench",
+   "Anyone who cannot lower the bar with control, or who has had recent surgery on the arms or shoulders"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use light weight first. Lowering the bar behind the head puts the shoulders in a stretched, loaded position.",
+   "Keep the upper arms still and pointing toward the ceiling. Do not let the elbows flare wide or drift back.",
+   "Lower slowly and only as far as you can control. Stop short of pain or sharp stretch in the shoulder or elbow.",
+   "Keep the head and upper back on the bench. Do not arch the lower back.",
+   "Use a bench with safety bars or a spotter, and be ready to hand off the bar if you lose control.",
+   "If the elbows or shoulders hurt, switch to the forehead version or a cable pushdown."
+  ]
+ },
+ "progressions": [
+  "Heavier EZ bar load with the same controlled tempo",
+  "Longer lowering phase, such as a 4 second descent",
+  "Dumbbell lying triceps extension behind the head once control is strong",
+  "Close grip bench press as a heavier compound option"
+ ],
+ "regressions": [
+  "EZ bar lying triceps extension lowering to the forehead",
+  "Cable triceps pushdown",
+  "Seated dumbbell overhead triceps extension with back support",
+  "Light resistance band overhead triceps extension"
+ ],
+ "alternatives": [
+  "Seated dumbbell overhead triceps extension",
+  "Cable overhead triceps extension with a rope",
+  "Lying triceps extension to the forehead",
+  "Close grip bench press",
+  "Cable triceps pushdown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "long head",
+  "isolation",
+  "overhead extension",
+  "ez bar",
+  "bench",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

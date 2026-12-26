@@ -1,0 +1,172 @@
+{
+ "id": "1274",
+ "schema": "afitapp.movement/1",
+ "slug": "deep_push_up_1274",
+ "name": "Deep push-up",
+ "aliases": [
+  "Deep push up",
+  "Extended range push-up"
+ ],
+ "summary": "A push-up performed with a longer range of motion, lowering the chest below the hands, that trains the chest, triceps and front shoulders.",
+ "description": "The deep push-up starts in a high plank and lowers the chest further than a standard push-up, usually by working from raised handles or a lowered surface. The longer range stretches the chest more and builds strength through a bigger range of motion. It suits people who already manage a solid standard push-up and want more chest work using only bodyweight.",
+ "instructions": [
+  "Set your hands slightly wider than shoulder-width apart on the floor, or on raised handles if you have them.",
+  "Hold a high plank with your body in a straight line from head to heels.",
+  "Bend your elbows and lower your chest towards the floor, keeping your elbows close to your body.",
+  "Lower until your chest is past the level of your hands, or as far as you can control without the hips sagging.",
+  "Push through your palms to straighten your arms and return to the starting position.",
+  "Repeat for the set number of repetitions, keeping the body rigid throughout."
+ ],
+ "cues": [
+  "Keep the body in one straight line from head to heels",
+  "Lower under control, with a pause at the bottom",
+  "Tuck the elbows to about 45 degrees from the torso",
+  "Push the floor away to finish each rep"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Flaring the elbows out to the sides",
+  "Dropping the chest below a range you can control",
+  "Rushing the descent and bouncing off the bottom"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "muscles along the ribs at the side of the chest"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous (push-ups, sit-ups, pull-ups, jumping jacks, burpees)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Body weight only, no dumbbell. The longer range of motion and slow lowering raise the cost per rep. Calories rise with extra load such as a weight vest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.572
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Current shoulder, elbow or wrist injury or pain",
+   "Recent wrist or shoulder surgery, until cleared by a professional",
+   "Anyone who finds standard push-ups painful should build up with easier variations first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "The deeper range puts more stress on the shoulders and wrists, so only go as low as you can control with good form.",
+   "Keep the elbows at roughly 45 degrees from the body rather than flaring them out.",
+   "Keep the body in one straight line and the neck neutral. Do not let the hips sag or pike.",
+   "If the chest drops below the hands and the shoulders start to pinch or ache, stop and return to a standard push-up."
+  ]
+ },
+ "progressions": [
+  "Deep push-up with the hands on low blocks or plates to increase the range further",
+  "Deep push-up with a weight vest",
+  "Slower tempo with a longer pause at the bottom",
+  "Feet elevated deep push-up"
+ ],
+ "regressions": [
+  "Standard push-up",
+  "Incline push-up with hands on a bench or wall",
+  "Knee push-up"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Decline push-up",
+  "Chest press",
+  "Dip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "push",
+  "bodyweight",
+  "calisthenics",
+  "triceps",
+  "shoulders",
+  "home"
+ ],
+ "source": "exercise-library"
+}

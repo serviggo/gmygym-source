@@ -1,0 +1,187 @@
+{
+ "id": "0228",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_hip_extension_0228",
+ "name": "Cable standing hip extension",
+ "aliases": [
+  "Standing cable glute kickback",
+  "Cable glute kickback",
+  "Standing cable hip kickback"
+ ],
+ "summary": "A standing single-leg movement where the working leg swings straight back against a low cable, mainly training the glutes.",
+ "description": "You stand facing the cable machine with an ankle cuff on one leg and extend that leg straight behind you, squeezing the glute at the top. It is a simple way to build glute strength and control, and it suits beginners and anyone rehabbing or building hip strength. Because the load is light and the movement is isolated, it works well as an accessory exercise after heavier lower-body lifts.",
+ "instructions": [
+  "Attach an ankle cuff to the cable and set the cable to a low pulley.",
+  "Stand facing the machine, holding the frame for balance, with feet about shoulder-width apart.",
+  "Fasten the cuff around one ankle and step back slightly so the cable has tension.",
+  "Keep your torso upright and your core braced while your back stays flat.",
+  "Extend the working leg straight back by driving through the glute, squeezing at the top.",
+  "Pause briefly, then return the leg under control to the starting position.",
+  "Complete the set, then switch sides and repeat with the other leg."
+ ],
+ "cues": [
+  "Lead with the heel and drive the leg back through the glute",
+  "Keep your hips square to the machine, not twisting",
+  "Stop the leg at the point where your lower back starts to arch",
+  "Lower the leg slowly and resist the weight on the way back"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to swing the leg higher",
+  "Leaning the torso forward to get more range",
+  "Using momentum instead of the glute to move the leg",
+  "Rotating the hips open to the side instead of moving straight back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductor_magnus"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The large buttock muscle that straightens the hip"
+  ],
+  "secondary": [
+   "The back of the thigh muscles and the inner thigh muscle that help extend the hip"
+  ],
+  "stabilizers": [
+   "The deep abdominal wall and the muscles along the spine that keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "ankle cuff"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, moderate effort, general",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Light cable load adds little energy cost. Cost rises with heavier weight, slower tempo, and rest kept short. Count each leg's reps.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.479,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.359,
+   "per_minute": 7.18
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "lower_back",
+   "knees"
+  ],
+  "contraindications": [
+   "Current low back pain or a history of disc problems without clearance from a professional",
+   "Recent hip, knee or ankle injury",
+   "Balance problems, unless holding a support",
+   "Pregnancy in later stages, unless cleared by a clinician"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the trunk still and do not arch or sway the lower back to swing the leg higher.",
+   "Use a light weight that you control fully; the glutes should do the work, not momentum.",
+   "Hold a stable upright or the machine for balance.",
+   "Stop if you feel pinching in the hip or any pain in the lower back.",
+   "Keep the ankle cuff snug so it does not slip off mid-rep."
+  ]
+ },
+ "progressions": [
+  "Increase cable weight in small steps while keeping form strict",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a 1 to 2 second hold at the top of each rep",
+  "Use a heavier ankle attachment or a resistance band loop as the load"
+ ],
+ "regressions": [
+  "Standing hip extension without any cable load",
+  "Supported bodyweight glute kickback holding a wall",
+  "Glute bridge on the floor"
+ ],
+ "alternatives": [
+  "Glute bridge",
+  "Hip thrust",
+  "Cable pull-through",
+  "Back extension on a hyperextension bench",
+  "Banded glute kickback"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "glutes",
+  "hip extension",
+  "cable",
+  "isolation",
+  "beginner",
+  "lower body",
+  "posterior chain"
+ ],
+ "source": "exercise-library"
+}

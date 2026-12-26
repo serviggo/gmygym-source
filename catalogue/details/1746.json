@@ -1,0 +1,191 @@
+{
+ "id": "1746",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_supine_triceps_extension_1746",
+ "name": "Exercise ball supine triceps extension",
+ "aliases": [
+  "Lying dumbbell triceps extension on exercise ball",
+  "Swiss ball skull crusher",
+  "Stability ball dumbbell triceps extension"
+ ],
+ "summary": "A lying dumbbell elbow extension performed with the upper back supported on an exercise ball, which trains the triceps and challenges balance.",
+ "description": "You lie back over an exercise ball with the upper back supported and hold a dumbbell over the chest with both hands. You lower the weight behind the head by bending only at the elbows, then straighten the arms to return it. It builds triceps strength and elbow control, and it suits lifters who already know the basic lying triceps extension and can keep their trunk steady. Because the ball moves under you, start light and use a controlled pace.",
+ "instructions": [
+  "Sit on the exercise ball and walk your feet forward so you can roll back until the ball supports your upper back and your hips are roughly level with your knees.",
+  "Keep your feet flat on the floor, hip-width apart, and brace your core.",
+  "Hold one dumbbell with both hands and extend your arms straight up over your chest.",
+  "Keeping your upper arms still and your elbows pointing toward the ceiling, bend the elbows to lower the dumbbell behind your head.",
+  "Pause briefly when you feel a stretch in the triceps, without letting the elbows flare out wide.",
+  "Straighten your elbows to raise the dumbbell back over your chest until the arms are fully extended.",
+  "Repeat for the set, then lower the weight to your chest and sit up to finish."
+ ],
+ "cues": [
+  "Keep your upper arms still and move only at the elbows",
+  "Point your elbows toward the ceiling, not out to the sides",
+  "Lower the weight slowly and keep your core tight to hold the ball steady",
+  "Press the weight back up by squeezing the triceps"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drop toward the ears",
+  "Moving the upper arms so the shoulders do most of the work",
+  "Lowering the weight too far and losing control of the ball",
+  "Using a dumbbell that is too heavy and losing balance on the ball"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the deep abdominal and trunk muscles",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (dumbbell, barbell)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower tempo. The ball adds balance demand, which raises effort a little. Rest periods are not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.413,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.295,
+   "per_minute": 4.43
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow or shoulder pain, injury or recent surgery, unless cleared by a physiotherapist or doctor",
+   "Neck or cervical spine problems, since the head is close to the moving weight",
+   "Anyone who cannot lift a dumbbell overhead with control",
+   "Anyone with poor balance or who is unsteady sitting on a ball"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light dumbbell and add weight only when the form stays controlled.",
+   "Keep your elbows pointed toward the ceiling and close to your head; do not let them flare out wide.",
+   "Lower the weight slowly behind the head only as far as the shoulders allow without pain.",
+   "Keep your feet flat and your core braced so the ball does not roll or tip.",
+   "Hold the dumbbell firmly with both hands and avoid dropping it near your head or face.",
+   "Stop if you feel sharp pain in the elbow or shoulder, or any numbness or tingling."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping the same tempo",
+  "Perform the extension one arm at a time to challenge balance and core control",
+  "Move the same movement to a flat bench, lying down, for a more stable base",
+  "Slow the lowering phase further, for example to a 4 to 5 second tempo"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or an empty bar",
+  "Perform the movement seated upright on a bench with back support",
+  "Perform a seated overhead triceps extension with a light dumbbell",
+  "Use a cable rope overhead extension with the cable at a low setting"
+ ],
+ "alternatives": [
+  "Lying dumbbell triceps extension on a bench",
+  "Cable overhead triceps extension",
+  "Seated dumbbell overhead triceps extension",
+  "Cable triceps pushdown",
+  "Close grip bench press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "arms",
+  "dumbbell",
+  "stability ball",
+  "balance",
+  "overhead extension",
+  "isolation",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

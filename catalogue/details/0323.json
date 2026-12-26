@@ -1,0 +1,181 @@
+{
+ "id": "0323",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_one_arm_lateral_raise_0323",
+ "name": "Dumbbell incline one arm lateral raise",
+ "aliases": [
+  "Incline one arm side raise",
+  "Single arm incline lateral raise",
+  "Incline dumbbell side raise"
+ ],
+ "summary": "A single-arm shoulder raise done on an incline bench that isolates the side of the shoulder.",
+ "description": "This is a one-arm lateral raise performed while seated on an incline bench, with the upper arm supported against the thigh. The bench keeps the torso still so the side delt does the work. It suits lifters who want to build shoulder width and to train each side separately.",
+ "instructions": [
+  "Sit on an incline bench holding a dumbbell in one hand, with that hand resting on your thigh.",
+  "Lean forward and rest the upper arm against the inside of your thigh.",
+  "Keep the arm slightly bent and the palm facing down.",
+  "Raise the dumbbell out to the side until the arm is roughly parallel to the floor.",
+  "Pause briefly at the top.",
+  "Lower the dumbbell slowly back to the starting position.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep the wrist level with the elbow",
+  "Stop at shoulder height",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or using momentum to lift the weight",
+  "Raising the arm above shoulder height, which shifts work to the upper traps",
+  "Shrugging the shoulder up toward the ear",
+  "Using a weight too heavy to control through the full range"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts"
+  ],
+  "secondary": [
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The side of the shoulder, which lifts the arm out to the side"
+  ],
+  "secondary": [
+   "The upper part of the trapezius on the top of the shoulder"
+  ],
+  "stabilizers": [
+   "The small rotator cuff muscles that keep the shoulder joint steady"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light dumbbell, slow controlled tempo, and one arm at a time. Heavier loads or longer rest between sets raise the total cost only slightly.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.642,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.299,
+   "per_minute": 4.98
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with a shoulder impingement, rotator cuff injury or recent shoulder surgery should check with a doctor or physiotherapist first.",
+   "Anyone with a current shoulder or elbow injury should avoid it until cleared."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell. Load is less important than control here.",
+   "Do not swing or use momentum. Lift with the side delt, not the trapezius.",
+   "Stop raising at shoulder height. Going higher adds stress to the shoulder joint with little benefit.",
+   "Do not shrug the shoulder up toward the ear as you lift.",
+   "Stop and rest if you feel sharp pain in the shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Add a longer pause at the top of each rep.",
+  "Switch to a cable lateral raise for constant tension."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or no weight for practice.",
+  "Perform the raise with both arms at once while seated on the bench.",
+  "Raise the arm only to a comfortable height below parallel."
+ ],
+ "alternatives": [
+  "dumbbell lateral raise",
+  "cable lateral raise",
+  "machine lateral raise",
+  "leaning cable lateral raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "side delt",
+  "lateral raise",
+  "isolation",
+  "dumbbell",
+  "incline bench",
+  "one arm",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

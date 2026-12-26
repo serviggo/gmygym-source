@@ -1,0 +1,187 @@
+{
+ "id": "1656",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_biceps_curl_v_sit_on_bosu_ball_1656",
+ "name": "Dumbbell biceps curl v sit on bosu ball",
+ "aliases": [
+  "Seated dumbbell curl on bosu ball",
+  "Bosu ball dumbbell curl"
+ ],
+ "summary": "A seated dumbbell curl performed on an unstable bosu ball that trains the biceps while the core works to keep you balanced.",
+ "description": "You sit on a bosu ball and curl a dumbbell in each hand, bending the elbows to bring the weights up toward the shoulders. The unstable base adds a small balance demand, so the trunk and core work to hold you steady. It suits people who want a controlled arm builder with some added stability work, though heavy loads should be done on a stable seat.",
+ "instructions": [
+  "Sit on the bosu ball with the flat side down and your feet flat on the floor, knees bent at about 90 degrees.",
+  "Hold a dumbbell in each hand with palms facing forward and arms fully extended down beside your body.",
+  "Keep your upper arms still and exhale as you curl both weights up toward your shoulders.",
+  "Continue until your biceps are fully contracted and the dumbbells are near shoulder height.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Inhale and slowly lower the dumbbells back to the starting position without letting them drop.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides.",
+  "Curl up slowly and squeeze at the top.",
+  "Lower with control for about three seconds.",
+  "Stay tall through the spine and keep your core braced."
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weights.",
+  "Letting the upper arms drift forward or away from the body.",
+  "Dropping the weights on the way down instead of lowering them slowly.",
+  "Choosing a load too heavy to control on the unstable ball."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "core",
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "brachialis, a muscle under the biceps that bends the elbow",
+   "brachioradialis, a forearm muscle that helps bend the elbow"
+  ],
+  "stabilizers": [
+   "core, the muscles around the trunk that keep you upright",
+   "front delts, the front of the shoulders"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "bosu_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (dumbbells, barbells)",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Load sets the cost more than the curl itself. Keeping balance on the bosu ball adds a little effort. Heavier dumbbells or a slower lowering push the MET toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.561,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.321,
+   "per_minute": 6.41
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear",
+   "Elbow or wrist pain during curling",
+   "Balance problems or dizziness when sitting on an unstable surface",
+   "Anyone who has had recent shoulder surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells until you are steady on the bosu ball.",
+   "Sit down and stand up slowly, and keep the dome side up so it cannot roll out from under you.",
+   "Keep your upper arms still and your back upright. Do not swing the weights to finish the rep.",
+   "Stop if you feel sharp elbow or wrist pain."
+  ]
+ },
+ "progressions": [
+  "Standing dumbbell biceps curl",
+  "Heavier dumbbells with the same rep range",
+  "Hammer curl in the same seated position",
+  "Slower lowering phase, for example 3 to 4 seconds down"
+ ],
+ "regressions": [
+  "Seated dumbbell curl on a flat bench with both feet on the floor",
+  "Hold the bosu ball with one hand for balance",
+  "Lighter dumbbells or a shorter range of motion"
+ ],
+ "alternatives": [
+  "Seated dumbbell biceps curl",
+  "Standing dumbbell biceps curl",
+  "Cable biceps curl",
+  "Preacher curl",
+  "Hammer curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "dumbbell",
+  "bosu ball",
+  "seated",
+  "core",
+  "arms",
+  "isolation",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,185 @@
+{
+ "id": "0173",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_incline_triceps_extension_0173",
+ "name": "Cable incline triceps extension",
+ "aliases": [
+  "Overhead cable triceps extension",
+  "Low pulley overhead triceps extension",
+  "Cable overhead triceps extension"
+ ],
+ "summary": "A cable exercise where you straighten the elbows overhead against a low pulley, mainly training the triceps, especially the long head.",
+ "description": "You stand facing away from a low cable pulley, hold a straight bar overhead, and lower it behind your head by bending the elbows, then straighten the arms back up. The overhead position stretches the long head of the triceps under load, which makes it useful for building the back of the upper arm. It suits lifters of most levels who want an isolated triceps exercise, and the weight should stay light enough to keep the elbows close to the head.",
+ "instructions": [
+  "Set the cable to a low pulley and attach a straight bar.",
+  "Stand facing away from the machine with feet shoulder-width apart.",
+  "Grip the bar overhand and raise your arms straight overhead.",
+  "Lean forward slightly and keep your back straight and core braced.",
+  "Bend the elbows and lower the bar behind your head, keeping upper arms close to your ears.",
+  "Pause briefly at the bottom.",
+  "Straighten the arms back to the starting position."
+ ],
+ "cues": [
+  "Keep upper arms still and close to your ears",
+  "Move only at the elbows",
+  "Feel the stretch behind the head at the bottom",
+  "Brace the core and avoid arching the lower back"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide",
+  "Swinging the torso or leaning too far forward to move the weight",
+  "Using a load so heavy that the lower back arches",
+  "Cutting the range short instead of lowering behind the head"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the core and the muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "straight bar attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Light cable load gives a lower cost. Heavier loads, slower lowering or more sets raise it toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.41,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.364,
+   "per_minute": 6.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Shoulder impingement or shoulder pain overhead",
+   "Elbow tendon pain, such as tennis or golfer's elbow",
+   "Recent shoulder or elbow surgery",
+   "Anyone with a history of neck problems should keep the load light and ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still and close to the ears; let only the forearms move.",
+   "Do not arch the lower back or lean far forward to gain range.",
+   "Use a load you can control through the full stretch; the bar should not drag your head forward.",
+   "Stop if you feel sharp pain in the elbow or shoulder.",
+   "Keep the cable tension on through the whole movement and return the bar slowly."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Single-arm version with a handle",
+  "Seated or split-stance version to reduce lower back involvement",
+  "Slower lowering, such as a 4 second eccentric"
+ ],
+ "regressions": [
+  "Lighter cable load",
+  "Seated on a bench with back support",
+  "Single-arm cable extension with the other hand supporting the upper arm",
+  "Reduce range to a comfortable stretch"
+ ],
+ "alternatives": [
+  "Lying triceps extension with an EZ bar",
+  "Overhead dumbbell triceps extension",
+  "Cable triceps pushdown",
+  "Close-grip bench press",
+  "Bench dips"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "cable",
+  "overhead extension",
+  "long head",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

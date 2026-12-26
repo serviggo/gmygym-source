@@ -1,0 +1,197 @@
+{
+ "id": "0050",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_incline_shoulder_raise_0050",
+ "name": "Barbell incline shoulder raise",
+ "aliases": [
+  "Seated incline barbell overhead press",
+  "Incline barbell press"
+ ],
+ "summary": "A seated overhead press with a barbell on an inclined bench that trains the shoulders and triceps.",
+ "description": "You sit on a bench set at a steep incline and press a barbell from shoulder height up overhead, then lower it under control. It builds the front and side of the shoulders and the triceps, with the upper back and core steadying the trunk. It suits lifters who want a shoulder press with the back supported, though the incline keeps the load more in front of the body than a standard upright press.",
+ "instructions": [
+  "Set an adjustable bench to a steep incline, about 60 to 80 degrees, and sit with your back flat against the pad.",
+  "Set the barbell at shoulder height on a rack, or clean it up to your shoulders.",
+  "Grip the bar slightly wider than shoulder width with an overhand grip.",
+  "Brace your core and press the bar straight up over your shoulders until your arms are fully extended.",
+  "Pause briefly with the bar over your shoulders, keeping your head back and the bar path straight.",
+  "Lower the bar slowly and under control back to shoulder height."
+ ],
+ "cues": [
+  "Keep your back against the pad throughout.",
+  "Press the bar in a straight line over your shoulders.",
+  "Brace your core before each rep.",
+  "Lower slowly for about two to three seconds."
+ ],
+ "common_mistakes": [
+  "Arching the lower back off the pad to push the bar up.",
+  "Letting the bar drift forward in front of the face.",
+  "Using momentum from the legs or hips to start the press.",
+  "Lowering the bar too fast or bouncing it off the chest or shoulders."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts",
+   "triceps"
+  ],
+  "secondary": [
+   "upper_chest",
+   "upper_traps",
+   "serratus"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles",
+   "side shoulder muscles",
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "upper chest",
+   "upper back and neck muscles",
+   "muscles along the side of the ribs"
+  ],
+  "stabilizers": [
+   "core",
+   "deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with barbell load and slower tempo. Rest between sets adds little to the total, so count only working reps.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.551,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.489,
+   "per_minute": 8.15
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Shoulder instability or history of dislocation",
+   "Lower back pain or a history of back injury",
+   "Anyone with current shoulder or elbow pain should ask a physiotherapist or doctor first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light barbell first and build load slowly; the bar is lifted overhead from an incline, so control matters more than weight.",
+   "Set the bench so the pad supports your back fully and keep your feet flat; do not arch the lower back to lift the bar.",
+   "Take the bar from a rack at shoulder height and lower it back there with a spotter or safety pins set.",
+   "Keep elbows slightly bent and move in a smooth, controlled path; do not swing or bounce the bar.",
+   "Stop if you feel pinching or pain in the front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase barbell load in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at the top of the lift",
+  "Switch to dumbbells raised one arm at a time for added stability work"
+ ],
+ "regressions": [
+  "Use an empty or light barbell",
+  "Perform the movement seated upright on a flat bench to reduce shoulder range",
+  "Use dumbbells with a neutral grip",
+  "Use a cable machine for a steady, light pull"
+ ],
+ "alternatives": [
+  "Dumbbell front raise",
+  "Dumbbell overhead press",
+  "Landmine press",
+  "Cable front raise",
+  "Barbell overhead press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "front raise",
+  "incline bench",
+  "barbell",
+  "overhead",
+  "strength",
+  "delts"
+ ],
+ "source": "exercise-library"
+}

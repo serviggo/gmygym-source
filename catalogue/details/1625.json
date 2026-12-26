@@ -1,0 +1,193 @@
+{
+ "id": "1625",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_machine_decline_close_grip_bench_press_1625",
+ "name": "Smith machine decline close grip bench press",
+ "aliases": [
+  "Decline close grip smith press",
+  "Smith machine decline close grip press",
+  "Decline smith machine triceps press"
+ ],
+ "summary": "A close grip press on a decline bench in a Smith machine that mainly trains the triceps, with the lower chest and front shoulders helping.",
+ "description": "You lie on a decline bench under a barbell fixed to a Smith machine, grip the bar slightly narrower than shoulder width, and press it up from the lower chest. The close grip and decline angle shift more of the work onto the triceps and lower chest. The fixed bar path makes it a steady option for building pressing strength with controlled loading, suited to lifters who already know basic bench press technique.",
+ "instructions": [
+  "Set the bench to a decline position inside the Smith machine and lie back with your feet firmly on the floor.",
+  "Grip the bar slightly narrower than shoulder width, with your hands directly over your shoulders.",
+  "Unhook the bar by rotating it, then lower it slowly to the lower part of your chest with your elbows close to your body.",
+  "Pause briefly when the bar is just above your chest.",
+  "Press the bar back up until your arms are fully extended.",
+  "Repeat for the set, then rack the bar safely."
+ ],
+ "cues": [
+  "Keep elbows tucked around 45 degrees from your body",
+  "Lower the bar under control to the lower chest",
+  "Press up and slightly back toward the rack",
+  "Keep your shoulder blades pulled back and down"
+ ],
+ "common_mistakes": [
+  "Gripping so narrow that the wrists bend sharply",
+  "Flaring the elbows out wide",
+  "Bouncing the bar off the chest",
+  "Setting the decline so steep that the bar drops onto the neck area"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "lower_chest",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "The lower part of the chest",
+   "The front of the shoulders"
+  ],
+  "stabilizers": [
+   "The muscles around the shoulder joint",
+   "The muscles of the forearm that grip the bar"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and rest is short. The fixed bar path of the smith machine makes it steady to perform. Use a controlled 3 second lowering and a short pause.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.18,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.316,
+   "per_minute": 5.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Elbow or wrist pain",
+   "High blood pressure or heart conditions, since the decline position raises head pressure and the lift is heavy",
+   "Recent chest or shoulder surgery"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the smith machine safety stops just below chest height before loading the bar.",
+   "Check the decline bench locks firmly in place before lying down.",
+   "Keep the bar path controlled and do not bounce the bar off your chest.",
+   "Keep your elbows tucked and avoid flaring them wide to protect the shoulders.",
+   "Use a grip just narrower than shoulder width, not a very tight grip, to avoid wrist strain.",
+   "Lower the bar slowly and stop if you feel sharp pain in the elbows or shoulders."
+  ]
+ },
+ "progressions": [
+  "Add load gradually over weeks",
+  "Add a longer pause at the bottom",
+  "Use a slower lowering tempo such as 4 seconds down",
+  "Move to a barbell close grip bench press on a flat bench without the smith machine"
+ ],
+ "regressions": [
+  "Use a flat bench instead of a decline",
+  "Use a lighter load with a narrower but comfortable grip",
+  "Perform the lift with dumbbells on a flat bench",
+  "Perform the movement with a resistance band"
+ ],
+ "alternatives": [
+  "Close grip bench press on a flat bench",
+  "Triceps dip on dip bars",
+  "Skull crusher with an ez_bar on a bench",
+  "Dumbbell triceps extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "chest",
+  "lower chest",
+  "smith machine",
+  "decline",
+  "close grip",
+  "press",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

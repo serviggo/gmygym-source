@@ -1,0 +1,172 @@
+{
+ "id": "2963",
+ "schema": "afitapp.movement/1",
+ "slug": "captains_chair_straight_leg_raise_2963",
+ "name": "Captains chair straight leg raise",
+ "aliases": [
+  "Captain's chair leg raise",
+  "Chair leg raise"
+ ],
+ "summary": "A seated-back-support core exercise where you raise straight legs in front of you to train the abs and hip flexors.",
+ "description": "You support your upper body on a captain's chair and lift your straight legs in front of you until they reach a comfortable height. The movement mainly trains the lower abs, with the hip flexors helping. It suits people who want to build trunk strength and hip flexor control without lying on the floor, though those with lower back or hip flexor strain should start with a shorter range.",
+ "instructions": [
+  "Sit on the captain's chair with your back against the backrest and your forearms resting on the arm pads.",
+  "Keep your upper body still, your back straight and your shoulders down.",
+  "Engage your abs, then lift your straight legs in front of you.",
+  "Raise your legs until they are roughly parallel to the floor, or only as high as you can keep your lower back controlled.",
+  "Pause briefly at the top.",
+  "Lower your legs slowly back to the starting position without letting them drop.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Pull your belly button toward your spine before you lift",
+  "Keep your legs straight but not locked",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the legs up with momentum",
+  "Letting the lower back arch away from the backrest",
+  "Lifting higher than your control allows",
+  "Dropping the legs quickly on the way down"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "iliopsoas"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front stomach muscles (abs)",
+   "Six-pack muscle (rectus abdominis)"
+  ],
+  "secondary": [
+   "Hip flexors at the front of the hip",
+   "Deep hip flexor (iliopsoas)"
+  ],
+  "stabilizers": [
+   "Deep belly wrap muscle (transversus abdominis)",
+   "Spine-supporting back muscles (erectors)"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "captains_chair"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Body weight only. Slower lowering and longer pauses raise the cost a little. Ankle weights would raise it further.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems",
+   "Hip flexor or groin injury",
+   "Recent abdominal surgery or hernia",
+   "Shoulder problems that make bracing on the arm pads uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back pressed into the backrest. If it arches away as the legs go up, lower the range.",
+   "Lift and lower with control. Do not swing the legs or use momentum.",
+   "Stop if you feel sharp pain in the lower back or hip.",
+   "Start with bent knees if straight legs strain the hip flexors."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights",
+  "Lower the legs more slowly with a longer pause at the bottom",
+  "Hold the top position for a few seconds before lowering",
+  "Move to hanging straight leg raises from a pull up bar"
+ ],
+ "regressions": [
+  "Bent knee raise on the captain's chair",
+  "Smaller range, lifting only to hip height",
+  "Lying leg raise on a mat with the lower back flat"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Lying leg raise",
+  "Reverse crunch",
+  "Hanging straight leg raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "hip flexors",
+  "captains chair",
+  "leg raise",
+  "core",
+  "bodyweight",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,187 @@
+{
+ "id": "0321",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_hammer_press_0321",
+ "name": "Dumbbell incline hammer press",
+ "aliases": [
+  "Incline neutral grip dumbbell press",
+  "Incline dumbbell hammer press"
+ ],
+ "summary": "A neutral grip incline dumbbell press that trains the upper chest, with the shoulders and triceps helping.",
+ "description": "You press two dumbbells up from an inclined bench with palms facing each other. The neutral grip keeps the elbows and shoulders in a more comfortable position than a standard palms-forward press. It builds upper chest strength and size and suits lifters who want an incline pressing option that feels kinder to the shoulders.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and sit on the end with a dumbbell in each hand resting on your thighs.",
+  "Lie back and bring the dumbbells to shoulder level with your palms facing each other.",
+  "Press the dumbbells up and slightly together over your upper chest until your arms are nearly straight.",
+  "Pause briefly at the top without locking the elbows hard.",
+  "Lower the dumbbells slowly back to shoulder level with control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down on the bench",
+  "Drive the dumbbells up in a slight arc over the upper chest",
+  "Lower slowly for about two seconds"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide out to the sides",
+  "Bouncing the dumbbells off the chest",
+  "Arching the lower back excessively off the bench"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "upper_chest",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Upper chest",
+   "Chest muscles"
+  ],
+  "secondary": [
+   "Front shoulder muscles",
+   "Back of the upper arm"
+  ],
+  "stabilizers": [
+   "Shoulder rotator cuff",
+   "Muscles along the side of the ribs"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Heavier dumbbells and slower lowering raise the cost per rep slightly. Rest between sets makes up most of the session time, so calories per minute stay moderate.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.467,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.371,
+   "per_minute": 6.19
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Recent chest, shoulder or elbow surgery",
+   "Uncontrolled high blood pressure",
+   "Anyone who has felt sharp shoulder pain on pressing movements should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Lift the dumbbells to the start by resting them on your thighs, then lie back. Do not swing them up.",
+   "Keep your feet flat and your back pressed to the bench throughout.",
+   "Lower the dumbbells under control and keep elbows at roughly 45 degrees from the torso to protect the shoulders.",
+   "Stop short of full lockout if the shoulders feel strained at the top.",
+   "Use a spotter or a safe way to set the dumbbells down when going heavy."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell load while keeping strict form",
+  "Slow the lowering phase to a 3 to 4 second tempo",
+  "Single-arm incline dumbbell press",
+  "Incline barbell press"
+ ],
+ "regressions": [
+  "Lighter dumbbells with a shallower incline",
+  "Incline chest press machine",
+  "Flat dumbbell press with a neutral grip"
+ ],
+ "alternatives": [
+  "Incline barbell bench press",
+  "Incline chest press machine",
+  "Incline dumbbell press with palms forward",
+  "Neutral grip dumbbell bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "incline press",
+  "dumbbell",
+  "neutral grip",
+  "pressing",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

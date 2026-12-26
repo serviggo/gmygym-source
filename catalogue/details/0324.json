@@ -1,0 +1,192 @@
+{
+ "id": "0324",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_palm_in_press_0324",
+ "name": "Dumbbell incline palm-in press",
+ "aliases": [
+  "Incline neutral-grip dumbbell press",
+  "Incline dumbbell press palms facing"
+ ],
+ "summary": "A seated incline press with dumbbells held palms facing each other, which trains the upper chest and front shoulders.",
+ "description": "You press two dumbbells up from shoulder height while lying back on an inclined bench. The palms-in grip is easier on the shoulders for many people and keeps the elbows closer to the body. It suits lifters who want upper chest development or a shoulder-friendly alternative to a barbell incline press.",
+ "instructions": [
+  "Set an adjustable bench to about 30 to 45 degrees.",
+  "Sit on the bench with a dumbbell in each hand and your palms facing each other.",
+  "Lift the dumbbells to shoulder level with your back flat against the pad and your feet planted on the floor.",
+  "Press both dumbbells up until your arms are straight above your upper chest, keeping them level.",
+  "Pause briefly at the top.",
+  "Lower the dumbbells slowly until your upper arms are at about a right angle to your torso and the weights are level with your chest.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down against the bench.",
+  "Press up and slightly in, so the dumbbells finish over your upper chest.",
+  "Lower under control for about three seconds.",
+  "Keep your feet firm on the floor and your wrists stacked over your elbows."
+ ],
+ "common_mistakes": [
+  "Setting the bench too steep, which shifts the work onto the front shoulders.",
+  "Arching the lower back or lifting the hips off the bench.",
+  "Letting the elbows flare wide, which strains the shoulders.",
+  "Bouncing the dumbbells off the chest instead of lowering them with control.",
+  "Letting the dumbbells drift apart or together unevenly during the press."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "upper_chest",
+   "pecs",
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "upper part of the chest",
+   "chest muscles",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles",
+   "core muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, bench press, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell load and rest times are short. Lighter loads with longer rests cost less per minute.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.542,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.389,
+   "per_minute": 6.49
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Recent shoulder, elbow or chest injury",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the bench at about 30 to 45 degrees; steeper angles shift the work to the front shoulders.",
+   "Keep the wrists stacked over the elbows and the back flat against the bench.",
+   "Lower the dumbbells under control to shoulder level; do not let them drop onto the chest.",
+   "Heavy sets to failure need a spotter or a safe way to set the dumbbells down.",
+   "Stop if you feel sharp pain in the shoulder or a pinch at the front of the joint."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell load while keeping clean form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Single-arm dumbbell incline press",
+  "Pause for 2 seconds at the bottom position"
+ ],
+ "regressions": [
+  "Lower the bench angle to about 30 degrees",
+  "Incline push-up",
+  "Light dumbbells with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Dumbbell incline press with palms forward",
+  "Incline barbell bench press",
+  "Incline chest press machine",
+  "Incline push-up",
+  "Low cable crossover"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "incline press",
+  "dumbbell",
+  "upper chest",
+  "palms in",
+  "chest",
+  "front shoulders",
+  "triceps",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

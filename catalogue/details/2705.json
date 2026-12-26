@@ -1,0 +1,188 @@
+{
+ "id": "2705",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_lying_pronation_on_floor_2705",
+ "name": "Dumbbell lying pronation on floor",
+ "aliases": [
+  "Prone dumbbell forearm rotation",
+  "Lying dumbbell forearm pronation"
+ ],
+ "summary": "A prone forearm exercise done lying face down on the floor with a dumbbell in each hand, training the forearm muscles that rotate and extend the wrist.",
+ "description": "You lie face down on the floor with your arms extended in front of you and a dumbbell in each hand. The forearms rotate and the wrists move the weights through a controlled range, which mainly loads the forearm muscles. It suits people who want to build forearm strength and grip endurance, and it is gentle on the elbows when the weight stays light.",
+ "instructions": [
+  "Lie face down on the floor with your arms extended straight out in front of you.",
+  "Hold a dumbbell in each hand with your palms facing down, letting the weights rest on the floor.",
+  "Keep your elbows straight and your upper arms still.",
+  "Slowly lift the dumbbells by bending your wrists and contracting your forearms, stopping when your forearms are fully contracted.",
+  "Hold briefly at the top.",
+  "Lower the dumbbells slowly back to the floor under control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your upper arms still and move only at the wrists and forearms",
+  "Use a light weight and control the lowering",
+  "Keep your shoulders relaxed and away from your ears"
+ ],
+ "common_mistakes": [
+  "Lifting the arms with the shoulders or back instead of the forearms",
+  "Using a weight too heavy for controlled wrist movement",
+  "Dropping the dumbbells quickly on the way down",
+  "Bending the elbows to help the lift"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_extensors",
+   "forearms"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "biceps"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "rear_delts",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles on the back of the forearm that straighten and lift the wrist",
+   "the forearm muscles in general"
+  ],
+  "secondary": [
+   "the muscle along the thumb side of the forearm",
+   "the front of the upper arm"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder that keep the arm steady",
+   "the back of the shoulder",
+   "the muscles along the spine that keep the body still"
+  ]
+ },
+ "body_parts": [
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort, free weight",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the energy cost low; a heavier load or slower tempo raises it slightly.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.219,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.298,
+   "per_minute": 4.48
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist, elbow or forearm injury, or pain in these joints",
+   "Carpal tunnel syndrome, unless cleared by a professional",
+   "Recent forearm or tendon injury, until a professional has approved it"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight. Forearm muscles fatigue quickly and the wrists are easy to strain.",
+   "Keep the movement slow and controlled. Do not swing or jerk the dumbbells.",
+   "Keep the elbows straight but not locked hard, and keep the chest and hips on the floor.",
+   "Stop if you feel sharp pain in the wrist or elbow."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping good form",
+  "Add a pause of 2 seconds at the top of each rep",
+  "Use a slower lowering phase of 3 to 4 seconds",
+  "Increase to 3 sets as reps become easy"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a small water bottle",
+  "Perform the movement with one arm at a time",
+  "Reduce the range of motion to a shorter lift"
+ ],
+ "alternatives": [
+  "Dumbbell wrist curl",
+  "Reverse dumbbell wrist curl",
+  "Dumbbell hammer curl",
+  "Forearm plate pinch hold"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "forearm strength",
+  "pronation",
+  "lying",
+  "floor",
+  "dumbbell",
+  "beginner",
+  "isolation",
+  "grip"
+ ],
+ "source": "exercise-library"
+}

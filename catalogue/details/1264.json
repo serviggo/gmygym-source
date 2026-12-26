@@ -1,0 +1,193 @@
+{
+ "id": "1264",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_incline_fly_on_exercise_ball_1264",
+ "name": "Cable one arm incline fly on exercise ball",
+ "aliases": [
+  "One arm incline cable fly",
+  "Single arm incline cable chest fly",
+  "Cable incline fly on stability ball"
+ ],
+ "summary": "A single-arm cable fly performed on an incline with a stability ball for support, which trains the upper chest through a wide arc of horizontal arm movement.",
+ "description": "You lie or sit on an exercise ball against an incline bench and pull one cable handle across in a wide arc, keeping a slight bend in the elbow. The movement targets the upper part of the chest and helps build chest size and control. It suits lifters who want to add an isolation chest exercise, though the ball adds balance demands, so the weight should stay light enough to keep the torso steady.",
+ "instructions": [
+  "Set an incline bench in front of a cable machine and sit on the exercise ball with your back supported against the bench.",
+  "Keep your feet flat on the floor, shoulder-width apart, and your back steady.",
+  "Hold one cable handle with your arm extended out to the side and your palm facing in.",
+  "Keeping a slight bend in the elbow, slowly lower your arm out to the side until your hand is in line with your shoulder.",
+  "Pause briefly, then squeeze your chest to bring your arm back to the starting position.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep a slight bend in the elbow throughout",
+  "Move the arm in a wide arc, as if hugging a large tree",
+  "Squeeze the chest at the top, not the shoulder",
+  "Keep the ribs down and the torso still"
+ ],
+ "common_mistakes": [
+  "Bending the elbows so much that the press turns into an arm curl",
+  "Using too much weight and letting the ball roll or the torso swing",
+  "Lowering the arm past shoulder level and stressing the front of the shoulder",
+  "Shrugging the shoulder up toward the ear during the movement"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse",
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper chest"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Cost depends mainly on cable load and how much effort goes into balancing on the ball. A light cable with a controlled tempo sits near the low end; a heavier load or a longer set pushes it up.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.521,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.423,
+   "per_minute": 6.68
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff or pectoral injury; ask a physiotherapist or doctor first",
+   "Recent elbow or wrist injury that is aggravated by pressing or pulling loads",
+   "Balance or inner ear problems that make sitting on an unstable ball unsafe"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light load until you can keep the ball steady throughout the set.",
+   "Lower the arm only as far as the shoulder stays comfortable; stop before the shoulder rolls forward or pain appears.",
+   "Keep a slight bend in the elbow and avoid locking it out.",
+   "Sit with feet flat and hips stable; do not let the ball roll or push off with the free hand.",
+   "Control the cable on the way out so the load does not snap the arm back."
+  ]
+ },
+ "progressions": [
+  "Increase cable load while keeping the same tempo",
+  "Perform the fly on a flat or incline bench without the exercise ball",
+  "Slow the lowering phase to 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Use a two-arm incline cable fly on the ball",
+  "Lower the cable load and keep the range of motion short",
+  "Perform the fly seated on a stable incline bench"
+ ],
+ "alternatives": [
+  "Incline dumbbell fly",
+  "Cable low-to-high fly",
+  "Incline dumbbell press",
+  "Incline cable press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "pectorals",
+  "cable fly",
+  "unilateral",
+  "incline",
+  "exercise ball",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

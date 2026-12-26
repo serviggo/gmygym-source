@@ -1,0 +1,169 @@
+{
+ "id": "0271",
+ "schema": "afitapp.movement/1",
+ "slug": "crunch_on_stability_ball_0271",
+ "name": "Crunch (on stability ball)",
+ "aliases": [
+  "Ball crunch",
+  "Exercise ball crunch",
+  "Swiss ball crunch"
+ ],
+ "summary": "A trunk curl performed while lying back over a stability ball, which trains the rectus abdominis through a larger range of motion than a floor crunch.",
+ "description": "You lie back over a stability ball and curl your upper body toward your knees, flexing the spine against resistance from your own torso weight. The ball extends the range of motion and adds a balance demand that engages the deeper trunk muscles. It suits people who already control basic floor crunches and want more range, though anyone with back pain or a history of disc problems should check with a professional first.",
+ "instructions": [
+  "Sit on the stability ball with your feet flat on the floor, about hip width apart.",
+  "Walk your feet forward and roll back until the ball supports your lower back and your upper body leans back until it is roughly parallel to the floor.",
+  "Place your hands lightly behind your head or across your chest, with your elbows pointing out to the sides.",
+  "Brace your abs and curl your upper body toward your knees, lifting your shoulder blades off the ball.",
+  "Pause briefly at the top of the movement.",
+  "Lower slowly under control back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Think of bringing your ribcage toward your hips, not pulling your head forward",
+  "Keep your neck relaxed and your chin slightly tucked",
+  "Exhale as you curl up and inhale as you lower",
+  "Move slowly so the ball stays steady under you"
+ ],
+ "common_mistakes": [
+  "Pulling on the head or neck with the hands instead of using the abs",
+  "Lifting the hips or letting the feet drift, which turns the movement into a different exercise",
+  "Lowering too far and letting the lower back sag hard over the ball",
+  "Using fast, bouncing reps that cut the abs out of the work"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall muscles that bend the trunk forward"
+  ],
+  "secondary": [
+   "the hip flexor muscles at the front of the hips"
+  ],
+  "stabilizers": [
+   "the deep abdominal wrap muscle and the side abdominal muscles that keep the trunk steady"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 2.8,
+  "met_high": 5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. The ball's balance demand raises effort slightly. Holding a weight plate or medicine ball on the chest increases the cost per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Current or recent lower back injury or disc problems, unless cleared by a professional",
+   "Neck pain or injury",
+   "Poor balance or fall risk, so use a wall or a partner for support",
+   "Late pregnancy or abdominal surgery recovery, unless cleared by a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ball stable and size it to your height so your knees sit at about 90 degrees.",
+   "Lift with your abs, not by pulling on your head or neck.",
+   "Do not arch your lower back over the ball. Keep the movement short and controlled.",
+   "Stop if you feel pain in the lower back or neck, or if the ball shifts."
+  ]
+ },
+ "progressions": [
+  "Hold a weight plate or medicine ball on the chest while crunching",
+  "Crunch on the ball with a slower lowering phase and a longer pause at the top",
+  "Perform crunches with the arms extended overhead"
+ ],
+ "regressions": [
+  "Floor crunch with knees bent and feet flat",
+  "Crunch on the ball with hands crossed on the chest instead of behind the head",
+  "Reduce the range of motion and keep the upper back just off the ball"
+ ],
+ "alternatives": [
+  "Floor crunch",
+  "Cable crunch",
+  "Ab wheel rollout from knees",
+  "Plank"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "crunch",
+  "stability ball",
+  "bodyweight",
+  "calisthenics",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

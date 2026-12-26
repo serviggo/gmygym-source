@@ -1,0 +1,187 @@
+{
+ "id": "0302",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_decline_fly_0302",
+ "name": "Dumbbell decline fly",
+ "aliases": [
+  "Decline dumbbell fly",
+  "Decline chest fly",
+  "Decline dumbbell chest fly"
+ ],
+ "summary": "A dumbbell fly performed on a decline bench that trains the chest, with the emphasis on the lower chest.",
+ "description": "The arms move in a wide arc from above the chest out to the sides and back, with the elbows held slightly bent. The decline angle places the lower chest in a stretched position at the bottom of the movement. It suits lifters who want to add chest isolation work after pressing and who can control moderate loads through a full range without strain in the shoulders.",
+ "instructions": [
+  "Lie back on a decline bench with your feet secured and your head lower than your hips.",
+  "Hold a dumbbell in each hand with your palms facing each other and your arms extended above your chest.",
+  "Keep a slight bend in your elbows and lower the dumbbells out to the sides in a wide arc until you feel a stretch across your chest.",
+  "Pause briefly at the bottom of the movement.",
+  "Squeeze your chest to bring the dumbbells back up along the same arc to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep a soft bend in the elbows throughout",
+  "Lead with the elbows, not the hands",
+  "Stop where you feel a stretch, not pain",
+  "Squeeze the chest together at the top"
+ ],
+ "common_mistakes": [
+  "Bending the elbows so much that the movement turns into a press",
+  "Lowering the weights too far and stressing the shoulder front",
+  "Letting the dumbbells drift apart or swing with momentum",
+  "Using loads too heavy to control the arc"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lower_chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles, especially the lower part"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), nearest moderate to vigorous effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Load and tempo change the cost. Heavier dumbbells and a slow lowering phase raise it. Calories are small per rep, so count sets and reps rather than minutes.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.538,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.364,
+   "per_minute": 5.75
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability or a history of shoulder dislocation",
+   "Recent pectoral muscle or tendon tear",
+   "Current rotator cuff or shoulder impingement pain",
+   "Existing shoulder or elbow injury without clearance from a professional"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a spotter to hand you the dumbbells and to take them back at the end of each set.",
+   "Start with light dumbbells until the stretch feels controlled.",
+   "Keep a slight bend in the elbows and stop the arc at a comfortable stretch, not at pain.",
+   "Lower the decline bench and check that your feet are secured before each set.",
+   "Do not let the dumbbells drop or bounce at the bottom of the movement."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping the same arc and form",
+  "Add a 2-second pause at the stretched bottom position",
+  "Slow the lowering phase to 4 seconds",
+  "Switch to a decline cable crossover for constant tension"
+ ],
+ "regressions": [
+  "Dumbbell flat bench fly with lighter weight",
+  "Incline dumbbell fly with a shorter range of motion",
+  "Chest press with light dumbbells to build pressing strength first"
+ ],
+ "alternatives": [
+  "Decline dumbbell press",
+  "Cable crossover",
+  "Pec deck",
+  "Flat dumbbell fly",
+  "Decline barbell bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "lower chest",
+  "fly",
+  "decline",
+  "dumbbell",
+  "isolation",
+  "hypertrophy",
+  "stretch"
+ ],
+ "source": "exercise-library"
+}

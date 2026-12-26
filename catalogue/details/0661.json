@@ -1,0 +1,189 @@
+{
+ "id": "0661",
+ "schema": "afitapp.movement/1",
+ "slug": "push_up_inside_leg_kick_0661",
+ "name": "Push-up inside leg kick",
+ "aliases": [
+  "Push-up with leg kick",
+  "Push-up with side leg kick"
+ ],
+ "summary": "A push-up with a leg kick at the top that adds hip and core work to the chest effort.",
+ "description": "You do a standard push-up, then lift one leg and kick it out to the side as you push up. The chest, triceps and shoulders do the pressing, while the hips, glutes and core work to keep the body steady through each kick. It suits people who can already do push-ups with good form and want a more demanding variation that challenges balance and trunk control.",
+ "instructions": [
+  "Start in a plank push-up position with hands slightly wider than shoulder-width and feet together.",
+  "Lower your chest towards the floor by bending your elbows, keeping your back straight and your core braced.",
+  "Push back up to the top, keeping your body in a straight line.",
+  "At the top, lift one leg off the floor and kick it out to the side, keeping the leg straight.",
+  "Lower that leg back down under control and set your body back in the plank position.",
+  "Repeat the push-up, then switch to kick with the other leg.",
+  "Keep alternating sides for the set."
+ ],
+ "cues": [
+  "Keep the hips level and do not let them rotate as you kick.",
+  "Brace the core so the body stays in one straight line.",
+  "Kick with control and avoid swinging the leg."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike during the push-up.",
+  "Swinging the leg wildly instead of lifting it under control.",
+  "Rotating the hips or shoulders to get the leg higher.",
+  "Cutting the push-up short to make room for the kick."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "glutes",
+   "abductors",
+   "core"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "outer hip muscles",
+   "core"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side waist muscles",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, push-ups (standard, military, or boxing)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. The leg kick adds a little effort and slows the rep, so count each full push-up with its kick as one rep. Calories rise with faster reps and deeper range.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 7.35,
+   "per_rep": 0.441
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "recent shoulder or elbow injury",
+   "wrist pain when bearing weight",
+   "current lower back pain",
+   "unable to hold a straight plank for about 20 seconds"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips level and the core braced so the back does not sag or arch.",
+   "Kick the leg out to the side only as far as you can control. Do not swing it hard or twist the hips.",
+   "Keep the kicking leg straight and let it return under control rather than dropping it to the floor.",
+   "Stop if the kick strains the hip or groin, or if the lower back starts to hurt.",
+   "Keep elbows at roughly 45 degrees from the torso to protect the shoulders."
+  ]
+ },
+ "progressions": [
+  "Feet elevated on a bench while doing the push-up and leg kick",
+  "Slower lowering phase, such as a 3 to 4 second descent",
+  "Weight vest added to the torso",
+  "Push-up with a held pause at the bottom before the leg kick"
+ ],
+ "regressions": [
+  "Hands on a bench or raised surface, with the leg kick on the floor",
+  "Push-up with the leg kick done only after a full set of standard push-ups",
+  "Knee push-up with the leg kick",
+  "Plank hold with alternating leg lifts in place of the push-up"
+ ],
+ "alternatives": [
+  "Standard push-up",
+  "Push-up with alternating leg lift",
+  "Push-up plus",
+  "Incline push-up",
+  "Plank with side leg raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "push-up",
+  "chest",
+  "bodyweight",
+  "calisthenics",
+  "core",
+  "hip abduction",
+  "upper body",
+  "no equipment"
+ ],
+ "source": "exercise-library"
+}

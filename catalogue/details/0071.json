@@ -1,0 +1,192 @@
+{
+ "id": "0071",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_press_sit_up_0071",
+ "name": "Barbell press sit-up",
+ "aliases": [
+  "Weighted sit-up with barbell on chest",
+  "Barbell chest-hold sit-up"
+ ],
+ "summary": "A weighted sit-up where you hold a barbell on your chest and curl your torso up, training the abs through spinal flexion.",
+ "description": "You lie on your back with knees bent and hold a barbell against your chest, then curl your upper body off the floor and lower it under control. It builds abdominal strength and adds load to the crunch movement, with the arms and chest helping hold the bar in place. It suits people who already do bodyweight sit-ups comfortably and want more resistance, and it should be kept light until the lower back feels comfortable under load.",
+ "instructions": [
+  "Lie flat on your back on a mat with your knees bent and feet flat on the floor.",
+  "Hold the barbell with an overhand grip and rest it on your chest.",
+  "Brace your abs, then slowly curl your upper body off the floor until your torso is about 45 degrees.",
+  "Pause briefly at the top while keeping your abs tight.",
+  "Lower your upper body slowly back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lead the movement with your ribs, not your head.",
+  "Keep the bar close to your chest and the hands light.",
+  "Exhale as you curl up and let the abs control the descent.",
+  "Keep your feet planted and your lower back in contact with the mat where possible."
+ ],
+ "common_mistakes": [
+  "Pulling on the bar or your neck to lift the torso instead of using the abs.",
+  "Using momentum or dropping back quickly rather than lowering under control.",
+  "Going too heavy, which causes the lower back to arch or the hips to lift off the floor.",
+  "Lifting past about 45 degrees, which shifts the work toward the hip flexors."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "shoulders",
+   "chest"
+  ],
+  "stabilizers": [
+   "obliques",
+   "transversus_abdominis",
+   "hip_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Abs",
+   "Rectus abdominis (the front abdominal muscle)"
+  ],
+  "secondary": [
+   "Shoulders",
+   "Chest"
+  ],
+  "stabilizers": [
+   "Side abdominal muscles (obliques)",
+   "Deep core muscle (transversus abdominis)",
+   "Hip flexors"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.8,
+  "met_high": 6,
+  "compendium_activity": "calisthenics (sit-ups, moderate effort)",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "The barbell adds load but the effort is mostly the torso lift. Heavier bars and faster reps raise the cost. Rest between sets is not counted.",
+  "met_base": 3.8,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.072,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.376,
+   "per_minute": 5.13
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Existing lower back or disc problems",
+   "Neck pain or recent neck injury",
+   "Recent abdominal or hernia surgery",
+   "Shoulder injury that makes holding a bar overhead or on the chest painful",
+   "Pregnancy, unless cleared by a professional"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with an empty or light bar and add load slowly.",
+   "Keep the bar balanced on the chest and hold it with both hands so it cannot slip.",
+   "Do not pull on the bar or jerk up with momentum; lift with the abs.",
+   "Keep the neck relaxed and avoid pulling the head forward.",
+   "Stop if you feel sharp pain in the lower back or neck.",
+   "Lower slowly so the bar stays under control."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell or added plates",
+  "Decline bench version to increase the range",
+  "Pause for two seconds at the top of each rep",
+  "Slower lowering phase of three or four seconds"
+ ],
+ "regressions": [
+  "Bodyweight sit-up with arms crossed on the chest",
+  "Bodyweight sit-up with hands lightly behind the head",
+  "Crunch with the upper back lifted only partway",
+  "Empty barbell held lightly on the chest"
+ ],
+ "alternatives": [
+  "Weighted crunch with a dumbbell",
+  "Cable crunch",
+  "Decline sit-up with a weight plate on the chest",
+  "Ab wheel rollout"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "sit-up",
+  "barbell",
+  "weighted",
+  "abdominals",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,12 @@
+[
+  {"description": "dev.afitapp.online to dev.gmygym.com (the old name); the Stripe webhook still comes straight in",
+   "expression": "(http.host eq \"dev.afitapp.online\" and not starts_with(http.request.uri.path, \"/api/billing/stripe/webhook\"))",
+   "action": "redirect",
+   "action_parameters": {"from_value": {"status_code": 301, "preserve_query_string": true,
+     "target_url": {"expression": "concat(\"https://dev.gmygym.com\", http.request.uri.path)"}}}},
+  {"description": "afitapp.online to gmygym.com (the old name); the webhooks still come straight in",
+   "expression": "(http.host in {\"afitapp.online\" \"www.afitapp.online\"} and not starts_with(http.request.uri.path, \"/api/billing/stripe/webhook\") and not starts_with(http.request.uri.path, \"/api/agent/\"))",
+   "action": "redirect",
+   "action_parameters": {"from_value": {"status_code": 301, "preserve_query_string": true,
+     "target_url": {"expression": "concat(\"https://gmygym.com\", http.request.uri.path)"}}}}
+]

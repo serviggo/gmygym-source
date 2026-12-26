@@ -1,0 +1,177 @@
+{
+ "id": "1380",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_one_leg_calf_raise_hammer_grip_1380",
+ "name": "Dumbbell seated one leg calf raise - hammer grip",
+ "aliases": [
+  "Seated single leg dumbbell calf raise",
+  "One leg seated calf raise with dumbbell",
+  "Hammer grip seated calf raise"
+ ],
+ "summary": "A single-leg seated calf raise done with a dumbbell held in a hammer grip, which trains the calf muscles one side at a time.",
+ "description": "You sit with the knee bent and raise the heel of one foot with a dumbbell resting on the thigh, so the movement comes from the ankle. Bending the knee shifts most of the work onto the soleus, the deeper calf muscle, which makes this a useful add-on for lower leg strength and ankle stability. It suits anyone building calf strength who can already do standing calf raises comfortably.",
+ "instructions": [
+  "Sit on a bench or chair with both feet flat on the floor and a dumbbell resting across one thigh.",
+  "Place the ball of one foot on a step or block so the heel hangs off the edge, keeping the other foot flat for balance.",
+  "Hold the dumbbell with a hammer grip, palms facing each other, and keep your back upright.",
+  "Push through the ball of the raised foot to lift the heel as high as you can.",
+  "Pause briefly at the top, then lower the heel slowly until the calf is fully stretched.",
+  "Complete the set on this leg, then switch sides."
+ ],
+ "cues": [
+  "Keep the knee bent and still throughout the rep",
+  "Drive up through the ball of the foot",
+  "Pause at the top, then lower slowly",
+  "Let the heel drop fully to get a full stretch"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the lowering phase",
+  "Rocking the knee or hips forward to get the heel up",
+  "Lifting only partway instead of using a full range of motion",
+  "Gripping the dumbbell so tightly that the arm tenses up and pulls the weight around"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "soleus"
+  ],
+  "secondary": [
+   "gastrocnemius"
+  ],
+  "stabilizers": [
+   "tibialis_anterior",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the deep calf muscle under the gastrocnemius (soleus)"
+  ],
+  "secondary": [
+   "the large calf muscle at the back of the lower leg (gastrocnemius)"
+  ],
+  "stabilizers": [
+   "the muscle along the front of the shin (tibialis anterior)",
+   "the core"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "calves"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": [
+   "step or block to raise the heel"
+  ]
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Load is one dumbbell held on one thigh, so energy cost is low and rises only with heavier weight or slower tempo. Each leg is trained separately, so count reps per side.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.25
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent Achilles tendon or calf injury",
+   "Ankle pain or instability",
+   "Anyone with a history of ankle or foot surgery should check with a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the dumbbell secure on your thigh and hold it with a hammer grip so it cannot slip.",
+   "Use a light weight at first and increase only when reps are easy with full range.",
+   "Use a raised block that is stable and no higher than needed, so the heel can drop below the toes.",
+   "Do not bounce at the bottom; control the lowering phase.",
+   "Stop if you feel sharp pain in the calf or Achilles."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight in small steps",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of each rep",
+  "Move to a standing single-leg calf raise holding a dumbbell"
+ ],
+ "regressions": [
+  "Seated calf raise with both feet on the ground and a dumbbell on both thighs",
+  "Seated calf raise with no weight",
+  "Single-leg calf raise holding a wall for balance"
+ ],
+ "alternatives": [
+  "Seated calf raise machine",
+  "Seated two-leg dumbbell calf raise",
+  "Standing calf raise on a step",
+  "Seated barbell calf raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "soleus",
+  "seated",
+  "single leg",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "calf raise",
+  "hammer grip"
+ ],
+ "source": "exercise-library"
+}

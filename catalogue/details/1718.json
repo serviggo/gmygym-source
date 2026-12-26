@@ -1,0 +1,187 @@
+{
+ "id": "1718",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_seated_close_grip_behind_neck_triceps_extension_1718",
+ "name": "Barbell seated close grip behind neck triceps extension",
+ "aliases": [
+  "Seated behind the neck barbell triceps extension",
+  "Seated close grip barbell overhead triceps extension",
+  "Lying triceps extension behind head"
+ ],
+ "summary": "A seated barbell extension performed behind the head with a close grip that isolates the triceps.",
+ "description": "This is a seated overhead triceps extension where a barbell is lowered behind the head and pressed back up by straightening the elbows. The close grip keeps the load over the triceps and the elbows stay near the head, which makes it a focused elbow extension movement. It suits lifters who want direct triceps size and strength, though the stretched position at the bottom needs a controlled range and sensible loading.",
+ "instructions": [
+  "Sit on a bench with a back support, feet flat on the floor, and set the barbell in a squat rack at shoulder height or lift it to your head.",
+  "Grip the bar with a close grip, palms facing forward, and bring it behind your head so it rests on your upper back.",
+  "Hold your upper arms close to your head and pointing up, with elbows tucked in.",
+  "Lower the bar slowly by bending at the elbows until the forearms are near the back of your head.",
+  "Pause briefly at the bottom without letting the elbows flare out.",
+  "Extend the elbows to press the bar back up to the starting position."
+ ],
+ "cues": [
+  "Keep the elbows pointing up and tucked in",
+  "Move only at the elbows",
+  "Lower under control for about three seconds",
+  "Keep the back against the bench"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift forward",
+  "Arching the lower back to swing the bar up",
+  "Lowering the bar too far and losing shoulder control",
+  "Using too much weight and cutting the range short"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm"
+  ],
+  "secondary": [
+   "The front and top of the shoulder"
+  ],
+  "stabilizers": [
+   "The trunk muscles around the abdomen and lower back"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbells, dumbbells, hand weights, or Nautilus or Universal-type)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load and the number of sets. Light loads with rests between sets sit near the low MET; heavy loads with short rests sit near the high MET.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.451,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.44,
+   "per_minute": 7.34
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement, rotator cuff injury or recent shoulder surgery",
+   "Limited shoulder flexibility that stops you lowering the bar behind the neck with upright elbows",
+   "Elbow tendinopathy or recent elbow injury",
+   "Neck problems or pain",
+   "Anyone new to barbell work who has not yet learned to control the bar overhead"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with an empty bar or a light load and build up slowly.",
+   "Lower the bar only as far as the back of the head or neck. Stop before the elbows drift wide or the shoulders hurt.",
+   "Keep elbows pointing up and close to the head throughout. Do not let them flare out.",
+   "Use the safety pins of a rack or a spotter when the load is heavy, since a dropped bar behind the head is dangerous.",
+   "Lift with control and avoid bouncing the bar off the neck or shoulders.",
+   "If shoulder pain appears, switch to a seated overhead dumbbell or cable version."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping strict form",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Pause for one to two seconds with the bar at the bottom",
+  "Use a barbell with a tighter close grip only if the wrists stay comfortable"
+ ],
+ "regressions": [
+  "Seated dumbbell overhead triceps extension with both hands on one dumbbell",
+  "Seated cable overhead triceps extension with a rope attachment",
+  "Seated overhead triceps extension with an EZ bar held in front of the forehead, not behind the neck"
+ ],
+ "alternatives": [
+  "Seated dumbbell overhead triceps extension",
+  "Cable overhead triceps extension with a rope",
+  "Lying EZ bar triceps extension (skull crusher)",
+  "Close grip bench press",
+  "Cable triceps pushdown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "barbell",
+  "seated",
+  "overhead extension",
+  "arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,177 @@
+{
+ "id": "3132",
+ "schema": "afitapp.movement/1",
+ "slug": "potty_squat_with_support_3132",
+ "name": "Potty squat with support",
+ "aliases": [
+  "Supported deep squat",
+  "Deep squat with support"
+ ],
+ "summary": "A deep, bodyweight squat done while holding a steady support, which trains the thighs and glutes.",
+ "description": "This is a bodyweight squat taken to a deep range, with one or both hands on a stable support such as a chair or wall for balance. It builds leg and glute strength and mobility through a full range of motion. It suits beginners and people who need help with balance, but it should stay within a comfortable depth.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart, toes turned slightly outward.",
+  "Hold a stable support, such as a chair back or wall, with one or both hands.",
+  "Bend the knees and push the hips back to lower into a squat, keeping the heels flat.",
+  "Keep the chest up and the back straight as you descend.",
+  "Pause briefly at the bottom within a comfortable range.",
+  "Push through the heels to stand back up to the start."
+ ],
+ "cues": [
+  "Sit the hips back and down",
+  "Keep the heels on the floor",
+  "Hold the support lightly for balance, not for pulling",
+  "Keep the knees tracking over the toes"
+ ],
+ "common_mistakes": [
+  "Leaning heavily on the support to stand up",
+  "Letting the heels lift off the floor",
+  "Rounding the lower back at the bottom",
+  "Letting the knees collapse inward"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "main buttock muscles"
+  ],
+  "secondary": [
+   "back thigh muscles",
+   "calf muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall",
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Holding a support lowers the load on the legs. The pause at the bottom and a slower lowering increase the cost. Adding a dumbbell or wearing a weight vest raises it considerably.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle pain or recent surgery on these joints, until cleared by a clinician or physiotherapist",
+   "Limited ankle or hip mobility that stops the heels or the seat from staying down",
+   "Balance problems or dizziness, which need a secure support and a supervised start"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold the support lightly for balance only. Do not pull on it to stand up.",
+   "Keep the heels flat and the knees tracking over the toes. Do not let them cave inward.",
+   "Go only as deep as you can control with a neutral back. Stop before the lower back rounds or the heels lift.",
+   "Stand up through the heels and the midfoot, not by bouncing out of the bottom.",
+   "Stop and rest if you feel sharp pain in the knee or hip."
+  ]
+ },
+ "progressions": [
+  "Potty squat without support",
+  "Goblet squat holding a dumbbell or kettlebell",
+  "Squat with a 3 second lowering and a longer pause at the bottom",
+  "Front-loaded or barbell back squat once the depth and form are controlled"
+ ],
+ "regressions": [
+  "Squat to a chair or box at a height you can control, then stand up",
+  "Partial range squat holding a sturdy support",
+  "Sit-to-stand from a chair with hands on the thighs"
+ ],
+ "alternatives": [
+  "Box squat",
+  "Goblet squat",
+  "Leg press",
+  "Sit-to-stand from a chair"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "quads",
+  "glutes",
+  "beginner",
+  "bodyweight",
+  "legs",
+  "balance support",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

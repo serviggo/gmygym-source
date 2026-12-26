@@ -1,0 +1,186 @@
+{
+ "id": "0758",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_incline_reverse_grip_press_0758",
+ "name": "Smith incline reverse-grip press",
+ "aliases": [
+  "Smith machine incline reverse-grip bench press",
+  "Reverse-grip incline smith press"
+ ],
+ "summary": "A seated incline press on a Smith machine with palms facing you, training the upper chest, front shoulders and triceps.",
+ "description": "You press a barbell fixed to a guided Smith machine while seated on an inclined bench, with your palms facing you. The incline shifts more of the work onto the upper chest, and the reverse grip brings the triceps and biceps into the lift more than a standard grip does. It suits lifters who want an upper chest emphasis with a fixed bar path, though the reverse grip can irritate the elbows and shoulders, so start light.",
+ "instructions": [
+  "Set the bench to a moderate incline and position the Smith machine bar at upper chest height.",
+  "Sit on the bench with your back flat against the pad and your feet flat on the floor.",
+  "Grip the bar with your palms facing you, hands slightly wider than shoulder-width.",
+  "Unrack the bar and hold it above your upper chest with your arms straight.",
+  "Lower the bar slowly to the upper chest while keeping your elbows tucked at about 45 degrees.",
+  "Pause briefly when the bar touches or nearly touches your upper chest.",
+  "Press the bar back up until your arms are straight, then rack it."
+ ],
+ "cues": [
+  "Keep your shoulder blades pulled back and down against the pad.",
+  "Lower under control for about three seconds.",
+  "Drive the bar up in a slight arc toward your face."
+ ],
+ "common_mistakes": [
+  "Using a grip that is too wide, which strains the shoulders.",
+  "Bouncing the bar off the chest.",
+  "Letting the elbows flare out to the sides.",
+  "Setting the incline too steep, which turns the press into a shoulder press."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "upper_chest",
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "upper part of the chest",
+   "chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting (free weight, bench, nautilus or universal-type), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load, tempo and rest change the cost. Heavier loads and short rest push toward the high MET. Counted per rep at a controlled pace.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.2,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.33,
+   "per_minute": 5.51
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent pectoral muscle or tendon tear",
+   "Uncontrolled high blood pressure",
+   "Anyone with elbow or wrist pain under pressing load should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below chest height before loading the bar.",
+   "The catalogue says reverse grip but the instructions say overhand. Confirm the grip before lifting, since an underhand grip stresses the elbows and wrists more.",
+   "Keep the bar path steady and do not bounce it off the chest.",
+   "Keep elbows tucked, not flared out to the sides.",
+   "Stop the set if you feel sharp shoulder or elbow pain."
+  ]
+ },
+ "progressions": [
+  "Increase load over weeks while keeping good form",
+  "Lengthen the lowering phase or add a longer pause at the chest",
+  "Move to a barbell incline press with a spotter"
+ ],
+ "regressions": [
+  "Lower the incline angle",
+  "Reduce load and use a slower tempo",
+  "Use an incline dumbbell press for a freer path"
+ ],
+ "alternatives": [
+  "Incline dumbbell press",
+  "Incline barbell bench press",
+  "Cable incline press",
+  "Incline chest press machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "triceps",
+  "incline press",
+  "smith machine",
+  "pressing",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

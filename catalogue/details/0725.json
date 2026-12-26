@@ -1,0 +1,185 @@
+{
+ "id": "0725",
+ "schema": "afitapp.movement/1",
+ "slug": "single_arm_push_up_0725",
+ "name": "Single arm push-up",
+ "aliases": [
+  "One arm push-up",
+  "Single-arm push-up",
+  "One-arm push-up"
+ ],
+ "summary": "A push-up performed with one hand on the floor, which trains the chest, triceps and shoulders while the core works hard to resist rotation.",
+ "description": "The single arm push-up is an advanced bodyweight press in which one hand stays on the floor while the other arm is held behind the back or out of the way. Feet are set wider than normal to create a stable base. It builds pressing strength and core control and suits people who can already perform several strict standard push-ups with good form.",
+ "instructions": [
+  "Set up in a high plank with one hand under the shoulder and the other hand behind your back or resting on your hip.",
+  "Widen your feet to a comfortable base and brace your core so your hips and shoulders stay level.",
+  "Bend the elbow of the working arm and lower your chest toward the floor, keeping your body in a straight line.",
+  "Lower only as far as you can keep your hips square and your shoulder controlled.",
+  "Press through the palm of the working hand to push your body back up to the start.",
+  "Complete the set on one arm, then switch arms and repeat."
+ ],
+ "cues": [
+  "Keep your body in one straight line from head to heels",
+  "Track the elbow back at about 45 degrees from the torso",
+  "Brace the core as if bracing for a light punch",
+  "Press the floor away rather than pushing with the shoulder"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or rotate toward the working side",
+  "Flaring the elbow out wide and stressing the shoulder",
+  "Dropping the chest unevenly or shifting weight so the lower body twists",
+  "Going too deep before the body control is ready"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pectoralis_minor",
+   "chest",
+   "triceps",
+   "front_delts"
+  ],
+  "secondary": [
+   "delts",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back of the upper arm muscles",
+   "front of the shoulder muscles"
+  ],
+  "secondary": [
+   "shoulder muscles"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "side waist muscles",
+   "muscles along the ribs at the shoulder blade",
+   "shoulder rotator cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous effort (push-ups)",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Counted per repetition with one arm working at a time, so each rep is one arm's press. Load is shifted to one side, which raises effort on the working arm and core. Slower lowering and longer rest increase the total cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.523
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder, elbow or wrist injury or pain without clearance from a professional",
+   "Anyone who cannot yet do several strong standard push-ups with good form",
+   "Recent shoulder surgery or rotator cuff problems",
+   "Pregnancy or late-stage pregnancy, unless cleared by a clinician"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips and trunk level and do not rotate or sag toward the side that is lifting",
+   "Build up to this gradually, starting from easier variations, to avoid strain on the shoulder and elbow of the supporting arm",
+   "Stop if you feel sharp pain in the shoulder, elbow or wrist",
+   "Keep the wrist of the supporting arm stacked under the shoulder to reduce wrist load",
+   "Rest between sets and avoid training to failure when fatigued, since form breaks down quickly"
+  ]
+ },
+ "progressions": [
+  "Single arm push-up with feet elevated on a low box or bench",
+  "Single arm push-up with a slower lowering phase of 4 to 5 seconds",
+  "Single arm push-up with a wider hand base or a weight plate under the working hand when ready"
+ ],
+ "regressions": [
+  "Standard push-up with hands on the floor",
+  "Incline single arm push-up with hands on a bench or box",
+  "Standard push-up with feet elevated on a low box"
+ ],
+ "alternatives": [
+  "Archer push-up",
+  "Decline push-up",
+  "Standard push-up",
+  "Pike push-up",
+  "Dumbbell chest press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "chest",
+  "triceps",
+  "core",
+  "unilateral",
+  "advanced",
+  "calisthenics",
+  "push-up"
+ ],
+ "source": "exercise-library"
+}

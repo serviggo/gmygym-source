@@ -1,0 +1,179 @@
+{
+ "id": "1335",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_back_extension_with_knees_off_ground_1335",
+ "name": "Exercise ball back extension with knees off ground",
+ "aliases": [
+  "Stability ball back extension",
+  "Swiss ball back extension",
+  "Ball back extension"
+ ],
+ "summary": "A bodyweight back extension performed lying face down over a stability ball, with the knees off the floor, that trains the lower back and glutes.",
+ "description": "You lie face down over a stability ball with the hips on the ball and the body supported only by the hips and braced legs. From there you lift the upper body until it forms a straight line from head to heels, then lower it under control. It builds endurance and strength in the spinal erectors and glutes and is often used in back rehab and general conditioning. Start with a small range of motion and go slowly if you have a history of back pain.",
+ "instructions": [
+  "Place the stability ball on the floor and lie face down over it with your hips resting on the ball.",
+  "Brace your feet against a wall or a fixed support so your legs stay steady, with the knees off the ground.",
+  "Place your hands behind your head or cross them over your chest.",
+  "Brace your core and slowly lift your upper body until it is in a straight line from head to heels.",
+  "Pause briefly at the top without arching your lower back.",
+  "Lower your upper body slowly back to the starting position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Lift from the back and glutes, not by throwing the chest up",
+  "Keep the neck in line with the spine, eyes on the floor",
+  "Move slowly and keep the core braced throughout"
+ ],
+ "common_mistakes": [
+  "Overarching the lower back at the top of the movement",
+  "Swinging or jerking the upper body instead of controlling it",
+  "Lifting the head by pulling on the neck",
+  "Letting the hips slide off the ball"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "spinal_erectors",
+   "erectors"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "core",
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles running up either side of the spine"
+  ],
+  "secondary": [
+   "The buttock muscles and the back of the thighs"
+  ],
+  "stabilizers": [
+   "The deep abdominal and core muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "wall"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Effort rises with slower lowering, longer pauses at the top, or holding a dumbbell or weight plate on the chest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.279
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Current or recent low back pain",
+   "Disc problems or sciatica",
+   "Recent spine or hip surgery",
+   "Osteoporosis of the spine",
+   "Pregnancy after the first trimester without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only to a straight line from head to heels. Do not arch past it or throw the upper body up.",
+   "Keep the neck neutral and look at the floor, not forward or up.",
+   "Keep the ball steady with feet braced against a wall, and move slowly.",
+   "Stop and seek advice if pain spreads down the legs, or numbness or tingling appears.",
+   "Build up gradually before adding load or holds."
+  ]
+ },
+ "progressions": [
+  "Hold a dumbbell or weight plate on the chest",
+  "Pause for 3 to 5 seconds at the top of each rep",
+  "Increase reps or sets over several weeks",
+  "Hold the lifted position for a timed hold"
+ ],
+ "regressions": [
+  "Keep the knees on the ground for support",
+  "Cross the arms over the chest rather than behind the head",
+  "Reduce the range of motion while keeping control",
+  "Prone back extension lying on the floor"
+ ],
+ "alternatives": [
+  "Hyperextension bench back extension",
+  "Prone superman on the floor",
+  "Glute ham raise",
+  "Reverse hyperextension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lower back",
+  "glutes",
+  "hamstrings",
+  "stability ball",
+  "core",
+  "back extension",
+  "bodyweight"
+ ],
+ "source": "exercise-library"
+}

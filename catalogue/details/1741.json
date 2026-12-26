@@ -1,0 +1,180 @@
+{
+ "id": "1741",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_bent_over_two_arm_triceps_extension_1741",
+ "name": "Dumbbell standing bent over two arm triceps extension",
+ "aliases": [
+  "Bent over two arm dumbbell triceps extension",
+  "Standing dumbbell triceps kickback",
+  "Two arm dumbbell triceps kickback"
+ ],
+ "summary": "A hinged standing exercise where both arms extend dumbbells backward to work the triceps at the back of the upper arm.",
+ "description": "You hold a dumbbell in each hand while bending forward at the hips with a flat back and slightly bent knees. Both arms straighten backward at the same time, with the elbows kept close to the body, which loads the triceps as the elbow extends. It is a simple way to build the triceps and suits lifters who want a basic isolation movement with light to moderate weight.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand.",
+  "Hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat and knees slightly bent.",
+  "Bring your upper arms up so they sit close to your sides and your elbows are bent at about 90 degrees.",
+  "Extend both arms straight back until the elbows are fully locked out, keeping the upper arms still.",
+  "Pause briefly at the top, then slowly bend the elbows to lower the dumbbells back to the starting position.",
+  "Complete the set, then stand up slowly to finish."
+ ],
+ "cues": [
+  "Keep the upper arms still and move only the forearms.",
+  "Squeeze the triceps at full extension.",
+  "Keep the back flat and the chest up.",
+  "Control the weight on the way down."
+ ],
+ "common_mistakes": [
+  "Swinging the torso or using momentum to lift the weight.",
+  "Letting the elbows drift away from the sides.",
+  "Rounding the lower back during the hinge.",
+  "Using weight that is too heavy and losing control of the lowering phase."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "posterior_deltoid"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "back of the upper arm"
+  ],
+  "secondary": [
+   "back of the shoulder"
+  ],
+  "stabilizers": [
+   "muscles along the spine",
+   "small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell, etc.)",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower tempo. Both arms work together, so one rep counts as one full movement of both arms.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.192,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.249,
+   "per_minute": 4.53
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Low back pain or a recent back injury, unless cleared by a professional",
+   "Shoulder or elbow pain that is aggravated by overhead or bent-over movements",
+   "Anyone with a history of disc problems who cannot hold a flat back in a hinged position"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back flat and hinge from the hips rather than rounding the spine.",
+   "Use a light weight and control the lowering phase. Do not swing the dumbbells up.",
+   "Keep the upper arms still and close to the head. Let only the forearms move.",
+   "Do not lock the elbows hard at the top of the movement.",
+   "Stop if you feel sharp pain in the lower back, shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Perform the exercise one arm at a time to increase stability demand",
+  "Add a pause of 1 to 2 seconds at full extension"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a resistance band",
+  "Support one hand and knee on a bench to reduce back strain",
+  "Perform the movement seated on a bench with the back supported"
+ ],
+ "alternatives": [
+  "Dumbbell standing overhead two arm triceps extension",
+  "Cable triceps pushdown",
+  "Bench dips",
+  "Dumbbell lying triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "dumbbell",
+  "isolation",
+  "bent over",
+  "arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

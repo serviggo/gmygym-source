@@ -1,0 +1,183 @@
+{
+ "id": "1633",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_preacher_curl_1633",
+ "name": "Cable one arm preacher curl",
+ "aliases": [
+  "One arm cable preacher curl",
+  "Single arm cable preacher curl"
+ ],
+ "summary": "A single-arm elbow curl done on a cable machine with the upper arm supported on a preacher pad, which isolates the biceps.",
+ "description": "You curl one cable handle toward your shoulder while your upper arm rests against a preacher pad at chest height. The pad stops you from swinging, so the biceps does most of the work. It suits lifters who want to build arm size and control, and it can be used at a light or moderate load.",
+ "instructions": [
+  "Set the cable pulley low and attach a single handle, then set the preacher pad so it sits at chest height.",
+  "Stand facing the machine with your feet about shoulder-width apart.",
+  "Grip the handle with an underhand grip and rest the back of your upper arm flat against the pad.",
+  "Keep your chest up and your core braced so your torso stays still.",
+  "Curl the handle toward your shoulder by bending the elbow, keeping the upper arm on the pad.",
+  "Pause briefly at the top and squeeze the biceps.",
+  "Lower the handle slowly until the arm is nearly straight, then repeat for the set and switch arms."
+ ],
+ "cues": [
+  "Keep your upper arm glued to the pad",
+  "Lower slowly, about three seconds",
+  "Squeeze at the top without leaning back"
+ ],
+ "common_mistakes": [
+  "Lifting the elbow off the pad to swing the weight up",
+  "Leaning back or rocking the torso to cheat the rep",
+  "Letting the weight drop fast on the way down",
+  "Cutting the range short instead of straightening the arm at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "forearm_flexors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm (biceps)"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow (brachialis)",
+   "the forearm muscle that helps bend the elbow (brachioradialis)"
+  ],
+  "stabilizers": [
+   "the muscles that grip and steady the wrist and forearm",
+   "the core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "preacher curl pad attached to the cable machine"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell, universal weight machine, nautilus or cybex)",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Counted per arm. The load comes from the cable stack, so heavier stack raises the cost slightly. Rest between sets changes total burn more than the rep count does.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.202,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.331,
+   "per_minute": 4.73
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Distal biceps tendon injury or recent biceps tear",
+   "Elbow or wrist pain during pressing or curling movements",
+   "Recent elbow surgery without clearance from a clinician or physiotherapist"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arm on the pad and do not let the elbow lift off it to swing the weight up.",
+   "Choose a light stack first; the pad removes momentum, so a heavy load strains the elbow at the bottom.",
+   "Lower under control. The stretched bottom position is where biceps tendons are most at risk.",
+   "Keep the wrist straight and avoid bending it back at the top.",
+   "Stop and reduce load if you feel sharp pain at the elbow or front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack gradually while keeping strict form",
+  "Add a slower lowering phase of 4 to 5 seconds",
+  "Add a 2-second hold at the top with a firm squeeze",
+  "Use drop sets by reducing the stack after the final rep"
+ ],
+ "regressions": [
+  "Use a lighter stack and shorter range of motion",
+  "Perform the set with both arms together on the same pad",
+  "Use the lowest stack and focus on a controlled tempo"
+ ],
+ "alternatives": [
+  "Dumbbell preacher curl",
+  "Barbell preacher curl",
+  "EZ bar preacher curl",
+  "Cable one arm bicep curl standing"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "cable",
+  "preacher curl",
+  "isolation",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

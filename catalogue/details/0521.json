@@ -1,0 +1,201 @@
+{
+ "id": "0521",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_alternating_renegade_row_0521",
+ "name": "Kettlebell alternating renegade row",
+ "aliases": [
+  "Renegade row",
+  "Plank kettlebell row",
+  "Alternating kettlebell row in plank"
+ ],
+ "summary": "A plank-position row performed one arm at a time with kettlebells, training the upper back while the core resists rotation.",
+ "description": "You hold a kettlebell in each hand in a high plank and row one weight up toward your ribs while the rest of the body stays still. It builds the upper back and challenges the core to resist twisting and sagging. It suits lifters who already have solid push-up and plank control, and it can be scaled by using lighter kettlebells or a wider stance.",
+ "instructions": [
+  "Set two kettlebells on the floor under your shoulders and take a high plank with hands on the handles and feet about hip-width apart.",
+  "Brace your abs and glutes so your body forms a straight line from head to heels.",
+  "Row one kettlebell up toward your ribs, keeping the elbow close to your body and the hips square.",
+  "Lower that kettlebell back to the floor under control.",
+  "Repeat on the other side and continue alternating for the set."
+ ],
+ "cues": [
+  "Keep hips level and avoid rocking side to side",
+  "Squeeze the shoulder blade back at the top of the row",
+  "Breathe steadily and keep the core braced"
+ ],
+ "common_mistakes": [
+  "Rotating the hips toward the rowing arm",
+  "Letting the lower back sag or the hips pike up",
+  "Yanking the weight up with momentum instead of pulling with the back"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "traps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "serratus",
+   "erectors",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Broad back muscles",
+   "Muscles between the shoulder blades",
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Front upper arm muscles",
+   "Upper back and neck-base muscles"
+  ],
+  "stabilizers": [
+   "Front and side belly muscles",
+   "Side belly muscles",
+   "Serratus under the armpit",
+   "Lower back extensors",
+   "Buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 8,
+  "compendium_activity": "resistance training (free weight, vigorous effort)",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Counted per arm, so one row on each side is two reps. Load and rest change the cost: heavier bells and shorter rest raise it. Hold a plank position throughout, which adds to the effort.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 12,
+   "travel_m": 0.182,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.353,
+   "per_minute": 5.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder or rotator cuff injury",
+   "Wrist pain or recent wrist injury",
+   "Current lower back pain",
+   "Recent abdominal or hernia surgery",
+   "Anyone who cannot hold a stable high plank"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light kettlebell and build up slowly.",
+   "Keep hips square and still. Do not rock or twist the hips to lift the bell.",
+   "Keep wrists straight and the bell handle seated firmly in the palm.",
+   "Keep the elbow close to the body as you row.",
+   "Keep a straight line from head to heels. Do not let the hips sag or pike.",
+   "Set the feet wider apart for more stability."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebells",
+  "Narrower foot stance to increase core demand",
+  "Pause for one second at the top of each row",
+  "Renegade row with a push-up between rows"
+ ],
+ "regressions": [
+  "Knees down on the mat during the plank",
+  "Lighter kettlebells or dumbbells",
+  "Feet wider apart",
+  "Rows from a raised surface such as a bench, with hands on the bench"
+ ],
+ "alternatives": [
+  "Dumbbell renegade row",
+  "Single arm dumbbell row",
+  "Seated cable row",
+  "Single arm lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "core",
+  "kettlebell",
+  "renegade row",
+  "single arm",
+  "anti-rotation",
+  "plank row"
+ ],
+ "source": "exercise-library"
+}

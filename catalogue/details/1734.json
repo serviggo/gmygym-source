@@ -1,0 +1,184 @@
+{
+ "id": "1734",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_kickbacks_on_exercise_ball_1734",
+ "name": "Dumbbell kickbacks on exercise ball",
+ "aliases": [
+  "Triceps kickback on stability ball",
+  "Ball triceps kickback",
+  "Dumbbell triceps kickback on exercise ball"
+ ],
+ "summary": "A triceps isolation exercise where you extend the elbows backward with dumbbells while your chest is supported on an exercise ball.",
+ "description": "You support your chest on an exercise ball, hinge forward, and straighten your elbows to push the dumbbells back behind your body. The ball holds your torso steady, so the work stays on the triceps and the upper arm stays still. It suits anyone building triceps strength and elbow control, and it can be done with light to moderate weight.",
+ "instructions": [
+  "Set a dumbbell in each hand and place your chest and stomach on the exercise ball, with your feet wide and planted on the floor.",
+  "Hinge forward until your torso is roughly parallel to the floor, keeping your back flat and your neck in line with your spine.",
+  "Bend your elbows to 90 degrees with your upper arms close to your sides and your palms facing each other.",
+  "Keeping your upper arms still, straighten your elbows and push the dumbbells back until your arms are straight behind you.",
+  "Pause briefly and squeeze your triceps at the top.",
+  "Slowly bend your elbows to return to the starting 90-degree position without letting your upper arms drop or swing."
+ ],
+ "cues": [
+  "Keep your upper arms pinned still beside your torso",
+  "Move only from the elbow",
+  "Squeeze the triceps at lockout",
+  "Lower with control rather than letting the weights drop"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arms forward and back to lift the weight",
+  "Letting the elbows drift away from the sides",
+  "Rounding the back or arching the lower back",
+  "Using weights so heavy that the torso and ball have to move to finish each rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the back of the shoulder (rear shoulder muscles)"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the muscles along the spine",
+   "the deep shoulder muscles that keep the arm in its socket"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (barbell, dumbbell) or hand-held kettlebell",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Energy cost is low because the load is light and the movement is small. Heavier dumbbells and slower tempo raise the MET toward the high end. Balancing on the ball adds a little effort.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.334,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.351,
+   "per_minute": 4.79
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with elbow tendon pain or recent elbow injury should avoid or ask a professional first",
+   "Anyone with shoulder impingement or shoulder pain should avoid overhead or extended-arm loading",
+   "People with poor balance or a history of falls should not sit on an unstable ball with weights and should use a bench instead"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and build up slowly, because the triceps and elbow tolerate load poorly at full extension",
+   "Keep the upper arm still and move only the forearm, so the shoulder does not take the load",
+   "Do not lock the elbows hard at the top; finish with a controlled squeeze",
+   "Sit tall with feet flat and core braced, and stop if the ball rolls or you feel unsteady",
+   "Stop if you feel sharp or pinching pain in the elbow or shoulder"
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Perform the kickback standing with a hinged torso on a bench for a more stable base",
+  "Add a longer pause at full extension to increase time under tension",
+  "Perform one arm at a time to increase core and balance demand"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or no weight at all to learn the movement",
+  "Perform the kickback seated on a flat bench instead of a ball",
+  "Perform the movement with a resistance band anchored at the back"
+ ],
+ "alternatives": [
+  "lying triceps extension",
+  "cable triceps pushdown",
+  "bench dip",
+  "close grip push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "arms",
+  "stability ball",
+  "dumbbell",
+  "beginner",
+  "home workout",
+  "core"
+ ],
+ "source": "exercise-library"
+}

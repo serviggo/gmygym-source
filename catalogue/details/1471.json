@@ -1,0 +1,179 @@
+{
+ "id": "1471",
+ "schema": "afitapp.movement/1",
+ "slug": "inchworm_1471",
+ "name": "Inchworm",
+ "aliases": [
+  "walkout",
+  "walk out",
+  "hand walk"
+ ],
+ "summary": "A bodyweight movement that walks the hands out into a plank and back to the feet, training the core, shoulders and hamstrings together.",
+ "description": "Standing, you fold forward, walk your hands out until your body forms a straight line in a high plank, then walk them back to your feet and stand up. It builds core control, shoulder stability and hamstring flexibility in one flowing movement. It suits anyone who wants a warm-up or a simple full-body drill, and beginners can shorten the range by keeping the plank closer to standing.",
+ "instructions": [
+  "Stand with your feet hip-width apart and your knees soft.",
+  "Bend forward at the hips and place your hands on the floor in front of you.",
+  "Walk your hands forward until you reach a high plank, with your body in a straight line from head to heels.",
+  "Hold the plank briefly while your core stays tight and your hips do not sag.",
+  "Walk your hands back toward your feet, keeping your legs as straight as comfort allows.",
+  "Once your hands reach your feet, stand up tall to finish the rep."
+ ],
+ "cues": [
+  "Keep your body in one straight line in the plank",
+  "Walk the hands in small, controlled steps",
+  "Brace your abs before the hands leave the floor",
+  "Stand up by driving the hips forward"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up in the plank",
+  "Walking the hands out too fast to control the position",
+  "Bending the knees heavily on the way back",
+  "Shrugging the shoulders up toward the ears in the plank"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "shoulders"
+  ],
+  "secondary": [
+   "hamstrings",
+   "triceps",
+   "pectoralis_minor"
+  ],
+  "stabilizers": [
+   "erectors",
+   "rectus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "abs",
+   "shoulders"
+  ],
+  "secondary": [
+   "hamstrings",
+   "triceps",
+   "chest muscles under the collarbone"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "stomach muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "legs",
+  "full_body"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push-ups, sit-ups, pull-ups, jumping jacks, lunges, squats), moderate effort",
+  "rep_seconds": 4.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. A slower walk out to a longer plank and a longer pause at the top raise the cost somewhat.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.326
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Wrist or shoulder injury that makes weight bearing on the hands painful",
+   "Current low back pain",
+   "Recent shoulder surgery or dislocation, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep wrists stacked under shoulders in the plank and use a mat if the wrists feel uncomfortable.",
+   "Keep the core braced so the hips do not sag or pike up.",
+   "Bend the knees as much as needed on the way down; do not force straight legs if the hamstrings are very tight, as this can strain the lower back.",
+   "Walk the hands out only as far as you can control, and avoid bouncing at the bottom."
+  ]
+ },
+ "progressions": [
+  "Add a push-up at the bottom of the plank before walking back",
+  "Walk the hands out to a longer plank with the feet further back",
+  "Hold the plank position for 2 to 3 seconds before walking back",
+  "Add a slow lowering phase on the walk back"
+ ],
+ "regressions": [
+  "Bend the knees generously during the forward walk and the stand up",
+  "Walk the hands out to a raised surface such as a bench or box at a higher level",
+  "Shorten the walk out so the plank is less demanding",
+  "Use a shorter range and stop once the hands reach the mid-shin"
+ ],
+ "alternatives": [
+  "Bear crawl",
+  "Standing toe touch",
+  "Walking plank",
+  "Plank with shoulder taps"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "warm-up",
+  "hamstrings",
+  "core",
+  "shoulders",
+  "bodyweight",
+  "mobility",
+  "calisthenics",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

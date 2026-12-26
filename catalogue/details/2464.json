@@ -1,0 +1,191 @@
+{
+ "id": "2464",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_thibaudeau_kayak_row_2464",
+ "name": "Cable Thibaudeau kayak row",
+ "aliases": [
+  "Thibaudeau kayak row",
+  "one-arm kayak row",
+  "single-arm kayak cable row"
+ ],
+ "summary": "A single-arm cable row with a rotating kayak-style pull that trains the lats and upper back.",
+ "description": "This is a one-arm cable row where the torso and arm move together in a kayak-like rotation as you pull the handle toward your hip. It targets the lats and upper back, with the biceps, rhomboids and rear delts assisting. It suits lifters who want unilateral back work and better control of each side.",
+ "instructions": [
+  "Set a low pulley and attach a single handle to the cable.",
+  "Sit facing the machine with your feet flat on the platform and your knees slightly bent.",
+  "Hold the handle with one hand and extend the arm fully, keeping a slight bend in the elbow.",
+  "Keep your back straight and brace your abs as you lean forward slightly from the hips.",
+  "Pull the handle toward your hip by squeezing the shoulder blade back and bending the elbow, keeping the arm close to your body.",
+  "Pause briefly at the top, then slowly return to the start.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Lead the pull with your elbow, not your hand.",
+  "Keep your torso steady and avoid swinging.",
+  "Let the shoulder blade move forward fully at the start.",
+  "Pause for a moment when the handle reaches your side."
+ ],
+ "common_mistakes": [
+  "Rocking the torso back and forth to move the weight.",
+  "Rounding the lower back during the pull.",
+  "Shrugging the shoulder up toward the ear instead of pulling with the back.",
+  "Letting the weight stack drop without control on the return."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Latissimus dorsi, the broad muscles of the back"
+  ],
+  "secondary": [
+   "Biceps, the front of the upper arm",
+   "Rhomboids, the muscles between the shoulder blades",
+   "Rear shoulder muscles"
+  ],
+  "stabilizers": [
+   "Muscles along the spine that keep the back upright",
+   "Side abdominal muscles that keep the torso steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "chair"
+  ],
+  "other": [
+   "single cable handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per arm. Heavier cable loads, slower lowering, and longer rest periods change the total cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.462,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.377,
+   "per_minute": 6.66
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Acute low back pain or a known disc problem until cleared by a professional",
+   "Recent shoulder or elbow injury affecting pulling movements"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the torso steady and avoid twisting or jerking the handle toward you with body momentum.",
+   "Keep the lower back neutral when leaning forward from the hips rather than rounding the spine.",
+   "Let the shoulder blade move naturally and do not shrug the shoulder up toward the ear.",
+   "Choose a load that lets you control the return to the start without the weight stack slamming down."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load while keeping strict form",
+  "Slow the lowering phase to about 3 seconds",
+  "Perform the row from a half-kneeling stance to add trunk stability demand"
+ ],
+ "regressions": [
+  "Two-arm seated cable row with a neutral grip",
+  "Lighter load with a chest-supported row to reduce lower back demand"
+ ],
+ "alternatives": [
+  "seated cable row",
+  "single arm dumbbell row",
+  "lat pulldown",
+  "single arm cable row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "unilateral",
+  "single arm",
+  "cable",
+  "row",
+  "kayak row",
+  "upper back"
+ ],
+ "source": "exercise-library"
+}

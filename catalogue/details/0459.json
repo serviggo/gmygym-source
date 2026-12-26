@@ -1,0 +1,169 @@
+{
+ "id": "0459",
+ "schema": "afitapp.movement/1",
+ "slug": "flutter_kicks_0459",
+ "name": "Flutter kicks",
+ "aliases": [
+  "Flutter kick",
+  "Lying flutter kick"
+ ],
+ "summary": "A lying core exercise where the legs take small alternating up and down kicks to train the abs and hip flexors.",
+ "description": "Lie on your back with your legs straight and lift them a few inches off the floor. Alternate small kicks, one leg slightly higher than the other, while keeping the lower back in contact with the floor. It suits people building lower ab endurance and control, and it is a bodyweight option that needs no equipment.",
+ "instructions": [
+  "Lie flat on your back on a mat with your legs straight and your hands by your sides or under your hips.",
+  "Brace your abs and press your lower back gently into the floor.",
+  "Lift both legs a few inches off the floor, keeping the knees straight or only softly bent.",
+  "Kick one leg slightly higher while the other lowers slightly, then switch in a small fluttering motion.",
+  "Keep the rhythm steady and the range small for the set, then lower both legs to the floor to finish."
+ ],
+ "cues": [
+  "Keep your lower back pressed into the floor",
+  "Small, quick kicks from the hips",
+  "Legs stay long and straight",
+  "Breathe out as you switch legs"
+ ],
+ "common_mistakes": [
+  "Arching the lower back off the floor",
+  "Swinging the legs with momentum instead of controlling them",
+  "Lifting the legs too high and losing core control",
+  "Bending the knees so much that the exercise becomes a different movement"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "iliopsoas"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "obliques"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "lower_back"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall muscles",
+   "the deep hip flexor muscle that lifts the thigh"
+  ],
+  "secondary": [
+   "the hip flexors at the front of the hip",
+   "the side abdominal muscles"
+  ],
+  "stabilizers": [
+   "the deep inner abdominal wall muscle that acts like a belt",
+   "the lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), light or moderate effort",
+  "rep_seconds": 2,
+  "basis": "per_minute",
+  "notes": "Counted by minutes of continuous fluttering. Faster kicks or ankle weights raise the cost. Rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.155
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 45,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems, unless cleared by a professional",
+   "Hip flexor or groin strain",
+   "Recent abdominal or hernia surgery, until cleared by a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back pressed gently into the floor. If it arches off the floor, lift the legs less high.",
+   "Keep the legs straight but not locked, and move in small controlled kicks rather than fast swings.",
+   "Stop if you feel pinching or pulling in the hips or lower back."
+  ]
+ },
+ "progressions": [
+  "Add light ankle weights",
+  "Hold a dead bug position while fluttering the legs slightly off the floor",
+  "Perform the kicks with the legs raised higher while keeping the back flat"
+ ],
+ "regressions": [
+  "Bend the knees slightly during the kicks",
+  "Place the hands under the glutes for support",
+  "Shorten the set to 15 to 20 seconds and increase the number of sets"
+ ],
+ "alternatives": [
+  "Dead bug",
+  "Scissor kicks",
+  "Reverse crunch",
+  "Lying leg raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "core",
+  "hip flexors",
+  "bodyweight",
+  "no equipment",
+  "beginner",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,175 @@
+{
+ "id": "0368",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_over_bench_revers_wrist_curl_0368",
+ "name": "Dumbbell over bench reverse wrist curl",
+ "aliases": [
+  "Reverse wrist curl",
+  "Dumbbell reverse wrist extension",
+  "Seated dumbbell wrist extension"
+ ],
+ "summary": "A seated wrist extension where you lift dumbbells with your forearms resting on a bench, training the muscles on the top of the forearm.",
+ "description": "Sit at the end of a bench with your forearms resting on it, palms facing down and wrists hanging just past the edge, and hold a dumbbell in each hand. Lift the weights by extending the wrists upward, then lower them slowly under control. It builds the forearm extensors that support grip and wrist strength, and it suits lifters who want to balance out their forearm work.",
+ "instructions": [
+  "Sit on a bench with your feet flat on the floor and hold a dumbbell in each hand, palms facing down.",
+  "Rest your forearms on your thighs or the bench with the wrists hanging just past the edge.",
+  "Lift the dumbbells by extending your wrists upward as far as is comfortable, keeping your forearms still.",
+  "Pause briefly at the top of the movement.",
+  "Lower the dumbbells slowly back to the starting position until your wrists are fully stretched, then repeat."
+ ],
+ "cues": [
+  "Keep your forearms still and move only the wrists",
+  "Lift slowly and lower with control",
+  "Let the wrists drop fully at the bottom for a complete stretch"
+ ],
+ "common_mistakes": [
+  "Swinging the weights or using momentum from the arms",
+  "Lifting the forearms off the bench or the thighs",
+  "Using a weight so heavy that the range of motion shrinks",
+  "Dropping the weights quickly on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "forearm_extensors"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles on the top of your forearm that extend your wrist"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "The muscles on the underside of your forearm that keep the wrist steady"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell)",
+  "rep_seconds": 2.8,
+  "basis": "per_rep",
+  "notes": "Light loads keep the energy cost low. Cost rises only slightly with heavier dumbbells, and the small muscles of the forearm limit how much weight is practical. Slow reps and short rest keep the effort steady.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.033,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.176,
+   "per_minute": 3.76
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist pain, wrist fracture, or recent wrist injury until cleared by a doctor or physiotherapist",
+   "Elbow tendinopathy such as tennis or golfer's elbow, until pain-free",
+   "Carpal tunnel syndrome or numbness in the hand, unless a professional approves"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use light dumbbells and build up slowly, since the forearm muscles recover more slowly than larger muscles.",
+   "Lower the wrists under control rather than letting the dumbbells drop, and do not bounce at the bottom.",
+   "Keep the forearms fixed on the bench so the movement comes only from the wrists.",
+   "Stop if you feel sharp pain in the wrist or elbow, as opposed to a mild burn in the forearm."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Perform one arm at a time to add control",
+  "Add a longer pause at the top of each rep"
+ ],
+ "regressions": [
+  "Perform the movement with no weight or a very light dumbbell",
+  "Rest the forearms on your thighs instead of a bench for a shorter range",
+  "Reduce the number of sets to one until the wrists feel comfortable"
+ ],
+ "alternatives": [
+  "Reverse barbell wrist curl",
+  "Seated dumbbell wrist extension with forearms on the thighs",
+  "Resistance band wrist extension",
+  "Reverse curl with an EZ bar"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "wrist extensors",
+  "reverse wrist curl",
+  "dumbbell",
+  "bench",
+  "beginner",
+  "grip strength",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

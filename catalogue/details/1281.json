@@ -1,0 +1,192 @@
+{
+ "id": "1281",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_incline_one_arm_press_1281",
+ "name": "Dumbbell incline one arm press",
+ "aliases": [
+  "Single arm incline dumbbell press",
+  "One arm incline dumbbell press",
+  "Incline single dumbbell press"
+ ],
+ "summary": "A single-arm press done on an incline bench that trains the upper chest and front shoulder while letting each side work on its own.",
+ "description": "Lie back on an incline bench and press one dumbbell from shoulder level up over the chest. Working one arm at a time shows and corrects strength differences between sides and keeps the trunk challenged to stay steady. It suits lifters who want upper chest development and balanced pressing strength, and it can be scaled with a lighter dumbbell.",
+ "instructions": [
+  "Set an incline bench at a moderate angle and sit on it holding one dumbbell on your thigh.",
+  "Lie back and bring the dumbbell to shoulder level with your palm facing forward.",
+  "Brace your core and keep your feet flat on the floor.",
+  "Press the dumbbell up and slightly inward until your arm is fully extended.",
+  "Pause briefly at the top while keeping your shoulder and trunk steady.",
+  "Lower the dumbbell slowly back to shoulder level.",
+  "Complete the set, then repeat the movement with the other arm."
+ ],
+ "cues": [
+  "Keep your shoulder blade pulled back and down against the bench.",
+  "Press up and slightly in, finishing over the upper chest.",
+  "Keep your torso still and do not twist toward the working arm."
+ ],
+ "common_mistakes": [
+  "Letting the torso rotate or lean to one side to help the press.",
+  "Flaring the elbow out wide and stressing the shoulder joint.",
+  "Using too much weight, which causes bouncing off the bottom position.",
+  "Arching the lower back off the bench to drive the weight up."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper part of the chest"
+  ],
+  "secondary": [
+   "front of the shoulder",
+   "back of the upper arm"
+  ],
+  "stabilizers": [
+   "core muscles around the middle",
+   "muscles that hold the shoulder joint in place"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), moderate to vigorous effort",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Counted per arm. One arm works at a time, so each set is done twice. Heavier loads and slower lowering raise the cost a little.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.417,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.315,
+   "per_minute": 5.11
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, unless cleared by a professional",
+   "Uncontrolled high blood pressure",
+   "Recent shoulder or elbow surgery, until cleared by a doctor or physiotherapist"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pick a weight you can lower under control to the chest line on every rep.",
+   "Keep the wrist straight over the elbow and the elbow under the dumbbell.",
+   "Do not arch the lower back off the bench to force a press.",
+   "Ask for help to get a heavy dumbbell into the start position, and set it down with the free hand supporting the bench.",
+   "Lower the incline bench angle if the shoulder feels pinched at the top."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same reps",
+  "Slower lowering phase, such as 3 to 4 seconds",
+  "Longer pause at the top",
+  "Bench set at a steeper incline"
+ ],
+ "regressions": [
+  "Lighter dumbbell",
+  "Lower incline bench angle",
+  "Two-arm dumbbell incline press with a lighter load",
+  "Press with the free hand resting on the bench for support"
+ ],
+ "alternatives": [
+  "dumbbell incline press",
+  "barbell incline bench press",
+  "dumbbell floor press",
+  "cable crossover low to high"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "upper chest",
+  "shoulders",
+  "unilateral",
+  "dumbbell",
+  "incline bench",
+  "strength",
+  "stability"
+ ],
+ "source": "exercise-library"
+}

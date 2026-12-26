@@ -1,0 +1,183 @@
+{
+ "id": "1646",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_alternate_hammer_preacher_curl_1646",
+ "name": "Dumbbell alternate hammer preacher curl",
+ "aliases": [
+  "Alternating hammer preacher curl",
+  "Preacher hammer curl",
+  "Seated preacher hammer curl"
+ ],
+ "summary": "A seated arm exercise where you curl one dumbbell at a time with a neutral grip while the upper arm rests on a preacher pad, training the elbow-bending muscles of the upper arm.",
+ "description": "You sit at a preacher bench with your upper arms resting on the pad and curl a dumbbell in each hand, alternating arms, while keeping palms facing your body. The neutral grip shifts more work onto the brachialis and forearm muscles, and the pad keeps the upper arms still so the elbows do the work. It suits lifters who want controlled, strict arm training with less help from the shoulders and back.",
+ "instructions": [
+  "Sit on a preacher bench with your chest against the pad and your upper arms resting on it.",
+  "Hold a dumbbell in each hand with palms facing your body and arms fully straight.",
+  "Keep your upper arms on the pad and curl one dumbbell up toward your shoulder while you exhale.",
+  "Stop when the forearm is near vertical or the biceps is fully tight, without lifting the elbow off the pad.",
+  "Pause briefly at the top while squeezing the upper arm.",
+  "Lower the dumbbell slowly under control until the arm is straight, then repeat with the other arm."
+ ],
+ "cues": [
+  "Keep the upper arms pinned to the pad",
+  "Move only the forearm",
+  "Lower slower than you lift",
+  "Keep the wrist neutral and palm facing the body"
+ ],
+ "common_mistakes": [
+  "Lifting the elbows off the pad to swing the weight up",
+  "Dropping the dumbbell quickly at the bottom instead of controlling it",
+  "Rotating the wrist so the grip turns into a standard curl",
+  "Going too heavy and losing the full stretch at the bottom"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the main front muscle of the upper arm (biceps)",
+   "the muscle under the biceps that bends the elbow (brachialis)"
+  ],
+  "secondary": [
+   "the muscle along the outer forearm that helps bend the elbow (brachioradialis)",
+   "the forearm muscles that grip the dumbbell"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "preacher_bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), curling",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Alternating arms, so each rep works one arm. Energy cost depends more on rest and set length than on dumbbell weight. Heavier loads and shorter rest raise the MET toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.3,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.343,
+   "per_minute": 4.67
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or rupture",
+   "Recent elbow or wrist surgery",
+   "Pain at the front of the elbow or the biceps tendon",
+   "Anyone with an unexplained elbow problem should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still on the pad and do not let the elbows drift forward or lift off it.",
+   "Lower the dumbbells slowly and stop short of a locked, jerky elbow at the bottom.",
+   "Do not swing or use the torso to heave the weights up.",
+   "Keep the wrists neutral and do not let them bend back.",
+   "Stop and reduce the load if you feel sharp pain at the elbow or inner arm."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping strict form",
+  "Slow the lowering phase to 4 seconds",
+  "Add a longer pause at the top of each rep",
+  "Move to 3 or 4 sets"
+ ],
+ "regressions": [
+  "Use lighter dumbbells",
+  "Reduce to 6 to 8 reps per arm and build up",
+  "Perform seated hammer curls on a flat bench with the upper arms kept close to the body"
+ ],
+ "alternatives": [
+  "Seated dumbbell hammer curl",
+  "Incline dumbbell curl",
+  "Cable rope hammer curl",
+  "Standing dumbbell hammer curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "arms",
+  "hammer curl",
+  "preacher bench",
+  "isolation",
+  "strength",
+  "dumbbell"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,187 @@
+{
+ "id": "1381",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_one_leg_calf_raise_palm_up_1381",
+ "name": "Dumbbell seated one leg calf raise - palm up",
+ "aliases": [
+  "Single leg seated dumbbell calf raise",
+  "Seated one leg dumbbell heel raise"
+ ],
+ "summary": "A seated single-leg heel raise done with a dumbbell resting on the thigh, which trains the soleus calf muscle one side at a time.",
+ "description": "You sit on a bench or chair, rest a dumbbell on the working thigh with the palm facing up, and raise the heel by pushing through the ball of the foot. The knee stays slightly bent, which keeps the work on the soleus rather than the gastrocnemius. It suits anyone building calf strength or size, and it is a simple way to work each leg separately.",
+ "instructions": [
+  "Sit on a bench or chair with your back straight and your feet flat on the floor.",
+  "Hold a dumbbell in one hand and rest it on top of your thigh with your palm facing up.",
+  "Lift the working leg off the floor and hold it in front of you with the knee slightly bent.",
+  "Raise your heel as high as you can by pushing through the ball of your foot.",
+  "Pause briefly at the top, then lower your heel slowly until the calf is stretched.",
+  "Complete the set, then switch legs and repeat."
+ ],
+ "cues": [
+  "Push through the ball of the foot",
+  "Keep the knee slightly bent and still",
+  "Pause at the top for a moment",
+  "Lower the heel slowly under control"
+ ],
+ "common_mistakes": [
+  "Bouncing the heel instead of pausing at the top",
+  "Letting the knee straighten or drift",
+  "Rolling onto the toes instead of pressing through the ball of the foot",
+  "Using a weight too heavy to control the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "soleus"
+  ],
+  "secondary": [
+   "gastrocnemius",
+   "hamstrings",
+   "glutes"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the soleus, the flat calf muscle under the larger calf muscle"
+  ],
+  "secondary": [
+   "the larger calf muscle, the back of the thigh, and the buttocks"
+  ],
+  "stabilizers": [
+   "the deep core muscles around the trunk"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [
+   "chair"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light single-leg load with a dumbbell on the thigh. Energy cost rises only slightly with heavier dumbbells or slower tempo. Count reps per leg.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.048,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.226,
+   "per_minute": 3.77
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 12,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf strain or tear",
+   "Achilles tendon pain or rupture",
+   "Ankle or knee injury that makes pushing through the foot painful",
+   "Anyone with a history of blood clots in the calf should ask a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the seated knee soft and do not lock the leg out.",
+   "Press through the ball of the foot and raise the heel fully, then lower under control.",
+   "Do not bounce at the bottom of the rep.",
+   "Keep the dumbbell steady on the thigh so it does not slip off.",
+   "Use a light weight first; the calves respond well to high reps.",
+   "Stop if you feel sharp pain in the calf or Achilles."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight while keeping the same rep range",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Pause longer at the top of each rep",
+  "Move to a standing single-leg dumbbell calf raise",
+  "Raise the heel from a step so the heel drops below the platform"
+ ],
+ "regressions": [
+  "Seated double-leg calf raise with both dumbbells or no weight",
+  "Seated calf raise holding the bench for balance",
+  "Reduce reps and rest longer between sets"
+ ],
+ "alternatives": [
+  "Seated calf raise on a calf raise machine",
+  "Standing calf raise on a step",
+  "Standing single-leg calf raise holding a dumbbell",
+  "Donkey calf raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "soleus",
+  "single leg",
+  "seated",
+  "dumbbell",
+  "isolation",
+  "lower leg",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

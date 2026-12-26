@@ -1,0 +1,194 @@
+{
+ "id": "1345",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_two_arm_row_1345",
+ "name": "Kettlebell two arm row",
+ "aliases": [
+  "Two arm kettlebell row",
+  "Kettlebell bent over row"
+ ],
+ "summary": "A hinged pulling exercise where you row a kettlebell in each hand toward your sides to train the upper back and lats.",
+ "description": "You hinge forward at the hips and row a kettlebell in each hand toward your lower ribs. The movement builds upper back and lat strength and also works grip. It suits lifters who want a simple free weight pulling exercise that needs only two kettlebells and some floor space.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart, knees slightly bent, and hold a kettlebell in each hand with your palms facing your thighs.",
+  "Hinge forward at the hips until your torso is near parallel to the floor, keeping your back flat and your core braced.",
+  "Let the kettlebells hang straight below your shoulders with your arms fully extended.",
+  "Pull both kettlebells toward your lower ribs, driving your elbows back and squeezing your shoulder blades together.",
+  "Pause briefly when the kettlebells reach your sides.",
+  "Lower the kettlebells under control back to the starting position without letting your back round.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your chest up and your back flat",
+  "Pull the elbows back, not up",
+  "Squeeze the shoulder blades at the top",
+  "Lower slowly and keep the arms long"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to lift the weight",
+  "Standing up too high so the hips do not hinge",
+  "Using momentum and jerking the kettlebells up",
+  "Pulling the kettlebells toward the chest instead of the sides"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the wide back muscles under the arms",
+   "the muscles between the shoulder blades",
+   "the middle upper back muscles",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the front upper arm muscles",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the abdominal muscles",
+   "the buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with kettlebell weight and rep speed. Rest between sets adds little to the total.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 12,
+   "travel_m": 0.368,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.351,
+   "per_minute": 6.19
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute or recent low back pain or injury, until cleared by a professional",
+   "Recent shoulder or biceps injury",
+   "Anyone with a disc problem should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep a flat back by hinging from the hips and do not round the spine.",
+   "Pull the bells toward the hips or lower ribs rather than jerking them up.",
+   "Choose a weight you can lower under control for the full tempo.",
+   "Do not let the bells swing or pull you upright; keep the torso still."
+  ]
+ },
+ "progressions": [
+  "Single arm kettlebell row",
+  "Heavier kettlebells",
+  "Slower lowering with a longer pause at the top",
+  "Chest supported two arm kettlebell row"
+ ],
+ "regressions": [
+  "Two arm dumbbell row with one hand and knee on a bench",
+  "Lighter kettlebells with a shorter hinge",
+  "Seated cable row with a neutral spine"
+ ],
+ "alternatives": [
+  "Dumbbell bent over row",
+  "Barbell bent over row",
+  "Seated row",
+  "Lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "rowing",
+  "kettlebell",
+  "hinge",
+  "grip",
+  "pulling",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

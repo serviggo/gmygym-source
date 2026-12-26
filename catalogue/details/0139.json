@@ -1,0 +1,183 @@
+{
+ "id": "0139",
+ "schema": "afitapp.movement/1",
+ "slug": "biceps_narrow_pull_ups_0139",
+ "name": "Biceps narrow pull-ups",
+ "aliases": [
+  "Close-grip pull-ups",
+  "Close-grip chin-ups",
+  "Narrow grip chin-ups"
+ ],
+ "summary": "A bodyweight vertical pull with a close, palms-facing grip that trains the biceps and lats.",
+ "description": "You hang from a pull-up bar with a narrow underhand grip and pull your body up until your chin clears the bar, then lower under control. The close grip shifts more work onto the biceps than a wide pull-up does, while the lats still drive the movement. It suits people who can already do a few strict pull-ups and want more arm and back strength.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with palms facing you, hands about shoulder-width apart.",
+  "Hang with arms fully extended and shoulders pulled down away from your ears.",
+  "Brace your core and squeeze your glutes to keep the body still.",
+  "Pull your elbows down and back until your chin reaches or passes the bar.",
+  "Pause briefly at the top while keeping your shoulders down.",
+  "Lower yourself slowly until your arms are straight again.",
+  "Repeat for the set, resting fully between sets."
+ ],
+ "cues": [
+  "Pull your elbows down toward your hips",
+  "Keep your chest tall and your ribs down",
+  "Lower for a count of three"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking the legs to get the body up",
+  "Shrugging the shoulders up toward the ears at the start",
+  "Stopping halfway instead of reaching the bar",
+  "Dropping quickly on the way down instead of controlling the lowering"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearm_flexors",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back wing muscles (lats)",
+   "Front upper arm muscle (biceps)"
+  ],
+  "secondary": [
+   "Deep upper arm muscle (brachialis)",
+   "Inner forearm muscles",
+   "Upper back muscles between shoulder blades (rhomboids)",
+   "Middle upper back muscles (mid traps)"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Side waist muscles (obliques)",
+   "Rotator cuff muscles around the shoulder"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the cost comes from lifting your own mass. Slower lowering and added load (dip belt) raise the cost. Rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.719
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon or elbow injury",
+   "Shoulder impingement or rotator cuff problems",
+   "Anyone who cannot yet hang from the bar and control their bodyweight",
+   "Anyone with uncontrolled high blood pressure should check with a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a full dead hang at the bottom and do not bounce or kip.",
+   "Lower yourself slowly. Do not drop into the hang.",
+   "Keep the shoulders pulled down and away from the ears so the lats and biceps do the work.",
+   "Stop the set when form breaks down rather than grinding out extra reps.",
+   "Check that the bar is secure and at a safe height before hanging."
+  ]
+ },
+ "progressions": [
+  "Add load with a dip belt or weight vest",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Add a pause at the top with the chin above the bar",
+  "Move to a one-arm assisted variation once full reps are easy"
+ ],
+ "regressions": [
+  "Band-assisted narrow pull-ups using a resistance band under the feet",
+  "Negative pull-ups, jumping or stepping up to the top and lowering slowly",
+  "Narrow-grip lat pulldown on a cable machine",
+  "Inverted row with the hands close together under a low bar"
+ ],
+ "alternatives": [
+  "Narrow-grip chin-ups",
+  "Close-grip lat pulldown",
+  "Narrow-grip seated cable row",
+  "Dumbbell hammer curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "pull-up",
+  "bodyweight",
+  "biceps",
+  "lats",
+  "back",
+  "upper body",
+  "calisthenics",
+  "narrow grip"
+ ],
+ "source": "exercise-library"
+}

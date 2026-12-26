@@ -1,0 +1,184 @@
+{
+ "id": "0119",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_upright_row_v_2_0119",
+ "name": "Barbell upright row v. 2",
+ "aliases": [
+  "Barbell upright row",
+  "Upright barbell row",
+  "Barbell upright pull"
+ ],
+ "summary": "A standing pull where a barbell is lifted straight up the front of the body to chin height, training the shoulders and upper traps.",
+ "description": "The barbell is held in an overhand grip just wider than shoulder width and pulled up close to the body, with the elbows leading and rising above the hands. It builds the side and front of the shoulders and the upper traps, and it suits lifters who want shoulder and trap strength with a simple setup. Anyone with shoulder impingement or wrist discomfort should be careful with the grip width and range, and may prefer a wider grip or a different exercise.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a barbell with an overhand grip, hands slightly wider than shoulder width.",
+  "Let the barbell hang in front of your thighs with your arms fully extended and your back straight.",
+  "Exhale and lift the barbell straight up toward your chin, leading with your elbows.",
+  "Pause briefly at the top with the bar close to your body.",
+  "Inhale and lower the barbell slowly back to the starting position with control.",
+  "Repeat for the planned number of repetitions."
+ ],
+ "cues": [
+  "Lead with the elbows",
+  "Keep the bar close to the body",
+  "Stop where the shoulders feel comfortable"
+ ],
+ "common_mistakes": [
+  "Pulling the bar higher than the chin, which strains the shoulders",
+  "Swinging the torso or leaning back to lift the weight",
+  "Dropping the bar fast instead of lowering it under control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts",
+   "front_delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "biceps"
+  ],
+  "stabilizers": [
+   "core",
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side of the shoulders",
+   "Front of the shoulders"
+  ],
+  "secondary": [
+   "Upper back muscles between the neck and shoulders",
+   "Front of the upper arms"
+  ],
+  "stabilizers": [
+   "Core muscles around the trunk",
+   "Forearm muscles that hold the grip"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, bar bell), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and slower tempo. Rest periods lower the average MET across a full session.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.418,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.447,
+   "per_minute": 7.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a physiotherapist or doctor",
+   "Current shoulder or elbow pain",
+   "Recent wrist or elbow injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Pull the bar no higher than the chest if the shoulders feel pinched or uncomfortable.",
+   "Use a grip wider than shoulder-width and keep the bar close to the body to reduce shoulder strain.",
+   "Lead with the elbows and keep the back straight. Do not swing or jerk the bar up with the hips.",
+   "Use a light weight to learn the movement before adding load."
+  ]
+ },
+ "progressions": [
+  "Increase the barbell load in small steps while keeping strict form",
+  "Add a 1 to 2 second pause at the top of each rep",
+  "Slow the lowering phase to 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Dumbbell upright row",
+  "Resistance band upright row",
+  "Cable upright row with a light load"
+ ],
+ "alternatives": [
+  "Cable upright row",
+  "Dumbbell upright row",
+  "Dumbbell lateral raise",
+  "Face pull"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "traps",
+  "biceps",
+  "upright row",
+  "barbell",
+  "strength",
+  "pulling",
+  "compound"
+ ],
+ "source": "exercise-library"
+}

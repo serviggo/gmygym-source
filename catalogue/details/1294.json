@@ -1,0 +1,204 @@
+{
+ "id": "1294",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_pullover_hip_extension_on_exercise_ball_1294",
+ "name": "Dumbbell pullover hip extension on exercise ball",
+ "aliases": [
+  "Stability ball dumbbell pullover with hip raise",
+  "Dumbbell pullover bridge on exercise ball"
+ ],
+ "summary": "A dumbbell pullover performed with the upper back on a stability ball, combined with a hip lift, that trains the chest, lats and glutes.",
+ "description": "You lie with your upper back supported on an exercise ball, hold a dumbbell over your chest, and move the weight in an arc behind your head and back. Then you lift your hips while keeping the arms extended, which works the glutes and core. It suits people with a reasonable level of balance who want a combined upper body and hip movement, but it is not ideal for beginners or anyone with shoulder or neck problems.",
+ "instructions": [
+  "Sit on the exercise ball with your feet flat on the floor and the dumbbell resting on your thighs.",
+  "Walk your feet forward slowly so the ball rolls up your back until your head, neck and upper back are supported.",
+  "Hold the dumbbell with both hands and extend your arms straight above your chest with a slight bend in the elbows.",
+  "Lower the dumbbell in an arc behind your head, keeping the arms straight and under control.",
+  "Pause briefly, then bring the dumbbell back over the chest to the starting position.",
+  "With the arms still extended, lift your hips toward the ceiling by squeezing the glutes and bracing the core.",
+  "Lower your hips back to the starting position and repeat for the set."
+ ],
+ "cues": [
+  "Keep the ball under your upper back, not your neck",
+  "Move the weight slowly and keep the elbows soft",
+  "Squeeze the glutes at the top of the hip lift",
+  "Keep your hips level and avoid overarching the lower back"
+ ],
+ "common_mistakes": [
+  "Letting the ball roll under the neck or head",
+  "Bending the elbows so the weight is lifted by the triceps instead of the chest and lats",
+  "Dropping the hips or arching the lower back during the lift",
+  "Swinging the dumbbell instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "lats",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "triceps",
+   "shoulders",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors",
+   "rectus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "back muscles along the sides of the torso",
+   "buttock muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "shoulder muscles",
+   "back of the thigh"
+  ],
+  "stabilizers": [
+   "deep abdominal and core muscles",
+   "muscles along the spine",
+   "front abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "back",
+  "glutes",
+  "core",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell, bar bell)",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Load depends on the dumbbell weight. The unstable ball and the hip lift add effort beyond the lift itself, so the true cost may sit toward the upper end. Rest between sets adds little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.158,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.295,
+   "per_minute": 3.93
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "neck",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder injury or instability",
+   "Neck problems or recent neck injury",
+   "Recent or current low back pain",
+   "Poor balance or fear of falling from the ball",
+   "Pregnancy after the first trimester, unless cleared by a clinician",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light dumbbell until you can keep the ball steady.",
+   "Keep your head and neck supported on the ball and do not let the head drop back.",
+   "Lower the dumbbell only as far behind your head as your shoulders allow without pain.",
+   "Do not overarch the lower back when lifting the hips; stop the lift at a height you can hold with your glutes.",
+   "Lower the hips slowly and keep the feet firm on the floor to avoid the ball rolling away.",
+   "Stop if you feel sharp pain in the shoulders, elbows or neck."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell while keeping the same tempo",
+  "Add a pause at the top of the hip lift",
+  "Perform the hip lift with one leg lifted",
+  "Lengthen the lowering phase to 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Perform the pullover on a bench without the hip lift",
+  "Use a lighter dumbbell or a dumbbell held with both hands close to the chest",
+  "Keep the hips on the floor and only perform the pullover on the ball",
+  "Shorten the range of motion behind the head"
+ ],
+ "alternatives": [
+  "Dumbbell pullover on a flat bench",
+  "Cable straight-arm pulldown",
+  "Glute bridge with a dumbbell on the hips",
+  "Dumbbell bench press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "lats",
+  "glutes",
+  "core",
+  "stability ball",
+  "dumbbell",
+  "pullover",
+  "hip extension"
+ ],
+ "source": "exercise-library"
+}

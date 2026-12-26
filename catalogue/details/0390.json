@@ -1,0 +1,186 @@
+{
+ "id": "0390",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_biceps_curl_on_stability_ball_0390",
+ "name": "Dumbbell seated biceps curl (on stability ball)",
+ "aliases": [
+  "Seated dumbbell curl on stability ball",
+  "Swiss ball dumbbell curl",
+  "Seated stability ball curl"
+ ],
+ "summary": "A seated dumbbell curl performed on a stability ball that mainly trains the biceps while the core and balance muscles work to keep you steady.",
+ "description": "You sit on a stability ball and curl a dumbbell in each hand toward your shoulders while your upper arms stay still. The ball makes the set less stable than a bench, so it adds some balance and core work on top of the arm training. It suits people who already know basic dumbbell curls and want a slightly harder variation, but lighter loads are better while you learn to balance.",
+ "instructions": [
+  "Sit on the stability ball with your feet flat on the floor, knees about hip width apart, and your back straight.",
+  "Hold a dumbbell in each hand with your arms fully extended and your palms facing forward.",
+  "Keep your upper arms still at your sides and exhale as you curl both dumbbells up toward your shoulders.",
+  "Stop when your biceps are fully contracted and the dumbbells are at about shoulder level.",
+  "Pause briefly and squeeze your biceps.",
+  "Inhale and lower the dumbbells slowly back to the starting position with control, then repeat."
+ ],
+ "cues": [
+  "Keep your elbows pinned at your sides",
+  "Curl up, lower slowly",
+  "Keep your chest tall and your core braced",
+  "Let your wrists stay straight"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weights",
+  "Letting the elbows drift forward or out from the body",
+  "Lowering the dumbbells too fast so the biceps get no control",
+  "Using a weight so heavy that balance is lost on the ball"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front upper arm muscle that bends the elbow"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow",
+   "the forearm muscles that grip the dumbbell"
+  ],
+  "stabilizers": [
+   "the abdominal muscles that keep the torso steady",
+   "the muscles along the spine that keep you upright"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (dumbbells, barbells)",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the cost near the low end. Balancing on the ball adds a little effort. Counting by reps is the most accurate method for this curl.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.504,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.307,
+   "per_minute": 6.13
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or rupture",
+   "Active elbow or wrist tendinitis",
+   "Dizziness, vertigo or balance problems (use a chair or bench instead)",
+   "Recent back injury that makes sitting on an unstable surface uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight you can control for the full range of motion.",
+   "Do not swing or use momentum to lift the dumbbells.",
+   "Keep your feet flat and your back upright. Do not lean back on the ball.",
+   "Set the ball on a non-slip floor and stop if it starts to roll.",
+   "Lower the dumbbells slowly, with control, on every rep."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells as reps become easy",
+  "Slow the lowering phase to a 3 to 4 second count",
+  "Perform single-arm curls on the ball to add core challenge",
+  "Move to a standing dumbbell biceps curl"
+ ],
+ "regressions": [
+  "Perform the curl seated on a flat bench instead of the ball",
+  "Perform the curl seated on a sturdy chair",
+  "Use lighter dumbbells or a lower rep range"
+ ],
+ "alternatives": [
+  "Standing dumbbell biceps curl",
+  "Seated dumbbell biceps curl on a bench",
+  "Hammer curl",
+  "Preacher curl with dumbbells"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "dumbbell",
+  "stability ball",
+  "seated",
+  "isolation",
+  "beginner",
+  "home"
+ ],
+ "source": "exercise-library"
+}

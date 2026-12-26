@@ -1,0 +1,186 @@
+{
+ "id": "3301",
+ "schema": "afitapp.movement/1",
+ "slug": "frog_planche_3301",
+ "name": "Frog planche",
+ "aliases": [
+  "Tuck planche",
+  "Frog hold"
+ ],
+ "summary": "A bodyweight isometric hold where you support your body on your hands with knees tucked toward the arms, training the shoulders, chest, triceps and core.",
+ "description": "The frog planche is a static hold in which you lean your body forward over your hands with your knees tucked in toward your elbows. It builds the shoulder, chest, wrist and core strength needed for harder planche variations. It suits people who already have solid push-up strength and comfortable wrist tolerance, and it is usually trained in short holds rather than many repetitions.",
+ "instructions": [
+  "Place your hands on the floor, or on parallettes, slightly wider than shoulder-width with fingers pointing forward.",
+  "Lean your shoulders forward past your wrists so your weight moves onto your hands.",
+  "Lift your feet off the floor and draw your knees in toward your upper arms, keeping your hips level with your shoulders.",
+  "Press firmly through your hands and push your shoulders forward so your arms stay straight.",
+  "Hold the position for the target time while breathing steadily.",
+  "Lower your feet back to the floor with control to finish the set."
+ ],
+ "cues": [
+  "Lean forward until your shoulders are well ahead of your wrists",
+  "Push the floor away and protract your shoulder blades",
+  "Keep your knees tucked close to your elbows",
+  "Breathe steadily and do not hold your breath"
+ ],
+ "common_mistakes": [
+  "Hips sagging or rising too high instead of staying level",
+  "Shoulders not leaning far enough forward, so the hold relies on the arms",
+  "Locking the elbows hard or collapsing into the wrists",
+  "Holding too long too soon and straining the wrists or shoulders"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "serratus",
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "forearm_flexors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles",
+   "chest muscles",
+   "back of the upper arms"
+  ],
+  "secondary": [
+   "muscles along the side of the ribs",
+   "stomach muscles"
+  ],
+  "stabilizers": [
+   "deep stomach and side waist muscles",
+   "forearm muscles",
+   "deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "chest",
+  "arms",
+  "core",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "parallettes (optional handles for the hands)"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4.4,
+  "basis": "per_minute",
+  "notes": "Static hold, so cost scales with time held. Effort is high even though the body barely moves. Lower for shorter holds or an incline, higher for longer holds.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.719
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 10,
+  "rest_seconds": 90,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Existing wrist, elbow or shoulder injury or pain",
+   "Rotator cuff problems",
+   "Recent shoulder or wrist surgery",
+   "Pregnancy or high blood pressure without medical clearance"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Warm up the wrists and shoulders thoroughly before attempting holds.",
+   "Build up gradually; the wrists and shoulders adapt slowly.",
+   "Keep the back flat and the hips level; do not let the hips sag or pike up.",
+   "Lower and rise slowly rather than dropping into position.",
+   "Stop if you feel sharp pain in the wrists, elbows or shoulders.",
+   "Keep breathing during the hold."
+  ]
+ },
+ "progressions": [
+  "Frog planche hold for longer durations",
+  "Tuck planche",
+  "Advanced tuck planche",
+  "Straddle planche"
+ ],
+ "regressions": [
+  "Pseudo planche push up",
+  "Incline frog hold with hands on a raised surface",
+  "Pike push up hold",
+  "Frog stand hold with hands on the floor and knees on the elbows"
+ ],
+ "alternatives": [
+  "Pseudo planche push up",
+  "Tuck planche",
+  "Pike push up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "calisthenics",
+  "isometric",
+  "planche",
+  "core",
+  "shoulders",
+  "advanced",
+  "hold"
+ ],
+ "source": "exercise-library"
+}

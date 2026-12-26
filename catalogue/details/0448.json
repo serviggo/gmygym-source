@@ -1,0 +1,190 @@
+{
+ "id": "0448",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_decline_close_grip_face_press_0448",
+ "name": "EZ barbell decline close grip face press",
+ "aliases": [
+  "decline EZ bar skull crusher",
+  "decline close grip skullcrusher",
+  "decline EZ bar face press"
+ ],
+ "summary": "A lying triceps press on a decline bench that bends and straightens the elbows with an EZ bar held in a close grip.",
+ "description": "You lie on a decline bench with your head lower than your feet and hold an EZ bar with a close grip, arms extended over your chest. You lower the bar toward your forehead by bending the elbows, then press it back up. It is a strong triceps builder and suits lifters who want heavy elbow extension work with a controlled bar path. Use a spotter or safety pins, and keep the load moderate until your setup and control are reliable.",
+ "instructions": [
+  "Set a decline bench so your head sits lower than your feet, and set the safety pins or spotter position before you lie down.",
+  "Lie back on the bench and pick up the EZ bar from the rack, holding it with a close grip with palms facing each other.",
+  "Press the bar up so your arms are straight above your chest, with elbows pointing toward the ceiling and close to your body.",
+  "Lower the bar slowly toward your forehead by bending only at the elbows, keeping your upper arms still.",
+  "Pause briefly when the bar is just above your forehead, without letting it touch your head.",
+  "Press the bar back up to the starting position by straightening your elbows, then rack the bar when the set is finished."
+ ],
+ "cues": [
+  "Keep your elbows pointing at the ceiling and close to your head",
+  "Move only the forearms, with upper arms fixed",
+  "Lower the bar on a slow, controlled count",
+  "Lock out at the top without shrugging the shoulders"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide or drift back toward the head",
+  "Bouncing the bar off the forehead instead of pausing",
+  "Using a grip so wide that the wrists and elbows stress",
+  "Lowering the bar too far back, past the head, and losing control",
+  "Going too heavy and losing the setup or the safe path of the bar"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "the chest",
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the forearms"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), light or moderate effort, body building style",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and slower lowering. Rest periods between sets add little to the total, so counting by reps is a fair estimate.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.354,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.365,
+   "per_minute": 6.09
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Existing elbow tendon pain or tendinopathy, such as tennis or golfer's elbow",
+   "Shoulder impingement or rotator cuff problems",
+   "Recent elbow, wrist or shoulder surgery or injury",
+   "Anyone with a history of high blood pressure or heart problems who lifts heavy loads (ask a doctor first)",
+   "Anyone new to decline benches or unsure how to get on and off one safely"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light weight first and build up slowly, since the bar comes close to the face and head.",
+   "Keep the elbows pointing toward the ceiling and do not let them flare out wide.",
+   "Lower the bar slowly to the forehead or just behind the head, and stop short if the elbows start to hurt.",
+   "Keep the head secured on the bench; decline benches can cause a feeling of blood rushing to the head, so stand up slowly after a set.",
+   "Use the bench's safety hooks or a spotter, and never train heavy alone.",
+   "Do not bounce the bar off the forehead or head.",
+   "Load and unload the bar with the bench set at a low, stable position, and make sure the bench is locked in place."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping strict form",
+  "Slow the lowering phase to 4 seconds to build more time under tension",
+  "Switch to a barbell or dumbbells for a bigger load",
+  "Use a pause at the bottom for 1 to 2 seconds"
+ ],
+ "regressions": [
+  "Perform the same movement on a flat bench",
+  "Use light dumbbells held one in each hand, lowered together",
+  "Perform the movement with a cable rope overhead extension instead"
+ ],
+ "alternatives": [
+  "Lying triceps extension on a flat bench with dumbbells",
+  "Cable overhead triceps extension",
+  "Close grip bench press",
+  "Bench dips"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "triceps",
+  "decline",
+  "skull crusher",
+  "ez bar",
+  "close grip",
+  "isolation",
+  "strength",
+  "chest",
+  "shoulders"
+ ],
+ "source": "exercise-library"
+}

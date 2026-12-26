@@ -1,0 +1,186 @@
+{
+ "id": "1673",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_preacher_curl_over_exercise_ball_1673",
+ "name": "Dumbbell preacher curl over exercise ball",
+ "aliases": [
+  "Stability ball preacher curl",
+  "Seated ball preacher curl"
+ ],
+ "summary": "A seated single-arm dumbbell curl with the upper arm supported on an exercise ball, which isolates the biceps.",
+ "description": "The upper arm rests on an exercise ball while the elbow stays fixed and the forearm curls the dumbbell toward the shoulder. The support stops the body from swinging, so the biceps does most of the work. Because the ball is unstable, the core has to stay steady, which adds some balance demand. It suits people who want controlled biceps work with less cheating than a standing curl.",
+ "instructions": [
+  "Sit on an exercise ball with your feet flat on the floor and your back straight.",
+  "Hold a dumbbell in one hand with an underhand grip and rest the back of your upper arm on the ball.",
+  "Keep your upper arm still against the ball and exhale as you curl the dumbbell toward your shoulder.",
+  "Pause briefly at the top of the movement.",
+  "Inhale and lower the dumbbell slowly until your arm is nearly straight.",
+  "Complete your set, then switch arms."
+ ],
+ "cues": [
+  "Keep the upper arm pinned to the ball",
+  "Lower slowly over about three seconds",
+  "Keep the wrist straight and do not rotate it"
+ ],
+ "common_mistakes": [
+  "Letting the elbow drift forward or lift off the ball",
+  "Swinging the torso to lift the weight",
+  "Dropping the weight on the way down instead of controlling it",
+  "Rolling the ball by shifting the feet or hips"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm",
+   "the brachialis, a muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "the muscles of the upper forearm that help bend the elbow",
+   "the forearm muscles that grip the dumbbell"
+  ],
+  "stabilizers": [
+   "the abdominal muscles that keep the trunk steady",
+   "the lower back muscles that keep you upright",
+   "the shoulder cuff muscles that hold the upper arm in place"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights (barbell, dumbbell)",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower lowering. The unstable ball adds some balance effort but little extra energy cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.498,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.275,
+   "per_minute": 4.72
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Biceps tendon or distal biceps injury",
+   "Elbow tendinitis or recent elbow surgery",
+   "Shoulder instability",
+   "Anyone with balance problems or recent back injury should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell until the movement is controlled, since the ball shifts under you.",
+   "Keep the upper arm resting on the ball and do not swing the weight up.",
+   "Lower the weight slowly to protect the biceps and elbow at the bottom.",
+   "Sit with feet flat and back upright, and stop if the ball starts to roll away."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually",
+  "Use a slower lowering tempo such as 4 seconds down",
+  "Perform single-arm sets with a longer pause at the top",
+  "Switch to a seated preacher bench with a heavier load"
+ ],
+ "regressions": [
+  "Use a preacher bench instead of the exercise ball",
+  "Use a lighter dumbbell or resistance band",
+  "Perform the curl seated on a stable chair with the elbow braced on the thigh"
+ ],
+ "alternatives": [
+  "Preacher curl on a preacher bench",
+  "Dumbbell incline curl",
+  "Cable preacher curl",
+  "Dumbbell hammer curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "isolation",
+  "arm",
+  "dumbbell",
+  "stability ball",
+  "strength",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,179 @@
+{
+ "id": "3239",
+ "schema": "afitapp.movement/1",
+ "slug": "kneeling_plank_tap_shoulder_male_3239",
+ "name": "Kneeling plank tap shoulder (male)",
+ "aliases": [
+  "Plank shoulder tap",
+  "Shoulder tap plank",
+  "Kneeling shoulder tap"
+ ],
+ "summary": "A plank variation where you alternate lifting one hand to tap the opposite shoulder, training the anti-rotation strength of the trunk and shoulder stability.",
+ "description": "You hold a plank on your hands and toes and lift one hand at a time to touch the opposite shoulder while keeping your hips still. The movement challenges the abs and obliques to resist rotation and the shoulders to stay steady on the support arm. It suits people building core control and shoulder stability, and it can be made easier by starting on the knees.",
+ "instructions": [
+  "Start on your hands and knees with your hands under your shoulders and your knees under your hips.",
+  "Extend your legs behind you, one at a time, and rest on your toes to form a high plank with your body in a straight line.",
+  "Brace your core and keep your hips level so they do not rock side to side.",
+  "Lift one hand off the floor and tap the opposite shoulder.",
+  "Place that hand back on the floor and wait until your body is steady.",
+  "Repeat on the other side and keep alternating for the set."
+ ],
+ "cues": [
+  "Keep your hips still, as if balancing a glass of water on your lower back",
+  "Spread your feet a little wider for more stability",
+  "Tap gently and keep your shoulders square to the floor",
+  "Breathe steadily and do not hold your breath"
+ ],
+ "common_mistakes": [
+  "Rocking the hips or twisting the torso to reach the shoulder",
+  "Letting the lower back sag or the hips pike up",
+  "Tapping too fast and losing control of each position",
+  "Placing the hands too far apart or too close together, which makes balance harder"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "anti_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "obliques",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "shoulders",
+   "triceps"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "serratus",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "abs",
+   "side abdominal muscles",
+   "the front stomach muscle running down the middle"
+  ],
+  "secondary": [
+   "shoulders",
+   "the back of the upper arm"
+  ],
+  "stabilizers": [
+   "the deep core muscle that wraps around the waist",
+   "the muscle along the side of the ribs that holds the shoulder blade",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), moderate effort, child or adult",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Counted per tap. Effort rises with slower taps, wider feet and less hip control. Kneeling variant is lower cost than the full plank.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Wrist pain or wrist injury",
+   "Shoulder injury or instability",
+   "Lower back pain",
+   "Late pregnancy or recent abdominal surgery: ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep hips level and still; do not rock or twist the hips when tapping.",
+   "Stop if the lower back sags or the hips drop.",
+   "Tap slowly and keep the shoulders square over the hands.",
+   "Use a kneeling or elevated-hands version if the wrists or shoulders feel strained."
+  ]
+ },
+ "progressions": [
+  "Full plank position instead of kneeling",
+  "Wider foot stance for more stability challenge",
+  "Slower tapping tempo with a pause on each side",
+  "Add a stability ball under the forearms or use a bosu_ball for an unstable surface"
+ ],
+ "regressions": [
+  "Kneeling position with knees on the mat and hands flat",
+  "Hands on a bench or raised surface to lower the load",
+  "Wall plank with taps against a wall"
+ ],
+ "alternatives": [
+  "Plank hold",
+  "Bird dog",
+  "Dead bug",
+  "Pallof press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "abs",
+  "shoulder stability",
+  "bodyweight",
+  "calisthenics",
+  "floor work",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

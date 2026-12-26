@@ -1,0 +1,191 @@
+{
+ "id": "0248",
+ "schema": "afitapp.movement/1",
+ "slug": "cambered_bar_lying_row_0248",
+ "name": "Cambered bar lying row",
+ "aliases": [
+  "Lying cambered bar row",
+  "Prone barbell row",
+  "Chest-supported bar row"
+ ],
+ "summary": "A horizontal pulling exercise done face down on a bench that trains the upper back and rear shoulders.",
+ "description": "You lie face down on a bench and row a cambered bar up toward your chest. The bench takes load off the lower back, so the upper back muscles do most of the pulling. It suits lifters who want a strict back workout with less strain on the lower back.",
+ "instructions": [
+  "Set the cambered bar on the floor below a flat bench, with the bench positioned so the bar sits just under your chest when you lie down.",
+  "Lie face down on the bench with your chest just over the edge and your legs straight.",
+  "Reach down and grip the bar with an overhand grip, a little wider than shoulder width.",
+  "Let your arms hang straight down so the bar is lifted off the floor by your arms.",
+  "Pull the bar up toward your lower chest, bringing your elbows back and squeezing your shoulder blades together.",
+  "Lower the bar under control until your arms are straight, then repeat for the target number of reps."
+ ],
+ "cues": [
+  "Pull the elbows back, not up",
+  "Pause for a moment with the shoulder blades squeezed",
+  "Keep the chest on the bench throughout"
+ ],
+ "common_mistakes": [
+  "Lifting the chest off the bench to swing the weight up",
+  "Shrugging the shoulders toward the ears instead of retracting the shoulder blades",
+  "Letting the bar drop fast at the bottom instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Wide back muscles",
+   "Muscles between the shoulder blades",
+   "Middle upper back muscles",
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Front of the upper arms",
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Deep shoulder muscles",
+   "Lower back muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), vigorous effort",
+  "rep_seconds": 4.6,
+  "basis": "per_rep",
+  "notes": "Heavier loads and longer rest periods raise the cost per rep. Lighter loads with quick reps lower it toward the moderate value.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.184,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.418,
+   "per_minute": 5.46
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Recent biceps or elbow tendon injury",
+   "Anyone with a history of lower back problems should still find this safer than a standing bent-over row, but should ask a professional first if unsure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bench so the chest sits just past the edge, and keep the neck in a neutral position throughout.",
+   "Lift the bar off the floor with straight legs and a braced trunk, not by jerking the bar up.",
+   "Pull the bar toward the lower chest or upper abdomen and squeeze the shoulder blades together, without shrugging the shoulders up.",
+   "Do not let the bar drop to the floor under load, and lower it under control.",
+   "Choose a load you can control for the full tempo. Stop the set if the elbows or wrists start to hurt."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping strict form",
+  "Add a 1-second pause with the bar pulled in at the top",
+  "Move to single-arm dumbbell rows on a bench with more range"
+ ],
+ "regressions": [
+  "Use a lighter cambered bar or an empty bar to learn the pattern",
+  "Perform the chest-supported dumbbell row on an incline bench",
+  "Use a seated cable row with a neutral grip handle"
+ ],
+ "alternatives": [
+  "Chest-supported dumbbell row",
+  "Barbell bent-over row",
+  "Seated cable row",
+  "T-bar row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "bench",
+  "barbell",
+  "pulling",
+  "strength",
+  "lats",
+  "rhomboids"
+ ],
+ "source": "exercise-library"
+}

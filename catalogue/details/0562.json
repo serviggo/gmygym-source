@@ -1,0 +1,174 @@
+{
+ "id": "0562",
+ "schema": "afitapp.movement/1",
+ "slug": "landmine_180_0562",
+ "name": "Landmine 180",
+ "aliases": [
+  "Landmine rotation",
+  "Landmine 180 twist",
+  "Landmine barbell rotation"
+ ],
+ "summary": "A standing rotational swing in which you hold one end of a barbell anchored in a landmine and sweep it in an arc across the body to train the obliques and trunk.",
+ "description": "You hold the free end of a barbell anchored in a landmine and sweep it in a wide arc from one side of the body to the other, rotating the torso with each swing. The movement builds rotational strength and control through the obliques and trunk, with the legs and hips adding drive. It suits lifters who want a dynamic, athletic core exercise, but it should be learned with light weight first.",
+ "instructions": [
+  "Stand facing the landmine with feet about shoulder-width apart and hold the end of the barbell with both hands in front of your chest.",
+  "Bend your knees slightly and hinge your hips so your trunk is braced and stable.",
+  "Rotate your torso to one side, sweeping the barbell down and across towards that hip.",
+  "Reverse the motion at the end of the range and rotate through your centre, sweeping the barbell up and across your body towards the opposite shoulder.",
+  "Continue the arc in a controlled rhythm, alternating sides for the set.",
+  "Return the barbell to the starting position in front of your chest and let it settle before stopping."
+ ],
+ "cues": [
+  "Rotate through your trunk, not just your arms",
+  "Keep your hips driving the movement",
+  "Brace your core throughout the swing",
+  "Keep the arc smooth and controlled"
+ ],
+ "common_mistakes": [
+  "Using the arms to whip the bar instead of rotating the torso",
+  "Letting the lower back arch or round during the rotation",
+  "Using a weight too heavy to control, which causes jerky swings",
+  "Locking the knees rigidly rather than keeping a slight bend"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "quadriceps"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles that twist and bend the trunk"
+  ],
+  "secondary": [
+   "the front abdominal muscles",
+   "the front thigh muscles"
+  ],
+  "stabilizers": [
+   "the deep abdominal wall that braces the trunk",
+   "the muscles along the spine that keep the back steady"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "landmine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance (weight) training, multiple exercises, 8-15 reps, moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Counted per arc. Heavier load or faster rotation raises the cost. Rest between sets is not included.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.327
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent or current lower back injury",
+   "Disc problems or sciatica",
+   "Shoulder instability",
+   "Anyone with uncontrolled high blood pressure should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Rotate through the hips and trunk with a slight knee bend, not by twisting the lower back alone.",
+   "Use a load you can stop and control at the end of each arc. Do not let the barbell swing and yank the spine.",
+   "Keep the landmine end anchored in its sleeve or base and check the plate is secure before each set.",
+   "Stop if you feel sharp pain in the lower back or sides."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping clean control",
+  "Slow the lowering phase to a 3 second tempo",
+  "Perform the arc with a pause at the end of each side"
+ ],
+ "regressions": [
+  "Use an empty barbell or a light plate",
+  "Reduce the arc width and keep the movement smaller",
+  "Perform the movement seated on a bench for stability"
+ ],
+ "alternatives": [
+  "Cable woodchop",
+  "Cable crossover rotation",
+  "Medicine ball rotational throw",
+  "Russian twist with a weight plate"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "obliques",
+  "core",
+  "rotation",
+  "landmine",
+  "barbell",
+  "hip drive",
+  "anti-rotation"
+ ],
+ "source": "exercise-library"
+}

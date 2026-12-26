@@ -1,0 +1,176 @@
+{
+ "id": "3698",
+ "schema": "afitapp.movement/1",
+ "slug": "inchworm_v_2_3698",
+ "name": "Inchworm v. 2",
+ "aliases": [
+  "Inchworm walkout",
+  "Walkout inchworm"
+ ],
+ "summary": "A bodyweight movement where you walk the hands out into a plank and walk the feet back in, training core stability and shoulder strength while stretching the hamstrings.",
+ "description": "The inchworm starts standing, folds forward, walks the hands out into a high plank, then walks the feet back toward the hands. It builds anterior core control and shoulder stability, and the straight-leg position gives a hamstring stretch. It suits people working on core strength, shoulder stability, or general mobility, and it can be scaled by shortening the walk-out.",
+ "instructions": [
+  "Stand with your feet hip-width apart and your knees soft.",
+  "Bend forward at the hips and place your hands on the floor in front of you.",
+  "Walk your hands forward until you reach a high plank, with your body in a straight line from head to heels.",
+  "Keep your legs as straight as you comfortably can and walk your feet toward your hands, lifting your hips toward the ceiling.",
+  "Stand back up once your feet are close to your hands, then repeat for the set."
+ ],
+ "cues": [
+  "Keep your body in one straight line in the plank.",
+  "Keep your shoulders stacked over your wrists.",
+  "Walk your feet in small steps rather than hopping.",
+  "Brace your abs throughout the movement."
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or the lower back arch in the plank.",
+  "Placing the hands too far forward so the shoulders drop past the wrists.",
+  "Rushing the movement and losing control of the hips.",
+  "Locking out the knees hard or forcing the stretch into pain."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis",
+   "anterior_deltoid"
+  ],
+  "secondary": [
+   "hamstrings",
+   "pecs"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "rotator_cuff",
+   "triceps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Front abdominal muscles (the six-pack muscle)",
+   "Front of the shoulders"
+  ],
+  "secondary": [
+   "Back of the thighs",
+   "Chest muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscles that wrap around the waist",
+   "Muscles around the shoulder joint",
+   "Back of the upper arms"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Effort rises with a longer walk-out, a push-up at the plank, or a faster pace. Counting by reps is approximate.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.341
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Wrist or carpal tunnel problems, as weight goes through the hands",
+   "Shoulder injuries or pain when bearing weight overhead or in a plank",
+   "Lower back pain, since the hips move through a large range",
+   "Recent hamstring strain, as the straight-leg position stretches them"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips level and the core braced so the lower back does not sag in the plank.",
+   "Walk the feet in with small steps and keep the knees soft if the hamstrings are tight.",
+   "Do not bounce at the bottom or force the stretch.",
+   "Stop if wrists or shoulders feel sharp pain rather than a mild stretch."
+  ]
+ },
+ "progressions": [
+  "Add a push-up at the plank position before walking the feet back in",
+  "Walk out further to a longer plank, keeping the body straight",
+  "Slow the walk-out and walk-in to a controlled tempo",
+  "Add a hand-to-foot walk with a short pause at the top"
+ ],
+ "regressions": [
+  "Walk the hands out only as far as is comfortable, keeping the knees bent",
+  "Place the hands on a bench or raised surface instead of the floor",
+  "Perform a shorter walk-out with a high plank held briefly",
+  "Use a slow standing hamstring stretch instead until the movement feels comfortable"
+ ],
+ "alternatives": [
+  "Ab wheel rollout",
+  "Plank with shoulder taps",
+  "Dead bug",
+  "Mountain climber"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "bodyweight",
+  "core",
+  "calisthenics",
+  "hamstring stretch",
+  "shoulder stability",
+  "warm-up",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

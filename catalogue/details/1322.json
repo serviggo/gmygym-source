@@ -1,0 +1,193 @@
+{
+ "id": "1322",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_rope_extension_incline_bench_row_1322",
+ "name": "Cable rope extension incline bench row",
+ "aliases": [
+  "Chest supported cable rope row",
+  "Incline bench rope row",
+  "Chest supported rope row"
+ ],
+ "summary": "A chest supported cable row using a rope handle that trains the upper back and rear shoulders.",
+ "description": "You sit on an incline bench facing a low cable and pull a rope handle toward your upper chest with your torso supported. The bench takes load off your lower back, so the upper back does most of the pulling. It suits anyone who wants to build upper back strength and posture without lower back fatigue.",
+ "instructions": [
+  "Set an incline bench to about 45 degrees and place it in front of a cable machine set to a low pulley.",
+  "Attach a rope handle to the cable and sit on the bench facing the machine, with your chest against the pad.",
+  "Grab the rope with an overhand grip, arms fully extended, and keep your chest on the pad.",
+  "Pull the rope toward your upper chest while keeping your elbows close to your body.",
+  "Squeeze your shoulder blades together at the end of the pull.",
+  "Slowly let the weight return until your arms are fully extended again.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your chest on the pad throughout",
+  "Lead with your elbows, not your hands",
+  "Pause and squeeze the shoulder blades together",
+  "Lower with control, do not let the stack drop"
+ ],
+ "common_mistakes": [
+  "Lifting the chest off the pad to finish the pull",
+  "Using the arms and biceps instead of the upper back",
+  "Shrugging the shoulders up toward the ears",
+  "Letting the shoulders round forward at the start of each rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "muscles between the shoulder blades",
+   "the middle upper back muscles",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the broad muscles of the back",
+   "the front of the upper arms",
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "rope handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Chest support limits full body effort, so cost depends mainly on load, rest between sets and tempo. Heavier loads and shorter rest push the MET toward the high end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.139,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.259,
+   "per_minute": 4.57
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder or rotator cuff injury, or shoulder pain when pulling, should check with a professional first",
+   "Anyone with lower back problems who finds the chest pad uncomfortable should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your chest against the pad and do not lift your torso off it to swing the weight",
+   "Pull with the upper back and elbows, not by shrugging the shoulders toward the ears",
+   "Keep the neck relaxed and in line with the spine, not craned up",
+   "Return the weight under control so the stack does not slam and the shoulders do not round forward at the start"
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping strict form",
+  "Add a one second pause with the shoulder blades squeezed at the end of each rep",
+  "Use a single arm version with the other hand supporting the pad",
+  "Slow the lowering phase to three or four seconds"
+ ],
+ "regressions": [
+  "Use a lighter load and focus on the squeeze",
+  "Shorten the range slightly if the shoulders feel strained at full stretch",
+  "Use a seated cable row with the back supported as a simpler alternative"
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "Chest supported dumbbell row",
+  "Chest supported T-bar row",
+  "Lat pulldown with a close grip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "cable",
+  "incline bench",
+  "chest supported",
+  "rope",
+  "pulling",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

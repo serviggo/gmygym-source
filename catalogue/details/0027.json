@@ -1,0 +1,194 @@
+{
+ "id": "0027",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_bent_over_row_0027",
+ "name": "Barbell bent over row",
+ "aliases": [
+  "Bent over row",
+  "Barbell row",
+  "Bent over barbell row"
+ ],
+ "summary": "A hip-hinged pulling exercise where you row a barbell to your lower chest, training the upper back and lats.",
+ "description": "You hinge forward at the hips and pull a loaded barbell up toward your lower chest, then lower it under control. It builds thickness across the upper back and lats and supports posture and pulling strength. It suits lifters who already have a solid hip hinge and a flat back, and it is best learned with a light load first.",
+ "instructions": [
+  "Stand with feet about hip-width apart, the bar over mid-foot, and knees slightly bent.",
+  "Hinge forward at the hips until your torso is roughly 45 to 90 degrees to the floor, keeping your back flat and chest up.",
+  "Grip the bar with an overhand grip, hands just outside shoulder width, arms straight.",
+  "Pull the bar toward your lower chest or upper abdomen by driving your elbows back and squeezing your shoulder blades together.",
+  "Pause briefly when the bar reaches your body.",
+  "Lower the bar under control until your arms are fully extended again.",
+  "Repeat for the set, keeping your back position unchanged on every rep."
+ ],
+ "cues": [
+  "Hinge from the hips, not the lower back",
+  "Keep your chest up and back flat",
+  "Lead with your elbows",
+  "Squeeze your shoulder blades at the top"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back under load",
+  "Standing too upright so the movement becomes a shrug or upright row",
+  "Using momentum and jerking the torso to lift the bar",
+  "Pulling the bar too high toward the chest rather than the lower chest"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "glutes",
+   "hamstrings"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Wide back muscles (lats)",
+   "Muscles between the shoulder blades (rhomboids and middle traps)",
+   "Back of the shoulders (rear delts)"
+  ],
+  "secondary": [
+   "Front of the upper arms (biceps)",
+   "Muscles of the forearm that grip (forearm flexors)"
+  ],
+  "stabilizers": [
+   "Muscles along the spine (spinal erectors)",
+   "Buttocks (glutes)",
+   "Back of the thighs (hamstrings)"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), bent-over rowing",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and rest is short; heavier loads and shorter rests push the MET toward the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.274,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.377,
+   "per_minute": 6.65
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Acute or recurring low back pain",
+   "Disc problems or recent spinal surgery, unless cleared by a professional",
+   "Shoulder injury that makes pulling painful overhead or at the chest"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up throughout, never rounding the lower back.",
+   "Use a weight you can control; swinging the torso or jerking the bar turns the lift into a back strain risk.",
+   "Keep the bar close to the shins and legs during the pull.",
+   "Choose a grip width that lets the shoulder blades move freely.",
+   "Stop if you feel sharp pain in the lower back."
+  ]
+ },
+ "progressions": [
+  "Pendlay row, starting each rep from the floor",
+  "Heavier barbell bent over row with controlled tempo",
+  "Paused barbell bent over row"
+ ],
+ "regressions": [
+  "Chest supported dumbbell row",
+  "Supported single arm dumbbell row with one hand on a bench",
+  "Seated cable row"
+ ],
+ "alternatives": [
+  "Dumbbell bent over row",
+  "Seated cable row",
+  "T-bar row",
+  "Chest supported row",
+  "Inverted row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "lats",
+  "row",
+  "barbell",
+  "hip hinge",
+  "pulling",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

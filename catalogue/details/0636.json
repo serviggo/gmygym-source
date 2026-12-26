@@ -1,0 +1,186 @@
+{
+ "id": "0636",
+ "schema": "afitapp.movement/1",
+ "slug": "olympic_barbell_hammer_curl_0636",
+ "name": "Olympic barbell hammer curl",
+ "aliases": [
+  "barbell curl",
+  "standing barbell curl"
+ ],
+ "summary": "A standing barbell curl that bends the elbows to lift the weight, mainly training the biceps and brachialis.",
+ "description": "You stand and curl a loaded Olympic barbell up toward your shoulders by bending at the elbows while the upper arms stay still. It builds arm size and elbow flexion strength and suits anyone who has learned a basic curl and can hold a stable stance. Use a weight you can control through the whole range, and avoid swinging the torso to lift it.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and hold the Olympic barbell with hands about shoulder-width apart, palms facing forward.",
+  "Let the bar hang at arm's length in front of your thighs with your elbows close to your sides.",
+  "Keep your upper arms still and exhale as you curl the bar up by bending your elbows.",
+  "Raise the bar until your forearms are near vertical and your biceps are fully contracted.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and lower the bar slowly back to the starting position with control.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep elbows pinned to your sides",
+  "Lift with the biceps, not the back",
+  "Lower slowly for about three seconds",
+  "Keep wrists straight"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the elbows drift forward so the shoulders take over",
+  "Using an overhand grip, which shifts the work toward the forearms and reduces biceps involvement",
+  "Dropping the bar fast on the way down instead of controlling it",
+  "Using a load too heavy to control through the full range"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm",
+   "the brachialis, a muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "the forearm muscles that help hold the grip and assist the bend"
+  ],
+  "stabilizers": [
+   "the abdominal muscles and the muscles along the spine that keep the torso upright"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell, universal), light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with the load on the bar and with a faster pace. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.498,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.451,
+   "per_minute": 7.96
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy",
+   "Elbow or wrist pain under load",
+   "Recent elbow or wrist surgery, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Choose a weight you can control through the full range, especially on the lowering phase.",
+   "Keep the upper arms still and do not swing the torso to lift the bar.",
+   "Keep the wrists straight and do not let the bar pull them back.",
+   "Stop if you feel sharp pain in the elbow or wrist rather than muscle burn.",
+   "The straight bar holds the wrists in a less natural position than dumbbells, so start lighter."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping strict form",
+  "Slow the lowering phase to 4 seconds",
+  "Add a pause at the top with the bar held at shoulder level",
+  "Use drop sets at the end of a session"
+ ],
+ "regressions": [
+  "Dumbbell hammer curl",
+  "Lighter barbell with a shorter range of motion",
+  "Seated dumbbell hammer curl with back support"
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Rope hammer curl on a cable machine",
+  "Cable rope curl",
+  "Preacher hammer curl with dumbbells",
+  "Barbell curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "strength",
+  "barbell",
+  "arms",
+  "hammer curl",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

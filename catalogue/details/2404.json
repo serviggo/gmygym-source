@@ -1,0 +1,178 @@
+{
+ "id": "2404",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_bar_biceps_curl_with_arm_blaster_2404",
+ "name": "EZ-bar biceps curl (with arm blaster)",
+ "aliases": [
+  "EZ-bar curl",
+  "arm blaster curl",
+  "EZ curl on arm blaster"
+ ],
+ "summary": "A standing EZ-bar curl with the upper arms fixed against an arm blaster, which isolates the biceps as the elbows bend.",
+ "description": "This is a single-joint curl done with an EZ bar, with the upper arms braced against an arm blaster so the shoulders cannot swing the weight up. The angled grip is easier on the wrists than a straight bar. It suits anyone who wants to build the biceps with strict form and steady loading.",
+ "instructions": [
+  "Stand tall with feet about shoulder-width apart and hold the EZ bar with an underhand grip on the angled part.",
+  "Rest your upper arms against the arm blaster with your elbows close to your sides.",
+  "Exhale and curl the bar up toward your shoulders by bending only at the elbows.",
+  "Pause briefly at the top and squeeze the biceps.",
+  "Inhale and lower the bar slowly until your arms are fully extended.",
+  "Repeat for the planned number of reps."
+ ],
+ "cues": [
+  "Keep the upper arms locked on the pad.",
+  "Move only the forearms.",
+  "Lower slower than you lift."
+ ],
+ "common_mistakes": [
+  "Swinging the torso to get the bar moving.",
+  "Letting the elbows drift forward off the arm blaster.",
+  "Dropping the bar to the bottom without control.",
+  "Cutting the range short at the top."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front muscle of the upper arm that bends the elbow"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow",
+   "the forearm muscles that grip the bar"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar",
+   "arm_blaster"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight (barbell, dumbbell, universal gym)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the EZ bar. Slower lowering and pauses at the top add a little cost but do not change it much.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.466,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.35,
+   "per_minute": 6.18
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy at the elbow",
+   "Elbow or wrist pain during curling",
+   "Recent bicep tear or surgery to the elbow or shoulder"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control on the way down. Do not swing or jerk the bar up.",
+   "Keep the upper arms pressed on the arm blaster and do not let the shoulders roll forward.",
+   "Lower under control and do not slam the arms straight at the bottom.",
+   "Hold the EZ bar at its angled grips, which are easier on the wrists than a straight bar.",
+   "Stop if you feel sharp pain in the elbow or the front of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Add small weight increments to the EZ bar over time",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top of each rep",
+  "Move to a standing EZ bar curl without the arm blaster, keeping the elbows still"
+ ],
+ "regressions": [
+  "Use a lighter EZ bar or an empty bar",
+  "Do the curl seated with dumbbells and the upper arms supported",
+  "Use a resistance band curl with the elbows fixed at the sides"
+ ],
+ "alternatives": [
+  "Dumbbell preacher curl",
+  "Cable curl",
+  "Dumbbell hammer curl",
+  "Barbell curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arm isolation",
+  "EZ bar",
+  "arm blaster",
+  "curl",
+  "upper arms",
+  "strength",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,203 @@
+{
+ "id": "0097",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_side_split_squat_v_2_0097",
+ "name": "Barbell side split squat v. 2",
+ "aliases": [
+  "Barbell side squat",
+  "Barbell lateral squat"
+ ],
+ "summary": "A loaded lateral squat with a barbell on the back that trains the quads and inner thighs one side at a time.",
+ "description": "You step wide to one side and sit back and down into that leg while the other leg stays straight. The movement builds strength in the quads and adductors, with the glutes and hamstrings helping. It suits lifters who want single-leg strength and hip mobility, but it needs control of the bar and good knee and hip range.",
+ "instructions": [
+  "Set the bar on a rack at about upper-chest height, step under it, and place it across the upper back on the shoulders.",
+  "Unrack the bar, take two steps back, and stand with feet wider than shoulder-width with toes turned slightly out.",
+  "Step wide to the right with the right foot while the left foot stays planted.",
+  "Bend the right knee and sit the hips down and back, keeping the left leg straight and the chest up.",
+  "Push through the right heel to stand back up to the start.",
+  "Repeat the same pattern to the left side.",
+  "Alternate sides for the set, then rack the bar."
+ ],
+ "cues": [
+  "Keep your chest up and your back flat.",
+  "Sit the hips back and down into the bending leg.",
+  "Keep the straight leg long and the foot flat.",
+  "Drive through the heel of the working leg."
+ ],
+ "common_mistakes": [
+  "Letting the back round or the chest drop forward.",
+  "Bending the straight leg so the stance becomes uneven.",
+  "Lifting the heel of the working foot off the floor.",
+  "Stepping too narrow, which turns the move into a shallow lunge."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "frontal",
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "adductors",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "calves"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the thighs",
+   "inner thighs",
+   "buttocks"
+  ],
+  "secondary": [
+   "back of the thighs",
+   "calves"
+  ],
+  "stabilizers": [
+   "deep abdominals",
+   "lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell), moderate to vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per side, so one rep is one step out and back. Load and depth raise the cost. Rest periods between sets are not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.41,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.443,
+   "per_minute": 7.82
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back",
+   "ankles"
+  ],
+  "contraindications": [
+   "Knee, hip or groin injuries, or recent adductor strain, unless cleared by a professional",
+   "Lower back problems or a recent back injury",
+   "Poor balance or limited hip mobility, which makes the wide stance unsafe under load",
+   "Anyone new to loaded squatting should first learn the movement unloaded"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the bar at the right height in a squat rack and unrack it with the safety bars set just below the shoulders",
+   "Keep the chest up and the spine neutral throughout, and do not round the lower back",
+   "Let the knee track in line with the toes and do not let it collapse inward",
+   "Push through the heel of the working leg and keep the trailing leg straight and planted",
+   "Lower slowly and avoid bouncing out of the bottom of the squat",
+   "Keep the load light enough to control the depth and balance on each side"
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same depth and tempo",
+  "Hold a pause of 2 to 3 seconds at the bottom of each rep",
+  "Lower the tempo to 4 seconds on the way down",
+  "Perform the movement with the working heel raised on a small plate or wedge to increase range",
+  "Move to a heavier barbell variation once the movement is smooth and controlled"
+ ],
+ "regressions": [
+  "Perform the movement with bodyweight only and hold a light support such as a rack or chair",
+  "Hold a single dumbbell at the chest in a goblet position",
+  "Reduce the depth of the squat and the width of the step",
+  "Use a bodyweight side lunge with the trailing leg straight and a short range of motion",
+  "Perform the movement seated on a bench with the bar racked and the spine supported"
+ ],
+ "alternatives": [
+  "Dumbbell side lunge",
+  "Cossack squat",
+  "Sumo squat",
+  "Goblet squat",
+  "Barbell back squat",
+  "Lateral lunge with a loaded goblet hold",
+  "Hack squat"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "squat",
+  "side split squat",
+  "adductors",
+  "quads",
+  "glutes",
+  "barbell",
+  "strength",
+  "lower body",
+  "unilateral",
+  "hip mobility"
+ ],
+ "source": "exercise-library"
+}

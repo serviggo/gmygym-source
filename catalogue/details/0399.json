@@ -1,0 +1,179 @@
+{
+ "id": "0399",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_one_arm_rotate_0399",
+ "name": "Dumbbell seated one arm rotate",
+ "aliases": [
+  "Seated one arm dumbbell forearm rotation",
+  "Seated one arm dumbbell pronation supination"
+ ],
+ "summary": "A seated single-arm forearm rotation that turns a dumbbell palm up and down to train forearm control and wrist strength.",
+ "description": "You sit with one forearm supported and rotate a dumbbell so the palm turns up and down, with the elbow kept still. It targets the muscles that turn the forearm and helps build control and strength around the wrist and elbow. It suits lifters who want to strengthen the forearms or support wrist and elbow health, and it is best done with a light to moderate weight.",
+ "instructions": [
+  "Sit on a bench or chair with your back straight and rest your working forearm on your thigh.",
+  "Hold a dumbbell in that hand with your palm facing down and your elbow bent.",
+  "Turn your palm up slowly by rotating the forearm while the upper arm stays still.",
+  "Pause briefly when your palm faces up.",
+  "Turn your palm back down slowly to the starting position.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep the elbow pinned to your side",
+  "Turn only the forearm, not the shoulder",
+  "Move slowly and control the weight on the way back"
+ ],
+ "common_mistakes": [
+  "Swinging the upper arm or leaning the torso to move the weight",
+  "Using a weight too heavy to control",
+  "Rushing the rotation and losing the pause at the end of the range"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "other",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "supinator",
+   "pronator_teres"
+  ],
+  "secondary": [
+   "biceps",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "shoulders"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles that turn the forearm palm up and palm down"
+  ],
+  "secondary": [
+   "the front upper arm muscle that bends the elbow",
+   "the thick muscle on the top of the forearm"
+  ],
+  "stabilizers": [
+   "the shoulder muscles that keep the upper arm still"
+  ]
+ },
+ "body_parts": [
+  "forearms",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Light dumbbell, one arm at a time, so energy cost is small. Count each arm's reps; slower tempo and longer rest change the total little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.097,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.226,
+   "per_minute": 3.88
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "elbows"
+  ],
+  "contraindications": [
+   "Wrist or elbow pain, tendinopathy or recent injury; ask a physiotherapist or doctor first",
+   "Recent wrist fracture or surgery until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell and move slowly; swinging the weight strains the wrist and elbow.",
+   "Keep the upper arm still and rotate only at the forearm.",
+   "Stop if you feel sharp pain in the wrist, elbow or shoulder.",
+   "Start with no weight or a very light dumbbell to learn the motion."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same slow tempo",
+  "Longer pause at the top of each rotation",
+  "Add a palm-down wrist curl or hammer curl to the routine"
+ ],
+ "regressions": [
+  "Lighter dumbbell or no weight",
+  "Fewer reps per set with rest between arms",
+  "Rotate the forearm with the elbow resting on the thigh instead of raising the dumbbell"
+ ],
+ "alternatives": [
+  "Dumbbell wrist curl",
+  "Dumbbell hammer curl",
+  "Dumbbell reverse wrist curl",
+  "Resistance band forearm rotation"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "forearms",
+  "wrist strength",
+  "rotation",
+  "seated",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "rehab-friendly"
+ ],
+ "source": "exercise-library"
+}

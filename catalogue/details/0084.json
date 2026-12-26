@@ -1,0 +1,182 @@
+{
+ "id": "0084",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_rollerout_0084",
+ "name": "Barbell rollout",
+ "aliases": [
+  "Barbell ab rollout",
+  "Barbell roll-out"
+ ],
+ "summary": "A kneeling anti-extension exercise where you roll a loaded barbell forward and back to train the abdominals and resist the lower back arching.",
+ "description": "You kneel with the barbell in front of you and roll it away from your body, letting the torso lower toward the floor, then pull it back toward your knees under control. The movement mainly trains your ability to keep your trunk braced while your arms and shoulders extend. It suits people who already have solid core control and can hold a neutral spine in simpler core work, and it is a demanding progression rather than a starting exercise.",
+ "instructions": [
+  "Kneel on a mat with the barbell on the floor in front of you, and place your hands on it shoulder-width apart.",
+  "Brace your abs and squeeze your glutes so your ribs stay down and your back stays flat.",
+  "Roll the barbell forward, extending your arms and lowering your torso only as far as you can keep your back neutral.",
+  "Pause briefly at the furthest point you can control.",
+  "Pull the barbell back toward your knees by drawing your abs in, keeping the brace throughout.",
+  "Repeat for the set, and stop the set if your lower back starts to sag or arch."
+ ],
+ "cues": [
+  "Brace before you move and keep the brace until you finish.",
+  "Roll out only as far as you can keep your hips and back in one line.",
+  "Pull back by curling the abs toward the knees, not by swinging the hips."
+ ],
+ "common_mistakes": [
+  "Letting the lower back sag or arch as the barbell goes forward.",
+  "Rolling out too far beyond your strength, which turns the move into a back strain.",
+  "Using momentum or jerking the barbell back instead of controlling the return.",
+  "Holding the breath instead of bracing and breathing steadily."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "anti_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "kneeling"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "front_delts",
+   "lats",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "erectors",
+   "glutes",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the abdominal muscles, the six-pack muscles that brace and pull your torso back"
+  ],
+  "secondary": [
+   "the front of the shoulders",
+   "the wide muscles of the back",
+   "the lower back"
+  ],
+  "stabilizers": [
+   "the long muscles along the spine",
+   "the buttocks",
+   "the muscles that pull the shoulder blades forward around the ribs"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 6,
+  "met_low": 3.5,
+  "met_high": 8,
+  "compendium_activity": "Resistance training, multiple exercises, 8-15 reps, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost is driven mostly by body weight and the range of the roll. Adding plates to the barbell raises the load on the abs and shoulders but adds little to calorie burn.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 7.35,
+   "per_rep": 0.441
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "wrists",
+   "knees"
+  ],
+  "contraindications": [
+   "Current or recent lower back pain or disc problems, ask a professional first",
+   "Shoulder injuries or pain when reaching overhead",
+   "Wrist or elbow injuries",
+   "Knee pain when kneeling, use a pad or skip the exercise",
+   "Beginners without solid core control",
+   "Pregnancy, ask a doctor first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ribs down and the lower back flat. Stop the roll-out before the lower back arches or sags.",
+   "Roll only as far as you can control the return, which may be short at first.",
+   "Use a barbell with plates locked on, or an ab wheel, so the load cannot roll away or slide.",
+   "Keep the grip steady and the arms straight, and avoid jerking the bar back in."
+  ]
+ },
+ "progressions": [
+  "Standing barbell rollout with a wider range",
+  "Barbell rollout from a standing start with a pause at full extension",
+  "Add weight plates to the barbell once form is solid",
+  "Rollout with a slower tempo and a longer pause at full extension"
+ ],
+ "regressions": [
+  "Ab wheel rollout from the knees with a short range",
+  "Stability ball rollout from the knees with a short range",
+  "Kneeling plank with the arms on a bench",
+  "Partial barbell rollout to a set distance"
+ ],
+ "alternatives": [
+  "Ab wheel rollout",
+  "Stability ball rollout",
+  "Plank",
+  "Cable crunch"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "abs",
+  "core",
+  "barbell",
+  "rollout",
+  "kneeling",
+  "advanced",
+  "anti-extension"
+ ],
+ "source": "exercise-library"
+}

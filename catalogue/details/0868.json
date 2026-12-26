@@ -1,0 +1,178 @@
+{
+ "id": "0868",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_curl_0868",
+ "name": "Cable curl",
+ "aliases": [
+  "Standing cable curl",
+  "Cable bicep curl"
+ ],
+ "summary": "A standing elbow-bend exercise done against a cable, with an underhand grip, that trains the biceps under constant tension.",
+ "description": "The cable curl bends the elbow while the cable pulls the weight down, so the biceps work through the whole range of motion. Because the cable keeps the resistance steady, it suits people building arm size and strength who want controlled reps. It also suits anyone who wants a simple isolation movement that is easy to scale with the weight stack.",
+ "instructions": [
+  "Stand facing the cable machine with feet about shoulder-width apart and a slight bend in the knees.",
+  "Grasp the straight attachment with an underhand grip, palms facing up.",
+  "Pin your elbows close to your sides and keep your upper arms still.",
+  "Exhale and curl the attachment up toward your shoulders by bending at the elbows.",
+  "Pause briefly at the top while squeezing your biceps.",
+  "Inhale and lower the attachment slowly until your arms are straight.",
+  "Repeat for the set, keeping the tension on the biceps throughout."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Curl up without swinging your torso",
+  "Lower slowly for about three seconds",
+  "Squeeze the biceps at the top"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the elbows drift forward or out from the body",
+  "Cutting the range short instead of straightening the arms at the bottom",
+  "Lowering the weight too fast and losing tension"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the front of the upper arm"
+  ],
+  "secondary": [
+   "the brachialis under the biceps, and the forearms"
+  ],
+  "stabilizers": [
+   "the abs, which keep the body still"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "straight cable attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cable tension is constant through the curl. Calorie cost rises with stack weight and slower tempo, and falls with rest between sets.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.447,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.372,
+   "per_minute": 6.56
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Biceps tendon or elbow tendon pain, ask a physiotherapist or doctor first",
+   "Recent elbow or shoulder injury, use a light load or wait for clearance"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep elbows still at your sides and do not swing your body to lift the weight.",
+   "Choose a stack weight you can control on the way down.",
+   "Keep wrists straight, not bent back, throughout the set.",
+   "Stand with a stable stance so the stack does not pull you off balance."
+  ]
+ },
+ "progressions": [
+  "Increase the stack weight in small steps while keeping strict form",
+  "Single-arm cable curl",
+  "Slow the lowering phase to 4 seconds"
+ ],
+ "regressions": [
+  "Lower the stack weight",
+  "Shorten the range of motion slightly while keeping tension",
+  "Curl with both arms at a slower pace"
+ ],
+ "alternatives": [
+  "dumbbell curl",
+  "ez_bar curl",
+  "hammer curl with dumbbells",
+  "preacher curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "arm",
+  "curl",
+  "cable",
+  "isolation",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

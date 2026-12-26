@@ -1,0 +1,182 @@
+{
+ "id": "0092",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_seated_overhead_triceps_extension_0092",
+ "name": "Barbell seated overhead triceps extension",
+ "aliases": [
+  "seated barbell overhead extension",
+  "seated overhead barbell triceps extension",
+  "seated barbell tricep extension"
+ ],
+ "summary": "A seated overhead press-style elbow extension with a barbell that trains the triceps, the muscles on the back of the upper arm.",
+ "description": "You sit on a bench holding a barbell overhead, then bend the elbows to lower it behind your head and straighten the arms to lift it back up. The upper arms stay close to the head so the elbows do the work. It suits lifters who want to build triceps size and strength, since the overhead position stretches the triceps under load. Lower the weight gradually and only as far as your shoulders allow comfortably.",
+ "instructions": [
+  "Set a bench to upright or near upright and sit on it with your back straight and feet flat on the floor.",
+  "Take a barbell with an overhand grip, hands about shoulder-width apart, and lift it to arm's length overhead.",
+  "Keep your upper arms close to your head and bend your elbows to lower the bar slowly behind your head.",
+  "Stop when you feel a good stretch in the triceps, or before your elbows drift wide or your lower back arches.",
+  "Pause briefly, then straighten your elbows to press the bar back up to the starting position.",
+  "Repeat for the target number of repetitions, then return the bar to the rack or floor under control."
+ ],
+ "cues": [
+  "Keep your elbows pointed up and close to your head",
+  "Move only at the elbows, the upper arms stay still",
+  "Lower under control, pause, then press smoothly"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide, which shifts work to the shoulders",
+  "Arching the lower back or leaning forward to help the press",
+  "Lowering the bar further than shoulder mobility allows, which strains the shoulders and elbows",
+  "Using momentum or jerking the bar up instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the triceps, the muscles on the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the core muscles that keep the torso upright"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, or hand-held weights)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with a heavier bar and a faster pace. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.309,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.396,
+   "per_minute": 5.94
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with shoulder impingement or rotator cuff pain",
+   "Anyone with elbow tendon pain or a recent triceps tendon injury",
+   "Anyone who cannot raise the arms fully overhead without pain or arching the back",
+   "Anyone with neck problems, who should ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light weight until the path behind the head feels controlled.",
+   "Keep the upper arms close to the head and the elbows pointing up, not flaring out.",
+   "Lower the bar only as far as the head, never letting it touch the head or neck.",
+   "Keep the lower back supported against the bench and avoid arching it to lift the bar.",
+   "Use collars and set safety bars when the load is heavy."
+  ]
+ },
+ "progressions": [
+  "Increase the barbell load in small steps while keeping strict form.",
+  "Slow the lowering phase to 4 seconds for more time under tension.",
+  "Use an EZ bar to ease wrist strain while building load.",
+  "Move to a single-arm dumbbell seated overhead extension."
+ ],
+ "regressions": [
+  "Seated dumbbell overhead triceps extension with one dumbbell held in both hands.",
+  "Seated cable overhead triceps extension using a rope attachment.",
+  "Use a much lighter barbell and a shorter range of motion."
+ ],
+ "alternatives": [
+  "Seated dumbbell overhead triceps extension",
+  "Cable overhead triceps extension",
+  "Lying triceps extension",
+  "Close-grip bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "overhead extension",
+  "barbell",
+  "seated",
+  "isolation",
+  "arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

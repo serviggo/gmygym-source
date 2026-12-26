@@ -1,0 +1,190 @@
+{
+ "id": "0170",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_incline_fly_on_stability_ball_0170",
+ "name": "Cable incline fly (on stability ball)",
+ "aliases": [
+  "Seated cable fly on stability ball",
+  "Stability ball cable fly"
+ ],
+ "summary": "A cable fly done while seated on a stability ball, with the arms sweeping out and in to train the chest.",
+ "description": "You sit on a stability ball with your back to a cable machine set on high pulleys, then bring the arms across in a wide arc to work the upper chest. The seated ball adds a small core and balance demand on top of the chest work. It suits people who already know basic cable flys and can keep a controlled, steady position.",
+ "instructions": [
+  "Sit on the stability ball facing away from the cable machine with the feet firmly on the floor.",
+  "Attach a handle to each high pulley and grasp them with an overhand grip, palms facing forward.",
+  "Lean forward slightly with the back straight and the core engaged.",
+  "Bring the arms out to the sides with a slight bend in the elbows until the arms are roughly parallel to the floor.",
+  "Pause briefly, then slowly return to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep a slight, fixed bend in the elbows throughout.",
+  "Move the arms in a wide arc, as if hugging a large tree.",
+  "Keep the core tight so the ball does not shift under you."
+ ],
+ "common_mistakes": [
+  "Bending the elbows more as the set goes on, which turns the fly into a press.",
+  "Letting the ball roll or the torso sway instead of holding steady.",
+  "Using too much weight and letting the shoulders round forward."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "other",
+  "planes": [
+   "transverse",
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts",
+   "triceps"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper part of the chest"
+  ],
+  "secondary": [
+   "front of the shoulders",
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "abs",
+   "side abdominal muscles",
+   "deep shoulder muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance (weight) training, light or moderate effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Light to moderate cable load keeps the cost near the lower end. The stability ball adds balance effort but little extra energy cost. Cost rises with heavier load or longer rest.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.648,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.47,
+   "per_minute": 7.42
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder, chest or elbow injury",
+   "Shoulder instability or history of dislocation",
+   "Low back pain, since the seated lean adds strain",
+   "Poor balance or any condition where sitting on an unstable ball is unsafe",
+   "Anyone who should not stretch the chest under load without medical advice"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep both feet firmly on the floor and sit centred on the ball before you start.",
+   "Use a light cable weight until you control the ball comfortably.",
+   "Keep a soft bend in the elbows throughout and do not let the arms drop below shoulder level.",
+   "Stop the arms when they reach about parallel to the floor. Do not force a deeper stretch.",
+   "Move slowly so the ball does not roll. Lock the cable height before you begin.",
+   "Stop if you feel sharp pain in the shoulder or chest."
+  ]
+ },
+ "progressions": [
+  "Increase cable weight in small steps while keeping form",
+  "Slow the lowering phase to 4 or 5 seconds",
+  "Perform single-arm cable flies on the ball",
+  "Add a longer pause at the fully open position"
+ ],
+ "regressions": [
+  "Perform the same fly seated on a flat or incline bench instead of the stability ball",
+  "Use a lighter cable weight or a resistance band",
+  "Shorten the range of motion to a comfortable stretch"
+ ],
+ "alternatives": [
+  "Incline dumbbell fly on a bench",
+  "Pec deck fly",
+  "Cable crossover",
+  "Incline dumbbell press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "pectorals",
+  "cable",
+  "stability ball",
+  "incline fly",
+  "upper chest",
+  "core stability"
+ ],
+ "source": "exercise-library"
+}

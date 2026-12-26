@@ -1,0 +1,191 @@
+{
+ "id": "3168",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_squatting_row_3168",
+ "name": "Bodyweight squatting row",
+ "aliases": [
+  "Squat row",
+  "Suspension squat row",
+  "Anchored squat row"
+ ],
+ "summary": "A squat followed by a pulling row that works the legs and upper back in one continuous movement.",
+ "description": "You squat down, then pull your body up toward a fixed anchor or suspension trainer while squeezing your shoulder blades together. It builds leg strength and upper back pulling strength together, and suits people who want a full body bodyweight exercise. Beginners should use a higher anchor so the pull is easier to control.",
+ "instructions": [
+  "Set a suspension trainer or sturdy anchor at about chest height and stand facing it with your feet shoulder-width apart.",
+  "Extend your arms and hold the anchor with a firm grip while keeping your chest up.",
+  "Lower your hips into a squat, keeping your back straight and your knees tracking over your toes.",
+  "From the bottom of the squat, stand up while pulling your chest toward the anchor and squeezing your shoulder blades together.",
+  "Pause briefly with your hands near your chest.",
+  "Slowly extend your arms and lower your body back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your chest up and back flat through the squat",
+  "Drive up through your legs, then pull with your back",
+  "Squeeze your shoulder blades together at the top",
+  "Lower under control rather than dropping"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back during the squat",
+  "Pulling with the arms only instead of driving with the legs and back",
+  "Letting the knees cave inward as you stand",
+  "Using momentum to bounce out of the bottom of the squat"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "glutes",
+   "rhomboids",
+   "mid_traps"
+  ],
+  "secondary": [
+   "biceps",
+   "hamstrings",
+   "delts"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles",
+   "buttock muscles",
+   "muscles between the shoulder blades",
+   "middle upper back muscles"
+  ],
+  "secondary": [
+   "upper arm front muscles",
+   "back thigh muscles",
+   "shoulder muscles"
+  ],
+  "stabilizers": [
+   "deep abdominal muscles",
+   "muscles along the spine"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes",
+  "back",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "suspension_trainer"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "sturdy anchor point such as a fixed bar or rack"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort, light or moderate intensity",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Each rep combines a squat and a body row, so the cost is higher than a row alone. Effort rises with faster reps, a steeper body angle, or more reps per set. Energy use scales with body weight, so it is a little higher for heavier people.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.408
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder or elbow injuries that make pulling painful overhead",
+   "Knee pain when squatting deeply",
+   "Recent back injury or unresolved disc problems",
+   "Pregnancy in later stages, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Check that the anchor or suspension trainer is secure and rated for your full body weight before every set.",
+   "Keep heels flat and knees tracking over the toes during the squat.",
+   "Keep the back straight and avoid rounding the lower back when you pull.",
+   "Pull with the shoulder blades, not by jerking the hips or shrugging the neck.",
+   "Stop if the anchor shifts, slips, or makes unusual noises."
+  ]
+ },
+ "progressions": [
+  "Move the feet further back so the body hangs at a lower angle, making the row heavier.",
+  "Add a 2-second pause at the bottom of the squat.",
+  "Slow the lowering phase to 4 to 5 seconds.",
+  "Hold a pause at the top of the row for 2 seconds.",
+  "Use a deeper squat to increase the range of motion."
+ ],
+ "regressions": [
+  "Stand closer to the anchor so the row is more upright and lighter.",
+  "Use a higher anchor point, such as a sturdy rail or a fixed bar at chest height.",
+  "Perform the squat and row as two separate movements with a brief pause between them.",
+  "Use a shallower squat range while keeping good form."
+ ],
+ "alternatives": [
+  "Suspension trainer inverted row",
+  "Dumbbell goblet squat with dumbbell row",
+  "Barbell bent-over row with squat",
+  "Cable seated row with leg press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "squat",
+  "row",
+  "upper back",
+  "legs",
+  "bodyweight",
+  "suspension trainer",
+  "compound",
+  "home workout"
+ ],
+ "source": "exercise-library"
+}

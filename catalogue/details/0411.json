@@ -1,0 +1,195 @@
+{
+ "id": "0411",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_single_leg_squat_0411",
+ "name": "Dumbbell single leg squat",
+ "aliases": [
+  "Dumbbell pistol squat variation",
+  "Single leg dumbbell squat",
+  "Dumbbell one leg squat"
+ ],
+ "summary": "A squat performed on one leg while holding dumbbells, trained mainly for leg strength, balance and control.",
+ "description": "You stand on one leg, extend the other leg forward off the floor, and lower your body by bending the standing knee and hip. You then push through the standing heel to return to standing. It builds single-leg strength and balance and suits people who already have solid control in basic squats and lunges. Start with a shallow range and light dumbbells.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand at your sides.",
+  "Shift your weight onto one leg and extend the other leg forward, keeping it off the floor.",
+  "Bend the standing knee and hip and lower your body as if sitting back into a chair.",
+  "Keep your chest up and your back straight while you lower.",
+  "Pause briefly at the bottom while staying balanced.",
+  "Push through the heel of the standing foot to return to the start.",
+  "Complete the set on one leg, then switch legs."
+ ],
+ "cues": [
+  "Keep your weight over the middle of your foot",
+  "Sit straight back rather than folding forward",
+  "Keep the knee in line with the toes",
+  "Drive up through the heel"
+ ],
+ "common_mistakes": [
+  "Letting the standing knee collapse inward",
+  "Leaning the torso too far forward to balance",
+  "Lifting the heel off the floor on the way up",
+  "Going deeper than your strength and control allow"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "quads",
+   "quadriceps"
+  ],
+  "secondary": [
+   "glutes",
+   "gluteus_maximus",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "calves",
+   "core",
+   "gluteus_medius",
+   "abductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front thigh muscles"
+  ],
+  "secondary": [
+   "buttock muscles",
+   "back of thigh muscles"
+  ],
+  "stabilizers": [
+   "calf muscles",
+   "deep core muscles",
+   "outer hip muscles",
+   "inner thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight, moderate to vigorous effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Counted per repetition on each leg. Heavier dumbbells and a slower lowering raise the energy cost.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.449,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.381,
+   "per_minute": 6.02
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee, hip or ankle pain or recent injury to the working leg",
+   "Balance problems or dizziness",
+   "Significant lower back pain",
+   "Anyone new to single leg training should ask a qualified professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with light dumbbells or none and master balance before adding load.",
+   "Keep the standing knee tracking over the middle of the foot and do not let it cave inward.",
+   "Keep the chest up and the back straight, and do not let the torso fold forward.",
+   "Use a wall or sturdy rack for support if balance fails. Stop if sharp pain occurs.",
+   "Push through the whole standing foot, not just the toes."
+  ]
+ },
+ "progressions": [
+  "Hold heavier dumbbells in a goblet position",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Perform from an elevated heel or on a raised step",
+  "Add a pause at the bottom of each rep"
+ ],
+ "regressions": [
+  "Hold a wall or sturdy rack for balance",
+  "Squat to a bench or box and stand back up",
+  "Perform a dumbbell split squat with both feet on the floor",
+  "Use body weight only with the front leg extended"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Dumbbell split squat",
+  "Dumbbell step-up",
+  "Goblet squat",
+  "Leg press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "single leg",
+  "unilateral",
+  "quads",
+  "balance",
+  "dumbbell",
+  "legs",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

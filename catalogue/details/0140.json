@@ -1,0 +1,177 @@
+{
+ "id": "0140",
+ "schema": "afitapp.movement/1",
+ "slug": "biceps_pull_up_0140",
+ "name": "Biceps pull-up",
+ "aliases": [
+  "Chin-up",
+  "Underhand pull-up",
+  "Supinated pull-up"
+ ],
+ "summary": "A bodyweight pull-up done with an underhand (supinated) grip that emphasises the biceps while also training the back.",
+ "description": "The biceps pull-up is a vertical pulling exercise where you hang from a bar with palms facing you and lift your body until your chin clears the bar. The underhand grip brings the biceps into a larger role than a wide overhand pull-up, and it also builds the lats and upper back. It suits people who can already do a controlled pull-up or chin-up and want more arm and back strength.",
+ "instructions": [
+  "Stand under a pull-up bar and grip it with palms facing you, hands shoulder-width apart.",
+  "Hang with arms fully extended and shoulders pulled down away from your ears.",
+  "Brace your core and squeeze your glutes to keep your body steady.",
+  "Pull your elbows down and back until your chin is above the bar.",
+  "Pause briefly at the top while keeping your shoulders down.",
+  "Lower yourself slowly until your arms are fully straight again."
+ ],
+ "cues": [
+  "Pull the elbows down toward the hips",
+  "Keep the chest tall and ribs down",
+  "Lower under control, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging or kicking the legs to get the body up",
+  "Shrugging the shoulders up toward the ears at the start",
+  "Stopping short of full extension at the bottom of each rep",
+  "Dropping quickly on the way down instead of controlling the lowering"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm (biceps) and the muscle under it (brachialis)"
+  ],
+  "secondary": [
+   "the broad muscles of the back (lats)",
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the muscles of the forearm that bend the wrist and fingers"
+  ],
+  "stabilizers": [
+   "the small muscles around the shoulder joint",
+   "the deep core muscles",
+   "the abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics, pull-ups or chin-ups, vigorous",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only, so energy cost depends on the lifter's weight. Slow lowering raises the cost per rep. Extra load from a dip belt or weight vest raises it further.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.588
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current or recent elbow or biceps tendon injury",
+   "Shoulder impingement or rotator cuff problems",
+   "Recent shoulder or elbow surgery",
+   "Anyone who cannot yet hang and lift their body weight with control"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start from a dead hang and avoid swinging or kipping.",
+   "Lower slowly and do not drop into the bottom position.",
+   "Stop if you feel sharp pain in the elbow, biceps tendon or shoulder.",
+   "Keep the shoulders down and away from the ears, and do not shrug at the top.",
+   "Check that the bar is secure and at a safe height before use."
+  ]
+ },
+ "progressions": [
+  "Add a dip belt or weight vest",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a longer pause at the top"
+ ],
+ "regressions": [
+  "Band-assisted pull-up using a resistance band under the feet or knees",
+  "Negative pull-up, jumping or stepping up to the top and lowering slowly",
+  "Chin-up on a lower bar or with feet on a chair"
+ ],
+ "alternatives": [
+  "Chin-up",
+  "Hammer curl with dumbbells",
+  "Seated cable curl",
+  "Inverted row"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "back",
+  "calisthenics",
+  "bodyweight",
+  "upper body",
+  "pull-up bar"
+ ],
+ "source": "exercise-library"
+}

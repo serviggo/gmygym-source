@@ -1,0 +1,183 @@
+{
+ "id": "2321",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_inner_biceps_curl_v_2_2321",
+ "name": "Dumbbell standing inner biceps curl v. 2",
+ "aliases": [
+  "Standing inner biceps curl",
+  "Supinating dumbbell curl",
+  "Rotating dumbbell curl"
+ ],
+ "summary": "A standing dumbbell curl that starts with palms facing the body and turns them forward as you lift, training the elbow flexors.",
+ "description": "You stand holding a dumbbell in each hand with palms facing your torso, then curl both weights while turning the palms to face forward. The palm rotation adds emphasis to the inner head of the biceps and to the brachialis. It suits anyone building arm strength who wants a controlled curl with a little extra variation from the standard curl.",
+ "instructions": [
+  "Stand tall with a dumbbell in each hand, arms straight at your sides and palms facing your thighs.",
+  "Keep your upper arms still and close to your torso.",
+  "Curl the dumbbells up while slowly turning your palms to face forward.",
+  "Continue lifting until your biceps are fully contracted and the dumbbells reach about shoulder height.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Lower the dumbbells slowly back to the start, turning your palms back toward your thighs.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep elbows pinned to your sides",
+  "Turn the palms as you lift, not all at once",
+  "Squeeze at the top for a moment",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the torso or leaning back to lift the weight",
+  "Letting the elbows drift forward or away from the body",
+  "Rushing the rotation and dropping the weight on the way down",
+  "Using weights too heavy to control the palm turn"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front of the upper arm (biceps)",
+   "the muscle under the biceps that bends the elbow (brachialis)"
+  ],
+  "secondary": [
+   "the forearm muscles"
+  ],
+  "stabilizers": [
+   "the front of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, hand weights, or kettlebell)",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Cost rises with heavier dumbbells and with slower lowering. Using a controlled tempo and a full squeeze at the top adds a little more work per rep.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.491,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.303,
+   "per_minute": 6.07
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Anyone with a recent distal biceps or pectoral tendon injury, or a current elbow or wrist injury, should ask a physiotherapist or doctor first.",
+   "People with shoulder impingement should keep the weight light and stop at any pinching pain."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the upper arms still against the torso and do not swing the body to lift the weights.",
+   "Choose a weight you can control on the way down, since the lowering phase is where tendons are most stressed.",
+   "Rotate the palms gradually so the wrists stay comfortable and neutral.",
+   "Stop and reduce load if you feel sharp pain in the elbow, as opposed to normal muscle burn."
+  ]
+ },
+ "progressions": [
+  "Use heavier dumbbells while keeping strict form.",
+  "Slow the lowering phase to 3 to 4 seconds.",
+  "Perform the curl one arm at a time for more balance demand and focus.",
+  "Use an incline bench so the arms hang behind the torso for a deeper stretch at the bottom."
+ ],
+ "regressions": [
+  "Use lighter dumbbells and focus on a smooth, full range of motion.",
+  "Perform the curl seated with the back supported to remove body swing.",
+  "Use a resistance band anchored under the feet to keep tension even through the curl."
+ ],
+ "alternatives": [
+  "Standing hammer curl",
+  "Incline dumbbell curl",
+  "Cable curl with a straight bar",
+  "Preacher curl",
+  "Concentration curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "dumbbell",
+  "curl",
+  "arms",
+  "supination",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

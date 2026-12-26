@@ -1,0 +1,180 @@
+{
+ "id": "0813",
+ "schema": "afitapp.movement/1",
+ "slug": "triceps_dip_between_benches_0813",
+ "name": "Triceps dip (between benches)",
+ "aliases": [
+  "Bench dip",
+  "Bench dips",
+  "Tricep bench dip",
+  "Triceps bench dip"
+ ],
+ "summary": "A bodyweight triceps exercise where you lower and raise your body with your hands on one bench and your feet on another, training the back of the upper arm.",
+ "description": "You support your bodyweight on your hands with your legs extended and your heels on a second bench, then bend and straighten your elbows to lower and raise yourself. It is a simple way to build triceps strength and is often used as a first step before weighted dips. Because it puts the shoulders in a loaded, stretched position, people with shoulder problems should be careful or choose a gentler option.",
+ "instructions": [
+  "Place two benches facing each other about a hip-width apart, or just far enough that your heels can rest on the second bench with your knees bent.",
+  "Sit on the first bench with your hands gripping its edge beside your hips, fingers pointing forward.",
+  "Slide your hips off the front of the bench so your weight is held by your arms, with your legs out in front and your heels on the second bench.",
+  "Bend your elbows to lower your body straight down, keeping your back close to the bench.",
+  "Lower until your upper arms are about parallel to the floor or your shoulders feel comfortable, then pause briefly.",
+  "Press through your palms to straighten your elbows and return to the starting position.",
+  "Repeat for the desired number of repetitions, keeping the movement controlled throughout."
+ ],
+ "cues": [
+  "Keep your elbows pointing straight back, not flaring out to the sides.",
+  "Keep your shoulders down and away from your ears.",
+  "Keep your back close to the bench and your hips near it.",
+  "Press the floor away with your hands at the top without locking out hard."
+ ],
+ "common_mistakes": [
+  "Going too low and stretching the shoulders beyond a comfortable range.",
+  "Letting the elbows flare wide, which stresses the shoulder joint.",
+  "Shrugging the shoulders up toward the ears during the press.",
+  "Bouncing at the bottom instead of pausing and controlling the movement.",
+  "Placing the hands too far from the bench, which strains the wrists and shoulders."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "chest",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The back of the upper arm, which straightens the elbow"
+  ],
+  "secondary": [
+   "The chest muscles",
+   "The front and side of the shoulders"
+  ],
+  "stabilizers": [
+   "The abdominal muscles that keep the body straight"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "A second bench or sturdy surface for the heels"
+  ]
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, moderate, general (e.g., push ups, sit ups, pull ups, jumping jacks, situps)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Body weight only. Slower lowering and longer pauses raise the cost per rep. Adding weight on the lap or a feet-elevated setup raises it further.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff problems",
+   "Recent elbow, shoulder or wrist injury",
+   "Wrist or elbow pain when bearing weight on the hands",
+   "Significant shoulder instability"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use two stable benches or sturdy surfaces that cannot slide or tip.",
+   "Keep the bench edge under the hands and the hips close to the bench throughout.",
+   "Lower only as far as the shoulders and elbows feel comfortable; stop above a range that causes pinching in the front of the shoulder.",
+   "Keep elbows pointing back rather than flaring out wide.",
+   "Keep the shoulders down and away from the ears; do not let them roll forward.",
+   "Bend the knees to make the movement easier, not by shrugging or swinging."
+  ]
+ },
+ "progressions": [
+  "Extend the legs so the feet sit on a higher surface",
+  "Place a weight plate or a load on the lap while keeping the same form",
+  "Slow the lowering phase to three or four seconds",
+  "Add a pause of two seconds at the bottom",
+  "Move to parallel bar dips once the bench version is easy"
+ ],
+ "regressions": [
+  "Keep the knees bent with the feet flat on the floor",
+  "Shorten the range of motion, lowering only partway",
+  "Use a higher bench or a seated pad to reduce body weight load",
+  "Perform negatives by lowering slowly and stepping back up"
+ ],
+ "alternatives": [
+  "Triceps pushdown on a cable machine",
+  "Close grip push-up",
+  "Overhead triceps extension with a dumbbell",
+  "Dip bars triceps dip",
+  "Skull crusher with an ez bar"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bodyweight",
+  "bench dip",
+  "calisthenics",
+  "upper body",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

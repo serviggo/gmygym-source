@@ -1,0 +1,167 @@
+{
+ "id": "1392",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_one_leg_calf_press_on_leg_press_1392",
+ "name": "Sled one leg calf press on leg press",
+ "aliases": [
+  "one leg leg press calf raise",
+  "single leg leg press calf raise",
+  "one leg calf press on leg press"
+ ],
+ "summary": "A single-leg calf press done on a leg press sled that trains each calf on its own through ankle extension.",
+ "description": "You press the sled forward using only the balls of one foot while the back and seat support your body. Working one leg at a time shows up strength imbalances and lets you load each calf harder than a two-leg press allows. It suits anyone building calf size or strength, and it is a good choice for those who want supported loading with little stress on the lower back.",
+ "instructions": [
+  "Set the seat so your knees are slightly bent when your feet rest on the sled.",
+  "Sit with your back against the backrest and place one foot on the sled, toes and balls of the foot on the platform, heel off the edge.",
+  "Release the safety catches and hold the sled steady with your other foot resting flat or out of the way.",
+  "Press the sled forward by extending your ankle, keeping your knee slightly bent and your hips still.",
+  "Pause briefly at the top with the calf fully contracted.",
+  "Lower the sled slowly by bending your ankle until the calf is fully stretched, then repeat for the set and switch legs."
+ ],
+ "cues": [
+  "Press up through the big toe and ball of the foot",
+  "Pause at the top for a second",
+  "Lower slowly until the calf stretches",
+  "Keep the knee soft and still"
+ ],
+ "common_mistakes": [
+  "Bouncing off the bottom instead of controlling the stretch",
+  "Bending and straightening the knee, which turns it into a leg press",
+  "Letting the heel drop below the platform to a point of discomfort",
+  "Using a load so heavy that the range of motion shrinks",
+  "Lifting the hips off the seat to push the weight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "calves",
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "hamstrings",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "calf muscles",
+   "the big calf muscle at the back of the lower leg",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "back of the thigh",
+   "buttocks"
+  ]
+ },
+ "body_parts": [
+  "calves",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "leg_press"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight, bench, Nautilus or universal-type",
+  "rep_seconds": 5.3,
+  "basis": "per_rep",
+  "notes": "Single leg at a time, so each calf does half the work per set. Load changes the cost; a heavier sled raises the MET toward the high end. Rest between sets adds little.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 5.51,
+   "per_rep": 0.487
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf strain, Achilles tendon injury or ankle injury until cleared by a professional",
+   "Knee problems that make a locked or bent-knee pressing position painful"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the machine's safety stops before loading the sled so it cannot drop onto you.",
+   "Keep the knee slightly bent and never lock it at the top.",
+   "Lower the sled under control and avoid bouncing off the bottom stretch.",
+   "Keep the heel free and the press through the toes and ball of the foot.",
+   "Build the load gradually; calves recover slowly and respond well to steady progression.",
+   "Do not let the hips lift off the backrest to push the load."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the full range and pause",
+  "Lengthen the pause at the top to 2 seconds",
+  "Slow the lowering phase to 4 seconds"
+ ],
+ "regressions": [
+  "Two-leg sled calf press with lighter load",
+  "Seated calf raise with a light load"
+ ],
+ "alternatives": [
+  "Seated calf raise",
+  "Standing calf raise on a calf machine",
+  "Donkey calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "large",
+  "noise": "moderate"
+ },
+ "tags": [
+  "calves",
+  "single leg",
+  "leg press",
+  "sled",
+  "lower leg",
+  "strength",
+  "machine"
+ ],
+ "source": "exercise-library"
+}

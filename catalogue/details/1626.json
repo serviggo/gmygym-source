@@ -1,0 +1,187 @@
+{
+ "id": "1626",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_machine_reverse_decline_close_grip_bench_press_1626",
+ "name": "Smith machine reverse decline close grip bench press",
+ "aliases": [
+  "Reverse grip decline close grip smith press",
+  "Smith machine reverse grip decline bench press"
+ ],
+ "summary": "A decline pressing movement done with a reverse grip in a Smith machine that trains the lower chest and triceps.",
+ "description": "This is a close grip, reverse grip press on a decline bench, with the bar guided by the Smith machine's fixed track. The decline angle shifts emphasis toward the lower chest, while the narrow grip loads the triceps more than a standard bench press. It suits lifters who want a guided pressing movement for chest and arm strength, but the fixed path and palms-facing grip can stress the wrists and shoulders, so it is best kept to moderate loads.",
+ "instructions": [
+  "Set the bench to a decline position in the Smith machine and secure your feet under the foot pads.",
+  "Lie back on the bench so your eyes are under the bar.",
+  "Grip the bar with palms facing you, hands slightly narrower than shoulder width.",
+  "Unlock the bar and lower it under control to the lower part of your chest, keeping your elbows tucked.",
+  "Pause briefly at the bottom without bouncing the bar off your chest.",
+  "Press the bar back up to full elbow extension, then rack it."
+ ],
+ "cues": [
+  "Keep elbows tucked to about 45 degrees from your body",
+  "Drive the bar up in a slight arc toward your face",
+  "Keep wrists stacked straight over elbows",
+  "Squeeze the chest and triceps at the top"
+ ],
+ "common_mistakes": [
+  "Flaring the elbows out to the sides",
+  "Letting the wrists bend back under the load",
+  "Bouncing the bar off the chest",
+  "Using a grip so narrow that the wrists or elbows feel strain"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles, mainly the lower chest",
+   "Back of the upper arm (triceps)"
+  ],
+  "secondary": [
+   "Front of the shoulders"
+  ],
+  "stabilizers": [
+   "Deep muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training, vigorous effort",
+  "rep_seconds": 3.5,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and shorter rest. Reverse grip and close grip keep the load moderate, so heavy sets push the effort toward the high end. Smith machine guidance is fixed, which lowers the stabilising cost compared with a free barbell.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.23,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.334,
+   "per_minute": 5.73
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent chest, shoulder or triceps injury",
+   "Elbow or wrist pain, including tendinitis",
+   "Uncontrolled high blood pressure",
+   "Anyone unable to get on and off a decline bench safely"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Set the safety stops just below chest height before every set and check they are level.",
+   "Lock your feet firmly under the foot pads before unracking.",
+   "Keep the elbows tucked to protect the shoulders and avoid flaring them wide.",
+   "Do not bounce the bar off the chest.",
+   "Use a load you can control through the full range, especially on a decline where setup is less stable.",
+   "Rack the bar and lock the hooks before sitting up from the bench."
+  ]
+ },
+ "progressions": [
+  "Increase the load in small steps while keeping the tempo and range",
+  "Add a 1 to 2 second pause at the chest",
+  "Move to a steeper decline with the same grip",
+  "Use a slower lowering phase of 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Reverse grip close grip flat Smith machine press",
+  "Reduce the decline angle to near flat",
+  "Dumbbell floor press with a neutral or reverse grip",
+  "Lighter load with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Barbell close grip bench press",
+  "Dumbbell decline press",
+  "Dumbbell floor press",
+  "Close grip push-up on a raised surface"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "chest",
+  "triceps",
+  "smith machine",
+  "decline",
+  "close grip",
+  "reverse grip",
+  "pressing"
+ ],
+ "source": "exercise-library"
+}

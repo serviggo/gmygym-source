@@ -1,0 +1,197 @@
+{
+ "id": "0118",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_reverse_grip_bent_over_row_0118",
+ "name": "Barbell reverse grip bent over row",
+ "aliases": [
+  "Underhand bent over row",
+  "Supinated barbell row",
+  "Reverse grip barbell row"
+ ],
+ "summary": "A hip-hinged barbell row using an underhand grip that pulls the bar to the lower chest to train the upper back and arms.",
+ "description": "You hinge forward at the hips with a barbell held palms up and pull it toward your lower chest. The underhand grip brings the biceps into the pull more than an overhand grip does, and the movement builds thickness across the upper back. It suits lifters who already have a solid hip hinge and a neutral spine, and beginners should use a light load to learn the position first.",
+ "instructions": [
+  "Stand with your feet about hip-width apart, with the barbell over the middle of your feet.",
+  "Hinge at the hips and bend your knees slightly to grip the bar with palms facing up, hands just wider than shoulder-width.",
+  "Brace your core and keep your back flat with your chest up until your torso is near parallel to the floor.",
+  "Pull the bar toward your lower chest or upper abdomen, driving your elbows back and squeezing your shoulder blades together.",
+  "Pause briefly when the bar touches your body.",
+  "Lower the bar under control back to full arm extension without rounding your back.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Keep your back flat and neck long",
+  "Pull your elbows back past your torso",
+  "Squeeze your shoulder blades together at the top",
+  "Lower the bar slowly, taking about two to three seconds"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back under load",
+  "Standing up too high so the torso is no longer bent over",
+  "Using momentum and jerking the bar up",
+  "Pulling toward the belly button withoutControlling the lowering phase",
+  "Gripping with the wrists bent instead of keeping the forearms straight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "glutes",
+   "hamstrings",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Wide back muscles",
+   "Muscles between the shoulder blades",
+   "Middle upper back muscles",
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Front of the upper arms",
+   "Muscles on the inside of the forearms"
+  ],
+  "stabilizers": [
+   "Lower back muscles",
+   "Buttock muscles",
+   "Back of the thighs",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell or dumbbell), vigorous effort, nearest match for bent-over rowing",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with barbell load and with fast, jerky reps. A slow controlled tempo with a moderate load sits near the low end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.293,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.386,
+   "per_minute": 6.81
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a current or recent lower back injury or disc problem should ask a professional first",
+   "Anyone with shoulder or elbow pain should check with a clinician before loading the row",
+   "Beginners should learn the hip hinge with a light bar or no weight first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and the chest up. Do not let the lower back round under load.",
+   "Use a load you can row with strict form. Swinging the torso or heaving the bar turns the row into a back injury risk.",
+   "Keep the wrists straight and grip the bar firmly so it does not roll in the hands.",
+   "Pull toward the lower chest or upper abdomen, not the neck, and control the bar on the way down."
+  ]
+ },
+ "progressions": [
+  "Pendlay row from the floor with a dead stop each rep",
+  "Heavier barbell load with the same strict form",
+  "Add a pause of two seconds at the bottom of each rep"
+ ],
+ "regressions": [
+  "Chest-supported dumbbell row on an incline bench",
+  "Seated cable row with an underhand grip",
+  "Bent-over dumbbell row with one hand supported on a bench"
+ ],
+ "alternatives": [
+  "Dumbbell row with underhand grip",
+  "Seated cable row with underhand grip",
+  "T-bar row",
+  "Underhand barbell row with a supinated grip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "rowing",
+  "barbell",
+  "underhand grip",
+  "biceps",
+  "compound",
+  "hypertrophy",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

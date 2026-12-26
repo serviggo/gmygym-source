@@ -1,0 +1,184 @@
+{
+ "id": "0777",
+ "schema": "afitapp.movement/1",
+ "slug": "spell_caster_0777",
+ "name": "Spell caster",
+ "aliases": [
+  "Dumbbell spell caster",
+  "Dumbbell rotational sweep"
+ ],
+ "summary": "A standing dumbbell rotation that sweeps the weight diagonally across the body, training the abs and obliques.",
+ "description": "The spell caster is a standing rotational exercise where you hold one dumbbell and sweep it across the body from low to high while turning through the torso. It trains the abs and obliques and builds control through the trunk. It suits people who already have basic core stability and can keep a neutral back, and it should be lightened or skipped if the lower back is painful.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in one hand.",
+  "Bend your knees slightly and hinge forward a little at the hips while keeping your back flat.",
+  "Extend the arm holding the dumbbell diagonally across the body toward the opposite foot, rotating your torso as you go.",
+  "Return the dumbbell to the starting side with control, keeping the movement smooth.",
+  "Complete the set on one side, then switch hands and repeat on the other side."
+ ],
+ "cues": [
+  "Rotate through the ribcage and waist, not just the arm",
+  "Keep the back flat and the spine long",
+  "Move slowly and control the weight on the way back",
+  "Keep the hips steady and let the torso do the turning"
+ ],
+ "common_mistakes": [
+  "Using momentum or swinging the dumbbell instead of controlling it",
+  "Rounding the lower back during the hinge and rotation",
+  "Turning from the arm and shoulder while the torso stays still",
+  "Using a weight that is too heavy to keep good form"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse",
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "obliques"
+  ],
+  "secondary": [
+   "lower_back"
+  ],
+  "stabilizers": [
+   "core",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "stomach muscles",
+   "side waist muscles"
+  ],
+  "secondary": [
+   "lower back muscles"
+  ],
+  "stabilizers": [
+   "deep core muscles",
+   "buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, multiple exercises, 8-15 reps, moderate effort",
+  "rep_seconds": 3,
+  "basis": "per_rep",
+  "notes": "Counted by repetitions. A heavier dumbbell, a slower tempo or more sets raises the energy cost. Rest between sets is not counted.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.685,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.267,
+   "per_minute": 5.35
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "shoulders",
+   "hips",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current or recent low back pain",
+   "Disc problems or previous back surgery",
+   "Recent shoulder or wrist injury",
+   "Anyone who cannot hinge at the hips with a flat back; ask a physiotherapist or coach first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine neutral and hinge from the hips, not the lower back.",
+   "Rotate through the torso and hips, not by twisting the lower back.",
+   "Start with a light dumbbell to learn the path before adding load.",
+   "Do not swing or jerk the weight; move slowly and under control.",
+   "Keep the knees soft and the feet planted throughout."
+  ]
+ },
+ "progressions": [
+  "Use a heavier dumbbell",
+  "Slow the lowering phase and add a short pause at the top",
+  "Hold a kettlebell or medicine ball instead of a dumbbell",
+  "Add a short pause at the end of each rotation"
+ ],
+ "regressions": [
+  "Use a light dumbbell or no weight",
+  "Perform the movement seated on a bench with the hinge removed",
+  "Perform the movement with a towel held in both hands"
+ ],
+ "alternatives": [
+  "Cable woodchop",
+  "Russian twist",
+  "Half kneeling cable chop",
+  "Landmine rotation"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "rotation",
+  "core",
+  "dumbbell",
+  "control",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

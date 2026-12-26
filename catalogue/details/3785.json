@@ -1,0 +1,175 @@
+{
+ "id": "3785",
+ "schema": "afitapp.movement/1",
+ "slug": "incline_push_up_on_box_3785",
+ "name": "Incline push-up (on box)",
+ "aliases": [
+  "Box push-up",
+  "Elevated push-up",
+  "Hands-elevated push-up"
+ ],
+ "summary": "A bodyweight push-up performed with the hands on a raised box, which lowers the load compared with a floor push-up and trains the chest, triceps and shoulders.",
+ "description": "The incline push-up is a horizontal pressing movement done with the hands on an elevated surface and the body in a straight line from head to heels. Because the hands are higher than the feet, you lift less of your body weight, which makes it a good starting point for building pressing strength or a useful option when a standard push-up is too hard. It suits beginners, people rebuilding strength, and anyone who needs a lower-load chest and triceps exercise.",
+ "instructions": [
+  "Place your hands on the edge of a sturdy box or elevated surface, slightly wider than shoulder-width apart.",
+  "Step your legs back so your feet are on the floor and your body forms a straight line from head to heels.",
+  "Brace your core and squeeze your glutes to keep your hips level.",
+  "Bend your elbows and lower your chest towards the box while keeping your body straight.",
+  "Pause briefly at the bottom without letting your hips sag.",
+  "Press through your palms to straighten your arms and return to the start position.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Keep a straight line from head to heels",
+  "Lower with control, about two to three seconds",
+  "Tuck the elbows to around 45 degrees from the body",
+  "Push the floor away to keep the shoulder blades moving freely"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or pike up",
+  "Flaring the elbows out to the sides",
+  "Dropping the chest too fast or bouncing off the box",
+  "Shrugging the shoulders up towards the ears",
+  "Using a box that is too low for the current strength level"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs"
+  ],
+  "secondary": [
+   "triceps",
+   "front_delts"
+  ],
+  "stabilizers": [
+   "abs",
+   "serratus"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "front of the shoulders"
+  ],
+  "stabilizers": [
+   "abdominal muscles",
+   "muscles along the side of the ribs that move the shoulder blade"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "plyo_box"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the load is a fraction of total body weight that rises as the box gets lower. Slower tempo and pauses raise the cost. Rest between sets is not counted.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.248
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury without clearance from a professional",
+   "Wrist pain when loading the hands",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a box or bench that is stable and will not slide or tip.",
+   "Keep the body in a straight line and do not let the hips sag or pike.",
+   "Lower under control and stop before the shoulders roll forward or the elbows flare sharply.",
+   "Use a higher surface if the form breaks down before the target reps are done."
+  ]
+ },
+ "progressions": [
+  "Lower the box height step by step until the work is close to a floor push-up",
+  "Floor push-up",
+  "Decline push-up with feet raised on a box"
+ ],
+ "regressions": [
+  "Wall push-up with hands on the wall",
+  "Raise the box to a higher surface such as a table or bench"
+ ],
+ "alternatives": [
+  "Wall push-up",
+  "Floor push-up",
+  "Dumbbell bench press",
+  "Chest press machine"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "chest",
+  "triceps",
+  "shoulders",
+  "push",
+  "bodyweight",
+  "beginner",
+  "calisthenics",
+  "incline"
+ ],
+ "source": "exercise-library"
+}

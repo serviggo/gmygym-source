@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Animation studio · afitapp</title>
+<style>
+:root { --bg:#0B0F26; --panel:#11163A; --surface:#171D42; --surface2:#232A58; --line:#2C3466; --text:#F4F6FB; --muted:#9AA3C4; --brand:#5468FF; --brand2:#8E9DFF; --ok:#3DD598; --warn:#FFC14D; --bad:#FF6B8E; --coral:#FF6A52; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14.5px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+button, input, textarea, select { font: inherit; color: var(--text); }
+h1, h2, h3, p { margin: 0; }
+.app { display: grid; grid-template-columns: 212px minmax(0, 1fr); min-height: 100%; }
+nav { background: var(--panel); border-right: 1px solid var(--line); padding: 16px 12px; display: flex; flex-direction: column; gap: 4px; position: sticky; top: 0; height: 100dvh; }
+.brand { display: flex; align-items: center; gap: 10px; padding: 2px 6px 14px; font-weight: 700; font-size: 1.02rem; }
+.brand svg { width: 30px; height: 30px; flex: none; }
+.tab { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: none; border: 0; border-radius: 10px; padding: 9px 10px; text-align: start; cursor: pointer; color: var(--muted); }
+.tab[aria-current="page"] { background: var(--surface2); color: var(--text); }
+.count { font-size: 0.74rem; background: var(--surface); border-radius: 999px; padding: 1px 8px; color: var(--muted); }
+.count.hot { background: var(--coral); color: #1a0d0a; font-weight: 700; }
+.navfoot { margin-top: auto; font-size: 0.8rem; color: var(--muted); display: grid; gap: 4px; padding: 0 6px; overflow-wrap: anywhere; }
+main { padding: 18px max(16px, env(safe-area-inset-right)) 80px 18px; min-width: 0; }
+.top { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+h1 { font-size: 1.3rem; } h2 { font-size: 1.12rem; text-transform: capitalize; } h3 { font-size: 0.78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.sub { color: var(--muted); font-size: 0.86rem; }
+.bar, .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bar { margin-bottom: 14px; }
+.chip { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); }
+.field { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; min-width: 0; }
+.grow { flex: 1 1 200px; }
+.btn { background: var(--surface2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; cursor: pointer; font-weight: 600; text-decoration: none; color: var(--text); display: inline-block; }
+.btn.primary { background: var(--brand); border-color: var(--brand); } .btn.good { background: #12875A; border-color: #12875A; } .btn.danger { border-color: var(--bad); color: var(--bad); }
+.btn.small { padding: 4px 10px; font-size: 0.82rem; }
+.btn:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 3px solid var(--brand2); outline-offset: 2px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 10px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; text-align: start; padding: 0; cursor: pointer; display: flex; flex-direction: column; }
+.pic { aspect-ratio: 1; background: #1a2046; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 0.85rem; text-align: center; }
+.pic img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.meta { padding: 9px 11px 11px; display: grid; gap: 5px; }
+.name { font-weight: 650; text-transform: capitalize; overflow-wrap: anywhere; }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag { font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.tag.ok { color: var(--ok); border-color: var(--ok); } .tag.warn { color: var(--warn); border-color: var(--warn); } .tag.bad { color: var(--bad); border-color: var(--bad); } .tag.run { color: var(--coral); border-color: var(--coral); } .tag.draft { color: var(--brand2); border-color: var(--brand2); }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: grid; gap: 12px; }
+.banner { border-radius: 12px; padding: 10px 14px; border: 1px solid var(--warn); color: var(--warn); background: rgba(255, 193, 77, .08); }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; }
+th, td { text-align: start; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 0.74rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.clamp { max-width: 340px; color: var(--muted); font-size: 0.85rem; overflow-wrap: anywhere; }
+dialog { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 16px; padding: 0; width: min(1080px, calc(100vw - 16px)); max-height: calc(100dvh - 16px); }
+dialog::backdrop { background: rgba(5, 8, 22, .78); }
+.sheet { padding: 16px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.sheet > * { min-width: 0; }
+.head > div { min-width: 0; overflow-wrap: anywhere; } .head .btn { flex: none; }
+.verdict { font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; } .verdict.old { background: var(--surface2); color: var(--muted); } .verdict.new { background: var(--brand); color: #fff; }
+.head { display: flex; justify-content: space-between; gap: 12px; align-items: start; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; }
+.angles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 10px; }
+figure { margin: 0; display: grid; gap: 6px; min-width: 0; }
+figure img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #1a2046; border-radius: 12px; display: block; }
+figcaption { color: var(--muted); font-size: 0.84rem; display: flex; justify-content: space-between; gap: 8px; align-items: center; flex-wrap: wrap; }
+textarea { width: 100%; min-height: 84px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; resize: vertical; }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; font-size: 0.9rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.box.me { border-color: var(--brand); } .why { font-size: 0.8rem; color: var(--muted); overflow-wrap: anywhere; }
+.form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 10px; }
+.form label { display: grid; gap: 4px; font-size: 0.82rem; color: var(--muted); }
+.empty { color: var(--muted); padding: 22px 0; }
+#toast { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); background: var(--surface2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; max-width: calc(100vw - 28px); z-index: 50; }
+.rvpair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+.rvpair img, .rvpair video { width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 12px; display: block; background: #1a2046; } .rvpair video { background: #fff; }
+kbd { font: 0.78rem ui-monospace, monospace; border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; color: var(--muted); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 10px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; cursor: pointer; text-align: start; }
+.stat[aria-pressed="true"] { border-color: var(--brand2); }
+.stat b { display: block; font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.meter { height: 10px; border-radius: 999px; background: var(--surface2); overflow: hidden; display: flex; }
+.meter i { display: block; height: 100%; } .m-lib { background: var(--ok); } .m-cand { background: var(--brand2); } .m-q { background: var(--coral); }
+.tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 10px; }
+.tiers > div { display: grid; gap: 5px; font-size: 0.84rem; color: var(--muted); }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); }
+.duo > div { aspect-ratio: 1; background: #1a2046; position: relative; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 0.76rem; text-align: center; padding: 0; }
+.duo img { width: 100%; height: 100%; object-fit: contain; display: block; } .duo .ref img { background: #fff; }
+.duo span { position: absolute; left: 6px; top: 5px; font-size: 0.66rem; letter-spacing: .05em; text-transform: uppercase; background: rgba(11, 15, 38, .78); color: var(--text); padding: 1px 6px; border-radius: 6px; }
+iframe.live { width: 100%; height: min(78dvh, 760px); border: 1px solid var(--line); border-radius: 12px; background: #0b0f26; display: block; }
+.gens { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr)); gap: 10px; }
+.gen { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+.gen.primary { border-color: var(--ok); } .gen.fixed { border-color: var(--brand2); }
+.gen img, .gen video { width: 100%; aspect-ratio: 1; object-fit: contain; background: #1a2046; display: block; } .gen video { background: #fff; }
+.gen .meta { font-size: 0.82rem; }
+video.refv { width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; border-radius: 12px; display: block; }
+@media (max-width: 760px) {
+  .app { grid-template-columns: 1fr; }
+  /* one row of tabs that scrolls sideways and stays at the top, like an app's tab bar */
+  nav { position: sticky; top: 0; z-index: 20; height: auto; flex-direction: row; flex-wrap: nowrap; align-items: center; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; border-right: 0; border-bottom: 1px solid var(--line); padding: 8px 10px; padding-top: max(8px, env(safe-area-inset-top)); gap: 2px; }
+  nav::-webkit-scrollbar { display: none; }
+  .brand { padding: 0 8px 0 0; font-size: 0; gap: 0; } .brand svg { width: 28px; height: 28px; }
+  .navfoot { display: none; } .tab { padding: 8px 10px; white-space: nowrap; flex: none; min-height: 40px; }
+  main { padding: 14px 12px 90px; }
+  h1 { font-size: 1.15rem; }
+  .btn, .chip { min-height: 40px; } .btn.small { min-height: 34px; }
+  .field { font-size: 16px; } textarea { font-size: 16px; }        /* under 16px a phone zooms the page when a field is tapped */
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .stat b { font-size: 1.25rem; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .meta { padding: 8px; } .name { font-size: 0.9rem; }
+  dialog { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; border: 0; border-radius: 0; }
+  .sheet { padding: 12px; padding-top: max(12px, env(safe-area-inset-top)); padding-bottom: max(20px, env(safe-area-inset-bottom)); gap: 12px; }
+  .sheet .head { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 4px 0 8px; margin: -4px 0 0; }
+  .pair, .rvpair { grid-template-columns: minmax(0, 1fr); }
+  .angles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .row .grow { flex-basis: 100%; }
+  table { min-width: 560px; } th, td { padding: 7px 8px; }
+  #toast { bottom: max(14px, env(safe-area-inset-bottom)); width: max-content; }
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <nav>
+    <div class="brand"><svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" rx="22" fill="#2F4BFF"/><polyline points="25,75 48,23 71,75" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><g stroke="#FF6A52" stroke-linecap="round"><line x1="18" y1="58" x2="78" y2="58" stroke-width="8"/><line x1="16" y1="49" x2="16" y2="67" stroke-width="7"/><line x1="80" y1="49" x2="80" y2="67" stroke-width="7"/></g></svg>Animation studio</div>
+    <button class="tab" data-view="pool" aria-current="page">Pool <span class="count" id="n-pool">0</span></button>
+    <button class="tab" data-view="review">Review <span class="count" id="n-review">0</span></button>
+    <button class="tab" data-view="library">Library <span class="count" id="n-library">0</span></button>
+    <button class="tab" data-view="candidates">Candidates <span class="count" id="n-candidates">0</span></button>
+    <button class="tab" data-view="drafts">Drafts to review <span class="count" id="n-drafts">0</span></button>
+    <button class="tab" data-view="queue">Queue <span class="count" id="n-queue">0</span></button>
+    <button class="tab" data-view="equipment">Tools &amp; equipment <span class="count" id="n-eq">0</span></button>
+    <button class="tab" data-view="catalogue">Catalogue</button>
+    <button class="tab" data-view="settings">Settings</button>
+    <div class="navfoot"><span id="f-provider"></span><span id="f-balance"></span><span id="f-queue"></span></div>
+  </nav>
+  <main id="main"></main>
+</div>
+<dialog id="dlg"><div class="sheet" id="sheet"></div></dialog>
+<div id="toast" hidden></div>
+<script>
+const S = { items: [], queue: {}, provider: null, balance: null, angles: [] }
+let view = 'pool', query = '', issuesOnly = false, open = null, sex = 'male', angle = 'threeq', allAngles = false, look = 'clothed', highlight = '', live = false, liveDraft = true
+let jobs = [], pend = { total: 0, pending: [] }, pendTier = 1, providers = [], editing = null
+let restore = null, EQ = null, eqFilter = 'all'
+let rv = { src: 'candidate', skip: new Set(), key: null }
+let P = null, poolRows = [], pf = { status: '', tier: 0, part: '' }
+const STATUS = { library: ['ok', 'in the library'], candidate: ['draft', 'candidate'], queued: ['run', 'in the queue'], none: ['', 'not animated'] }
+const poolUrl = offset => `/api/pool?q=${encodeURIComponent(query)}&tier=${pf.tier}&status=${pf.status}&part=${encodeURIComponent(pf.part)}&offset=${offset}&limit=48`
+const ANGLE_NAMES = { front: 'Front', threeq: 'Three-quarter', side: 'Side', rear: 'Rear three-quarter', back: 'Back', top: 'From above' }
+const $ = id => document.getElementById(id)
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+const toast = m => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true }, 4500) }
+const api = async (path, body) => {
+  const r = await fetch(path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : undefined)
+  const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'HTTP ' + r.status); return j
+}
+const act = async (fn, ok) => { try { const r = await fn(); if (ok) toast(typeof ok === 'function' ? ok(r) : ok); await refresh(); return r } catch (e) { toast(e.message) } }
+const working = i => !!i.job
+const hasIssue = i => i.valid && i.valid.state === 'done' && !i.valid.ok
+const money = v => (v == null ? 'unknown' : v < 0.01 ? '$' + v.toFixed(4) : '$' + v.toFixed(2))
+const ago = t => { if (!t) return ''; const s = (Date.now() - new Date(t)) / 1000; return s < 90 ? Math.round(s) + ' s' : s < 5400 ? Math.round(s / 60) + ' min' : (s / 3600).toFixed(1) + ' h' }
+const lookQ = o => (o && o.plain ? '' : `&view=${look}&highlight=${encodeURIComponent(highlight)}`)
+const clipUrl = (i, o = {}) => `/clip?key=${encodeURIComponent(i.key)}&sex=${sex}&angle=${o.angle || angle}${o.draft ? '&draft=1' : ''}${o.big ? '&big=1' : ''}${lookQ(o)}&v=${o.draft ? i.draft.v : i.v}`
+const exportUrl = (i, a, draft) => `/export?key=${encodeURIComponent(i.key)}&sex=${sex}&angle=${a}${draft ? '&draft=1' : ''}${lookQ()}&size=1080&fps=30&v=${draft ? i.draft.v : i.v}`
+function vtags(v) {
+  if (!v) return ''
+  if (v.state !== 'done') return '<span class="tag">checking…</span>'
+  return `<span class="tag ${v.male.ok ? 'ok' : 'warn'}">male: ${esc(v.male.text)}</span><span class="tag ${v.female.ok ? 'ok' : 'warn'}">female: ${esc(v.female.text)}</span>`
+}
+function tags(i) {
+  const t = []
+  if (working(i)) t.push(`<span class="tag run">${i.job.state === 'queued' ? 'in the queue' : 'model working'}</span>`)
+  else if (i.draft) t.push('<span class="tag draft">draft to review</span>')
+  if (i.review) t.push(`<span class="tag ${i.review.verdict === 'match' ? 'ok' : 'warn'}">${i.review.verdict === 'match' ? 'matches reference' : 'differs from reference'}</span>`)
+  return t.join('') + vtags(i.valid)
+}
+
+function render() {
+  const lib = S.items.filter(i => i.kind === 'library'), cand = S.items.filter(i => i.kind === 'candidate'), drafts = S.items.filter(i => i.draft && !working(i))
+  if (P) $('n-pool').textContent = P.summary.total
+  $('n-library').textContent = lib.length; $('n-candidates').textContent = cand.length; $('n-drafts').textContent = drafts.length
+  const qn = (S.queue.running || 0) + (S.queue.queued || 0); $('n-queue').textContent = qn; $('n-queue').className = 'count' + (qn ? ' hot' : '')
+  $('f-provider').textContent = S.provider ? `${S.provider.label} · ${S.provider.model}` : 'No provider'
+  $('f-balance').textContent = (S.balance ? `Balance ${S.balance.amount} ${S.balance.currency}` : '') + (S.spent ? ` · spent about ${money(S.spent.total)} on ${S.spent.runs} runs` : '')
+  $('f-queue').textContent = S.queue.paused ? 'Queue paused' : `${S.queue.running || 0} running, ${S.queue.queued || 0} waiting`
+  document.querySelectorAll('.tab').forEach(b => b.toggleAttribute('aria-current', false)); document.querySelector(`.tab[data-view="${view}"]`).setAttribute('aria-current', 'page')
+  if (document.activeElement && ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName) && $('main').contains(document.activeElement) && render.view === view) return
+  render.view = view
+  const m = $('main')
+  const rvList = S.items.filter(i => (rv.src === 'candidate' ? i.kind === 'candidate' : i.kind === 'library') && /^\d{4,5}$/.test(i.id))
+  const rvTodo = rvList.filter(i => !i.review && !working(i))
+  $('n-review').textContent = S.items.filter(i => i.kind === 'candidate' && !i.review && !working(i)).length
+  if (view === 'review') {
+    const cur = rvTodo.find(i => i.key === rv.key) || rvTodo.find(i => !rv.skip.has(i.key)) || rvTodo[0]
+    rv.key = cur ? cur.key : null
+    const done = rvList.filter(i => i.review), ok = done.filter(i => i.review.verdict === 'match').length
+    m.innerHTML = `<div class="top"><div><h1>Review against openGym</h1><p class="sub">Watch openGym's reference and our animation side by side and say whether ours shows the same exercise. ${done.length} of ${rvList.length} reviewed: ${ok} match, ${done.length - ok} differ.</p></div>
+      <div class="row"><button class="chip" data-rvsrc="candidate" aria-pressed="${rv.src === 'candidate'}">Candidates</button><button class="chip" data-rvsrc="library" aria-pressed="${rv.src === 'library'}">Library</button>
+      <button class="chip" data-sex="male" aria-pressed="${sex === 'male'}">Male</button><button class="chip" data-sex="female" aria-pressed="${sex === 'female'}">Female</button></div></div>
+      <div class="meter" style="margin-bottom:14px"><i class="m-lib" style="width:${100 * ok / Math.max(1, rvList.length)}%"></i><i class="m-q" style="width:${100 * (done.length - ok) / Math.max(1, rvList.length)}%"></i></div>
+      ${cur ? `<div class="panel"><div class="head"><div><h2>${esc(cur.title)}</h2><p class="sub">#${esc(cur.id)} · ${esc(cur.equipment)} · ${esc(cur.target)} · ${rvTodo.length} left to review</p></div><button class="btn small" data-key="${esc(cur.key)}">Open in full</button></div>
+        <div class="rvpair"><figure><video src="/ref/clip/${esc(cur.id)}.mp4" poster="/ref/still/${esc(cur.id)}.webp" autoplay loop muted playsinline></video><figcaption><span>Reference: openGym's default (© Gym visual)</span></figcaption></figure>
+          <figure><img src="${clipUrl(cur, { big: true, plain: true, angle: 'threeq' })}" alt=""><figcaption><span>Ours</span><span class="tags">${vtags(cur.valid)}</span></figcaption></figure></div>
+        <textarea id="rvnote" placeholder="If it differs, say how: wrong equipment, wrong position, range too short, a different exercise…"></textarea>
+        <div class="row"><button class="btn good" data-rv="match">Matches <kbd>M</kbd></button><button class="btn primary" data-rv="fix">Differs: send my note to the model <kbd>F</kbd></button><button class="btn" data-rv="differs">Differs: just mark it <kbd>D</kbd></button><button class="btn" data-rv="skip">Skip <kbd>S</kbd></button></div>
+        <p class="sub">The reference is shown to you only. What reaches the model is the note you type.</p></div>`
+        : `<p class="empty">Everything in this group is reviewed.</p>`}
+      ${done.length ? `<h3 style="margin:18px 0 8px">Reviewed</h3><div class="tablewrap"><table><tbody>${done.slice().sort((a, b) => (a.review.at < b.review.at ? 1 : -1)).slice(0, 60).map(i => `<tr><td><span class="tag ${i.review.verdict === 'match' ? 'ok' : 'warn'}">${i.review.verdict === 'match' ? 'matches' : 'differs'}</span></td><td><button class="btn small" data-key="${esc(i.key)}">${esc(i.title)}</button></td><td class="clamp">${esc(i.review.note || '')}</td><td><button class="btn small" data-unreview="${esc(i.key)}">Review again</button></td></tr>`).join('')}</tbody></table></div>` : ''}`
+  } else if (view === 'pool' && P) {
+    const s = P.summary, pct = n => (100 * n / Math.max(1, s.total)).toFixed(1)
+    m.innerHTML = `<div class="top"><div><h1>Pool</h1><p class="sub">Every exercise of the original openGym catalogue, with its reference picture beside our animation.</p></div></div>
+      <div class="stats">${[['', 'All exercises', s.total], ['library', 'In the library', s.library], ['candidate', 'Candidates to review', s.candidate], ['queued', 'In the queue', s.queued], ['none', 'Not animated yet', s.none]].map(([k, n, v]) => `<button class="stat" data-status="${k}" aria-pressed="${pf.status === k}"><b>${v}</b><span class="sub">${n}</span></button>`).join('')}</div>
+      <div class="panel" style="margin:12px 0"><div class="meter" title="${pct(s.library)}% in the library"><i class="m-lib" style="width:${pct(s.library)}%"></i><i class="m-cand" style="width:${pct(s.candidate)}%"></i><i class="m-q" style="width:${pct(s.queued)}%"></i></div>
+        <p class="sub">${pct(s.library)}% of the catalogue is in the library, ${pct(s.candidate)}% more is waiting for review.</p>
+        <div class="tiers">${P.tiers.map(t => `<div><span>Tier ${t.tier}: ${t.library} of ${t.total} in the library, ${t.candidate} candidates</span><div class="meter"><i class="m-lib" style="width:${100 * t.library / Math.max(1, t.total)}%"></i><i class="m-cand" style="width:${100 * t.candidate / Math.max(1, t.total)}%"></i><i class="m-q" style="width:${100 * t.queued / Math.max(1, t.total)}%"></i></div></div>`).join('')}</div></div>
+      <div class="bar"><input class="field grow" id="q" type="search" placeholder="Search the whole catalogue" value="${esc(query)}" aria-label="Search">
+        <select class="field" id="pool-tier" aria-label="Tier"><option value="0">Every tier</option>${[1, 2, 3, 4].map(t => `<option value="${t}" ${pf.tier === t ? 'selected' : ''}>Tier ${t}</option>`).join('')}</select>
+        <select class="field" id="pool-part" aria-label="Body part"><option value="">Every body part</option>${P.parts.map(x => `<option ${pf.part === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select>
+        <span class="sub">${P.matches} match</span></div>
+      <div class="grid">${poolRows.length ? poolRows.map(r => `<div class="card" style="cursor:default"><div class="duo"><div class="ref"><span>Reference</span>${P.reference ? `<img src="/ref/still/${esc(r.id)}.webp" alt="" loading="lazy">` : 'no reference media'}</div><div><span>Ours</span>${r.key ? `<img src="/clip?key=${encodeURIComponent(r.key)}&sex=${sex}&angle=threeq&v=${r.v}" alt="" loading="lazy">` : r.status === 'queued' ? 'in the queue' : 'not animated'}</div></div>
+        <div class="meta"><div class="name">${esc(r.title)}</div><div class="sub">#${esc(r.id)} · ${esc(r.equipment)} · ${esc(r.target)} · tier ${r.tier}</div>
+        ${r.tools ? `<div class="sub">Tools: ${esc(r.tools.join(', ') || 'none')}${r.met ? ' · MET ' + r.met : ''}${r.helper ? ' · needs a second person' : ''}</div>` : ''}
+        <div class="tags"><span class="tag ${STATUS[r.status][0]}">${STATUS[r.status][1]}</span>${r.ok === false ? '<span class="tag warn">validator issues</span>' : ''}${r.draft ? '<span class="tag draft">draft</span>' : ''}</div>
+        <div class="row">${r.key ? `<button class="btn small" data-key="${esc(r.key)}">Open</button>` : r.status === 'queued' ? '' : `<button class="btn small" data-gen="${esc(r.id)}">Author</button>`}</div></div></div>`).join('') : '<p class="empty">Nothing matches.</p>'}</div>
+      ${poolRows.length < P.matches ? `<div class="row" style="margin-top:14px"><button class="btn" id="more">Show more (${P.matches - poolRows.length} left)</button></div>` : ''}
+      <p class="sub" style="margin-top:18px">Reference media © Aliaksandr Makatserchyk, Gym visual, gymvisual.com. Licensed for use in openGym; shown here for comparison only and never given to a model.</p>`
+  } else if (view === 'library' || view === 'candidates' || view === 'drafts') {
+    const base = view === 'library' ? lib : view === 'candidates' ? cand : drafts
+    const list = base.filter(i => (!issuesOnly || hasIssue(i)) && (!query || (i.title + ' ' + i.id + ' ' + i.name + ' ' + i.equipment + ' ' + i.target).toLowerCase().includes(query)))
+    const title = { library: 'Library', candidates: 'Candidates', drafts: 'Drafts to review' }[view]
+    const lede = { library: 'Animations the app uses. Open one to watch it, correct it or regenerate it.', candidates: 'Authored by the model, not in the library yet. Review, correct, then add.', drafts: 'Corrections and regenerations waiting for your decision.' }[view]
+    m.innerHTML = `<div class="top"><div><h1>${title}</h1><p class="sub">${lede}</p></div></div>
+      <div class="bar"><input class="field grow" id="q" type="search" placeholder="Search by name, id, equipment or muscle" value="${esc(query)}" aria-label="Search">
+      <button class="chip" id="issues" aria-pressed="${issuesOnly}">With validator issues (${base.filter(hasIssue).length})</button>
+      <button class="chip" data-sex="male" aria-pressed="${sex === 'male'}">Male</button><button class="chip" data-sex="female" aria-pressed="${sex === 'female'}">Female</button></div>
+      <div class="grid">${list.length ? list.map(i => `<button class="card" data-key="${esc(i.key)}"><div class="pic"><img src="${clipUrl(i, { draft: view === 'drafts', angle: 'threeq', plain: true })}" alt="" loading="lazy"></div><div class="meta"><div class="name">${esc(i.title)}</div><div class="sub">#${esc(i.id)} · ${esc(i.equipment)}</div><div class="tags">${tags(i)}</div></div></button>`).join('') : '<p class="empty">Nothing here.</p>'}</div>`
+  } else if (view === 'queue') {
+    const q = S.queue
+    m.innerHTML = `<div class="top"><div><h1>Queue</h1><p class="sub">${q.running || 0} running, ${q.queued || 0} waiting. ${S.provider ? esc(S.provider.label) + ' · ' + esc(S.provider.model) : ''}${S.balance ? ' · balance ' + S.balance.amount + ' ' + esc(S.balance.currency) : ''}</p></div>
+      <div class="row">${q.paused ? '<button class="btn primary" data-q="resume">Resume</button>' : '<button class="btn" data-q="pause">Pause</button>'}<button class="btn danger" data-q="stop">Stop running jobs</button><button class="btn" data-q="clear">Empty the waiting list</button>
+      <label class="sub">At once <select class="field" id="conc">${[1, 2, 4, 8, 12, 16, 24, 32, 40, 48].map(n => `<option ${n === q.concurrency ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div></div>
+      ${q.paused ? `<p class="banner">${esc(q.reason || 'The queue is paused.')}</p>` : q.holding ? `<p class="banner">${esc(q.holding)}</p>` : ''}
+      <p class="sub" style="margin-bottom:10px">Machine load ${q.load ?? '?'} (new jobs wait above ${q.loadLimit ?? '?'}).</p>
+      <div class="panel" style="margin:14px 0"><h3>Add catalogue exercises</h3><div class="row">
+        <label class="sub">Tier <select class="field" id="bt"><option value="1">1 (most common)</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="0">any</option></select></label>
+        <label class="sub">How many <input class="field" id="bn" type="number" min="1" max="500" value="10" style="width:90px"></label>
+        <button class="btn primary" id="bulk">Add to the queue</button><button class="btn" id="bulk-all">Add every one left in this tier</button><button class="btn" id="bulk-meta" title="Tools required, position, movement, working muscles, difficulty and an energy estimate, from the catalogue text. A fraction of a cent each.">Extract details for this tier</button><span class="sub">Takes the next exercises that have no animation and no candidate yet, in catalogue order.</span></div></div>
+      <div class="tablewrap"><table><thead><tr><th>State</th><th>Job</th><th>Exercise</th><th>Note</th><th>Steps</th><th>Time</th><th></th></tr></thead><tbody>
+      ${jobs.length ? jobs.map(j => `<tr><td><span class="tag ${{ running: 'run', queued: '', done: 'ok', failed: 'bad', cancelled: 'warn' }[j.state]}">${j.state === 'done' && j.finished === false ? 'done, ran out of steps' : j.state}</span></td>
+        <td>${{ generate: 'Author', regenerate: 'Regenerate', revise: 'Correct', improve: 'Improve', meta: 'Details' }[j.type]}<div class="sub">${esc(j.model || '')}</div></td>
+        <td>${j.key.startsWith('meta:') ? esc(j.title) : `<button class="btn small" data-key="${esc(j.key)}">${esc(j.title)}</button>`}<div class="sub">#${esc(j.exId)}</div></td>
+        <td class="clamp">${j.prompt ? '“' + esc(j.prompt.slice(0, 160)) + '”' : ''}${j.state === 'failed' || j.state === 'cancelled' ? ' ' + esc((j.report || '').slice(0, 160)) : ''}</td>
+        <td class="num">${j.steps || ''}${j.tokens ? `<div class="sub">${(j.tokens / 1e6).toFixed(1)}M tok</div>` : ''}${j.cost != null ? `<div class="sub">${money(j.cost)}</div>` : ''}</td>
+        <td class="num">${j.state === 'running' ? ago(j.started) : j.ended && j.started ? Math.max(1, Math.round((new Date(j.ended) - new Date(j.started)) / 60000)) + ' min' : j.state === 'queued' ? 'waiting ' + ago(j.created) : ''}</td>
+        <td>${j.state === 'running' || j.state === 'queued' ? `<button class="btn small danger" data-cancel="${j.id}">${j.state === 'running' ? 'Stop' : 'Remove'}</button>` : ''}</td></tr>`).join('') : '<tr><td colspan="7" class="empty">No jobs yet.</td></tr>'}</tbody></table></div>`
+    $('bt').value = String(pendTier)
+  } else if (view === 'equipment' && EQ) {
+    $('n-eq').textContent = EQ.rows.length
+    const rows = EQ.rows.filter(r => eqFilter === 'all' || (eqFilter === 'missing' ? !r.model && r.exercises : eqFilter === 'model' ? !!r.model : r.kind === eqFilter))
+    // snapping points drawn to scale: seen from the front (left-right against height) and from the side (depth against height)
+    const plot = (a, ax) => { if (!a.length) return ''; const xs = a.map(p => p.position[ax]), ys = a.map(p => p.position[1]); const lo = Math.min(-0.6, ...xs), hi = Math.max(0.6, ...xs), top = Math.max(2.1, ...ys); const X = v => 10 + 140 * (v - lo) / (hi - lo), Y = v => 150 - 140 * Math.max(0, v) / top
+      return `<svg viewBox="0 0 160 160" role="img" aria-label="Snapping points"><rect width="160" height="160" rx="8" fill="#1a2046"/><line x1="6" y1="150" x2="154" y2="150" stroke="#2C3466"/><line x1="${X(0)}" y1="8" x2="${X(0)}" y2="150" stroke="#2C3466" stroke-dasharray="3 3"/>${a.map(p => `<circle cx="${X(p.position[ax]).toFixed(1)}" cy="${Y(p.position[1]).toFixed(1)}" r="4" fill="${{ grip: '#FF6A52', surface: '#3DD598', foot: '#FFC14D' }[p.kind] || '#8E9DFF'}"><title>${esc(p.name)}</title></circle>`).join('')}</svg>` }
+    m.innerHTML = `<div class="top"><div><h1>Tools and equipment</h1><p class="sub">Everything the exercises need, joined with the 3D models the engine has. ${EQ.exercisesWithDetails} of ${EQ.exercisesTotal} exercises have details so far; ${EQ.needingExtraHand} of them need a second person. ${EQ.models} models exist; <b>${EQ.missing} things the exercises need have no model yet.</b></p></div></div>
+      <div class="bar">${[['all', 'All'], ['tool', 'Tools'], ['equipment', 'Equipment'], ['model', 'Has a 3D model'], ['missing', 'No model yet']].map(([k, n]) => `<button class="chip" data-eqf="${k}" aria-pressed="${eqFilter === k}">${n}</button>`).join('')}</div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))">${rows.map(r => `<div class="card" style="cursor:default"><div class="duo"><div>${r.image ? `<img src="/equipment-img/${esc(r.model)}.png" alt="" loading="lazy" style="object-fit:cover;object-position:right">` : r.model ? 'picture being made' : 'no 3D model yet'}</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:4px">${r.anchors.length ? plot(r.anchors, 0) + plot(r.anchors, 2) : '<span style="grid-column:1/3;align-self:center">no snapping points</span>'}</div></div>
+        <div class="meta"><div class="name">${esc(r.name)}</div><div class="tags"><span class="tag">${r.kind}</span>${r.model ? `<span class="tag ok">model: ${esc(r.model)}</span>` : '<span class="tag bad">no model</span>'}<span class="tag">${r.exercises} exercises need it</span>${r.optional ? `<span class="tag">optional in ${r.optional}</span>` : ''}</div>
+        ${r.exercises ? `<div class="sub">Tier 1: ${r.tiers[1]} · tier 2: ${r.tiers[2]} · tier 3: ${r.tiers[3]} · tier 4: ${r.tiers[4]}. For example: ${esc(r.sample.slice(0, 3).join(', '))}</div>` : ''}
+        ${r.anchors.length ? `<div class="sub"><b>Snapping points</b> (front and side view above; red grip, green surface, amber foot): ${r.anchors.map(a => `${esc(a.name)}${a.kind ? ' [' + esc(a.kind) + ']' : ''}`).join(', ')}</div>` : ''}
+        ${r.moving_parts.length ? `<div class="sub">Moving parts: ${esc(r.moving_parts.join(', '))}</div>` : ''}${r.doc ? `<div class="sub">${esc(r.doc)}</div>` : ''}</div></div>`).join('') || '<p class="empty">Nothing here yet. Details are still being extracted.</p>'}</div>`
+  } else if (view === 'catalogue') {
+    m.innerHTML = `<div class="top"><div><h1>Catalogue</h1><p class="sub">Exercises of the original catalogue that have no animation in the library yet: ${pend.total} match.</p></div></div>
+      <div class="bar"><input class="field grow" id="q" type="search" placeholder="Search the catalogue" value="${esc(query)}" aria-label="Search">
+      <select class="field" id="pt" aria-label="Tier"><option value="0">Every tier</option><option value="1">Tier 1</option><option value="2">Tier 2</option><option value="3">Tier 3</option><option value="4">Tier 4</option></select></div>
+      <div class="tablewrap"><table><thead><tr><th>Exercise</th><th>Equipment</th><th>Target</th><th>Tier</th><th></th></tr></thead><tbody>
+      ${pend.pending.map(p => `<tr><td>${esc(p.title)}<div class="sub">#${esc(p.id)}</div></td><td>${esc(p.equipment)}</td><td>${esc(p.target)}</td><td class="num">${p.tier}</td><td>${p.queued ? '<span class="tag run">in the queue</span>' : `<button class="btn small" data-gen="${esc(p.id)}">${p.candidate ? 'Author again' : 'Author'}</button>`}${p.candidate ? ' <span class="tag">has a candidate</span>' : ''}</td></tr>`).join('') || '<tr><td colspan="5" class="empty">Nothing matches.</td></tr>'}</tbody></table></div>
+      ${pend.total > pend.pending.length ? `<p class="sub" style="margin-top:10px">Showing the first ${pend.pending.length}. Search to narrow it down.</p>` : ''}`
+    $('pt').value = String(pendTier)
+  } else if (view === 'settings') {
+    const e = editing ? providers.find(p => p.id === editing) || {} : {}
+    m.innerHTML = `<div class="top"><div><h1>Settings</h1><p class="sub">Model providers. Any service with an OpenAI-compatible chat API works. Keys stay on this machine and are never shown again. The provider marked “in use” is the default for every new job. Prices are what costs in the studio are calculated from.</p></div></div>
+      <div class="tablewrap"><table><thead><tr><th>In use</th><th>Provider</th><th>Model</th><th>Address</th><th>Images</th><th>$ per 1M tokens (new input / cached input / output)</th><th>Key</th><th></th></tr></thead><tbody>
+      ${providers.map(p => `<tr><td><input type="radio" name="active" data-active="${esc(p.id)}" ${p.active ? 'checked' : ''} aria-label="Use ${esc(p.label)}"></td><td>${esc(p.label)}</td><td>${esc(p.model)}</td><td class="clamp">${esc(p.baseUrl)}</td><td>${p.vision ? 'yes' : 'no'}</td><td class="num">${p.prices.input} / ${p.prices.cached} / ${p.prices.output}</td><td>${p.kind === 'claude-code' ? 'Claude subscription' : p.hasKey ? esc(p.keyHint) : '<span class="tag bad">none</span>'}</td>
+        <td class="row"><button class="btn small" data-edit="${esc(p.id)}">Edit</button><button class="btn small" data-moveq="${esc(p.id)}" title="Every animation job that is waiting in the queue will be done by this provider">Move waiting jobs here</button>${p.active ? '' : `<button class="btn small danger" data-del="${esc(p.id)}">Remove</button>`}</td></tr>`).join('')}</tbody></table></div>
+      <div class="panel" style="margin-top:16px"><h3>${editing ? 'Edit ' + esc(e.label || '') : 'Add a provider'}</h3><div class="form">
+        <label>Name<input class="field" id="p-label" value="${esc(e.label || '')}" placeholder="OpenRouter"></label>
+        <label>Base URL<input class="field" id="p-url" value="${esc(e.baseUrl || '')}" placeholder="https://api.example.com/v1"></label>
+        <label>Model<input class="field" id="p-model" value="${esc(e.model || '')}" placeholder="model-name"></label>
+        <label>API key${editing ? ' (leave empty to keep the current one)' : ''}<input class="field" id="p-key" type="password" autocomplete="off" placeholder="sk-…"></label>
+        <label>Price of new input, $ per 1M tokens<input class="field" id="p-in" type="number" min="0" step="any" value="${e.prices ? e.prices.input : ''}" placeholder="0.15"></label>
+        <label>Price of cached input, $ per 1M tokens<input class="field" id="p-cached" type="number" min="0" step="any" value="${e.prices ? e.prices.cached : ''}" placeholder="0.003"></label>
+        <label>Price of output, $ per 1M tokens<input class="field" id="p-out" type="number" min="0" step="any" value="${e.prices ? e.prices.output : ''}" placeholder="0.60"></label></div>
+        <label class="row sub"><input type="checkbox" id="p-vision" ${e.vision || !editing ? 'checked' : ''}> The model can look at images (it reviews its own renders)</label>
+        <div class="row"><button class="btn primary" id="p-save">Save</button>${editing ? '<button class="btn" id="p-cancel">Cancel</button>' : ''}</div>
+        <p class="sub">A model that cannot see images works from the validator's numbers only, and its animations need a closer look from you.</p></div>`
+  }
+}
+
+const liveSig = i => [i.key, i.v, i.draft?.v, !!i.job, i.job?.state, i.valid?.state, i.draft?.valid?.state].join('|')
+async function detail(key, isRefresh) {
+  const i = S.items.find(x => x.key === key); if (!i) { if ($('dlg').open) $('dlg').close(); open = null; return }
+  if (isRefresh && $('sheet').contains(document.activeElement) && ['TEXTAREA', 'INPUT'].includes(document.activeElement.tagName)) return
+  if (isRefresh && live && $('sheet').querySelector('iframe.live')) { const cur = S.items.find(x => x.key === key); if (cur && detail.sig === liveSig(cur)) return }    // do not redraw under someone typing
+  const typed = isRefresh ? $('prompt')?.value || '' : ''
+  open = key
+  let d = { history: [], job: null, description: '' }
+  try { d = await api('/api/item?key=' + encodeURIComponent(key)) } catch { /* keep the shell */ }
+  const w = working(i), why = [i.valid, i.draft?.valid].filter(v => v && v.state === 'done' && !v.ok).map(v => (!v.male.ok ? v.male.first : v.female.first))[0]
+  const fig = (draft, a, cap) => `<figure><img src="${clipUrl(i, { draft, angle: a, big: !allAngles })}" alt=""><figcaption><span>${cap}</span><a class="btn small" href="${exportUrl(i, a, draft)}">Download 1080 px</a></figcaption></figure>`
+  const j = d.job
+  $('sheet').innerHTML = `
+    <div class="head"><div><h2>${esc(i.title)}</h2><p class="sub">#${esc(i.id)} · ${esc(i.equipment)} · ${esc(i.target)} · ${esc(i.name)}.json · ${i.kind === 'library' ? 'in the library' : 'candidate'}</p></div><button class="btn" id="close">Close</button></div>
+    <div class="row"><button class="chip" data-sex="male" aria-pressed="${sex === 'male'}">Male</button><button class="chip" data-sex="female" aria-pressed="${sex === 'female'}">Female</button><span class="sub">Camera</span>
+      ${S.angles.map(a => `<button class="chip" data-angle="${a}" aria-pressed="${!allAngles && angle === a}">${ANGLE_NAMES[a] || a}</button>`).join('')}<button class="chip" data-angle="all" aria-pressed="${allAngles}">All angles</button></div>
+    <div class="row"><button class="chip" data-live="0" aria-pressed="${!live}">Rendered clips</button><button class="chip" data-live="1" aria-pressed="${live}">Live 3D</button>${live && i.draft ? `<button class="chip" data-livedraft="0" aria-pressed="${!liveDraft}">Current</button><button class="chip" data-livedraft="1" aria-pressed="${liveDraft}">New draft</button>` : ''}<span class="sub">${live ? 'Drawn on this device: drag to turn, pinch or scroll to zoom, and change figure, body, outfit or muscles in its panel while it plays.' : ''}</span></div>
+    <div class="row"><span class="sub">Show</span>${[['clothed', 'Clothed'], ['skin', 'Skin'], ['anatomy', 'Muscles']].map(([k, n]) => `<button class="chip" data-look="${k}" aria-pressed="${look === k}">${n}</button>`).join('')}
+      <input class="field grow" id="hl" value="${esc(highlight)}" placeholder="Highlight muscles, e.g. chest, triceps, glutes" aria-label="Highlight muscles"><button class="btn small" id="hl-go">Highlight</button>
+      <span class="sub">Muscles view lights what the animation says is working. Highlight adds any muscle or group, on every view.</span></div>
+    ${live ? `<iframe class="live" title="Live 3D view" allowfullscreen src="/viewer/?src=${encodeURIComponent(`/api/doc?key=${encodeURIComponent(i.key)}${i.draft && liveDraft ? '&draft=1' : ''}&v=${i.draft && liveDraft ? i.draft.v : i.v}`)}&view=${look}&sex=${sex}${highlight ? '&highlight=' + encodeURIComponent(highlight.replace(/\s*,\s*/g, ',').replace(/ /g, '_')) : ''}&cam=iso"></iframe>` : allAngles ? `<div class="angles">${S.angles.map(a => fig(!!i.draft, a, ANGLE_NAMES[a] || a)).join('')}</div>${i.draft ? '<p class="sub">Showing the draft from every angle.</p>' : ''}`
+      : `<div class="pair">${fig(false, angle, (i.draft ? '<span class="verdict old">Current</span> ' : '') + (i.kind === 'library' ? 'In the library now' : 'Candidate as the model wrote it') + (hasIssue(i) ? ', has validator issues' : ''))}${i.draft ? fig(true, angle, '<span class="verdict new">New draft</span> ' + (i.draft.valid?.state === 'done' ? (i.draft.valid.ok ? 'passes the validator' : 'still has validator issues') : 'being checked') + '. Accept it to replace the current one.') : ''}${/^\d{4,5}$/.test(i.id) ? `<figure><video class="refv" src="/ref/clip/${esc(i.id)}.mp4" autoplay loop muted playsinline poster="/ref/still/${esc(i.id)}.webp"></video><figcaption><span>Reference: openGym's default (© Gym visual)</span></figcaption></figure>` : ''}</div>`}
+    <div class="tags">${vtags(i.valid)}${i.draft ? '<span class="tag draft">draft:</span>' + vtags(i.draft.valid) : ''}</div>
+    ${d.meta ? `<div class="box"><b>Details for filtering</b>
+Tool needed: ${d.meta.tool_needed ? 'yes: ' + esc(d.meta.tools.join(', ')) : 'no'}
+Equipment needed: ${d.meta.equipment_needed ? 'yes: ' + esc(d.meta.equipment.join(', ')) : 'no'}
+Extra hand needed: ${d.meta.extra_hand_needed ? 'yes: ' + esc(d.meta.extra_hand) : 'no'}${d.meta.tools_optional.length ? '\nOptional: ' + esc(d.meta.tools_optional.join(', ')) : ''}
+Position: ${esc(d.meta.position || '?')} · Movement: ${esc(d.meta.pattern || '?')}, ${esc(d.meta.mechanics || '?')}, ${esc(d.meta.sides || '?')} · Difficulty: ${esc(d.meta.difficulty || '?')} · ${d.meta.home_friendly ? 'Can be done at home' : 'Needs a gym'}
+Working muscles: ${esc(d.meta.muscles_primary.join(', '))}${d.meta.muscles_secondary.length ? ' · also ' + esc(d.meta.muscles_secondary.join(', ')) : ''}${d.meta.muscles_stabilizers.length ? ' · stabilisers ' + esc(d.meta.muscles_stabilizers.join(', ')) : ''}
+Energy: MET ${d.meta.met ?? '?'} (${esc(d.meta.intensity || '?')}), about ${d.meta.met ? Math.round(d.meta.met * 3.5 * 75 / 200 * 10) / 10 : '?'} kcal a minute at 75 kg. An estimate from activity tables.</div>` : `<div class="row"><button class="btn small" id="meta-go">Extract details for filtering</button><span class="sub">Tools required, position, working muscles, difficulty, energy estimate.</span></div>`}
+    <h3>Generations of this exercise</h3>
+    <div class="gens">
+      ${d.reference ? `<div class="gen fixed"><video src="/ref/clip/${esc(d.exId)}.mp4" poster="/ref/still/${esc(d.exId)}.webp" autoplay loop muted playsinline></video><div class="meta"><b>openGym reference</b><span class="sub">© Gym visual. Always kept, for comparison. It cannot be removed or made primary.</span><div class="tags"><span class="tag draft">kept</span></div></div></div>` : ''}
+      ${(d.versions || []).map(v => `<div class="gen ${v.primary ? 'primary' : ''}"><img src="/clip?key=${encodeURIComponent(i.key)}&ver=${encodeURIComponent(v.file)}&sex=${sex}&angle=${angle}&v=${v.v}" alt="" loading="lazy">
+        <div class="meta"><b>${{ generate: 'Authored', regenerate: 'Regenerated', revise: 'Corrected', improve: 'Improved', primary: 'Earlier primary', edit: 'Hand edit', draft: 'Draft' }[v.type] || 'Version'}</b><span class="sub">${esc(String(v.at || '').slice(0, 16).replace('T', ' '))}${v.model ? ' · ' + esc(v.model) : ''}${v.cost != null ? ' · ' + money(v.cost) : ''}</span>${v.prompt ? `<span class="sub">“${esc(v.prompt.slice(0, 110))}”</span>` : ''}
+        <div class="tags">${v.primary ? '<span class="tag ok">primary</span>' : ''}${vtags(v.valid)}</div>
+        <div class="row">${v.primary ? '' : `<button class="btn small good" data-vprimary="${esc(v.file)}" ${w ? 'disabled' : ''}>Make primary</button><button class="btn small danger" data-vremove="${esc(v.file)}">Remove</button>`}</div></div></div>`).join('')}
+    </div>
+    <p class="sub">The primary is the one the library${i.kind === 'library' ? ' and the app use' : ' would get'}. Every finished generation stays here until you remove it.</p>
+    ${d.cost && (d.cost.authoringRuns + d.cost.correctionRuns) ? `<div class="box"><b>Cost of this exercise so far: ${money(d.cost.total)}</b>\nAuthoring: ${money(d.cost.authoring)} (${d.cost.authoringRuns} run${d.cost.authoringRuns === 1 ? '' : 's'}) · Corrections: ${money(d.cost.corrections)} (${d.cost.correctionRuns}) · ${(d.cost.tokens / 1e6).toFixed(2)}M tokens${d.cost.unknown ? ` · ${d.cost.unknown} run${d.cost.unknown === 1 ? '' : 's'} without a figure (stopped or failed before reporting)` : ''}\nEstimated from token counts and the provider's prices under Settings.</div>` : ''}
+    ${why ? `<p class="why">${esc(why)}</p>` : ''}${d.description ? `<p class="sub">${esc(d.description)}</p>` : ''}
+    <div><label for="prompt" class="sub">Tell the model what should change, the way you would tell a trainer.</label>
+      <textarea id="prompt" placeholder="Example: the squat is too shallow, go below parallel and keep the elbows under the bar" ${w ? 'disabled' : ''}>${esc(typed)}</textarea></div>
+    <div class="row">
+      <button class="btn primary" id="send" ${w ? 'disabled' : ''}>${w ? (i.job.state === 'queued' ? 'Waiting in the queue…' : 'The model is working…') : i.draft ? 'Send another correction' : 'Send correction'}</button>
+      <button class="btn" id="improve" ${w ? 'disabled' : ''} title="The model gets the current animation, the validator's findings, your review and its own earlier notes, and fixes what is wrong">Improve the existing one</button>
+      <button class="btn" id="regen" ${w ? 'disabled' : ''}>Regenerate from scratch</button>
+      ${i.draft && !w ? `<button class="btn good" id="accept">Accept the draft${i.kind === 'library' ? '' : ' into the library'}</button><button class="btn" id="discard">Discard the draft</button>` : ''}
+      ${!i.draft && i.kind === 'candidate' && !w ? '<button class="btn good" id="accept">Add to the library as it is</button>' : ''}
+      ${w ? `<button class="btn danger" id="stopjob" data-id="${i.job.id}">${i.job.state === 'queued' ? 'Remove from the queue' : 'Stop the model'}</button>` : ''}
+    </div>
+    ${j && (j.state === 'running' || j.state === 'queued') ? `<div class="box"><b>${j.state === 'running' ? `Working: ${j.steps} steps so far, ${ago(j.started)}` : 'Waiting for a free slot'}</b>${j.prompt ? '\n“' + esc(j.prompt) + '”' : ''}</div>` : ''}
+    ${d.history.length ? `<h3>Record of this exercise</h3>${d.history.map(h => { const when = esc(String(h.at || '').slice(0, 16).replace('T', ' ')); const who = h.model ? ' (' + esc(h.model) + ')' : ''
+      if (h.type === 'accept') return `<div class="box"><b>${when}</b> Accepted into the library.</div>`
+      if (h.type === 'review') return `<div class="box me"><b>You, ${when}</b>\nReviewed against the reference: ${h.verdict === 'match' ? 'matches' : 'differs'}${h.note ? '. ' + esc(h.note) : ''}</div>`
+      if (h.type === 'edit') return `<div class="box me"><b>You, ${when}</b>\nEdited the source by hand.${h.prompt ? ' ' + esc(h.prompt) : ''}</div>`
+      const ask = { generate: 'Author this exercise from the catalogue text.', regenerate: 'Regenerate from scratch.', improve: 'Improve the existing animation.' + (h.prompt ? ' ' + esc(h.prompt) : ''), revise: esc(h.prompt || '') }[h.type] || esc(h.prompt || '')
+      const price = h.cost != null || h.tokens ? ` · ${money(h.cost)}${h.tokens ? ', ' + (h.tokens / 1e6).toFixed(2) + 'M tokens' : ''}` : ''
+      return `<div class="box me"><b>You, ${when}</b>\n${ask}</div><div class="box"><b>Model${who}${h.state && h.state !== 'done' ? ', ' + esc(h.state) : ''}${price}</b>\n${esc((h.report || '').slice(0, 1800))}</div>` }).join('')}` : ''}
+    <details><summary class="sub" style="cursor:pointer">Source: the file that generates this movement (${esc(d.sourcePath || '')}${d.sourceIsDraft ? ', showing the draft' : ''})</summary>
+      <textarea id="src" spellcheck="false" style="min-height:320px;font:12.5px/1.45 ui-monospace,monospace;margin-top:8px" ${w ? 'disabled' : ''}>${esc(d.source || '')}</textarea>
+      <div class="row" style="margin-top:8px"><button class="btn" id="src-save" ${w ? 'disabled' : ''}>Save my edit as a draft</button><span class="sub">Joint angles, contacts, equipment and muscle roles over time. The record is kept in ${esc(d.recordPath || '')}.</span></div></details>`
+  detail.sig = liveSig(i); remember()
+  if (!$('dlg').open) $('dlg').showModal()
+}
+
+async function refresh() {
+  try {
+    Object.assign(S, await api('/api/state'))
+    if (view === 'pool') { const keep = Math.max(48, poolRows.length); P = await api(poolUrl(0).replace('limit=48', 'limit=' + Math.min(120, keep))); poolRows = P.rows } else if (!P) { try { P = await api('/api/pool?limit=1') } catch { /* the tab count stays empty */ } }
+    if (view === 'equipment') EQ = await api('/api/equipment')
+    if (view === 'queue') jobs = (await api('/api/queue')).jobs
+    if (view === 'catalogue') pend = await api(`/api/pending?tier=${pendTier}&q=${encodeURIComponent(query)}`)
+    if (view === 'settings') providers = (await api('/api/providers')).providers
+    render(); if (open) detail(open, true)
+  } catch (e) { $('f-queue').textContent = 'Cannot reach the studio: ' + e.message }
+}
+document.querySelector('nav').onclick = e => { const b = e.target.closest('.tab'); if (!b) return; view = b.dataset.view; setTimeout(remember, 0); query = ''; issuesOnly = false; editing = null; render.view = null; refresh() }
+$('main').addEventListener('input', e => {
+  if (e.target.id === 'q') { query = e.target.value.trim().toLowerCase(); clearTimeout(refresh.t); refresh.t = setTimeout(async () => { if (view === 'pool') { P = await api(poolUrl(0)); poolRows = P.rows } if (view === 'catalogue') pend = await api(`/api/pending?tier=${pendTier}&q=${encodeURIComponent(query)}`); const el = document.activeElement, pos = el.selectionStart; render.view = null; render(); const n = $('q'); if (n) { n.focus(); n.setSelectionRange(pos, pos) } }, 250) }
+})
+$('main').addEventListener('change', e => {
+  if (e.target.id === 'pool-tier' || e.target.id === 'pool-part') { if (e.target.id === 'pool-tier') pf.tier = +e.target.value; else pf.part = e.target.value; poolRows = []; e.target.blur(); render.view = null; return refresh() }
+  if (e.target.id === 'conc') act(() => api('/api/queue/concurrency', { n: +e.target.value }))
+  if (e.target.id === 'pt' || e.target.id === 'bt') { pendTier = +e.target.value; render.view = null; e.target.blur(); refresh() }
+  if (e.target.dataset.active) act(() => api('/api/providers/active', { id: e.target.dataset.active }), 'Provider changed. New jobs use it.')
+})
+$('main').onclick = e => {
+  const t = e.target.closest('button'); if (!t) return
+  if (t.dataset.key) return detail(t.dataset.key)
+  if (t.dataset.eqf) { eqFilter = t.dataset.eqf; render.view = null; return render() }
+  if (t.dataset.rvsrc) { rv.src = t.dataset.rvsrc; rv.key = null; rv.skip.clear(); render.view = null; return render() }
+  if (t.dataset.rv) return verdict(t.dataset.rv)
+  if (t.dataset.unreview) return act(() => api('/api/review', { key: t.dataset.unreview }))
+  if (t.dataset.status !== undefined && t.classList.contains('stat')) { pf.status = t.dataset.status; poolRows = []; render.view = null; return refresh() }
+  if (t.id === 'more') { t.disabled = true; return api(poolUrl(poolRows.length)).then(r => { poolRows = poolRows.concat(r.rows); render.view = null; render() }).catch(e => toast(e.message)) }
+  if (t.id === 'issues') { issuesOnly = !issuesOnly; render.view = null; return render() }
+  if (t.dataset.sex) { sex = t.dataset.sex; render.view = null; return render() }
+  if (t.dataset.q) return act(() => api('/api/queue/' + t.dataset.q, {}), r => t.dataset.q === 'clear' ? `${r.cleared} waiting jobs removed.` : '')
+  if (t.dataset.cancel) return act(() => api('/api/job/cancel', { id: t.dataset.cancel }))
+  if (t.id === 'bulk-all') return act(() => api('/api/enqueue-pending', { tier: +$('bt').value, count: 2500 }), r => `${r.added} exercises added to the queue.`)
+  if (t.id === 'bulk-meta') return act(() => api('/api/enqueue-meta', { tier: +$('bt').value }), r => `${r.added} exercises queued for details.`)
+  if (t.id === 'bulk') return act(() => api('/api/enqueue-pending', { tier: +$('bt').value, count: +$('bn').value }), r => `${r.added} exercises added to the queue.`)
+  if (t.dataset.gen) return act(() => api('/api/enqueue', { type: 'generate', id: t.dataset.gen }), 'Added to the queue.')
+  if (t.dataset.edit) { editing = t.dataset.edit; render.view = null; return render() }
+  if (t.id === 'p-cancel') { editing = null; render.view = null; return render() }
+  if (t.dataset.moveq) return act(() => api('/api/queue/provider', { id: t.dataset.moveq }), r => `${r.moved} waiting jobs moved to this provider.`)
+  if (t.dataset.del) return act(() => api('/api/providers/delete', { id: t.dataset.del }), 'Provider removed.')
+  if (t.id === 'p-save') { const body = { id: editing || '', label: $('p-label').value, baseUrl: $('p-url').value, model: $('p-model').value, key: $('p-key').value, vision: $('p-vision').checked, prices: { input: +$('p-in').value || 0, cached: +$('p-cached').value || 0, output: +$('p-out').value || 0 } }; document.activeElement.blur(); return act(async () => { const r = await api('/api/providers', body); editing = null; render.view = null; return r }, 'Saved.') }
+}
+async function verdict(kind) {
+  const key = rv.key; if (!key) return
+  const note = ($('rvnote')?.value || '').trim()
+  if (kind === 'skip') { rv.skip.add(key); rv.key = null; render.view = null; return render() }
+  if (kind === 'fix' && note.length < 4) return toast('Type what differs first, then send.')
+  if (document.activeElement) document.activeElement.blur()
+  rv.key = null; render.view = null
+  await act(() => api('/api/review', { key, verdict: kind === 'match' ? 'match' : 'differs', note, fix: kind === 'fix' }), r => kind === 'fix' ? (r.queued ? 'Marked, and your note is with the model.' : 'Marked. Not queued: ' + (r.why || '')) : '')
+}
+document.addEventListener('keydown', e => {
+  if (view !== 'review' || $('dlg').open || e.metaKey || e.ctrlKey || e.altKey) return
+  if (['TEXTAREA', 'INPUT', 'SELECT'].includes(document.activeElement?.tagName)) return
+  const k = { m: 'match', f: 'fix', d: 'differs', s: 'skip' }[e.key.toLowerCase()]; if (k) { e.preventDefault(); k === 'fix' && !($('rvnote')?.value || '').trim() ? $('rvnote')?.focus() : verdict(k) }
+})
+$('sheet').onclick = async e => {
+  const t = e.target.closest('button'); if (!t) return
+  if (t.id === 'close') { $('dlg').close(); return }
+  if (t.dataset.sex) { sex = t.dataset.sex; render.view = null; render(); return detail(open) }
+  if (t.dataset.angle) { allAngles = t.dataset.angle === 'all'; if (!allAngles) angle = t.dataset.angle; return detail(open) }
+  if (t.dataset.look) { look = t.dataset.look; return detail(open) }
+  if (t.dataset.live) { live = t.dataset.live === '1'; return detail(open) }
+  if (t.dataset.livedraft) { liveDraft = t.dataset.livedraft === '1'; return detail(open) }
+  if (t.id === 'hl-go') { highlight = $('hl').value.trim(); $('hl').blur(); return detail(open) }
+  const key = open
+  if (t.id === 'send') { const p = $('prompt').value.trim(); if (p.length < 4) return toast('Say what should change first.'); $('prompt').value = ''; $('prompt').blur(); await act(() => api('/api/enqueue', { type: 'revise', key, prompt: p }), 'Sent. The draft appears here when the model is done.') }
+  if (t.dataset.vprimary) await act(() => api('/api/version/primary', { key, file: t.dataset.vprimary }), 'This generation is now the primary. The one it replaced is still in the list.')
+  if (t.dataset.vremove) await act(() => api('/api/version/remove', { key, file: t.dataset.vremove }), 'Generation removed.')
+  if (t.id === 'meta-go') await act(() => api('/api/enqueue', { type: 'meta', id: (S.items.find(x => x.key === key) || {}).id }), 'Queued. The details appear here in a moment.')
+  if (t.id === 'improve') { const p = $('prompt').value.trim(); $('prompt').value = ''; await act(() => api('/api/enqueue', { type: 'improve', key, prompt: p }), 'Queued. The model starts from the current animation and its record; the result appears as a draft.') }
+  if (t.id === 'src-save') { const text = $('src').value; $('src').blur(); await act(() => api('/api/source', { key, text }), 'Saved as a draft. Compare it with the current one, then accept or discard.') }
+  if (t.id === 'regen') await act(() => api('/api/enqueue', { type: 'regenerate', key }), 'Queued. The new take appears here as a draft; the current one stays until you accept.')
+  if (t.id === 'accept') { const r = await act(() => api('/api/accept', { key }), r => r.unchanged ? 'Nothing to change.' : 'Saved to the library as ' + r.file); if (r) $('dlg').close() }
+  if (t.id === 'discard') await act(() => api('/api/discard', { key }), 'Draft discarded.')
+  if (t.id === 'stopjob') await act(() => api('/api/job/cancel', { id: t.dataset.id }), 'Stopped.')
+  if (open) detail(open)
+}
+$('sheet').addEventListener('keydown', e => { if (e.target.id === 'hl' && e.key === 'Enter') { highlight = e.target.value.trim(); e.target.blur(); detail(open) } })
+const remember = () => { const h = '#' + view + (open ? '/' + encodeURIComponent(open) : ''); if (location.hash !== h) history.replaceState(null, '', h) }
+$('dlg').addEventListener('close', () => { open = null; allAngles = false; remember() })
+{ const m = /^#([a-z]+)(?:\/(.+))?$/.exec(location.hash); if (m && document.querySelector(`.tab[data-view="${m[1]}"]`)) { view = m[1]; if (m[2]) restore = decodeURIComponent(m[2]) } }
+refresh().then(() => { if (restore) { detail(restore); restore = null } }); setInterval(refresh, 6000)
+</script>
+</body>
+</html>

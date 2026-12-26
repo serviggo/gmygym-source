@@ -1,0 +1,175 @@
+{
+ "id": "3418",
+ "schema": "afitapp.movement/1",
+ "slug": "l_pull_up_3418",
+ "name": "L-pull-up",
+ "aliases": [
+  "L-sit pull-up",
+  "L sit pull-up"
+ ],
+ "summary": "A pull-up performed with the legs held straight out in front in an L shape, which trains the back, arms and core together.",
+ "description": "You hang from a bar and pull your body up while holding your legs straight out in front, forming an L with your torso. The position adds a strong core demand on top of the usual pulling work, so it is a demanding progression for people who already do pull-ups well. It suits experienced trainees with solid pull-up strength and good hip flexor and abdominal control.",
+ "instructions": [
+  "Grip the pull-up bar with an overhand grip, slightly wider than shoulder width.",
+  "Hang with arms fully extended and lift your legs straight out in front until your body forms an L.",
+  "Pull your shoulder blades down and back, then bend your elbows to raise your body towards the bar.",
+  "Keep your elbows close to your body and continue until your chin is above the bar.",
+  "Pause briefly at the top while keeping your legs straight and level.",
+  "Lower slowly under control back to a full hang, keeping the L position throughout."
+ ],
+ "cues": [
+  "Keep your legs straight and level with the hips",
+  "Pull the elbows down towards the ribs",
+  "Squeeze the lats to start the pull",
+  "Lower slowly, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Letting the legs drop, which turns it into a regular pull-up",
+  "Swinging or kicking the legs to generate momentum",
+  "Shrugging the shoulders up towards the ears at the bottom",
+  "Stopping short of the chin clearing the bar",
+  "Dropping quickly on the way down instead of controlling the lowering"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "hip_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back that pull the arms down"
+  ],
+  "secondary": [
+   "the front of the upper arms",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the abdominal muscles",
+   "the hip flexors at the front of the hips"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5,
+  "met_high": 8,
+  "compendium_activity": "Calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks), vigorous effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Counted per rep. Legs held straight out in an L shape add load through the hips and core, so the cost runs higher than a standard pull-up. Holding the L between reps raises the cost further.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 5,
+  "reps_low": 2,
+  "reps_high": 6,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with a shoulder, rotator cuff or elbow injury or tendon pain",
+   "Anyone who cannot yet do several strict pull-ups",
+   "Anyone with lower back pain or a history of back injury",
+   "Anyone who cannot hold a hollow body position or an L-sit for several seconds"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the legs straight and the hips flexed in front of the body, not sagging or swinging.",
+   "Do not kip or swing to gain height; each rep should be a strict pull.",
+   "Lower under control to a full dead hang between reps to protect the shoulders and elbows.",
+   "Brace the core and keep the lower back from arching hard as the legs stay out.",
+   "Build up with L-sit and hanging leg work first, and stop when form breaks down."
+  ]
+ },
+ "progressions": [
+  "Weighted L-pull-up with a dip belt or weight vest",
+  "Full lever hold on the bar",
+  "Slower lowering tempo, such as 5 seconds down"
+ ],
+ "regressions": [
+  "L-sit pull-up with bent knees",
+  "Tuck pull-up",
+  "Hanging straight-leg raise with a controlled lower"
+ ],
+ "alternatives": [
+  "Hanging leg raise",
+  "Toes to bar",
+  "Pull-up",
+  "Hanging knee raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "l-pull-up",
+  "calisthenics",
+  "back",
+  "lats",
+  "biceps",
+  "core",
+  "advanced",
+  "bodyweight",
+  "pull-up bar"
+ ],
+ "source": "exercise-library"
+}

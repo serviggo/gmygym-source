@@ -1,0 +1,189 @@
+{
+ "id": "0744",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_lying_squat_0744",
+ "name": "Sled lying squat",
+ "aliases": [
+  "sled leg press",
+  "lying sled leg press"
+ ],
+ "summary": "A supine lower-body press on a sled machine that trains the front of the thighs and the glutes.",
+ "description": "You lie on your back on a sled machine and press the platform away with your feet, straightening your knees and hips. It works much like a leg press with the body in a lying position, so the load is driven mainly through the quads and glutes. It suits people who want leg strength with a controlled, supported setup, and it can be a useful alternative for those who find standing squats hard on the back.",
+ "instructions": [
+  "Set the sled to a light, comfortable weight and check that the footplate is clear.",
+  "Lie on your back on the sled with your head and shoulders supported and your hips down.",
+  "Place your feet about shoulder-width apart on the footplate, toes slightly turned out.",
+  "Grip the handles and brace your core before you release the safety catches.",
+  "Push through your whole foot, mainly the heels, and straighten your legs until they are nearly locked out.",
+  "Bend your knees and hips to lower the platform under control, then repeat."
+ ],
+ "cues": [
+  "Push through the heels and midfoot",
+  "Keep the lower back pressed into the pad",
+  "Lower the sled slowly, don't let it drop",
+  "Keep knees tracking over the toes"
+ ],
+ "common_mistakes": [
+  "Letting the lower back lift off the pad at the bottom",
+  "Locking the knees hard at the top with a jerk",
+  "Lowering the weight too far past a comfortable range",
+  "Letting the knees cave inward"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "quadriceps",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "stabilizers": [
+   "rectus_abdominis",
+   "calves"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the thighs",
+   "buttocks"
+  ],
+  "secondary": [
+   "back of the thighs",
+   "inner thighs"
+  ],
+  "stabilizers": [
+   "front belly muscles",
+   "calves"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "sled"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting (power lifting or bodybuilding), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load comes from the plate stack on the sled, so heavier loads raise the cost. Rest between sets is not counted. Slower lowering adds time under load.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "leg_press",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.106,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.282,
+   "per_minute": 4.97
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee surgery without medical clearance",
+   "Hip or lower back problems that flare when lying with legs bent",
+   "Uncontrolled high blood pressure",
+   "Pregnancy in later stages, unless a doctor has approved it"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your lower back and hips flat on the pad throughout. Do not let the hips lift off the seat.",
+   "Do not lock the knees hard at the top. Stop just short of full extension.",
+   "Keep knees tracking in line with the toes. Do not let them cave inward.",
+   "Lower the sled under control. Stop at a depth where the hips stay down.",
+   "Set the safety stops before loading and check them before each set.",
+   "Release the handles only when the sled is fully stopped and locked."
+  ]
+ },
+ "progressions": [
+  "Add plates in small steps while keeping the same form",
+  "Slow the lowering phase to a 4 to 5 second count",
+  "Pause for 2 seconds at the bottom position",
+  "Move to single-leg sled press once the double-leg version is strong"
+ ],
+ "regressions": [
+  "Use a lighter load and a shorter range of motion",
+  "Reduce sets to 2 and focus on smooth, controlled reps",
+  "Replace with bodyweight squats to a box to learn the pattern first"
+ ],
+ "alternatives": [
+  "leg press",
+  "hack squat",
+  "goblet squat",
+  "bodyweight squat to a bench",
+  "leg extension"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "large",
+  "noise": "moderate"
+ },
+ "tags": [
+  "sled",
+  "leg press",
+  "quads",
+  "glutes",
+  "lower body",
+  "machine",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

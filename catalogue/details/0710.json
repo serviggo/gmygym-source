@@ -1,0 +1,174 @@
+{
+ "id": "0710",
+ "schema": "afitapp.movement/1",
+ "slug": "side_hip_abduction_0710",
+ "name": "Side hip abduction",
+ "aliases": [
+  "Standing hip abduction",
+  "Standing side leg raise",
+  "Side leg raise"
+ ],
+ "summary": "A standing single-leg exercise where the free leg moves out to the side to train the hip abductors and glutes.",
+ "description": "You stand on one leg and lift the other straight out to the side, then lower it under control. It builds strength in the muscles that keep the hip stable and the pelvis level during walking, running and single-leg work. It suits beginners, people rehabbing hip or knee issues, and anyone wanting to strengthen the outer hips with no equipment.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and your hands on your hips.",
+  "Shift your weight onto one leg and keep a slight bend in the standing knee.",
+  "Lift the other leg straight out to the side, keeping the toes pointing forward.",
+  "Pause briefly at the top without leaning your torso to the opposite side.",
+  "Lower the leg slowly back to the starting position.",
+  "Complete the reps on one side, then switch legs."
+ ],
+ "cues": [
+  "Lift with the outer hip, not by leaning the torso",
+  "Keep the toes pointing forward",
+  "Lower slowly for a count of three"
+ ],
+ "common_mistakes": [
+  "Leaning the torso away from the lifted leg to gain height",
+  "Rotating the toes or hips forward or backward",
+  "Swinging the leg with momentum instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "hip_abduction",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "abductors",
+   "gluteus_medius",
+   "gluteus_minimus"
+  ],
+  "secondary": [
+   "gluteus_maximus",
+   "tensor_fasciae_latae"
+  ],
+  "stabilizers": [
+   "obliques",
+   "quadratus_lumborum"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "outer hip muscles",
+   "gluteus medius",
+   "gluteus minimus"
+  ],
+  "secondary": [
+   "buttock muscle",
+   "outer thigh muscle near the hip"
+  ],
+  "stabilizers": [
+   "side abdominal muscles",
+   "deep lower back muscle on the side"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 4.5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, lunges, push-ups), light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only, so cost is low. Ankle weights or a loop band raise the effort. Balancing on one leg adds a little more.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.257
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 45,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "hips",
+   "knees",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent hip, knee or ankle injury until cleared by a physiotherapist",
+   "Hip replacement or other hip surgery, unless the surgeon or therapist approves",
+   "Balance problems or dizziness when standing on one leg"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold a wall, rail or chair for balance at first.",
+   "Keep your hips level and your trunk upright. Do not lean sideways to get the leg higher.",
+   "Lift only as far as you can without the pelvis tilting.",
+   "Keep the standing knee soft and the toes pointing forward."
+  ]
+ },
+ "progressions": [
+  "Add ankle weights",
+  "Loop band around the ankles or just above the knees",
+  "Cable hip abduction at an ankle strap",
+  "Hip abduction machine with a heavier load",
+  "Single-leg standing lateral band walk"
+ ],
+ "regressions": [
+  "Hold a wall or chair with one hand while you lift",
+  "Shorter range of motion",
+  "Side-lying hip abduction on the floor"
+ ],
+ "alternatives": [
+  "Side-lying hip abduction",
+  "Banded lateral walk",
+  "Cable hip abduction",
+  "Hip abduction machine",
+  "Clamshell with a loop band"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "hip abduction",
+  "glute medius",
+  "standing",
+  "bodyweight",
+  "beginner",
+  "hips",
+  "balance",
+  "warm up"
+ ],
+ "source": "exercise-library"
+}

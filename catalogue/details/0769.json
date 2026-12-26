@@ -1,0 +1,176 @@
+{
+ "id": "0769",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_sprint_lunge_0769",
+ "name": "Smith sprint lunge",
+ "aliases": [
+  "Smith machine rear foot elevated split squat",
+  "Smith machine Bulgarian split squat"
+ ],
+ "summary": "A single-leg lunge on a Smith machine with the rear foot resting on the bar, training the glutes and thighs.",
+ "description": "The rear foot rests on the Smith machine bar while the front leg does the work, so the lowering and rising stays on a fixed path. It builds strength and control in the glutes and thighs and challenges balance. It suits people who already lunge comfortably and want a steadier way to load one leg at a time.",
+ "instructions": [
+  "Set the bar on the Smith machine at about hip height and choose a light load.",
+  "Stand facing away from the machine with your feet about hip-width apart, a comfortable step from the bar.",
+  "Step back with one foot and rest the top of that foot on the bar.",
+  "Bend the front knee and lower until the front thigh is about parallel to the floor.",
+  "Push through the front heel to rise back to the start without locking out hard.",
+  "Finish all reps on one side, then move your back foot to the bar and repeat."
+ ],
+ "cues": [
+  "Keep your torso tall and ribs down",
+  "Keep the front knee tracking over the middle of the foot",
+  "Drive through the whole front foot"
+ ],
+ "common_mistakes": [
+  "Standing too close to the bar, which pushes the knee forward and strains it",
+  "Leaning the torso far forward instead of staying upright",
+  "Letting the front knee cave inward on the way up",
+  "Using a load that makes the lunge rushed or bouncy"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductor_magnus",
+   "soleus"
+  ],
+  "stabilizers": [
+   "gluteus_medius",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the large buttock muscle",
+   "the front thigh muscles"
+  ],
+  "secondary": [
+   "the back of the thigh",
+   "the inner thigh",
+   "the lower calf muscle"
+  ],
+  "stabilizers": [
+   "the hip muscle on the side of the hip",
+   "the deep abdominal and trunk muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Resistance training, free weight or machine, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per rep on each leg. Body weight only unless holding dumbbells. Rest between sets adds little energy.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "ankles"
+  ],
+  "contraindications": [
+   "Recent knee, hip or ankle injury",
+   "Balance problems",
+   "Knee pain when lunging",
+   "Anyone who cannot control a single-leg squat with good form should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bar at hip height so the rear foot rests lightly on it and you are not pulling yourself up.",
+   "Keep the front knee tracking over the toes and the torso upright.",
+   "Do not bounce at the bottom or rush the reps despite the name; a sprint pace reduces control.",
+   "Keep the front foot flat and drive through the heel to stand.",
+   "Use the Smith safety stops or a chair nearby when balance is shaky."
+  ]
+ },
+ "progressions": [
+  "Hold dumbbells in each hand",
+  "Rear-foot elevated split squat with a heavier load",
+  "Bulgarian split squat on a bench with a barbell on the back"
+ ],
+ "regressions": [
+  "Reverse lunge with the rear foot on the floor",
+  "Split squat with a hand on a stable support",
+  "Split squat with the rear foot on a low box"
+ ],
+ "alternatives": [
+  "Bulgarian split squat",
+  "Reverse lunge",
+  "Rear-foot elevated split squat with dumbbells",
+  "Walking lunge"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "glutes",
+  "quadriceps",
+  "hamstrings",
+  "calves",
+  "lunge",
+  "single leg",
+  "smith machine",
+  "balance",
+  "lower body"
+ ],
+ "source": "exercise-library"
+}

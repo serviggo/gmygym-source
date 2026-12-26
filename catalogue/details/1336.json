@@ -1,0 +1,177 @@
+{
+ "id": "1336",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_back_extension_with_rotation_1336",
+ "name": "Exercise ball back extension with rotation",
+ "aliases": [
+  "Stability ball back extension with twist",
+  "Swiss ball back extension with rotation",
+  "Stability ball hyperextension with rotation"
+ ],
+ "summary": "A back extension performed face down over a stability ball, with a torso twist at the top, that trains the spinal erectors, glutes and obliques.",
+ "description": "You lie face down over a stability ball with your hips on the ball and your feet anchored on the floor, then lift your upper body into extension and rotate your torso from side to side. It builds control of the lower back and hips and adds rotational work for the obliques. It suits people who already manage a basic back extension well, and beginners should start with the extension alone before adding the twist.",
+ "instructions": [
+  "Lie face down over the stability ball with your hips resting on it and your feet firmly planted on the floor.",
+  "Place your hands behind your head or cross them over your chest.",
+  "Brace your core and lift your upper body until it is in line with your legs, without arching past that point.",
+  "Pause briefly at the top, then slowly rotate your torso to one side while your hips and legs stay still.",
+  "Return to the centre and rotate to the other side.",
+  "Lower your upper body back to the starting position under control and repeat for the set."
+ ],
+ "cues": [
+  "Keep the movement in the upper back and hips, not the neck.",
+  "Rotate from the ribs, keeping the hips square.",
+  "Lower slowly and keep the ball steady under your hips."
+ ],
+ "common_mistakes": [
+  "Hyperextending the lower back at the top instead of stopping in line with the legs.",
+  "Throwing the head back or pulling on the neck with the hands.",
+  "Twisting from the hips or legs rather than the torso.",
+  "Rushing the rotation and losing control of the ball."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "spinal_erectors",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "obliques"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "rectus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles along the spine that extend the back",
+   "the largest buttock muscle that helps straighten the hips"
+  ],
+  "secondary": [
+   "the back of the thigh muscles",
+   "the side abdominal muscles that rotate the torso"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscle that wraps the trunk like a belt",
+   "the front abdominal muscle that keeps the trunk steady"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "core",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), moderate effort",
+  "rep_seconds": 4.5,
+  "basis": "per_rep",
+  "notes": "Body weight only. Holding a light weight plate or dumbbell on the chest raises the cost somewhat. Slower tempo and longer pauses at the top make each rep a bit more demanding.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.349
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "neck"
+  ],
+  "contraindications": [
+   "Current low back pain or a recent back injury, unless cleared by a professional",
+   "Disc problems or recent spinal surgery",
+   "Neck problems, since hands behind the head add load to the neck",
+   "Poor balance or any condition that makes it unsafe to lie on a rolling ball"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only to a straight line from head to heels. Do not arch the back further than that.",
+   "Keep the neck long and let the head follow the torso. Do not pull on the head.",
+   "Rotate slowly and keep the hips and legs still. Do not swing into the twist.",
+   "Keep the feet firmly on the floor and the ball steady. Stop if you feel sharp pain, numbness or dizziness."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate or dumbbell on the chest",
+  "Add a longer pause at the top of each rotation",
+  "Slow the rotation and lower under control for more time under tension"
+ ],
+ "regressions": [
+  "Perform the extension without the rotation",
+  "Cross the arms over the chest instead of behind the head",
+  "Use a shorter range of motion and lift only until the body is level"
+ ],
+ "alternatives": [
+  "Hyperextension bench back extension",
+  "Superman hold on a mat",
+  "Reverse hyper on a hyperextension bench",
+  "Cable woodchop for rotational core work"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back extension",
+  "stability ball",
+  "lower back",
+  "glutes",
+  "obliques",
+  "rotation",
+  "core",
+  "bodyweight"
+ ],
+ "source": "exercise-library"
+}

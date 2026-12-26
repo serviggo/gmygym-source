@@ -1,0 +1,181 @@
+{
+ "id": "0864",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_upright_shoulder_external_rotation_0864",
+ "name": "Dumbbell upright shoulder external rotation",
+ "aliases": [
+  "Dumbbell shoulder abduction with external rotation",
+  "Dumbbell rotator cuff raise"
+ ],
+ "summary": "A standing dumbbell movement that raises the arms out to the side and then rotates them outward, training the side delts and rotator cuff.",
+ "description": "You lift both arms out to the sides to about shoulder height, then rotate the upper arms outward so the dumbbells travel up toward the head with the elbows fixed. It builds shoulder stability and strength through the side delts and the rotator cuff, and suits lifters who want controlled shoulder work with light weight. Start light, since the rotator cuff is smaller and tires faster than the big shoulder muscles.",
+ "instructions": [
+  "Stand with feet about shoulder-width apart and hold a dumbbell in each hand with palms facing your body.",
+  "Keeping elbows slightly bent, raise both arms out to the sides until they are level with the shoulders.",
+  "Rotate the upper arms outward so the dumbbells move up toward the head, keeping the elbows in the same position.",
+  "Pause briefly at the top with control.",
+  "Lower the dumbbells slowly back to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep elbows fixed as you rotate",
+  "Use a light weight and slow tempo",
+  "Stop at shoulder height, do not shrug"
+ ],
+ "common_mistakes": [
+  "Using momentum or swinging the body",
+  "Shrugging the shoulders up toward the ears",
+  "Letting the elbows drift or straighten fully",
+  "Going too heavy, which turns the work into a shoulder press"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "infraspinatus",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side shoulder muscles"
+  ],
+  "secondary": [
+   "Muscle on the back of the shoulder blade",
+   "Upper trapezius"
+  ],
+  "stabilizers": [
+   "Deep rotator cuff muscles of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and slower tempo; light loads keep the MET near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.784,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.436,
+   "per_minute": 6.54
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder injury or surgery",
+   "Rotator cuff tear or known shoulder impingement",
+   "Pain when lifting the arms to shoulder height",
+   "Anyone who should check with a physiotherapist or doctor before loading the shoulder"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light dumbbell; this exercise targets small shoulder muscles and does not need heavy weight.",
+   "Keep elbows fixed in a slight bend and avoid swinging the weights up with momentum.",
+   "Do not shrug the shoulders up towards the ears during the movement.",
+   "Stop if you feel sharp pain or pinching at the front or top of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form.",
+  "Slow the lowering phase and pause longer at the top.",
+  "Use a resistance band for external rotation with the same arm path to add constant tension."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or no weight at all.",
+  "Reduce the range of motion by stopping the arms below shoulder height.",
+  "Perform the movement seated to remove the need to balance."
+ ],
+ "alternatives": [
+  "Dumbbell lateral raise",
+  "Cable face pull",
+  "Resistance band external rotation",
+  "Prone Y raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "rotator cuff",
+  "dumbbell",
+  "upper body",
+  "beginner",
+  "isolation",
+  "external rotation"
+ ],
+ "source": "exercise-library"
+}

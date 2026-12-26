@@ -1,0 +1,167 @@
+{
+ "id": "3544",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_incline_side_plank_3544",
+ "name": "Bodyweight incline side plank",
+ "aliases": [
+  "Incline side plank",
+  "Elevated side plank",
+  "Feet-elevated side plank"
+ ],
+ "summary": "A side plank held with the body in a straight line, with the feet raised on an incline, that trains the obliques and the lateral core.",
+ "description": "The forearm rests on the floor under the shoulder while the body is held straight, with the feet on a raised surface so the body sits on a slope. The incline makes the hold harder than a floor side plank, because more of the body weight has to be held against gravity. It suits people who can already hold a floor side plank with good form and want to progress the core work.",
+ "instructions": [
+  "Lie on one side with the legs extended and stacked, and set the feet on a raised support such as a bench.",
+  "Place the forearm on the floor directly below the shoulder, with the elbow bent at about 90 degrees.",
+  "Brace the core and lift the hips off the floor, keeping the body in one straight line from head to feet.",
+  "Hold the position for the target time while breathing steadily.",
+  "Lower the hips back to the floor under control and repeat on the other side."
+ ],
+ "cues": [
+  "Stack the shoulder over the elbow",
+  "Keep the hips up and the body in one line",
+  "Push the floor away with the bottom forearm"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag toward the floor",
+  "Rolling the torso forward or backward",
+  "Shrugging the top shoulder toward the ear"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "anti_rotation",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "unilateral",
+  "position": "side_lying"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core",
+   "glutes"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles"
+  ],
+  "secondary": [
+   "the front belly muscles",
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the deep core",
+   "the buttock muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "bench"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort",
+  "rep_seconds": 4.4,
+  "basis": "per_minute",
+  "notes": "Isometric hold counted by time. Effort rises with hold length and fatigue, and a harder hold on the feet or with a raised leg costs more.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.314
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 30,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder, elbow or wrist injury or pain under load",
+   "Recent oblique or abdominal strain",
+   "Pregnancy, ask a professional before holding planks on the side"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips lifted in one straight line and do not let them sag toward the floor.",
+   "Keep the forearm directly under the shoulder so the load does not sit on the elbow joint.",
+   "Stop if you feel sharp shoulder or elbow pain, and switch to the knees version."
+  ]
+ },
+ "progressions": [
+  "Side plank with the top leg raised",
+  "Straight-arm side plank on the hand",
+  "Side plank with hip dips",
+  "Weighted side plank with a weight plate on the hip"
+ ],
+ "regressions": [
+  "Side plank on the knees",
+  "Side plank with the top foot in front of the bottom foot for more base support"
+ ],
+ "alternatives": [
+  "Side plank on the floor",
+  "Copenhagen plank",
+  "Pallof press",
+  "Dead bug"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "obliques",
+  "side plank",
+  "isometric",
+  "bodyweight",
+  "beginner",
+  "floor"
+ ],
+ "source": "exercise-library"
+}

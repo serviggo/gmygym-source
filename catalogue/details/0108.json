@@ -1,0 +1,188 @@
+{
+ "id": "0108",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_leg_calf_raise_0108",
+ "name": "Barbell standing leg calf raise",
+ "aliases": [
+  "Barbell calf raise",
+  "Standing barbell calf raise"
+ ],
+ "summary": "A loaded standing calf raise where a barbell rests on the upper back and the heels are raised to train the calf muscles.",
+ "description": "You stand tall with a barbell across your upper back and lift your heels as high as you can, then lower them under control. It builds the calves, mainly the gastrocnemius and soleus, and suits anyone who wants more calf size or strength. Start light to learn the balance and range before adding weight.",
+ "instructions": [
+  "Set a barbell on a rack at upper-chest height, or lift it onto your upper back, and step under it.",
+  "Rest the bar across the upper back, just below the neck, and grip it with both hands.",
+  "Stand with feet about shoulder-width apart, toes facing forward, and brace your core.",
+  "Raise your heels as high as possible by pushing through the balls of your feet.",
+  "Pause briefly at the top with your calves fully contracted.",
+  "Lower your heels slowly until the calves are fully stretched.",
+  "Repeat for the set, then rack the bar."
+ ],
+ "cues": [
+  "Push through the balls of the feet",
+  "Rise up tall and pause at the top",
+  "Lower slowly until the calves stretch",
+  "Keep knees straight but not locked"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of controlling the stretch",
+  "Short range of motion with no full heel raise",
+  "Leaning forward or letting the hips shift around",
+  "Rolling onto the outside of the feet"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "stabilizers": [
+   "tibialis_anterior",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the big calf muscle",
+   "the deeper calf muscle under it"
+  ],
+  "secondary": [
+   "back of the thighs",
+   "buttocks"
+  ],
+  "stabilizers": [
+   "the front of the shin",
+   "the core"
+  ]
+ },
+ "body_parts": [
+  "calves",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4.5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Calorie cost is small per rep. Load, a longer pause at the top and slower lowering raise it, and rest between sets lowers the average per minute.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.046,
+   "measured": "on the body"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.287,
+   "per_minute": 4.65
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent Achilles tendon or calf injury",
+   "Ankle or foot injury",
+   "Lower back pain or injury when loading the spine",
+   "Anyone who has not yet built tolerance to standing with a loaded bar on the shoulders"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the bar at a rack height that lets you unrack it without stepping back far, and keep your chest up.",
+   "Rise up onto the balls of your feet and lower slowly, without bouncing at the bottom.",
+   "Keep the knees straight but not locked, and keep the hips still rather than swinging the body.",
+   "Use light weight until the movement feels stable, since a loaded bar on the shoulders adds strain to the lower back.",
+   "Stop if you feel sharp pain in the Achilles tendon or ankle."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping the full range and the pause at the top",
+  "Lengthen the pause at the top to 2 seconds",
+  "Perform the raise with a slow lowering phase on a step to get a deeper stretch",
+  "Move to single-leg barbell calf raises"
+ ],
+ "regressions": [
+  "Standing calf raise with bodyweight on a step",
+  "Standing dumbbell calf raise",
+  "Seated calf raise with a light load"
+ ],
+ "alternatives": [
+  "Seated calf raise",
+  "Leg press calf raise",
+  "Standing dumbbell calf raise",
+  "Single-leg standing calf raise"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "calf raise",
+  "barbell",
+  "strength",
+  "lower legs",
+  "standing"
+ ],
+ "source": "exercise-library"
+}

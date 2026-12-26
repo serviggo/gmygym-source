@@ -1,0 +1,174 @@
+{
+ "id": "1429",
+ "schema": "afitapp.movement/1",
+ "slug": "wide_grip_pull_up_1429",
+ "name": "Wide grip pull-up",
+ "aliases": [
+  "Wide pull-up",
+  "Wide overhand pull-up",
+  "Wide grip chin-up"
+ ],
+ "summary": "A bodyweight vertical pull on a wide overhand grip that trains the lats and upper back.",
+ "description": "You hang from a bar with palms facing away and hands well outside shoulder width, then pull until your chin clears the bar. The wide grip shifts more work onto the lats and upper back than a close grip does. It suits anyone who can already control a hang and build up from assisted or negative reps.",
+ "instructions": [
+  "Hang from a pull-up bar with palms facing away from you and hands wider than shoulder width.",
+  "Brace your core and squeeze your shoulder blades down and back.",
+  "Pull your body up until your chin is above the bar.",
+  "Lower yourself under control until your arms are fully straight.",
+  "Repeat for the target number of reps without swinging."
+ ],
+ "cues": [
+  "Pull your elbows down towards your ribs",
+  "Lead with the chest, not the chin",
+  "Keep the legs still and the body straight"
+ ],
+ "common_mistakes": [
+  "Kipping or swinging to gain height",
+  "Stopping short of chin over bar",
+  "Dropping quickly on the way down",
+  "Shrugging the shoulders up at the start of the pull"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rear_delts",
+   "traps"
+  ],
+  "stabilizers": [
+   "forearms",
+   "rhomboids",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back wing muscles (lats)"
+  ],
+  "secondary": [
+   "Upper arm front muscles (biceps)",
+   "Back of the shoulders (rear delts)",
+   "Upper back and neck base muscles (traps)"
+  ],
+  "stabilizers": [
+   "Forearms",
+   "Mid-back muscles between shoulder blades (rhomboids)",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks), vigorous effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the load is your own body weight. Effort rises sharply with slow lowering, pauses at the top, or added weight on a dip belt. Rest between sets changes total cost but not the per-rep figure.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.555
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 5,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder, rotator cuff or elbow injury without clearance from a physiotherapist or doctor",
+   "Elbow or wrist tendon pain",
+   "Anyone who cannot yet control a body-weight hang or a slow lowering, who should start with regressions"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start each rep from a controlled dead hang, not a swing or kip.",
+   "Do not drop back down; lower under control to full arm extension.",
+   "Keep the shoulders pulled down and away from the ears to protect the joint.",
+   "Stop a set before form breaks down, since fatigue raises shoulder and elbow strain.",
+   "Use a grip you can hold safely and check the bar is secure before hanging."
+  ]
+ },
+ "progressions": [
+  "Weighted wide grip pull-up with a dip belt",
+  "Slow eccentric pull-up with a 4 to 5 second lowering",
+  "Pull-up with a pause at the top with chin above the bar"
+ ],
+ "regressions": [
+  "Wide grip lat pulldown on a cable machine",
+  "Band assisted wide grip pull-up",
+  "Negative wide grip pull-up, stepping up to the top and lowering slowly"
+ ],
+ "alternatives": [
+  "Wide grip lat pulldown",
+  "Straight arm pulldown",
+  "Chin-up",
+  "Seated row with wide grip"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "pull-up",
+  "bodyweight",
+  "upper body",
+  "calisthenics",
+  "vertical pull"
+ ],
+ "source": "exercise-library"
+}

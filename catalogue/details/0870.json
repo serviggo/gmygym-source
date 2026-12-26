@@ -1,0 +1,169 @@
+{
+ "id": "0870",
+ "schema": "afitapp.movement/1",
+ "slug": "butt_ups_0870",
+ "name": "Butt-ups",
+ "aliases": [
+  "Reverse crunch",
+  "Bottoms up"
+ ],
+ "summary": "A bodyweight lying exercise where the hips lift off the floor as the knees move toward the chest, training the lower abs.",
+ "description": "Butt-ups are a floor exercise where you lie on your back and curl your pelvis up, bringing the knees toward the chest. The movement focuses on the lower abdominal muscles and asks the hip flexors and lower back to help. It suits people who want to build core control without equipment, though the pace should stay slow to avoid swinging the legs.",
+ "instructions": [
+  "Lie flat on your back with your knees bent and feet flat on the floor.",
+  "Place your hands by your sides with your palms facing down.",
+  "Brace your abs and press your lower back gently into the floor.",
+  "Lift your hips off the floor by curling your knees toward your chest.",
+  "Pause at the top and squeeze your abs.",
+  "Lower your hips and legs slowly back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Think of rolling the hips up, not kicking the legs up",
+  "Keep the lower back pressed into the floor",
+  "Exhale as you curl up",
+  "Lower slowly for a count of three"
+ ],
+ "common_mistakes": [
+  "Swinging the legs to build momentum",
+  "Lifting only the legs while the hips stay down",
+  "Pulling on the neck or pushing with the hands",
+  "Lowering too fast and letting the lower back arch off the floor"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "lower_back"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "lower belly muscles (abs)"
+  ],
+  "secondary": [
+   "front of the hip muscles (hip flexors)",
+   "lower back muscles"
+  ],
+  "stabilizers": [
+   "deep core muscle that wraps the waist"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort (e.g., sit-ups, push-ups, pull-ups)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Slow, controlled reps with a pause at the top cost slightly more than fast reps. Holding a dumbbell between the feet or wearing ankle weights raises the cost.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.264
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "neck"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems, unless cleared by a professional",
+   "Hip flexor or groin strain",
+   "Neck problems, since pulling with the neck can strain it",
+   "Late pregnancy or recent abdominal surgery, unless cleared by a doctor"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the lower back pressed gently into the floor and do not swing the legs.",
+   "Lift the hips only as far as the lower back stays controlled.",
+   "Keep the hands flat by the sides and do not pull on the head or neck.",
+   "Stop if the movement causes sharp pain in the lower back."
+  ]
+ },
+ "progressions": [
+  "Hanging knee raise from a pull-up bar",
+  "Captain's chair knee raise",
+  "Slower reps with a longer pause at the top",
+  "Dumbbell held between the feet for added load"
+ ],
+ "regressions": [
+  "Smaller hip lift with knees bent and feet resting on the floor",
+  "Heel slide that moves the knees toward the chest without lifting the hips",
+  "Dead bug with a smaller range of motion"
+ ],
+ "alternatives": [
+  "Reverse crunch",
+  "Dead bug",
+  "Hanging knee raise",
+  "Lying leg raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "lower abs",
+  "core",
+  "reverse crunch",
+  "bodyweight",
+  "beginner",
+  "floor exercise"
+ ],
+ "source": "exercise-library"
+}

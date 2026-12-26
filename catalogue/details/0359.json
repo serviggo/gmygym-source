@@ -1,0 +1,184 @@
+{
+ "id": "0359",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_reverse_fly_with_support_0359",
+ "name": "Dumbbell one arm reverse fly (with support)",
+ "aliases": [
+  "One arm rear delt fly",
+  "Single arm reverse fly",
+  "One arm bent over lateral raise",
+  "Supported one arm rear delt raise"
+ ],
+ "summary": "A single-arm supported raise that works the rear shoulder and upper back.",
+ "description": "Sit on a bench, lean forward with your free hand braced on the bench, and raise a dumbbell out to the side with a slightly bent elbow. It isolates the rear shoulder and upper back one side at a time, and the support takes stress off the lower back. It suits lifters who want to build rear delts and improve shoulder posture.",
+ "instructions": [
+  "Sit on the end of a bench with your feet flat on the floor and your back straight.",
+  "Hold a dumbbell in one hand with your palm facing in toward your body.",
+  "Hinge forward from the hips and place your free hand on the bench for support.",
+  "Keep a slight bend in the elbow and raise the dumbbell out to the side until your arm is in line with your shoulder.",
+  "Pause briefly at the top, then lower the arm slowly to the starting position.",
+  "Complete the set, then switch arms."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep the movement slow and controlled",
+  "Keep your shoulder blade pulled back gently",
+  "Stop at shoulder height"
+ ],
+ "common_mistakes": [
+  "Swinging the dumbbell up with momentum",
+  "Raising the arm above shoulder height",
+  "Rounding the lower back",
+  "Using a weight so heavy that the torso rises or the shoulder shrugs"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "lower_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the shoulder"
+  ],
+  "secondary": [
+   "the muscles between the shoulder blades",
+   "the shoulder blade muscles"
+  ],
+  "stabilizers": [
+   "the deep shoulder cuff muscles",
+   "the lower shoulder blade muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Light dumbbell, one arm at a time, so each rep is a small load. Rest between sets adds little. Heavier weight or faster pace raises the cost slightly.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.514,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.283,
+   "per_minute": 4.72
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or elbow injury, ask a professional first",
+   "Lower back pain or disc problems, ask a professional first",
+   "Anyone who cannot hold a flat back in a bent-over position"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your back flat and hips level, do not round the spine or let the torso rise",
+   "Use a light weight and move slowly, do not swing the dumbbell",
+   "Keep the elbow only slightly bent and lift with the rear shoulder, not by jerking the arm",
+   "Stop if you feel sharp pain in the shoulder or back"
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbell with the same controlled tempo",
+  "Unsupported bent-over one arm reverse fly, with the free hand on the hip or a stable post",
+  "Cable one arm reverse fly with the cable at hip height"
+ ],
+ "regressions": [
+  "Lighter dumbbell or no weight to learn the path",
+  "Two arm dumbbell reverse fly with chest support on an incline bench",
+  "Resistance band reverse fly, seated or standing"
+ ],
+ "alternatives": [
+  "Dumbbell reverse fly with chest support",
+  "Cable face pull",
+  "Reverse pec deck"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rear delts",
+  "reverse fly",
+  "upper back",
+  "dumbbell",
+  "unilateral",
+  "shoulders",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,185 @@
+{
+ "id": "0171",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_incline_fly_0171",
+ "name": "Cable incline fly",
+ "aliases": [
+  "Incline cable fly",
+  "Low cable incline fly",
+  "Incline cable crossover fly"
+ ],
+ "summary": "A cable chest exercise done on an inclined bench that trains the upper chest by bringing the arms together in a wide arc.",
+ "description": "The cable incline fly is performed lying back on an inclined bench while pulling low cable handles up and together in a wide arc. The incline shifts emphasis toward the upper part of the chest, and the cable keeps tension on the muscle through the whole range. It suits lifters who want a controlled chest isolation exercise and can be scaled with light loads and smooth reps.",
+ "instructions": [
+  "Set the cable pulleys to a low position and attach a handle to each side.",
+  "Sit on an incline bench with your back against the pad and your feet flat on the floor.",
+  "Hold the handles with an overhand grip and extend your arms out in front of your chest with a slight bend in the elbows.",
+  "Open your arms out to the sides in a wide arc, keeping the elbow bend fixed.",
+  "Pause briefly when you feel a good stretch across the chest.",
+  "Bring the handles back up and together in the same arc until your hands meet in front of your upper chest."
+ ],
+ "cues": [
+  "Keep a soft bend in the elbows throughout.",
+  "Lead the movement with the chest, not the hands.",
+  "Move slowly on the way out and squeeze on the way in.",
+  "Keep your shoulder blades back and down on the bench."
+ ],
+ "common_mistakes": [
+  "Bending and straightening the elbows so the press turns into a row or pushing motion.",
+  "Letting the shoulders roll forward or the upper back lift off the pad.",
+  "Using too much weight, which causes swinging and cheats the stretch.",
+  "Stretching the arms too far back past a comfortable range, straining the front of the shoulders."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "upper_chest"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "chest muscles",
+   "upper chest"
+  ],
+  "secondary": [
+   "front shoulder muscles"
+  ],
+  "stabilizers": [
+   "rotator cuff muscles of the shoulder"
+  ]
+ },
+ "body_parts": [
+  "chest"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_crossover",
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "cable handles"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable stack weight and a faster tempo. Rest periods between sets are not counted in the per-rep estimate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.482,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.397,
+   "per_minute": 6.61
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent pectoral muscle or tendon injury",
+   "Shoulder instability or a history of dislocation",
+   "Acute shoulder or rotator cuff pain",
+   "Anyone with a history of shoulder or elbow surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light to moderate stack. Heavy loads on cable flies strain the shoulders and chest.",
+   "Keep a soft bend in the elbows throughout and do not lock them out.",
+   "Open the arms only as far as is comfortable. Stop before you feel a stretch or pinch in the front of the shoulder.",
+   "Return the handles slowly under control rather than letting the stack drop.",
+   "Keep your back and hips against the pad. Do not arch to lift the chest.",
+   "Set the cable pulleys and handles before you sit down so the cables do not pull you off balance."
+  ]
+ },
+ "progressions": [
+  "Increase the stack weight in small steps while keeping perfect form",
+  "Single-arm cable incline fly",
+  "Slow the lowering phase to 4 to 5 seconds"
+ ],
+ "regressions": [
+  "Reduce the stack weight and shorten the range of motion",
+  "Incline dumbbell fly with a light weight",
+  "Perform the movement with a pause at the top to build control"
+ ],
+ "alternatives": [
+  "Incline dumbbell fly",
+  "Incline chest press",
+  "Pec deck fly",
+  "Low cable crossover"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "cable incline fly",
+  "chest",
+  "upper chest",
+  "pectorals",
+  "isolation",
+  "cable",
+  "incline bench",
+  "hypertrophy"
+ ],
+ "source": "exercise-library"
+}

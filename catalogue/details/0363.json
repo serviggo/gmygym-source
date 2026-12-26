@@ -1,0 +1,188 @@
+{
+ "id": "0363",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_upright_row_0363",
+ "name": "Dumbbell one arm upright row",
+ "aliases": [
+  "One arm dumbbell upright row",
+  "Single arm upright row",
+  "One arm dumbbell high pull"
+ ],
+ "summary": "A single-arm pull where one dumbbell is lifted along the body to chin height, training the side shoulder and upper traps.",
+ "description": "You hold one dumbbell and pull it up close to your body, with the elbow leading and higher than the hand, until it reaches about chin height. The movement mainly builds the side of the shoulder and the upper traps, with the biceps helping. It suits people who want to train the shoulders in a vertical pulling pattern, but anyone with shoulder impingement or pain should keep the range shallow or choose a different shoulder exercise.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold one dumbbell in your right hand with your arm straight down in front of your thigh.",
+  "Keep your palm facing your thigh and your shoulder relaxed, with the dumbbell resting at arm's length.",
+  "Brace your core and keep your back straight.",
+  "Breathe out and lift the dumbbell straight up along your body, leading with your elbow, until your elbow is at about shoulder height and the dumbbell is near your chin.",
+  "Pause briefly at the top without shrugging or leaning back.",
+  "Breathe in and lower the dumbbell slowly back to the starting position.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep the dumbbell close to your body",
+  "Stop at chin or shoulder height",
+  "Lower slowly for control"
+ ],
+ "common_mistakes": [
+  "Lifting the dumbbell too high, past the chin, which pinches the shoulder",
+  "Swinging the body or leaning back to lift the weight",
+  "Shrugging the shoulder up at the top instead of moving the elbow",
+  "Letting the elbow drop below the hand on the way up, which strains the shoulder"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "frontal",
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "biceps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "forearms",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Shoulder muscles",
+   "Side of the shoulder"
+  ],
+  "secondary": [
+   "Upper back and neck muscles at the top of the shoulders",
+   "Front of the upper arm",
+   "Muscle under the biceps at the elbow"
+  ],
+  "stabilizers": [
+   "Forearm muscles",
+   "Deep core muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbell, dumbbell, hand weights, or family of machines)",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "One arm at a time, so each set is half the work of a two-arm version. Heavier load and faster lifting raise the cost toward the high MET.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.527,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.285,
+   "per_minute": 4.75
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or shoulder pain when lifting the arm overhead or to the front",
+   "Recent rotator cuff or shoulder injury, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the dumbbell close to your body and stop the lift around chin height or lower, never above the elbow level if the shoulder feels pinched.",
+   "Use a light weight first to learn the path, since a heavy load pulls the shoulder into a cramped position.",
+   "Do not swing or use momentum from the hips or back.",
+   "Stop the set if you feel sharp pain in the shoulder or neck."
+  ]
+ },
+ "progressions": [
+  "Increase the dumbbell weight in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Perform the row from a half-kneeling position to reduce cheating"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or a resistance band in place of the weight",
+  "Perform the row with the working arm braced against a bench or your thigh",
+  "Use a smaller range, lifting only to mid-chest height"
+ ],
+ "alternatives": [
+  "Dumbbell upright row with both hands",
+  "Cable upright row",
+  "Landmine upright row",
+  "Dumbbell lateral raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "side delts",
+  "upper traps",
+  "dumbbell",
+  "one arm",
+  "upright row",
+  "beginner",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

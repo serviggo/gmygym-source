@@ -1,0 +1,199 @@
+{
+ "id": "0517",
+ "schema": "afitapp.movement/1",
+ "slug": "kettlebell_advanced_windmill_0517",
+ "name": "Kettlebell advanced windmill",
+ "aliases": [
+  "Advanced kettlebell windmill",
+  "Kettlebell windmill"
+ ],
+ "summary": "A single-arm kettlebell hinge where you hold the bell overhead and bend sideways, training the obliques, shoulder stability and hip control.",
+ "description": "The kettlebell windmill keeps one arm locked overhead while the torso hinges down toward the opposite side, so the working side stretches and the obliques control the movement. It builds shoulder stability, hip mobility and trunk strength under load. It suits lifters who already have solid overhead control and a comfortable hip hinge, and it is best trained with a light to moderate bell.",
+ "instructions": [
+  "Stand with feet wider than shoulder-width, toes turned slightly out.",
+  "Hold the kettlebell in your right hand and press it overhead with the arm straight and the palm facing forward.",
+  "Shift your weight onto your left leg and turn your left foot slightly toward the right.",
+  "Bend your left knee and hinge at the hip, lowering your torso toward the left side while your eyes stay on the bell.",
+  "Lower until you feel a stretch down your left hamstring and your right hand is near the ground, keeping the overhead arm straight.",
+  "Pause briefly, then brace your core and drive through your left heel to stand back up.",
+  "Complete the set, then repeat the movement on the other side."
+ ],
+ "cues": [
+  "Keep the bell arm locked out and stacked over the ear.",
+  "Look up at the kettlebell throughout the descent.",
+  "Push the hips back rather than bending the spine.",
+  "Drive up through the heel of the standing leg."
+ ],
+ "common_mistakes": [
+  "Letting the overhead arm bend or drift forward.",
+  "Rounding the lower back instead of hinging at the hip.",
+  "Lowering too far before the shoulder and hip mobility can handle it.",
+  "Using a bell that is too heavy, which breaks overhead control."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "other",
+  "planes": [
+   "frontal",
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "delts",
+   "rectus_abdominis",
+   "glutes",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core",
+   "quadriceps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles that bend and rotate the trunk"
+  ],
+  "secondary": [
+   "the shoulder muscles",
+   "the front abdominal wall",
+   "the buttocks",
+   "the back of the thigh"
+  ],
+  "stabilizers": [
+   "the deep shoulder cuff muscles",
+   "the deep trunk muscles",
+   "the front of the thigh"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "shoulders",
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [
+   "kettlebell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "advanced",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training (free weight, light or moderate effort)",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Counted per repetition, both sides together. Energy cost rises with kettlebell weight and slower lowering. Overhead hold adds load to the shoulder and grip.",
+  "met_base": 3,
+  "load": {
+   "equipment": "kettlebell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 12,
+   "travel_m": 0.075,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 12,
+   "per_rep": 0.244,
+   "per_minute": 3.85
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 5,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "hips",
+   "knees",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder pain or recent shoulder injury",
+   "Lower back pain or disc problems",
+   "Hip or knee injury",
+   "Anyone who cannot hold a light kettlebell overhead with control",
+   "Beginners who have not mastered the half windmill"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Start with a light kettlebell and lock the arm overhead before you hinge.",
+   "Keep your eyes on the bell throughout the movement.",
+   "Keep the bell arm straight and the shoulder packed. Do not let the bell drift forward.",
+   "Keep the back flat and hinge from the hips, not the lower back.",
+   "Only lower as far as you can control, and never bounce at the bottom.",
+   "Stop if you feel sharp pain in the shoulder, lower back or hip."
+  ]
+ },
+ "progressions": [
+  "Heavier kettlebell",
+  "Slower lowering with a longer pause at the bottom",
+  "Windmill with the bell held overhead for the full set before switching sides"
+ ],
+ "regressions": [
+  "Half windmill with the kettlebell on the floor beside the foot",
+  "Dumbbell windmill with a light dumbbell",
+  "Bodyweight hip hinge with a hand on the thigh"
+ ],
+ "alternatives": [
+  "Dumbbell side bend",
+  "Suitcase carry",
+  "Pallof press",
+  "Half kneeling landmine rotation"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "kettlebell",
+  "windmill",
+  "obliques",
+  "hamstrings",
+  "shoulders",
+  "hips",
+  "advanced",
+  "core",
+  "mobility"
+ ],
+ "source": "exercise-library"
+}

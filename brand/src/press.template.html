@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{kit}} · gmygym</title>
+<meta name="description" content="Screenshots of the gmygym iPhone and Apple Watch apps and their widgets, logo files and gallery images.">
+<link rel="icon" href="{{base}}/gmygym-app-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root { --bg:#F4F6FB; --surface:#FFFFFF; --line:#DCE1EE; --text:#0E1330; --muted:#5D6585; --brand:#2F4BFF; --on-brand:#FFFFFF; --thumb:#E9EDF6; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0E1330; --surface:#171D42; --line:#2C3466; --text:#F4F6FB; --muted:#9AA3C4; --brand:#5468FF; --thumb:#232A58; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 "Instrument Sans", system-ui, sans-serif; padding: 40px 16px 72px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px; }
+h1, h2, p, ul { margin: 0; padding: 0; }
+h1 { font: 800 clamp(2rem, 6vw, 3rem)/1.05 "Archivo", "Arial Black", sans-serif; font-stretch: 112%; letter-spacing: -0.02em; }
+h2 { font: 800 1.3rem/1.2 "Archivo", "Arial Black", sans-serif; font-stretch: 112%; }
+header, section { display: flex; flex-direction: column; gap: 14px; }
+header img { width: 190px; height: auto; }
+.logo-dark { display: none; }
+@media (prefers-color-scheme: dark) { .logo-light { display: none; } .logo-dark { display: block; } }
+.lede, .note { color: var(--muted); max-width: 64ch; }
+a { color: var(--brand); }
+.btn, .dl { display: inline-block; font-weight: 600; text-decoration: none; border-radius: 14px; }
+.btn { background: var(--brand); color: var(--on-brand); padding: 12px 20px; align-self: flex-start; }
+ul { list-style: none; display: grid; gap: 10px; }
+li { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 12px; }
+.thumb { flex: 0 0 132px; height: 76px; border-radius: 10px; background: var(--thumb); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.thumb img { max-width: 100%; max-height: 100%; display: block; }
+li div { flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; }
+li b { font: 500 0.92rem "JetBrains Mono", ui-monospace, monospace; overflow-wrap: anywhere; }
+li span { font-size: 0.95rem; } li small { color: var(--muted); font-size: 0.82rem; }
+.dl { border: 1.5px solid var(--line); color: var(--text); padding: 8px 14px; font-size: 0.92rem; }
+.shots { grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 14px; }
+.shots li { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px; }
+.shots li > a:first-child { display: block; border-radius: 12px; overflow: hidden; background: var(--thumb); }
+.shots img { display: block; width: 100%; height: auto; }
+.shots span { font-size: 0.92rem; line-height: 1.35; flex: 1; }
+.shots .dl { text-align: center; padding: 7px 10px; }
+.shots.wide { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.shots.wide li > a:first-child { background: none; display: flex; align-items: center; justify-content: center; min-height: 120px; }
+.shots.wide img { width: auto; max-width: 100%; max-height: 200px; }
+.shots.watch { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 0; }
+.facts dt { color: var(--muted); } .facts dd { margin: 0; }
+a:focus-visible { outline: 3px solid #8E9DFF; outline-offset: 2px; }
+footer { color: var(--muted); font-size: 0.92rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <a href="/"><img class="logo-light" src="{{base}}/gmygym-lockup-on-light.svg" alt="gmygym"><img class="logo-dark" src="{{base}}/gmygym-lockup-on-dark.svg" alt="gmygym"></a>
+  <h1>{{kit}}</h1>
+  <p class="lede">Screenshots of the iPhone and Apple Watch apps and their widgets, logo files and gallery images, for listing gmygym on launch sites, in ads and in articles. Everything here may be used to write about gmygym.</p>
+  <a class="btn" href="{{base}}/{{zipname}}" download>Download all (ZIP, {{zip}})</a>
+</header>
+<section><h2>About gmygym</h2>
+  <p class="note">gmygym (said "Jimmy Gym") is a gym and body-weight tracker. It shows every exercise on a 3D figure with the muscles it works, plans and logs workouts, picks a starting weight from your body weight and your own sets, and keeps track of weight, food and water. It runs in the browser at gmygym.com; the iPhone app, with its Apple Watch app and widgets, is in development.</p>
+  <dl class="facts">
+    <dt>Made by</dt><dd>serviggo Inc., Wilmington, Delaware, US</dd>
+    <dt>Website</dt><dd><a href="/">gmygym.com</a></dd>
+    <dt>Platforms</dt><dd>Web today; iPhone and Apple Watch in development</dd>
+    <dt>Contact</dt><dd><a href="mailto:support@serviggo.com">support@serviggo.com</a></dd>
+    <dt>Built on</dt><dd>openGym, open source under the AGPL</dd>
+  </dl>
+</section>
+<!--if iphone--><section><h2>iPhone app</h2><p class="note">The iPhone app on an iPhone 18 Pro Max, with example data. The iPhone and Apple Watch apps are still in development, so these are from a development build.</p><ul class="shots">{{iphone}}</ul></section><!--end-->
+<!--if widgets--><section><h2>Widgets, Lock Screen and Live Activity</h2><p class="note">Home Screen widgets, Lock Screen widgets and the Live Activity of a running workout, drawn by the app with example data. The ZIP has every size in light and dark.</p><ul class="shots wide">{{widgets}}</ul></section><!--end-->
+<!--if watch--><section><h2>Apple Watch</h2><p class="note">The Apple Watch app on a 46 mm watch, showing its demo workout.</p><ul class="shots watch">{{watch}}</ul></section><!--end-->
+<section><h2>Logo</h2><p class="note">The gmygym kettlebell on the cobalt brand background, as a square.</p><ul>{{logos}}</ul></section>
+<section><h2>Vector logos</h2><p class="note">Use these wherever SVG is accepted.</p><ul>{{vectors}}</ul></section>
+<section><h2>Gallery, 1200 × 628</h2><p class="note">Sized for link previews, most launch sites and landscape ads. In this order; the first one also works as the social preview.</p><ul>{{gallery}}</ul></section>
+<section><h2>Product Hunt, 1270 × 760</h2><p class="note">The same designs at Product Hunt's gallery size, and its 240 × 240 thumbnail.</p><ul>{{ph}}</ul></section>
+<footer>gmygym is a serviggo product · <a href="/">gmygym.com</a> · <a href="/brand">Brand guide</a><br>Press and support: <a href="mailto:support@serviggo.com">support@serviggo.com</a> · serviggo Inc., 213 N Market Street, Wilmington, DE 19801, US</footer>
+</main>
+</body>
+</html>

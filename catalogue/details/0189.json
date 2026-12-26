@@ -1,0 +1,191 @@
+{
+ "id": "0189",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_bent_over_row_0189",
+ "name": "Cable one arm bent over row",
+ "aliases": [
+  "One arm cable row",
+  "Single arm cable row",
+  "Bent over one arm cable row"
+ ],
+ "summary": "A hinged, one-arm pulling exercise on a cable machine that trains the back muscles one side at a time.",
+ "description": "You stand facing a cable machine, hinge forward at the hips, and pull a single cable handle toward your side. Working one arm at a time helps you train each side of the back on its own and shows up any strength imbalance between them. It suits people who already have basic rowing strength and can keep a flat back while holding a hinged position.",
+ "instructions": [
+  "Stand facing the cable machine with your feet shoulder-width apart and the handle set at about hip or chest height.",
+  "Bend your knees slightly and hinge forward at the hips until your torso is at a comfortable angle with your back flat.",
+  "Grasp the handle with one hand, palm facing in, and let your arm extend fully.",
+  "Pull the handle toward your hip or lower ribs, keeping your elbow close to your side.",
+  "Pause briefly at the top of the movement while keeping your torso still.",
+  "Slowly extend your arm back to the starting position without letting the weight pull your shoulder forward.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep your back flat and your chest up.",
+  "Pull with your elbow, not your hand.",
+  "Squeeze your shoulder blade back at the end of each rep.",
+  "Control the return slowly."
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to pull more weight.",
+  "Turning the torso to swing the weight up.",
+  "Letting the shoulder shrug up toward the ear.",
+  "Using a weight too heavy to control on the way back."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "lats",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Broad back muscles (lats)",
+   "Muscles between the shoulder blades (rhomboids)",
+   "Back of the shoulder (rear delts)"
+  ],
+  "secondary": [
+   "Front of the upper arm (biceps)",
+   "Forearms"
+  ],
+  "stabilizers": [
+   "Muscles along the spine (erectors)",
+   "Side abdominal muscles (obliques)"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, general",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Counted per arm. Energy cost rises with cable load and slower lowering. Each side is a separate set, so total reps are doubled for a full session.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.229,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.292,
+   "per_minute": 5.15
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder injury or rotator cuff problems, until cleared by a professional",
+   "Current low back pain or disc problems, ask a professional first",
+   "Recent elbow or wrist injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hinge fixed; do not round or twist the torso to finish the pull.",
+   "Use a load you can control. Do not jerk the handle or let the weight stack slam.",
+   "Keep the elbow close to the side and pull toward the lower chest rather than shrugging the shoulder up.",
+   "Stop if you feel sharp pain in the lower back or shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase cable load in small steps while keeping strict form",
+  "Add a slower lowering phase of 3 to 4 seconds",
+  "Add a one-second hold at the top of each pull",
+  "Perform the row with a chest-supported or split stance to reduce lower back demand while loading more"
+ ],
+ "regressions": [
+  "Use a lighter cable load and a shorter range of motion",
+  "Support the free hand on a bench or the machine frame",
+  "Perform the row seated with a chest support, such as a seated row"
+ ],
+ "alternatives": [
+  "Dumbbell one arm row",
+  "Seated row",
+  "Chest supported dumbbell row",
+  "Lat pulldown with a single arm handle"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "unilateral",
+  "cable",
+  "single arm",
+  "strength",
+  "imbalance"
+ ],
+ "source": "exercise-library"
+}

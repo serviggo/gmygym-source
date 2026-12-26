@@ -1,0 +1,174 @@
+{
+ "id": "1376",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_one_leg_calf_raise_1376",
+ "name": "Cable standing one leg calf raise",
+ "aliases": [
+  "Single leg cable calf raise",
+  "One leg standing cable calf raise"
+ ],
+ "summary": "A single-leg standing calf raise performed against a cable that trains each calf on its own and challenges balance.",
+ "description": "You stand on one leg and raise the heel by pushing up onto the toes against the resistance of a low cable. Working one side at a time shows up strength differences between the calves and makes the balance demands higher than a two-leg version. It suits lifters who want to build calf strength and ankle stability with a steady, controllable load.",
+ "instructions": [
+  "Set a cable to a low pulley and attach an ankle strap or handle, then stand facing the machine.",
+  "Hold the machine for support and place the working foot on the floor under your hip.",
+  "Lift the other leg off the floor and balance on the working foot.",
+  "Slowly raise your heel, pushing up onto the ball of the foot as high as you can.",
+  "Pause briefly at the top, keeping the knee straight and the ankle steady.",
+  "Lower the heel slowly back to the starting position with control, then switch legs."
+ ],
+ "cues": [
+  "Push up through the big toe",
+  "Keep the knee straight without locking it",
+  "Lower slowly to get a full stretch"
+ ],
+ "common_mistakes": [
+  "Bouncing at the bottom instead of pausing",
+  "Leaning heavily on the machine to balance",
+  "Rolling the ankle outward or inward"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "calf_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "gastrocnemius",
+   "soleus"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "tibialis_anterior"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Calf muscles (outer and deeper calf)"
+  ],
+  "secondary": [],
+  "stabilizers": [
+   "Front of the lower leg, which steadies the ankle"
+  ]
+ },
+ "body_parts": [
+  "calves"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "ankle strap or handle"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training (weight lifting, free weight, nautilus or universal-type), light or moderate effort, power lifting or bodybuilding",
+  "rep_seconds": 3.7,
+  "basis": "per_rep",
+  "notes": "Load comes from the cable stack, so heavier stacks raise the cost a little. Balancing on one leg adds slight effort. Counted per leg.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.063,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.25,
+   "per_minute": 4.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "ankles",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent calf, Achilles tendon or ankle injury",
+   "Balance problems or dizziness",
+   "Anyone who has been told to avoid load through the ankle by a clinician"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Hold the machine lightly for balance only, and do not pull on it to lift yourself.",
+   "Keep the standing knee soft, not locked.",
+   "Lower the heel slowly and under control rather than dropping it.",
+   "Choose a light cable stack to start and add load gradually.",
+   "Stop if you feel sharp pain in the calf or Achilles tendon."
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack while keeping control",
+  "Slow the tempo and add a longer pause at the top",
+  "Hold a dumbbell in the free hand for added load",
+  "Perform the raise on the edge of a step so the heel can drop below the step"
+ ],
+ "regressions": [
+  "Use both legs at once on the cable machine",
+  "Hold the machine with both hands for more support",
+  "Use a lighter stack and fewer reps per set"
+ ],
+ "alternatives": [
+  "Standing calf raise on a calf raise machine",
+  "Seated calf raise",
+  "Leg press calf raise",
+  "Single leg calf raise with body weight"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "calves",
+  "single leg",
+  "cable",
+  "isolation",
+  "balance",
+  "lower legs",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,195 @@
+{
+ "id": "0159",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_decline_seated_wide_grip_row_0159",
+ "name": "Cable decline seated wide-grip row",
+ "aliases": [
+  "Decline cable wide-grip row",
+  "Wide-grip seated cable row on decline bench"
+ ],
+ "summary": "A cable row performed on a decline bench with a wide overhand grip that pulls the cable toward the lower chest to train the upper back.",
+ "description": "You sit on a decline bench facing a cable machine and pull a wide attachment toward your lower chest while keeping your torso steady. The wide grip and pull toward the lower chest emphasise the muscles between the shoulder blades and the rear shoulders. It suits lifters who want a horizontal pulling exercise that is supported by the bench and keeps the lower back under less load than a free-standing row.",
+ "instructions": [
+  "Set the decline bench in front of the cable machine and sit on it facing the cable, with your feet secured on the footrests.",
+  "Grip the wide cable attachment with an overhand grip, palms facing down.",
+  "Lean back slightly while keeping your back straight and your core braced.",
+  "Pull the attachment toward your lower chest while squeezing your shoulder blades together.",
+  "Pause briefly when the shoulder blades are fully squeezed.",
+  "Slowly return the cable to the starting position with control until your arms are extended.",
+  "Repeat for the target number of repetitions."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Squeeze the shoulder blades together at the end of each pull",
+  "Keep the chest up and the back flat",
+  "Control the return without letting the weight stack drop"
+ ],
+ "common_mistakes": [
+  "Swinging the torso backward to move the weight instead of pulling with the back muscles",
+  "Rounding the upper back as the cable returns",
+  "Pulling toward the upper chest or neck instead of the lower chest",
+  "Letting the shoulders shrug up toward the ears"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "forearms"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles between the shoulder blades",
+   "the middle of the upper back",
+   "the back of the shoulders"
+  ],
+  "secondary": [
+   "the broad muscles of the back",
+   "the front of the upper arms",
+   "the forearms"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": [
+   "wide cable attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and slower lowering. Count by reps done; a heavier set costs more per rep.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.275,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.309,
+   "per_minute": 5.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder or rotator cuff injury, or shoulder impingement, until cleared by a professional",
+   "Acute low back pain",
+   "Anyone who cannot brace the torso and keep the spine neutral under load"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the torso still; lean back only slightly and do not swing the body to start the pull.",
+   "Keep the lower back flat and avoid rounding it as the load increases.",
+   "Pull the handle to the lower chest and do not shrug the shoulders up towards the ears.",
+   "Control the cable on the way back; do not let the weight stack drop or jerk the arms straight.",
+   "Use a load that lets you keep the elbows and wrists stable throughout."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at full contraction",
+  "Switch to a single-arm version to challenge each side separately"
+ ],
+ "regressions": [
+  "Reduce the load and focus on a full, slow range of motion",
+  "Use a neutral grip handle to ease strain on the shoulders and elbows",
+  "Perform the row with the chest supported on the decline bench to remove lower back load"
+ ],
+ "alternatives": [
+  "wide-grip lat pulldown",
+  "seated row",
+  "chest-supported dumbbell row",
+  "single-arm dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "cable",
+  "wide grip",
+  "decline",
+  "strength",
+  "pulling",
+  "seated"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,184 @@
+{
+ "id": "0398",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_seated_one_arm_kickback_0398",
+ "name": "Dumbbell seated one arm kickback",
+ "aliases": [
+  "Seated one arm dumbbell kickback",
+  "Seated single arm triceps kickback"
+ ],
+ "summary": "A seated, hinged single-arm elbow extension with a dumbbell that isolates the triceps on one side at a time.",
+ "description": "Sit on a flat bench, lean forward from the hips with your back flat, and hold a dumbbell in one hand with the upper arm kept close to your side. Straighten the elbow to push the weight back until the arm is fully extended, then return under control. It builds triceps strength and size and suits anyone who wants direct elbow extension work without heavy loading of the shoulders or back.",
+ "instructions": [
+  "Sit on the edge of a flat bench with your feet flat on the floor and hold a dumbbell in one hand.",
+  "Hinge forward at the hips, keeping your back flat, until your torso is roughly parallel to the floor.",
+  "Bend the elbow of the working arm to about 90 degrees and keep the upper arm close to your side.",
+  "Straighten the elbow to push the dumbbell back until the arm is fully extended behind you.",
+  "Pause briefly at the top, then slowly bend the elbow to return to the start.",
+  "Complete the set, then switch to the other arm."
+ ],
+ "cues": [
+  "Keep your upper arm still and let only the forearm move",
+  "Squeeze the triceps at full extension",
+  "Keep your back flat and your chest up",
+  "Lower the weight slowly, taking about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the upper arm drift away from the body",
+  "Rounding the back to get more range",
+  "Dropping the weight back quickly instead of controlling it"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "erectors",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles at the back of the upper arm that straighten the elbow"
+  ],
+  "secondary": [
+   "the shoulder muscles"
+  ],
+  "stabilizers": [
+   "the muscles along the spine that keep the back flat",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weight (dumbbell)",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with dumbbell weight and tempo. Count per rep and per set, and note that each arm is trained separately.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.399,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.294,
+   "per_minute": 4.4
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Elbow pain or tendinopathy",
+   "Shoulder injury or impingement",
+   "Lower back problems, since the bent forward position loads the spine",
+   "Recent back surgery or disc issues without clearance from a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the back flat and the hips hinged, not rounded.",
+   "Use a light dumbbell and control the movement. Do not swing the weight.",
+   "Keep the upper arm still and close to the body. Let only the forearm move.",
+   "Brace the core and keep the non-working hand on the bench for support.",
+   "Stop if you feel sharp pain in the elbow or shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a longer pause at full extension",
+  "Perform the movement with a cable machine for constant tension"
+ ],
+ "regressions": [
+  "Use a lighter dumbbell or no weight to learn the pattern",
+  "Support the torso with the free hand and knee on the bench",
+  "Shorten the range of motion to the comfortable part of the movement"
+ ],
+ "alternatives": [
+  "Lying triceps extension with dumbbells",
+  "Cable triceps pushdown",
+  "Bench dip",
+  "Close grip bench press",
+  "Overhead dumbbell triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "isolation",
+  "arms",
+  "dumbbell",
+  "seated",
+  "single arm",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

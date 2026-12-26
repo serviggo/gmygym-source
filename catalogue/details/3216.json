@@ -1,0 +1,180 @@
+{
+ "id": "3216",
+ "schema": "afitapp.movement/1",
+ "slug": "chest_tap_push_up_male_3216",
+ "name": "Chest tap push-up",
+ "aliases": [
+  "Tap push-up",
+  "Alternating chest tap push-up",
+  "Chest touch push-up"
+ ],
+ "summary": "A push-up where one hand taps the chest at the bottom of each rep, alternating sides, that trains the chest and triceps while adding a stability challenge.",
+ "description": "The chest tap push-up is a bodyweight push-up variation done from a high plank. At the bottom of each rep you lift one hand and tap your chest, then press back up and alternate hands. It suits people who already perform standard push-ups with good form and want more stability and core demand. Because the body must stay still while one arm leaves the floor, it is a step up in difficulty and is best kept to controlled, moderate reps.",
+ "instructions": [
+  "Set up in a high plank with hands slightly wider than shoulder-width and body in a straight line from head to heels.",
+  "Brace the core and squeeze the glutes to keep the hips level.",
+  "Bend the elbows and lower the chest toward the floor, keeping the elbows at roughly 45 degrees from the body.",
+  "At the bottom, lift the right hand and tap the chest lightly, then return it to the floor.",
+  "Press the body back up to the starting plank without letting the hips sag or rotate.",
+  "Lower again and tap the chest with the left hand, then press up.",
+  "Continue alternating hands for the set, pausing briefly in plank between reps if needed."
+ ],
+ "cues": [
+  "Keep the body in one straight line",
+  "Tap, don't swing",
+  "Keep the hips still while the hand is off the floor",
+  "Elbows at about 45 degrees"
+ ],
+ "common_mistakes": [
+  "Hips rotating or sagging when the hand lifts",
+  "Tapping the chest with a bounce or swing",
+  "Flaring the elbows wide to the sides",
+  "Going too fast and losing control of the lowering phase",
+  "Hands placed too wide, stressing the shoulders"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "pecs",
+   "triceps"
+  ],
+  "secondary": [
+   "front_delts",
+   "serratus"
+  ],
+  "stabilizers": [
+   "abs",
+   "obliques",
+   "rotator_cuff",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Chest muscles",
+   "Back of the upper arms"
+  ],
+  "secondary": [
+   "Front of the shoulders",
+   "Muscles along the side of the ribs"
+  ],
+  "stabilizers": [
+   "Abs",
+   "Side abdominal muscles",
+   "Shoulder cuff muscles",
+   "Lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "chest",
+  "arms",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort, general",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Each rep is slower than a plain push-up because of the hand tap and the one-arm balance at the bottom. Use the lower MET for slow, controlled reps and the higher one for fast, hard sets.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.653
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Current shoulder, elbow or wrist injury",
+   "Wrist pain when bearing weight on the hands",
+   "Recent shoulder surgery until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hips level and the body in one straight line; do not let the hips sag or pike.",
+   "Tap lightly and keep the elbows near the sides to limit shoulder strain.",
+   "Reduce the range or switch to an easier version if the wrists or shoulders ache.",
+   "Keep the lower back neutral and do not twist the torso when tapping."
+  ]
+ },
+ "progressions": [
+  "Chest tap push-up with feet elevated on a bench",
+  "Chest tap push-up with a slower lowering phase and a pause at the bottom",
+  "Chest tap push-up on a stability ball"
+ ],
+ "regressions": [
+  "Incline chest tap push-up with hands on a bench",
+  "Knee chest tap push-up",
+  "Chest tap push-up with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Push-up",
+  "Decline push-up",
+  "Dumbbell bench press",
+  "Close-grip push-up"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "push-up",
+  "chest",
+  "triceps",
+  "stability",
+  "bodyweight",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

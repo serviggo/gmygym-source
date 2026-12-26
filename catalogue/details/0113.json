@@ -1,0 +1,191 @@
+{
+ "id": "0113",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_standing_wide_grip_curl_0113",
+ "name": "Barbell standing wide-grip curl",
+ "aliases": [
+  "Wide-grip barbell curl",
+  "Overhand wide-grip barbell curl",
+  "Standing wide grip curl"
+ ],
+ "summary": "A standing barbell curl done with a wide overhand grip that bends the elbows to lift the bar toward the shoulders, mainly training the front of the upper arm.",
+ "description": "This is a standing curl with the hands set wider than shoulder width and palms facing down, so the wrists are pronated throughout. The wide grip shortens the range of the biceps and shifts more work onto the brachialis and forearms, so it is a useful variation for building arm size and grip. It suits lifters who already understand basic barbell curls and can keep the upper arms still.",
+ "instructions": [
+  "Stand tall with feet about shoulder-width apart and hold the barbell with an overhand grip, hands wider than shoulder width.",
+  "Let the bar hang at arm's length in front of your thighs with the knuckles facing forward.",
+  "Keep your upper arms still against your sides and exhale as you curl the bar up by bending at the elbows.",
+  "Raise the bar until your forearms are near vertical or the bar reaches about shoulder height, without swinging your torso.",
+  "Pause briefly at the top while you squeeze your biceps.",
+  "Inhale and lower the bar slowly under control until your arms are fully straight.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep elbows pinned to your sides",
+  "Curl with the biceps, not the back",
+  "Lower slowly for about three seconds",
+  "Keep wrists straight and do not let them bend back"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the bar",
+  "Letting the elbows drift forward or away from the body",
+  "Cutting the lowering short instead of returning to full arm extension",
+  "Going too heavy and losing control of the wrists"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearms",
+   "brachioradialis"
+  ],
+  "stabilizers": [
+   "front_delts",
+   "forearm_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "biceps, the front of the upper arm that bends the elbow",
+   "brachialis, the muscle under the biceps that also bends the elbow"
+  ],
+  "secondary": [
+   "forearms, which help hold the grip",
+   "brachioradialis, the muscle on the thumb side of the forearm"
+  ],
+  "stabilizers": [
+   "front shoulder muscles, which keep the upper arm steady",
+   "forearm flexors, which keep the wrist firm"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting (free weight, bar bell, dumbbell, universal weight machine, nautilus)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with load and slower tempo. Rest periods between sets do not add to the per-rep estimate.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.379,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.393,
+   "per_minute": 6.94
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendinopathy",
+   "Elbow or wrist pain",
+   "Shoulder impingement or rotator cuff problems, since the wide grip adds shoulder strain",
+   "Anyone with a recent elbow or wrist surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control; swinging the torso or leaning back turns this into a cheat curl and loads the lower back.",
+   "Keep the upper arms still and do not lift above shoulder height.",
+   "Keep wrists straight and do not let the bar roll into the fingers.",
+   "The wide grip shortens the range of motion and can strain the elbows and wrists, so start light.",
+   "Lower the bar slowly rather than letting it drop."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping strict form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Add a one-second pause at the top of each rep",
+  "Move to a heavier barbell or an EZ bar once the wide grip feels comfortable"
+ ],
+ "regressions": [
+  "Use a light barbell or an EZ bar with a shoulder-width grip",
+  "Standing dumbbell curl",
+  "Seated dumbbell curl with back support",
+  "Cable curl with a light rope or straight bar"
+ ],
+ "alternatives": [
+  "Standing barbell curl",
+  "Dumbbell curl",
+  "Cable curl",
+  "EZ bar curl",
+  "Preacher curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "arms",
+  "barbell",
+  "curl",
+  "wide grip",
+  "inner biceps",
+  "upper arms",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

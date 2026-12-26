@@ -1,0 +1,170 @@
+{
+ "id": "1771",
+ "schema": "afitapp.movement/1",
+ "slug": "bodyweight_kneeling_triceps_extension_1771",
+ "name": "Bodyweight kneeling triceps extension",
+ "aliases": [
+  "Kneeling triceps push-up",
+  "Close-grip kneeling push-up"
+ ],
+ "summary": "A bodyweight pressing movement with the elbows kept close to the sides that trains the triceps.",
+ "description": "You lower and press your body with your hands on the floor and your elbows tucked close to your sides, so the triceps do most of the work. It builds elbow extension strength with no equipment, and it suits beginners who need a lighter version of a push-up. Keep the body in one straight line from head to heels.",
+ "instructions": [
+  "Kneel on the floor with your knees hip-width apart.",
+  "Place your hands on the floor shoulder-width apart, fingers pointing forward.",
+  "Extend your legs straight behind you so your body forms a straight line from head to heels.",
+  "Bend your elbows and lower your upper body towards the floor, keeping your elbows close to your sides.",
+  "Pause briefly at the bottom.",
+  "Push through your hands to straighten your arms and return to the start.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your elbows tucked close to your sides",
+  "Keep your body in one straight line",
+  "Press the floor away rather than pushing with the chest"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or rise",
+  "Flaring the elbows out wide",
+  "Dropping the head so the neck bends",
+  "Bouncing off the bottom instead of pausing"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "horizontal_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders",
+   "chest"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the muscles at the back of the upper arm that straighten the elbow"
+  ],
+  "secondary": [
+   "the front and side shoulder muscles",
+   "the chest muscles"
+  ],
+  "stabilizers": [
+   "the deep abdominal and trunk muscles that keep the body straight"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Bodyweight only. Effort rises with slower lowering, pauses at the bottom, and more reps. Energy cost scales with body weight.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent wrist, elbow or shoulder injury",
+   "Wrist pain when bearing weight on the hands",
+   "Shoulder impingement or rotator cuff problems",
+   "Pregnancy in later stages, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the body in a straight line from head to knees or heels and do not let the hips sag.",
+   "Lower slowly and keep elbows close to the sides to protect the shoulders.",
+   "Stop if you feel sharp pain in the wrists, elbows or shoulders.",
+   "Use a folded mat under the knees and wrists if the floor is hard."
+  ]
+ },
+ "progressions": [
+  "Kneeling push-up with a slower lowering tempo",
+  "Full-length push-up from the toes",
+  "Decline push-up with feet raised on a bench or step",
+  "Close-grip push-up with hands under the chest"
+ ],
+ "regressions": [
+  "Incline push-up with hands on a bench or wall",
+  "Shorter range of motion, lowering only partway",
+  "Wall push-up with feet further from the wall"
+ ],
+ "alternatives": [
+  "Bench dip",
+  "Close-grip push-up",
+  "Triceps pushdown on a cable machine",
+  "Overhead dumbbell triceps extension"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "bodyweight",
+  "calisthenics",
+  "kneeling",
+  "beginner",
+  "home",
+  "upper body push"
+ ],
+ "source": "exercise-library"
+}

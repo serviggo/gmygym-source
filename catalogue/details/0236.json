@@ -1,0 +1,195 @@
+{
+ "id": "0236",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_twist_row_v_bar_0236",
+ "name": "Cable standing twist row (v-bar)",
+ "aliases": [
+  "Standing v-bar twist row",
+  "Cable rotational row",
+  "Twisting cable row"
+ ],
+ "summary": "A standing cable row with a torso twist that trains the upper back and rotational control of the core.",
+ "description": "You stand facing a cable machine and pull a v-bar toward your torso, adding a small rotation at the end of each pull. It builds the muscles between the shoulder blades and the upper back, while the core resists and guides the twist. It suits lifters who already row well and want to add a rotational element to their back work.",
+ "instructions": [
+  "Attach a v-bar to the cable machine set at chest height.",
+  "Stand facing the machine with feet shoulder-width apart and a slight bend in the knees.",
+  "Grasp the v-bar with both hands, palms facing down, and step back to load the cable.",
+  "Keep the back flat and the core braced throughout the set.",
+  "Pull the bar toward your torso by squeezing the shoulder blades together and bending the elbows, rotating the torso slightly to one side.",
+  "Pause briefly at the end of the pull, then slowly return to the start while untwisting.",
+  "Repeat for the set, alternating the direction of the twist with each rep."
+ ],
+ "cues": [
+  "Pull with the shoulder blades first, then the elbows",
+  "Rotate from the upper back, not the lower back",
+  "Keep the hips still and facing forward",
+  "Control the return; do not let the stack slam"
+ ],
+ "common_mistakes": [
+  "Rounding the lower back to pull harder",
+  "Twisting too far and losing shoulder blade control",
+  "Using momentum or leaning back to move the weight",
+  "Shrugging the shoulders up toward the ears"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "rhomboids",
+   "mid_traps",
+   "rear_delts"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "obliques"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "muscles between the shoulder blades",
+   "middle upper back",
+   "back of the shoulders"
+  ],
+  "secondary": [
+   "back wing muscles",
+   "upper arm front",
+   "side belly muscles"
+  ],
+  "stabilizers": [
+   "lower back muscles",
+   "front belly muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "v-bar attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Resistance training (weight lifting, free weight, nautilus or universal-type), moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost depends on the cable stack and pace. Rest between sets and the twist add little. Count by reps and treat the MET as a rough guide.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.472,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.369,
+   "per_minute": 6.91
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or elbow injury, ask a professional first",
+   "Current or recent lower back pain, ask a professional first before adding rotation under load",
+   "Anyone who finds rotating under load uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the load light enough that the twist stays slow and controlled.",
+   "Do not yank the weight or swing the torso to finish the rep.",
+   "Keep the spine long and avoid rounding the lower back.",
+   "Stop if you feel sharp pain in the shoulder, elbow or lower back."
+  ]
+ },
+ "progressions": [
+  "Increase the cable stack gradually while keeping good form",
+  "Add a slower lowering phase or a one second pause at the top",
+  "Switch to a single-arm cable twist row"
+ ],
+ "regressions": [
+  "Use a lighter cable stack",
+  "Do a seated cable row without the twist",
+  "Do a resistance band row with a small rotation"
+ ],
+ "alternatives": [
+  "Seated cable row",
+  "Single-arm dumbbell row",
+  "Chest-supported row",
+  "Resistance band row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "cable row",
+  "v-bar",
+  "upper back",
+  "rotation",
+  "back",
+  "rowing",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "3590",
+ "name": "alternate lying floor leg raise",
+ "summary": "",
+ "description": "Raise one leg at a time while lying on the floor, working the lower abs.",
+ "instructions": [
+  "Lie on your back with legs straight and arms at your sides.",
+  "Press your lower back into the floor.",
+  "Raise one leg to about 90 degrees.",
+  "Lower it slowly and lift the other leg.",
+  "Alternate without arching your back."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "",
+  "force": "",
+  "pattern": "",
+  "laterality": "",
+  "position": ""
+ },
+ "muscles": {
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "lower abs",
+   "hip flexors"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "waist"
+ ],
+ "tools": {
+  "required": [],
+  "optional": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": []
+ },
+ "catalogue_equipment": "body weight",
+ "difficulty": "",
+ "intensity": "",
+ "calories": null,
+ "environment": null,
+ "source": "exercise-library"
+}

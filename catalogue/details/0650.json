@@ -1,0 +1,175 @@
+{
+ "id": "0650",
+ "schema": "afitapp.movement/1",
+ "slug": "pull_in_on_stability_ball_0650",
+ "name": "Pull-in (on stability ball)",
+ "aliases": [
+  "stability ball pull-in",
+  "ball pull-in",
+  "stability ball knee tuck"
+ ],
+ "summary": "A plank-position core exercise where you pull a stability ball toward your chest with your feet, training the abs and hip flexors.",
+ "description": "You support yourself on your hands with your feet resting on a stability ball, then draw the ball in toward your chest by bending the knees and rolling the hips up. The unstable ball makes the abs work hard to keep the trunk steady. It suits people who already have basic plank control and want a more challenging core movement, but it is not ideal for beginners or anyone with wrist or shoulder problems.",
+ "instructions": [
+  "Place your hands on the floor, slightly wider than shoulder width, with your arms straight in a plank position.",
+  "Rest both feet on top of the stability ball with your legs straight and your body in a straight line from head to heels.",
+  "Brace your abs and keep your hips level and your back flat.",
+  "Slowly bend your knees and roll the ball toward your chest by lifting your hips.",
+  "Pause briefly with the knees close to your chest and the ball under control.",
+  "Slowly extend your legs back to the starting plank position without letting the hips sag.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Keep your body in one straight line from shoulders to heels",
+  "Pull the ball with your knees, not by bending your arms",
+  "Breathe out as you pull in and breathe in as you return",
+  "Move slowly so the ball stays steady"
+ ],
+ "common_mistakes": [
+  "Letting the hips sag or rise too high during the movement",
+  "Bending the elbows or shifting weight into the shoulders",
+  "Rushing the rep so the ball rolls away",
+  "Holding the breath while bracing"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "plank"
+ },
+ "muscles": {
+  "primary": [
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the front abdominal wall (six-pack muscles)"
+  ],
+  "secondary": [
+   "the hip flexors at the front of the hips and thighs"
+  ],
+  "stabilizers": [
+   "the deep abdominal wall muscle that wraps the waist",
+   "the side abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5.5,
+  "compendium_activity": "calisthenics (general), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with faster pace, longer pauses at the top add little. Calories are roughly the same as bodyweight floor core work.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.9,
+   "per_rep": 0.327
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Lower back pain or a history of disc problems, unless cleared by a professional",
+   "Wrist or shoulder injury that makes weight bearing on the hands painful",
+   "Balance problems or a history of falls",
+   "Late pregnancy or recent abdominal surgery, ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the hands planted and the shoulders stacked over the wrists throughout.",
+   "Keep the back flat and the hips level, do not let the lower back sag or arch.",
+   "Roll the ball in slowly and control the return, do not let it shoot out from under the feet.",
+   "Stop if you feel sharp pain in the lower back or wrists.",
+   "Use a ball that is fully inflated and placed on a non-slip surface."
+  ]
+ },
+ "progressions": [
+  "Hold the top position for 3 to 5 seconds each rep.",
+  "Increase the number of reps and sets over several weeks.",
+  "Use a slower lowering phase of 3 to 4 seconds.",
+  "Add a weight vest once the movement is smooth."
+ ],
+ "regressions": [
+  "Perform the same movement with knees on the ball instead of feet, which shortens the lever.",
+  "Perform a shorter range of motion, bringing the ball only partway in.",
+  "Do a knee tuck on the floor with hands planted and a mat under the knees."
+ ],
+ "alternatives": [
+  "ab wheel rollout",
+  "mountain climbers",
+  "hanging knee raise",
+  "stability ball jackknife",
+  "cable crunch"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "abs",
+  "hip flexors",
+  "stability ball",
+  "balance",
+  "bodyweight",
+  "plank",
+  "intermediate"
+ ],
+ "source": "exercise-library"
+}

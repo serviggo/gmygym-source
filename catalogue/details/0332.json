@@ -1,0 +1,184 @@
+{
+ "id": "0332",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_iron_cross_0332",
+ "name": "Dumbbell iron cross",
+ "aliases": [
+  "Dumbbell T raise",
+  "Dumbbell lateral raise to T"
+ ],
+ "summary": "A standing dumbbell raise where the arms go out to the sides until they form a T shape, training the side of the shoulders and the upper back.",
+ "description": "You hold a dumbbell in each hand and raise both arms out to the sides until they are level with the shoulders, forming a T with the body. It builds shoulder width and strengthens the muscles that stabilise the shoulder blades. It suits lifters who want to add controlled shoulder work with light to moderate weight.",
+ "instructions": [
+  "Stand with your feet shoulder-width apart and hold a dumbbell in each hand at your sides, palms facing your body.",
+  "Brace your core and keep your chest up with a soft bend in the elbows.",
+  "Raise both arms out to the sides until they are parallel to the floor, forming a T shape.",
+  "Pause briefly at the top while keeping your shoulders down and away from your ears.",
+  "Lower the dumbbells slowly back to the starting position.",
+  "Repeat for the desired number of repetitions."
+ ],
+ "cues": [
+  "Lead with the elbows, not the hands",
+  "Keep the shoulders down, away from the ears",
+  "Lower slower than you lift"
+ ],
+ "common_mistakes": [
+  "Swinging the body or using momentum to lift the weights",
+  "Shrugging the shoulders up toward the ears",
+  "Raising the arms above shoulder height",
+  "Locking the elbows straight"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "mixed",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "side_delts",
+   "delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "rear_delts"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side of the shoulders",
+   "the shoulder muscles"
+  ],
+  "secondary": [
+   "the upper part of the back and neck base",
+   "the back of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep muscles around the shoulder joint",
+   "the core"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells, bar bells, hand weights)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Light dumbbells keep the cost near the low end. Heavier load, faster reps or added rest between sets raise the total slightly, but calories stay modest for this movement.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.552,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.343,
+   "per_minute": 6.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Anyone with shoulder impingement or a recent rotator cuff injury should ask a physiotherapist or doctor first",
+   "People with current shoulder, neck or elbow pain should avoid it until cleared"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a weight you can control all the way up and down, since momentum adds stress to the shoulders",
+   "Do not raise the arms above shoulder height, and stop if you feel pinching at the front or top of the shoulder",
+   "Keep the chest up and avoid leaning or swinging the torso to lift the weights",
+   "Lower the arms slowly rather than letting the dumbbells drop"
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping strict form",
+  "Slow the lowering phase to 3 or 4 seconds",
+  "Add a short pause at the top of each rep",
+  "Perform the raise with a slight forward lean to shift load toward the rear delts"
+ ],
+ "regressions": [
+  "Use lighter dumbbells or no weight to learn the movement",
+  "Raise the arms only to about shoulder height instead of the full T position",
+  "Perform the movement seated on a bench to reduce balance demand",
+  "Use a single arm at a time to focus on control"
+ ],
+ "alternatives": [
+  "dumbbell lateral raise",
+  "cable lateral raise",
+  "machine lateral raise",
+  "leaning dumbbell lateral raise",
+  "dumbbell front raise"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "lateral raise",
+  "dumbbell",
+  "isolation",
+  "beginner",
+  "upper body",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

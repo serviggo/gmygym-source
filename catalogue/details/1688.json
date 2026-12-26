@@ -1,0 +1,181 @@
+{
+ "id": "1688",
+ "schema": "afitapp.movement/1",
+ "slug": "lunge_with_twist_1688",
+ "name": "Lunge with twist",
+ "aliases": [
+  "Twisting lunge",
+  "Lunge with torso twist",
+  "Lunge rotation"
+ ],
+ "summary": "A bodyweight lunge with a torso rotation toward the front leg, training the legs and the obliques together.",
+ "description": "You step into a lunge and rotate your torso toward the front leg as you lower, then return to standing and alternate sides. It builds leg strength and balance while adding rotational work for the waist. It suits people who already control a basic lunge and want to add trunk rotation without equipment.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and your hands at your chest or lightly on your hips.",
+  "Step forward with your right foot and lower your hips until both knees are bent to about 90 degrees.",
+  "As you lower, rotate your torso to the right and bring your left elbow toward your right knee.",
+  "Pause briefly in the bottom position while keeping your chest tall.",
+  "Push through your right foot to return to standing and face forward.",
+  "Step forward with your left foot and repeat the lunge and twist to the left.",
+  "Continue alternating sides for the set number of repetitions."
+ ],
+ "cues": [
+  "Rotate from the ribs, not the hips or knees.",
+  "Keep the front knee tracking over the middle of the foot.",
+  "Keep your chest tall and your torso upright through the twist.",
+  "Move slowly and stay balanced before you twist."
+ ],
+ "common_mistakes": [
+  "Letting the front knee collapse inward or drift past the toes.",
+  "Twisting from the lower back or hips instead of the upper torso.",
+  "Leaning the torso forward and losing balance during the twist.",
+  "Rushing the lunge and losing control of the descent."
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "mixed",
+  "pattern": "lunge",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "quadriceps",
+   "glutes"
+  ],
+  "secondary": [
+   "abs",
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "adductors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side muscles of the waist",
+   "the front thigh muscles",
+   "the buttock muscles"
+  ],
+  "secondary": [
+   "the abdominal wall muscles",
+   "the back of the thigh muscles"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the inner thigh muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics, moderate effort",
+  "rep_seconds": 7.2,
+  "basis": "per_rep",
+  "notes": "Counted per lunge, each side as one rep. Adding dumbbells or a weight vest raises the cost; slower tempo raises it slightly.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.559
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Knee pain or recent knee injury without clearance from a professional",
+   "Recent back injury or disc problems, since the twist loads the spine",
+   "Balance problems or dizziness",
+   "Hip pain that limits a deep lunge"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the front knee tracking over the middle of the foot and do not let it collapse inward.",
+   "Keep the chest tall and twist from the upper back and ribs, not by forcing the lower back.",
+   "Step far enough that the front shin stays roughly vertical and the rear knee lowers under control.",
+   "Start without load and add weight only once the movement feels stable.",
+   "Stop if the twist causes sharp back pain."
+  ]
+ },
+ "progressions": [
+  "Hold a dumbbell or kettlebell at the chest while lunging and twisting",
+  "Add a weight vest or dip belt",
+  "Walking lunge with twist",
+  "Slower tempo with a longer pause in the lunge"
+ ],
+ "regressions": [
+  "Lunge with twist holding a wall or chair for balance",
+  "Shorter step with the twist done only at the top",
+  "Lunge without the twist",
+  "Split squat hold without moving"
+ ],
+ "alternatives": [
+  "Static lunge",
+  "Reverse lunge",
+  "Russian twist",
+  "Walking lunge",
+  "Split squat"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lunge",
+  "twist",
+  "obliques",
+  "legs",
+  "core",
+  "unilateral",
+  "bodyweight",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

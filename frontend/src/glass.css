@@ -1,0 +1,260 @@
+/* ============================================================================
+   Liquid Glass: the iPhone app's look (iOS 26 and later), 2026-11-20; brought to iOS 27 on 2026-11-21.
+   ----------------------------------------------------------------------------
+   Everything here is under :root.glass, which main.jsx sets in the iOS app and, since 2026-11-25, in the web app too
+   (?glass=0 turns it off on a browser). The Android app never gets the class, so nothing in this file can change it:
+   the iPhone's and the web's styling goes here, not into index.css.
+
+   The idea, as in Apple's own apps: the content stays solid, and the controls that float over it are made of glass.
+   The tab bar becomes a floating capsule, sheets float with deep rounded corners, buttons, chips, segmented controls
+   and round icon buttons get a frosted fill with a bright edge and a soft lift, and pinned headers turn see-through.
+   Glass is a translucent fill + a strong blur + a light inner edge (the "specular" rim) + a soft shadow.
+
+   iOS 27 (WWDC 2026) changed the material, and this file follows it:
+   - it diffuses what is behind it more (text no longer reads through a bar): a wider blur, a touch more tint;
+   - every piece has a darkened outer edge and a brighter highlight along its top, so it stands off the page;
+   - bars have no background of their own: content fades and blurs out under them (the "scroll edge effect");
+   - Increase Contrast gives near-solid glass with a plain border, Reduce Transparency solid fills.
+   The system's Liquid Glass slider (Settings > Appearance) cannot be read from a web view: this is its default.
+   ========================================================================== */
+:root.glass{
+  --glass-fill: rgba(44, 44, 50, .7);
+  --glass-fill-strong: rgba(38, 38, 44, .8);
+  --glass-edge: rgba(0, 0, 0, .5);                    /* the darkened outer edge */
+  --glass-rim: inset 0 1px 0 rgba(255, 255, 255, .36), inset 0 0 0 .5px rgba(255, 255, 255, .13), inset 0 -1px 0 rgba(255, 255, 255, .07);
+  --glass-sheen: linear-gradient(rgba(255, 255, 255, .09), rgba(255, 255, 255, 0) 46%);
+  --glass-shadow: 0 12px 32px -10px rgba(0, 0, 0, .6);
+  --glass-blur: saturate(180%) blur(40px);
+  --edge-ground: var(--bg);
+  --r-glass: 26px;
+}
+:root.glass[data-theme="light"]{
+  --glass-fill: rgba(255, 255, 255, .74);
+  --glass-fill-strong: rgba(255, 255, 255, .84);
+  --glass-edge: rgba(0, 0, 0, .11);
+  --glass-rim: inset 0 1px 0 rgba(255, 255, 255, 1), inset 0 0 0 .5px rgba(255, 255, 255, .7), inset 0 -1px 0 rgba(0, 0, 0, .05);
+  --glass-sheen: linear-gradient(rgba(255, 255, 255, .55), rgba(255, 255, 255, 0) 50%);
+  --glass-shadow: 0 12px 30px -12px rgba(0, 0, 0, .26);
+}
+
+/* ---- the tab bar: a floating capsule over the page, not a bar glued to the bottom ---- */
+:root.glass #tabbar{
+  inset-inline-start: 12px; inset-inline-end: 12px; bottom: max(8px, calc(var(--sab) - 14px));
+  padding: 8px 12px 10px; border-radius: 34px; border-top: 0;
+  background: var(--glass-sheen), var(--glass-fill);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-rim), var(--glass-shadow), 0 0 0 .5px var(--glass-edge);
+}
+:root.glass[data-theme="light"] #tabbar{ background: var(--glass-sheen), var(--glass-fill) }
+
+/* ---- Start: a tongue rising from the middle of the bar's top edge. It takes no place in the row, so the five tabs
+   stay evenly spaced (with it in the row there were three on one side and two on the other). The two small curves at
+   its foot (::before, ::after) melt it into the bar. ---- */
+:root.glass #tabbar button.start{
+  --tongue: var(--acc); --tongue-ink: var(--on-acc);
+  position: absolute; z-index: 2; left: 50%; bottom: calc(100% - 1px); transform: translateX(-50%); transform-origin: 50% 100%;
+  flex: none; flex-direction: row; justify-content: center; gap: 5px;
+  min-width: 112px; max-width: 62%; height: 36px; margin: 0; padding: 2px 20px 0;
+  border-radius: 20px 20px 0 0; background: var(--tongue); color: var(--tongue-ink);
+  font-size: 14px; white-space: nowrap;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .42), 0 -5px 16px -6px var(--tongue);
+  transition: transform .22s cubic-bezier(.3, 1.6, .5, 1);
+}
+:root.glass #tabbar button.start.rec{ --tongue: var(--orange); --tongue-ink: #000 }
+:root.glass #tabbar button.start:active{ transform: translateX(-50%) scaleY(1.1) }
+:root.glass #tabbar button.start::before, :root.glass #tabbar button.start::after{
+  content: ""; position: absolute; bottom: 0; width: 14px; height: 14px; pointer-events: none;
+}
+:root.glass #tabbar button.start::before{ right: 100%; background: radial-gradient(circle at 0 0, transparent 13.5px, var(--tongue) 14px) }
+:root.glass #tabbar button.start::after{ left: 100%; background: radial-gradient(circle at 100% 0, transparent 13.5px, var(--tongue) 14px) }
+:root.glass #tabbar button.start .cir{ width: 18px; height: 18px; background: none; box-shadow: none; color: var(--tongue-ink) }
+:root.glass #tabbar button.start.rec .cir{ background: none; box-shadow: none; color: var(--tongue-ink) }
+:root.glass #tabbar button.start:active .cir{ transform: none }
+:root.glass #tabbar button.start .cir .icn{ font-size: 17px; color: inherit }
+:root.glass #tabbar button.start span, :root.glass #tabbar button.start.rec span{ color: var(--tongue-ink); overflow: hidden; text-overflow: ellipsis }
+:root.glass #tabbar button.start .cir{ overflow: visible; flex: none }
+:root.glass #tabbar button.start.rec .cir::after{ border-color: var(--tongue-ink) }
+/* what floats above the bar, and the end of the page, clear the tongue */
+:root.glass:not([data-native-kb]) body:not(.no-tabbar) #app{ padding-bottom: calc(118px + var(--sab)) }
+:root.glass:not([data-native-kb]) body.resting:not(.no-tabbar) #app{ padding-bottom: calc(196px + var(--sab)) }
+:root.glass body:not(.no-tabbar) #timer{ bottom: calc(112px + var(--sab)) }
+:root.glass body:not(.no-tabbar) #toast{ bottom: calc(120px + var(--sab)) }
+
+/* the back-to-top arrow's page end, with the taller bar */
+:root.glass:not([data-native-kb]) body.totop-on:not(.no-tabbar) #app{ padding-bottom: calc(150px + var(--sab)) }
+:root.glass:not([data-native-kb]) body.totop-on.resting:not(.no-tabbar) #app{ padding-bottom: calc(236px + var(--sab)) }
+
+/* ---- the gym page's Save bar: a glass capsule floating just above the Start tongue, in line with the tab bar's sides.
+   --above-tongue is the tab bar's offset + its height + the tongue + a small gap. ---- */
+:root.glass{ --above-tongue: calc(max(8px, var(--sab) - 14px) + 105px) }
+:root.glass .gd-bar{
+  inset-inline: 12px; bottom: var(--above-tongue); z-index: 48; min-height: 56px; gap: 10px;
+  padding: 6px 7px; padding-inline-start: 18px; border: 0; border-radius: 30px;
+  background: var(--glass-sheen), var(--glass-fill-strong);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-rim), var(--glass-shadow), 0 0 0 .5px var(--glass-edge);
+}
+:root.glass body.no-tabbar .gd-bar{ bottom: calc(8px + var(--sab)); padding-bottom: 6px }
+:root.glass .gd-bar .gd-sum{ line-height: 1.25 }
+:root.glass .gd-bar .btn{ min-height: 44px; padding-inline: 18px; white-space: nowrap }
+@media (max-width: 350px){ :root.glass .gd-bar .gd-sum{ font-size: 12px } :root.glass .gd-bar .btn{ padding-inline: 12px } }
+:root.glass .gd{ padding-bottom: 92px }
+/* the arrow stands above the capsule, not on its button */
+:root.glass body:has(.gd-bar):not(.no-tabbar) #totop{ bottom: calc(var(--above-tongue) + 66px) }
+
+/* ---- the scroll edge effect: no bar backgrounds; the page fades and blurs out under the status bar and the tab bar ---- */
+:root.glass body::before, :root.glass body::after{
+  content: ""; position: fixed; inset-inline: 0; pointer-events: none;
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+}
+:root.glass body::before{
+  top: 0; height: calc(var(--sat) + 26px); z-index: 44;
+  background: linear-gradient(var(--edge-ground), transparent);
+  background: linear-gradient(color-mix(in srgb, var(--edge-ground) 86%, transparent) 35%, transparent);
+  -webkit-mask-image: linear-gradient(#000 45%, transparent); mask-image: linear-gradient(#000 45%, transparent);
+}
+:root.glass body::after{
+  bottom: 0; height: calc(var(--sab) + 124px); z-index: 15;   /* under every bar that floats over the page */
+  background: linear-gradient(transparent, var(--edge-ground));
+  background: linear-gradient(transparent, color-mix(in srgb, var(--edge-ground) 80%, transparent) 70%);
+  -webkit-mask-image: linear-gradient(transparent, #000 60%); mask-image: linear-gradient(transparent, #000 60%);
+}
+:root.glass body.no-tabbar::after{ height: calc(var(--sab) + 30px) }
+/* a chat's message bar is its own ground: nothing fades over or under it */
+:root.glass body:has(.composer, .ag-compose)::after{ display: none }
+/* The lens under the selected tab (components/TabLens.jsx moves it): a glass capsule a shade lighter than the bar,
+   with its own bright rim. It glides between tabs; a press swells and brightens it. Hidden outside the glass look. */
+.tab-lens{ display: none }
+:root.glass .tab-lens{
+  display: block; position: absolute; z-index: 0; pointer-events: none; border-radius: 31px;   /* concentric with the bar's 34 */
+  transition: opacity .25s ease;
+}
+:root.glass .tab-lens i{
+  position: absolute; inset: 0; border-radius: inherit;
+  background: rgba(255, 255, 255, .13);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .34), inset 0 -1px 0 rgba(255, 255, 255, .07), 0 0 0 .5px rgba(0, 0, 0, .4), 0 2px 8px -3px rgba(0, 0, 0, .45);
+  transition: transform .32s cubic-bezier(.3, 1.6, .5, 1), background .2s ease;
+}
+:root.glass[data-theme="light"] .tab-lens i{
+  background: rgba(0, 0, 0, .065);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 1), 0 0 0 .5px rgba(0, 0, 0, .1), 0 2px 8px -4px rgba(0, 0, 0, .2);
+}
+:root.glass #tabbar:has(button:not(.start):active) .tab-lens i{ transform: scale(1.1, 1.14); background: rgba(255, 255, 255, .2) }
+:root.glass[data-theme="light"] #tabbar:has(button:not(.start):active) .tab-lens i{ background: rgba(0, 0, 0, .09) }
+:root.glass #tabbar button{ position: relative; z-index: 1 }
+:root.glass #tabbar button .tab-ic .icn{ transition: transform .3s cubic-bezier(.3, 1.6, .5, 1) }
+:root.glass #tabbar button.on .tab-ic .icn{ transform: scale(1.08) }
+:root.glass #tabbar button:not(.start):active .tab-ic .icn{ transform: scale(1.16) }
+@media (prefers-reduced-motion: reduce){
+  :root.glass .tab-lens i, :root.glass #tabbar button .tab-ic .icn{ transition: none }
+  :root.glass #tabbar:has(button:not(.start):active) .tab-lens i{ transform: none }
+}
+
+/* ---- sheets float, inset from the edges, with deep corners and a frosted top ---- */
+:root.glass .sheet{
+  inset-inline-start: 6px; inset-inline-end: 6px; bottom: 6px;
+  border-radius: 38px; padding-bottom: calc(20px + max(0px, var(--sab) - 6px));
+  background: var(--glass-fill-strong);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-rim), 0 -6px 40px -12px rgba(0, 0, 0, .55), 0 0 0 .5px var(--glass-edge);
+}
+
+/* A sheet carries lists and a pinned search: nearly solid, so the pinned search bar (.picker-search) can share its
+   exact ground edge to edge instead of showing as a darker block under the field. */
+:root.glass .sheet{ background: var(--bg-el); background: color-mix(in srgb, var(--bg-el) 93%, transparent) }
+:root.glass[data-theme="light"] .sheet{ background: var(--bg); background: color-mix(in srgb, var(--bg) 93%, transparent) }
+:root.glass .picker-search{
+  margin-inline: -18px; padding-inline: 18px;
+  background: var(--bg-el); background: color-mix(in srgb, var(--bg-el) 93%, transparent);
+}
+:root.glass[data-theme="light"] .picker-search{ background: var(--bg); background: color-mix(in srgb, var(--bg) 93%, transparent) }
+
+/* ---- controls: frosted capsules with a bright rim ---- */
+:root.glass .btn{
+  border-radius: 99px;
+  background: var(--glass-sheen), var(--glass-fill);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-rim), 0 0 0 .5px var(--glass-edge);
+}
+:root.glass .btn.primary{
+  background: var(--acc);
+  background: linear-gradient(rgba(255, 255, 255, .16), rgba(255, 255, 255, 0) 50%), color-mix(in srgb, var(--acc) 90%, transparent);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .45), inset 0 0 0 .5px rgba(255, 255, 255, .18), 0 0 0 .5px rgba(0, 0, 0, .3), 0 8px 22px -10px var(--acc);
+}
+:root.glass .iconbtn{
+  background: var(--glass-sheen), var(--glass-fill);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-rim), 0 0 0 .5px var(--glass-edge);
+}
+:root.glass .chip{
+  background: var(--glass-fill);
+  box-shadow: var(--glass-rim), 0 0 0 .5px var(--glass-edge);
+}
+/* a chosen chip keeps its colour: the frosted fill above must not cover it */
+:root.glass .chip.on{ background: var(--acc); color: var(--on-acc) }
+:root.glass .lib-filters .chip.on, :root.glass .lib-fsheet .chip.on{ background: var(--surface-3); color: var(--label) }
+:root.glass .chip.rg.on, :root.glass .lib-filters .chip.rg.on, :root.glass .lib-fsheet .chip.rg.on{
+  background: linear-gradient(rgba(255, 255, 255, .2), rgba(255, 255, 255, 0) 55%), var(--rg); color: var(--rg-ink);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 0 0 .5px rgba(0, 0, 0, .3), 0 4px 12px -5px var(--rg);
+}
+:root.glass .qs-place{
+  background: var(--glass-sheen), var(--glass-fill); box-shadow: var(--glass-rim), 0 0 0 .5px var(--glass-edge); border-radius: 20px;
+}
+:root.glass .qs-place.on{ background: var(--acc-soft); border-color: var(--acc) }
+:root.glass .seg{
+  border-radius: 99px;
+  background: var(--glass-fill);
+  box-shadow: var(--glass-rim), 0 0 0 .5px var(--glass-edge);
+}
+:root.glass .seg-sel{ border-radius: 99px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .38), 0 0 0 .5px rgba(0, 0, 0, .3), 0 2px 8px -2px rgba(0, 0, 0, .35) }
+
+/* ---- content stays solid, a little rounder, like the grouped lists of iOS 26 ---- */
+:root.glass .card{ border-radius: var(--r-glass) }
+
+/* ---- pinned headers and banners: no slab of their own; the page fades out behind them (scroll edge effect) ---- */
+:root.glass .conn-bar,
+:root.glass .whdr.stick,
+:root.glass .stats-index{
+  background: linear-gradient(var(--bg) 55%, transparent);
+  background: linear-gradient(color-mix(in srgb, var(--bg) 84%, transparent) 60%, transparent);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+:root.glass .conn-bar::before,
+:root.glass .whdr.stick::before,
+:root.glass .stats-index::before{
+  content: ""; position: absolute; inset: 0 0 -10px; z-index: -1; pointer-events: none;
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  -webkit-mask-image: linear-gradient(#000 65%, transparent); mask-image: linear-gradient(#000 65%, transparent);
+}
+:root.glass #toast{
+  border-radius: 99px;
+  background: var(--glass-sheen), var(--glass-fill-strong);
+  -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-rim), var(--glass-shadow), 0 0 0 .5px var(--glass-edge);
+}
+
+/* ---- Increase Contrast (Settings > Accessibility): near-solid glass, a plain border, no sheen ---- */
+@media (prefers-contrast: more){
+  :root.glass{ --glass-fill: rgba(30, 30, 34, .94); --glass-fill-strong: rgba(28, 28, 32, .97); --glass-sheen: none; --glass-edge: rgba(255, 255, 255, .55) }
+  :root.glass[data-theme="light"]{ --glass-fill: rgba(255, 255, 255, .95); --glass-fill-strong: rgba(255, 255, 255, .98); --glass-edge: rgba(0, 0, 0, .55) }
+  :root.glass #tabbar, :root.glass .btn, :root.glass .iconbtn, :root.glass .chip, :root.glass .seg, :root.glass #toast, :root.glass .gd-bar, :root.glass .sheet{ box-shadow: 0 0 0 1px var(--glass-edge) }
+}
+
+/* ---- Reduce Transparency (Settings > Accessibility): solid fills, the shapes stay ---- */
+@media (prefers-reduced-transparency: reduce){
+  :root.glass #tabbar, :root.glass .sheet, :root.glass .btn, :root.glass .iconbtn, :root.glass #toast,
+  :root.glass .conn-bar, :root.glass .whdr.stick, :root.glass .stats-index{ -webkit-backdrop-filter: none; backdrop-filter: none }
+  :root.glass .gd-bar{ -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--bg-el) }
+  :root.glass #tabbar, :root.glass .sheet, :root.glass #toast{ background: var(--bg-el) }
+  :root.glass .btn, :root.glass .iconbtn, :root.glass .chip, :root.glass .seg{ background: var(--surface-2) }
+  :root.glass .btn.primary{ background: var(--acc) }
+  :root.glass .conn-bar, :root.glass .whdr.stick, :root.glass .stats-index{ background: var(--bg) }
+  :root.glass body::before, :root.glass body::after,
+  :root.glass .conn-bar::before, :root.glass .whdr.stick::before, :root.glass .stats-index::before{ display: none }
+}
+
+/* A wide window (the web app on a computer): the glass tab bar floats centred under the page column,
+   as index.css places the plain one; its own 12px insets above are for a phone-wide screen. */
+@media (min-width:1000px){
+  :root.glass #tabbar{ inset-inline: auto; left: 50%; right: auto; width: 520px; transform: translateX(-50%); bottom: 16px }
+}

@@ -1,0 +1,191 @@
+{
+ "id": "1660",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_kneeling_bicep_curl_exercise_ball_1660",
+ "name": "Dumbbell kneeling bicep curl exercise ball",
+ "aliases": [
+  "Kneeling dumbbell curl on exercise ball",
+  "Swiss ball kneeling dumbbell curl"
+ ],
+ "summary": "A kneeling dumbbell curl with the elbows resting on a stability ball, which isolates the biceps while the ball keeps the upper arms fixed.",
+ "description": "You kneel behind an exercise ball, rest your elbows on top of it, and curl two dumbbells up toward your shoulders. The ball holds the upper arms still so the biceps do most of the work. It suits lifters who want strict elbow-bend work and better control of the arm position, though the unstable ball makes balance harder.",
+ "instructions": [
+  "Kneel on a mat or the floor with an exercise ball in front of you.",
+  "Rest your elbows on top of the ball, with a dumbbell in each hand and palms facing up.",
+  "Keep your upper arms still on the ball and exhale as you curl both dumbbells up.",
+  "Continue curling until the dumbbells reach about shoulder height and your biceps are fully contracted.",
+  "Pause briefly at the top and squeeze your biceps.",
+  "Inhale and slowly lower the dumbbells back to the starting position with control."
+ ],
+ "cues": [
+  "Keep your elbows pinned on the ball",
+  "Curl only from the elbows",
+  "Lower slowly for a count of three",
+  "Keep your torso upright and still"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the elbows roll off or drift forward on the ball",
+  "Using weight too heavy to control",
+  "Dropping the dumbbells on the way down instead of lowering slowly"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "kneeling"
+ },
+ "muscles": {
+  "primary": [
+   "biceps",
+   "brachialis"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "stabilizers": [
+   "abs",
+   "rear_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps, the main muscle on the front of the upper arm",
+   "the brachialis, a muscle under the biceps that bends the elbow"
+  ],
+  "secondary": [
+   "the forearm muscles, which grip the dumbbells"
+  ],
+  "stabilizers": [
+   "the abs, which keep the torso steady",
+   "the muscles at the back of the shoulders, which hold the arm in place"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell",
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, light or moderate effort, free weights",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load is a single dumbbell per hand, so energy cost is modest. Extra effort goes into holding balance on the ball, which adds a little cost but is not counted separately. Heavier dumbbells or a slower tempo raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.362,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.297,
+   "per_minute": 5.23
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tear",
+   "Elbow tendinopathy or pain",
+   "Knee pain or sensitivity when kneeling",
+   "Balance problems or dizziness",
+   "Shoulder instability, since the elbows rest on the ball and the upper arms must stay still"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light weight first and build up slowly, since balance is the limiting factor.",
+   "Keep the ball on a flat, non-slip floor and press the elbows steadily so the ball does not roll.",
+   "Pad the knees or use a mat if kneeling is uncomfortable.",
+   "Do not swing the dumbbells or lean back to lift them; keep the upper arms still.",
+   "Stop if you feel sharp elbow or wrist pain."
+  ]
+ },
+ "progressions": [
+  "Increase dumbbell weight gradually while keeping good form.",
+  "Slow the lowering phase to three or four seconds.",
+  "Add a longer pause at the top of each rep.",
+  "Try a single-arm version to add balance demand and reduce load per arm.",
+  "Move to a standing dumbbell curl once the balance is easy to control."
+ ],
+ "regressions": [
+  "Use a lighter dumbbell.",
+  "Do the curl seated on a bench with the upper arms supported.",
+  "Do the curl standing with the back against a wall.",
+  "Reduce the number of sets and reps while building control."
+ ],
+ "alternatives": [
+  "Standing dumbbell curl",
+  "Seated dumbbell curl",
+  "Hammer curl",
+  "Incline dumbbell curl",
+  "Cable curl",
+  "Barbell curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "curl",
+  "dumbbell",
+  "stability ball",
+  "kneeling",
+  "balance",
+  "arms",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

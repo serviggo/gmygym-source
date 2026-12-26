@@ -1,0 +1,174 @@
+{
+ "id": "0687",
+ "schema": "afitapp.movement/1",
+ "slug": "russian_twist_0687",
+ "name": "Russian twist",
+ "aliases": [
+  "seated Russian twist",
+  "seated oblique twist",
+  "seated torso twist"
+ ],
+ "summary": "A seated core exercise where you rotate the torso side to side while leaning back, training the obliques and abs.",
+ "description": "You sit with knees bent and lean back slightly, then rotate your torso from one side to the other while the feet stay lifted or grounded. It builds rotational strength and control through the trunk, which supports everyday twisting and sport. It suits people with a basic level of core control who can keep a neutral spine, and the load can be increased by holding a light weight.",
+ "instructions": [
+  "Sit on the floor with knees bent and feet flat, then lean back slightly while keeping the spine long.",
+  "Brace the core and lift the feet off the floor, balancing on the sit bones.",
+  "Hold the hands together in front of the chest, or hold a light weight with both hands.",
+  "Rotate the torso to the right, bringing the hands or weight toward the right side of the body.",
+  "Pause briefly, then rotate the torso to the left, bringing the hands or weight toward the left side.",
+  "Continue alternating sides for the set number of reps."
+ ],
+ "cues": [
+  "Rotate from the ribcage, not just the arms",
+  "Keep the chest up and the spine long",
+  "Move slowly and pause at each side",
+  "Keep the core braced throughout"
+ ],
+ "common_mistakes": [
+  "Leaning back too far and rounding the lower back",
+  "Swinging the arms or weight instead of rotating the torso",
+  "Rushing the reps and losing control at the ends of the twist",
+  "Letting the feet drop and the balance shift unevenly"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_rotation",
+  "planes": [
+   "transverse",
+   "sagittal"
+  ],
+  "laterality": "alternating",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "obliques"
+  ],
+  "secondary": [
+   "abs",
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "transversus_abdominis",
+   "hip_flexors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the side abdominal muscles that twist the torso"
+  ],
+  "secondary": [
+   "the front abdominal muscles"
+  ],
+  "stabilizers": [
+   "the deep core wall muscles",
+   "the hip muscles that hold the legs up"
+  ]
+ },
+ "body_parts": [
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat",
+   "medicine_ball",
+   "dumbbell"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "calisthenics, light or moderate effort, abdominal, crunches",
+  "rep_seconds": 2.8,
+  "basis": "per_rep",
+  "notes": "One rep is one twist to one side. Holding a weight plate or medicine ball raises the cost, and slower tempo with longer holds lowers the rate per minute.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.217
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 20,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent abdominal or spinal surgery",
+   "Current low back pain or a disc problem, unless cleared by a professional",
+   "Pregnancy beyond the first trimester, unless cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Rotate through the ribcage and hips together and keep the spine tall rather than rounding the lower back.",
+   "Do not lean back so far that the spine collapses, and keep the lean modest.",
+   "Move slowly and control each twist; avoid yanking the weight from side to side.",
+   "Keep feet on the floor if balance or lower back discomfort makes lifting them unsafe.",
+   "Stop if you feel sharp pain in the lower back or neck."
+  ]
+ },
+ "progressions": [
+  "Hold a light weight plate or medicine ball close to the chest",
+  "Hold a heavier medicine ball and extend the arms further out to each side",
+  "Lift the feet higher or extend the legs straight",
+  "Use a cable machine with a rope or handle for a rotational pull"
+ ],
+ "regressions": [
+  "Keep both heels on the floor while twisting",
+  "Lean back less and sit more upright",
+  "Twist with hands only, without lifting the feet",
+  "Shorten the range of the twist to a comfortable arc"
+ ],
+ "alternatives": [
+  "Cable woodchop",
+  "Pallof press",
+  "Side plank with rotation",
+  "Hanging knee raise with twist",
+  "Standing medicine ball rotational throw against a wall"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "core",
+  "obliques",
+  "abs",
+  "rotation",
+  "bodyweight",
+  "beginner",
+  "seated",
+  "trunk"
+ ],
+ "source": "exercise-library"
+}

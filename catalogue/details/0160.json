@@ -1,0 +1,193 @@
+{
+ "id": "0160",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_floor_seated_wide_grip_row_0160",
+ "name": "Cable floor seated wide-grip row",
+ "aliases": [
+  "Seated floor cable row",
+  "Wide grip seated cable row"
+ ],
+ "summary": "A seated cable row with a wide overhand grip that trains the upper back muscles between the shoulder blades.",
+ "description": "You sit on the floor facing a low cable pulley and pull a wide handle toward your waist while keeping your back long and your chest lifted. The wide grip shifts the work toward the muscles across the upper back and rear shoulders, which helps with posture and shoulder blade control. It suits people who can already row with good form and want a horizontal pull that emphasises upper back over the arms.",
+ "instructions": [
+  "Sit on the floor facing the low pulley with your legs extended and your back straight.",
+  "Attach a wide handle to the cable and grasp it with an overhand grip, palms facing down.",
+  "Lean back slightly while keeping your back straight and your chest lifted.",
+  "Pull the handle toward your waist, bringing your elbows back and squeezing your shoulder blades together.",
+  "Pause briefly at the end of the pull.",
+  "Slowly return the handle to the starting position until your arms are straight and your shoulder blades are stretched forward, then repeat."
+ ],
+ "cues": [
+  "Pull the elbows back, not the hands",
+  "Keep the chest up and the spine long",
+  "Squeeze the shoulder blades together at the end",
+  "Let the shoulder blades move forward on the return"
+ ],
+ "common_mistakes": [
+  "Rocking the torso back and forth to move the weight",
+  "Rounding the upper back during the pull",
+  "Shrugging the shoulders up toward the ears",
+  "Letting the handle pull the body forward at the end of each rep"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "mid_traps",
+   "rhomboids",
+   "rear_delts"
+  ],
+  "secondary": [
+   "lats",
+   "biceps",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "erectors",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscles between the shoulder blades",
+   "The muscles at the back of the shoulders"
+  ],
+  "secondary": [
+   "The large muscles along the sides of the back",
+   "The front of the upper arms",
+   "The muscles of the forearms that bend the wrist and fingers"
+  ],
+  "stabilizers": [
+   "The muscles along the spine that keep the back upright",
+   "The deep muscles of the trunk"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "arms",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine (general)",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load, slower tempo and shorter rest. Calories per rep are small, so count sets and total volume rather than burn.",
+  "met_base": 3,
+  "load": {
+   "equipment": "seated_row",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.375,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.345,
+   "per_minute": 6.1
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent shoulder or rotator cuff injury",
+   "Current low back pain or disc problems, until cleared by a professional",
+   "Acute lower back injury"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the spine long and neutral. Do not round the lower back as you pull.",
+   "Lean back only slightly. Excess lean turns the set into a swing and strains the lower back.",
+   "Pull with the back, not by yanking the arms. Let the shoulder blades move first.",
+   "Keep the cable path steady and do not let the weight stack drop with a jolt at the start of each rep.",
+   "Sit with knees slightly bent or a cushion under them if the hamstrings are tight."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping form",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Use a single-arm version to train each side on its own",
+  "Add a band or longer pause at full contraction"
+ ],
+ "regressions": [
+  "Use a lighter cable load and a shorter range of pull",
+  "Perform the row seated on a bench or with a folded towel under the seat for comfort",
+  "Use a band in place of the cable for light resistance"
+ ],
+ "alternatives": [
+  "Seated cable row with a neutral grip",
+  "Wide-grip lat pulldown",
+  "Dumbbell bent-over row",
+  "Inverted row on a bar or suspension trainer",
+  "Chest-supported dumbbell row"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "upper back",
+  "row",
+  "cable",
+  "seated",
+  "wide grip",
+  "pull",
+  "strength",
+  "floor"
+ ],
+ "source": "exercise-library"
+}

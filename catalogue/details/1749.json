@@ -1,0 +1,180 @@
+{
+ "id": "1749",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_bar_standing_french_press_1749",
+ "name": "EZ bar standing French press",
+ "aliases": [
+  "Standing EZ bar overhead triceps extension",
+  "Standing overhead EZ bar extension",
+  "EZ bar overhead triceps extension"
+ ],
+ "summary": "A standing overhead elbow extension done with an EZ bar that works mainly the triceps.",
+ "description": "You hold an EZ bar overhead and lower it behind your head by bending only at the elbows, then straighten your arms again. It builds triceps size and strength, and the overhead position stretches the long head of the triceps under load. It suits lifters who want direct triceps work and can keep their elbows steady and their back braced.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold the EZ bar with an overhand grip.",
+  "Press the bar up until your arms are fully extended overhead.",
+  "Keep your upper arms close to your head and pointing up.",
+  "Lower the bar slowly behind your head by bending your elbows.",
+  "Pause briefly when your forearms are close to your upper arms and the triceps feel stretched.",
+  "Straighten your arms to press the bar back up to the starting position.",
+  "Repeat for the set."
+ ],
+ "cues": [
+  "Keep your elbows pointed up and tucked near your ears",
+  "Move only at the elbows",
+  "Lower slowly and控 the bar, avoiding bouncing at the bottom"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare out wide instead of staying close to the head",
+  "Arching the lower back to help the press up",
+  "Lowering the bar too fast and losing control at the bottom",
+  "Locking out hard at the top with a jerky movement"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "push",
+  "pattern": "elbow_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "shoulders"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm"
+  ],
+  "secondary": [
+   "the shoulders"
+  ],
+  "stabilizers": [
+   "the midsection"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight (barbells, dumbbells), light or moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the EZ bar and with a slower lowering tempo. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.416,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.323,
+   "per_minute": 6.05
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "shoulders"
+  ],
+  "contraindications": [
+   "Elbow pain, tendinopathy or recent elbow surgery",
+   "Shoulder impingement or rotator cuff injury",
+   "Anyone with a history of neck problems who finds overhead work uncomfortable",
+   "Anyone who cannot control a weight overhead without arching the lower back"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Start with a light EZ bar and build load slowly, because the elbows take the strain.",
+   "Keep the upper arms close to the head and do not let the elbows flare out to the sides.",
+   "Lower the bar only as far as you can control it, and never let it drop toward the head or neck.",
+   "Keep the ribs down and the core braced so the lower back does not arch.",
+   "Use a spotter or safety bars when the load is heavy or when you work alone.",
+   "Stop if you feel sharp pain in the elbow or shoulder."
+  ]
+ },
+ "progressions": [
+  "Use a heavier EZ bar while keeping a slow 3-1-1-0 tempo",
+  "Perform the movement seated on a bench with back support to take the load off the lower back",
+  "Switch to a single-arm dumbbell overhead extension to challenge each arm separately",
+  "Add a longer pause at the bottom of each rep to remove momentum"
+ ],
+ "regressions": [
+  "Cable overhead triceps extension with a rope attachment",
+  "Light dumbbell overhead extension with both hands held in one dumbbell",
+  "Use a very light bar or an empty EZ bar while learning the path"
+ ],
+ "alternatives": [
+  "Dumbbell overhead triceps extension",
+  "Cable overhead triceps extension",
+  "Lying triceps extension on a bench",
+  "Close grip bench press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "triceps",
+  "elbow extension",
+  "overhead",
+  "ez bar",
+  "strength",
+  "arm training",
+  "isolation"
+ ],
+ "source": "exercise-library"
+}

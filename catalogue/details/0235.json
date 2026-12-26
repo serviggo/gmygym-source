@@ -1,0 +1,178 @@
+{
+ "id": "0235",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_standing_shoulder_external_rotation_0235",
+ "name": "Cable standing shoulder external rotation",
+ "aliases": [
+  "Standing cable external rotation",
+  "Cable external rotation",
+  "Standing cable rotator cuff external rotation"
+ ],
+ "summary": "A standing cable exercise where the upper arm rotates outward against resistance to train the rotator cuff at the shoulder.",
+ "description": "You stand beside a cable set at about elbow height and turn one forearm away from your body while the upper arm stays close to your side and the elbow stays fixed. The movement strengthens the small muscles that steady and rotate the shoulder joint, which supports overhead lifts and helps protect the shoulder from injury. It suits lifters who want to build shoulder stability and people rehabbing shoulder strength under supervision, using light resistance.",
+ "instructions": [
+  "Stand side-on to a cable machine with the handle set at about elbow height, and feet shoulder-width apart with knees slightly bent.",
+  "Grip the handle with the hand nearest the machine, and bring the elbow in against your side with the bent elbow at about 90 degrees.",
+  "Keep the upper arm pinned to your side and your shoulder blade gently pulled back and down.",
+  "Slowly rotate the forearm outward, away from your body, until the hand moves out to the side.",
+  "Pause briefly at the end of the range, then return slowly to the start under control.",
+  "Complete the set on one side, then switch arms and repeat."
+ ],
+ "cues": [
+  "Keep the elbow pinned to your side",
+  "Move only the forearm, not the torso",
+  "Control the return, do not let the cable pull the arm back"
+ ],
+ "common_mistakes": [
+  "Letting the elbow drift away from the body",
+  "Using too much weight and swinging the arm or leaning away from the machine",
+  "Shrugging the shoulder up during the movement"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "rotation",
+  "pattern": "shoulder_rotation",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "infraspinatus",
+   "rotator_cuff"
+  ],
+  "secondary": [
+   "rear_delts",
+   "lower_traps",
+   "mid_traps"
+  ],
+  "stabilizers": [
+   "rhomboids",
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the infraspinatus muscle at the back of the shoulder blade",
+   "the rotator cuff muscles that wrap the shoulder joint"
+  ],
+  "secondary": [
+   "the rear shoulder muscles",
+   "the lower and middle upper-back muscles"
+  ],
+  "stabilizers": [
+   "the muscles that hold the shoulder blade in place",
+   "the midsection muscles that keep the torso still"
+  ]
+ },
+ "body_parts": [
+  "shoulders"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 4.5,
+  "compendium_activity": "resistance training, light or moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Light cable load, so energy cost is small. Cable tension stays constant through the movement. Heavier load or longer pauses raise the cost a little.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.538,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.393,
+   "per_minute": 7.36
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Recent shoulder, rotator cuff or elbow injury without clearance from a professional",
+   "Shoulder impingement or pain with outward rotation, unless a physiotherapist has approved it"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light load. Rotator cuff muscles are small, and heavy loads or fast swings can strain them.",
+   "Keep the elbow fixed against the side of the body and do not shrug the shoulder.",
+   "Stop if you feel sharp or pinching pain in the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase the cable weight in small steps while keeping clean form",
+  "Add a longer pause at the end of each rotation",
+  "Use a slower lowering phase of 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Use a resistance band anchored at the same height",
+  "Use a lighter cable load or fewer reps",
+  "Side-lying dumbbell external rotation with a very light weight or no weight"
+ ],
+ "alternatives": [
+  "resistance band external rotation",
+  "side-lying dumbbell external rotation",
+  "prone external rotation with a light dumbbell"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "rotator cuff",
+  "shoulder",
+  "external rotation",
+  "cable",
+  "isolation",
+  "shoulder health",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}

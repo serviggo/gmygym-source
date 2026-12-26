@@ -1,0 +1,181 @@
+{
+ "id": "0756",
+ "schema": "afitapp.movement/1",
+ "slug": "smith_hip_raise_0756",
+ "name": "Smith hip raise",
+ "aliases": [
+  "smith machine hip thrust",
+  "smith glute bridge",
+  "barbell hip raise on smith machine"
+ ],
+ "summary": "A hip extension done with the bar fixed across the hips on a smith machine, mainly training the glutes with the hamstrings helping.",
+ "description": "You lie or sit with your upper back supported on a bench under the smith bar, then drive your hips up until your body forms a straight line from knees to shoulders. The smith machine keeps the bar on a fixed path so the load stays steady. It suits people building glute strength and hip power who want a stable, controlled way to load the hips.",
+ "instructions": [
+  "Set a bench under the smith bar, with the bar at hip height over the bench.",
+  "Sit on the floor in front of the bench with your upper back resting on the pad.",
+  "Roll the bar onto your hips, padded if needed, and place your feet flat on the floor about shoulder-width apart.",
+  "Brace your core and push through your heels to raise your hips until your body forms a straight line from knees to shoulders.",
+  "Pause briefly at the top while squeezing your glutes.",
+  "Lower your hips slowly back to the starting position without resting the bar on the floor between reps."
+ ],
+ "cues": [
+  "Drive through your heels",
+  "Squeeze your glutes at the top",
+  "Keep your ribs down and avoid overarching the lower back",
+  "Keep your chin tucked and shoulders on the pad"
+ ],
+ "common_mistakes": [
+  "Arching the lower back at the top instead of stopping at a straight line",
+  "Pushing through the toes and not the heels",
+  "Feet placed too far from the body, shifting load to the hamstrings and lower back",
+  "Dropping the hips too fast on the way down"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "stabilizers": [
+   "core",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The large buttock muscle that extends the hip"
+  ],
+  "secondary": [
+   "The back of the thigh muscles that help extend the hip and bend the knee"
+  ],
+  "stabilizers": [
+   "The deep abdominal muscles",
+   "The muscles along the spine that keep the back steady"
+  ]
+ },
+ "body_parts": [
+  "glutes",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "smith_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weight or machine",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Load is the main driver of cost. Heavier bar, faster reps or a pause at the top raise the MET toward the high end. Body weight and bar weight add little to the energy cost of each rep.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "smith_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.335,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.365,
+   "per_minute": 6.45
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips",
+   "knees"
+  ],
+  "contraindications": [
+   "Recent hip, pelvic or lower back injury until cleared by a professional",
+   "Late pregnancy, unless a doctor or physiotherapist approves",
+   "Uncontrolled high blood pressure"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Set the smith bar height so the bar sits low on the hips when you lie against the pad, and lock the bar and safety stops before you lift.",
+   "Use a pad or towel over the hip bone so the bar does not dig in.",
+   "Do not arch the lower back at the top. Stop when the hips and shoulders form a straight line.",
+   "Push through the heels and keep the feet flat, not on the toes.",
+   "Start with the empty bar and add load gradually."
+  ]
+ },
+ "progressions": [
+  "Single leg smith hip raise",
+  "Add load in small steps while keeping the same reps and form",
+  "Add a 2 second pause at the top"
+ ],
+ "regressions": [
+  "Glute bridge on a mat with body weight",
+  "Resistance band hip raise with the band above the knees"
+ ],
+ "alternatives": [
+  "Barbell hip thrust on a bench",
+  "Glute bridge",
+  "Romanian deadlift",
+  "Cable pull through"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "glutes",
+  "hamstrings",
+  "hip thrust",
+  "smith machine",
+  "lower body",
+  "strength",
+  "bridge"
+ ],
+ "source": "exercise-library"
+}

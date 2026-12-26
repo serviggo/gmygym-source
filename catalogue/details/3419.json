@@ -1,0 +1,180 @@
+{
+ "id": "3419",
+ "schema": "afitapp.movement/1",
+ "slug": "l_sit_on_floor_3419",
+ "name": "L-sit on floor",
+ "aliases": [
+  "L sit",
+  "floor L-sit"
+ ],
+ "summary": "A static seated hold where the straight legs and torso form an L shape, training the abs, hip flexors and triceps.",
+ "description": "The L-sit is a static core hold done on the floor with hands pressing down beside the hips and legs lifted straight out in front. It builds trunk strength, hip flexor endurance and the ability to hold the body up through the arms. It suits people who are ready to resist leg lift and body support without moving, but it is demanding for beginners and should be scaled by bending the knees or lifting less.",
+ "instructions": [
+  "Sit on the floor with your legs extended straight in front of you and your back tall.",
+  "Place both hands flat on the floor beside your hips with fingers pointing forward.",
+  "Press down through your hands, straighten your arms and lift your hips off the floor.",
+  "Engage your core and raise your legs until they are straight and close to parallel with the floor.",
+  "Hold the L shape while breathing steadily for the planned time.",
+  "Lower your hips and legs slowly back to the floor."
+ ],
+ "cues": [
+  "Press the floor away from you to lift the body",
+  "Keep the legs straight and the toes pointed",
+  "Keep the shoulders down away from the ears",
+  "Tuck the pelvis slightly to keep the abs braced"
+ ],
+ "common_mistakes": [
+  "Shrugging the shoulders up toward the ears",
+  "Letting the lower back round and the chest collapse",
+  "Bending the knees to make the hold easier without noticing",
+  "Holding the breath during the hold"
+ ],
+ "type": {
+  "category": "isometric",
+  "mechanics": "compound",
+  "force": "static",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "abs",
+   "hip_flexors"
+  ],
+  "secondary": [
+   "triceps"
+  ],
+  "stabilizers": [
+   "obliques",
+   "quads",
+   "front_delts"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "belly muscles",
+   "hip flexor muscles at the front of the hips"
+  ],
+  "secondary": [
+   "back of the upper arms"
+  ],
+  "stabilizers": [
+   "side belly muscles",
+   "front thigh muscles",
+   "front of the shoulders"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "arms",
+  "legs"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 3.8,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull-ups, jumping jacks, situps), moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_minute",
+  "notes": "Timed isometric hold. Effort rises sharply as the legs get higher and straighter. Counted per minute of holding.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.65,
+   "per_rep": 0.31
+  }
+ },
+ "prescription": {
+  "tracking": "time",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 0,
+  "reps_high": 0,
+  "hold_seconds": 20,
+  "rest_seconds": 60,
+  "tempo": ""
+ },
+ "safety": {
+  "joint_stress": [
+   "wrists",
+   "shoulders",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Wrist pain or injury, since the body weight rests on the hands",
+   "Shoulder injury or pain when pressing down through the arms",
+   "Hip flexor or groin strain",
+   "Current low back pain or disc problems",
+   "Anyone who cannot yet hold a tuck or bent-knee sit comfortably"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the legs bent, with knees tucked, until the core can hold the position without the lower back rounding.",
+   "Press the hands firmly into the floor and keep the shoulders down, away from the ears.",
+   "Keep breathing steadily during the hold. Do not hold your breath.",
+   "Stop if the lower back rounds, the hips sag or the wrists hurt.",
+   "Lower the legs slowly and under control rather than dropping them."
+  ]
+ },
+ "progressions": [
+  "Straight-leg L-sit with the legs fully parallel to the floor",
+  "L-sit on parallel bars or parallettes, which lifts the hands and allows a deeper position",
+  "L-sit with the legs held higher than parallel, or extended hold times",
+  "L-sit into a compression hold, moving from the floor to a raised surface"
+ ],
+ "regressions": [
+  "Tuck sit with knees bent toward the chest and hands beside the hips",
+  "One-leg-bent L-sit, bending one knee while the other leg stays straight",
+  "Hands pressing on a raised surface such as a low box or chair seat to reduce the load",
+  "Seated leg raise with hands behind the hips, holding the legs just a few centimetres off the floor"
+ ],
+ "alternatives": [
+  "Hanging knee raise",
+  "Hollow body hold",
+  "Dead bug",
+  "Plank hold"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "l-sit",
+  "core",
+  "abs",
+  "hip flexors",
+  "triceps",
+  "isometric",
+  "bodyweight",
+  "floor",
+  "calisthenics"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "0740",
+ "schema": "afitapp.movement/1",
+ "slug": "sled_45_leg_wide_press_0740",
+ "name": "Sled 45° leg wide press",
+ "aliases": [
+  "Wide stance leg press",
+  "45 degree sled press",
+  "Wide leg sled press"
+ ],
+ "summary": "A wide-stance press on a 45-degree sled that trains the glutes, quads and inner thighs.",
+ "description": "You sit on a 45-degree sled with your back on the pad and press the platform away with your feet placed wider than shoulder-width. The wide stance shifts more work into the glutes and inner thighs while the quads extend the knees. It suits lifters who want a supported leg exercise that loads the hips and legs without standing or balancing.",
+ "instructions": [
+  "Set the sled to a 45-degree angle and load the plates you plan to use.",
+  "Sit with your back flat against the pad and place your feet on the platform wider than shoulder-width, toes turned slightly out.",
+  "Release the safety catches and lower the platform under control until your knees are bent to a comfortable depth.",
+  "Press through your whole foot to extend your legs and straighten your knees without locking them hard.",
+  "Pause briefly at the top, then slowly bend your knees to return to the starting position.",
+  "Repeat for the planned number of reps, then reset the safety catches before getting off."
+ ],
+ "cues": [
+  "Push through the whole foot, not the toes",
+  "Keep the knees tracking in line with the toes",
+  "Keep your lower back and hips against the pad",
+  "Control the lowering for about three seconds"
+ ],
+ "common_mistakes": [
+  "Letting the knees cave inward",
+  "Locking the knees hard at the top",
+  "Lifting the hips or rounding the lower back off the pad",
+  "Dropping the platform too deep and letting the heels lift",
+  "Bouncing the weight off the bottom of the movement"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "squat",
+  "pattern": "squat",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "gluteus_maximus",
+   "quadriceps",
+   "adductors"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductor_magnus"
+  ],
+  "stabilizers": [
+   "spinal_erectors",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Big buttock muscle",
+   "Front thigh muscles",
+   "Inner thigh muscles"
+  ],
+  "secondary": [
+   "Back thigh muscles",
+   "Deep inner thigh muscle"
+  ],
+  "stabilizers": [
+   "Lower back muscles",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "legs",
+  "glutes"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "sled"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, power lifting or bodybuilding, vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Load and effort change the cost a lot. A wide stance with a light load sits near the low end, while heavy sets with short rest sit near the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "leg_press",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.141,
+   "measured": "moving part"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.309,
+   "per_minute": 5.15
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "knees",
+   "hips",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Recent knee, hip or lower back injury until cleared by a professional",
+   "Uncontrolled high blood pressure",
+   "Anyone who cannot control the sled safely with the load used"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep your lower back and hips pressed into the pad throughout. If they lift off, the load is too heavy.",
+   "Do not lock your knees at the top. Stop just short of full extension.",
+   "Keep knees tracking over your toes and do not let them cave inward.",
+   "Use the sled's safety stops and set them before loading the plates.",
+   "Release the sled with the safety catch on and control the return. Never let it drop."
+  ]
+ },
+ "progressions": [
+  "Increase the load gradually while keeping full control",
+  "Slow the lowering phase to 3 to 4 seconds",
+  "Single leg wide press, one leg at a time"
+ ],
+ "regressions": [
+  "Reduce the load and use a smaller range of motion",
+  "Use a shallower sled angle if available",
+  "Practise the wide stance with bodyweight squats first"
+ ],
+ "alternatives": [
+  "Leg press",
+  "Hack squat",
+  "Sumo squat with dumbbell",
+  "Seated hip abduction machine"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "large",
+  "noise": "moderate"
+ },
+ "tags": [
+  "sled",
+  "leg press",
+  "glutes",
+  "inner thighs",
+  "quads",
+  "wide stance",
+  "machine"
+ ],
+ "source": "exercise-library"
+}

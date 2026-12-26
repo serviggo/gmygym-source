@@ -1,0 +1,181 @@
+{
+ "id": "1761",
+ "schema": "afitapp.movement/1",
+ "slug": "hanging_oblique_knee_raise_1761",
+ "name": "Hanging oblique knee raise",
+ "aliases": [
+  "Hanging knee raise with twist",
+  "Hanging oblique raise",
+  "Hanging twisting knee raise"
+ ],
+ "summary": "A hanging core exercise where you raise the knees toward one side of the body to train the obliques and abs.",
+ "description": "You hang from a pull-up bar and lift your knees toward your chest while rotating your torso to one side, then alternate sides. It builds core strength, rotation control and grip endurance. It suits people who already manage hanging knee raises with control and have reasonable shoulder mobility.",
+ "instructions": [
+  "Grip a pull-up bar with both hands, palms facing away, and let your arms fully extend.",
+  "Brace your core and pull your shoulder blades down slightly to stabilise the hang.",
+  "Lift your knees toward your chest while rotating your torso toward one side.",
+  "Pause briefly at the top of the movement with your knees raised and your torso twisted.",
+  "Lower your legs slowly back to the starting hang without swinging.",
+  "Repeat on the other side, rotating your torso in the opposite direction.",
+  "Continue alternating sides for the set number of repetitions."
+ ],
+ "cues": [
+  "Lift the knees, then rotate the ribs toward the knees",
+  "Keep the movement slow, no swinging",
+  "Keep the grip firm and the shoulders down away from the ears"
+ ],
+ "common_mistakes": [
+  "Swinging the legs to gain momentum",
+  "Rotating only the hips instead of the torso",
+  "Letting the shoulders shrug up toward the ears"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "rotation",
+  "pattern": "core_flexion",
+  "planes": [
+   "sagittal",
+   "transverse"
+  ],
+  "laterality": "alternating",
+  "position": "hanging"
+ },
+ "muscles": {
+  "primary": [
+   "obliques",
+   "rectus_abdominis"
+  ],
+  "secondary": [
+   "hip_flexors",
+   "abs"
+  ],
+  "stabilizers": [
+   "forearms",
+   "lats",
+   "traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "side belly muscles",
+   "front belly muscles"
+  ],
+  "secondary": [
+   "hip flexor muscles",
+   "abdominal muscles"
+  ],
+  "stabilizers": [
+   "forearm muscles",
+   "back muscles that pull the shoulders down",
+   "upper back muscles"
+  ]
+ },
+ "body_parts": [
+  "core",
+  "forearms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "pull_up_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.8,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, moderate effort, general",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Body weight only. Count each raise, alternating sides. Slow lowering and a pause at the top raise the cost. Grip fatigue can limit reps before the core is spent.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 6.13,
+   "per_rep": 0.367
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "wrists",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Current shoulder or rotator cuff injury",
+   "Lower back pain or disc problems",
+   "Recent abdominal or groin surgery or a hernia, until cleared by a professional",
+   "Pregnancy, unless approved by a professional",
+   "Weak grip or hanging tolerance that causes pain in the hands or wrists"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing. Use abdominal control to lift the knees.",
+   "Keep shoulders gently pulled down and away from the ears rather than hanging fully passive.",
+   "Twist slowly and stay within a comfortable range to protect the lower back.",
+   "Make sure the pull-up bar is secure and rated for your body weight.",
+   "Stop if you feel sharp pain in the lower back, shoulders or hands."
+  ]
+ },
+ "progressions": [
+  "Hanging oblique knee raise with straight legs",
+  "Hanging oblique raise with a slower tempo and longer pause at the top",
+  "Hanging oblique knee raise holding a light weight between the feet or a dip belt with a weight plate",
+  "Hanging windshield wipers"
+ ],
+ "regressions": [
+  "Captain's chair oblique knee raise with forearms supported",
+  "Lying oblique crunch with knees bent",
+  "Seated oblique knee tuck with a small twist, feet on the floor",
+  "Hanging knee raise without the twist"
+ ],
+ "alternatives": [
+  "Captain's chair oblique knee raise",
+  "Hanging knee raise",
+  "Cable woodchop",
+  "Lying oblique crunch",
+  "Ab wheel rollout"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "abs",
+  "obliques",
+  "core",
+  "hanging",
+  "bodyweight",
+  "grip",
+  "rotation"
+ ],
+ "source": "exercise-library"
+}

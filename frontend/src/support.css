@@ -1,0 +1,91 @@
+/* Help and support (views/Support.jsx) and the cockpit's Support tab (views/AdminCockpitSupport.jsx, cpt-sup-). */
+.sup-h1{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sup-hsub{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:3px;font-size:var(--fs-footnote);color:var(--label-2)}
+.card.sup-hero{margin-bottom:18px;padding:18px 16px;background:var(--acc);background:linear-gradient(135deg,var(--acc) 0%,color-mix(in srgb,var(--acc) 45%,#101426) 100%);color:#fff}
+.card.sup-hero h2{margin:0 0 12px;font-size:22px;font-weight:800;letter-spacing:-.01em;text-transform:none;color:#fff;opacity:1}
+.sup-hero .searchf .field{color:#111;background:#fff}
+.sup-hero .searchf .field::placeholder{color:#6b6b72;opacity:1}
+.sup-hero .searchf .lead,.sup-hero .searchf .clear{color:#555}
+
+/* A question: the line you tap, and its answer under it. */
+.sup-faq{border-bottom:.5px solid var(--sep)}
+.sup-faq:last-child{border-bottom:0}
+.sup-faq-q{display:flex;align-items:center;gap:10px;width:100%;min-height:50px;padding:12px 16px;text-align:start;font-size:16px;color:var(--label);background:none}
+.sup-faq-q>span{flex:1}
+.sup-faq-q .icn{flex:none;color:var(--label-2)}
+.sup-faq.open .sup-faq-q{font-weight:600}
+.sup-faq-a{margin:0;padding:0 16px 14px;font-size:15px;line-height:1.45;color:var(--label-2)}
+
+/* Where a request stands. */
+.sup-pill{flex:none;display:inline-block;padding:3px 9px;border-radius:99px;font-size:var(--fs-caption);font-weight:600;line-height:1.3;white-space:nowrap}
+.sup-pill.open{background:rgba(255,159,10,.18);background:color-mix(in srgb,var(--orange) 18%,transparent);color:var(--orange)}
+.sup-pill.pending{background:rgba(10,132,255,.18);background:color-mix(in srgb,var(--blue) 18%,transparent);color:var(--blue)}
+.sup-pill.resolved{background:rgba(48,209,88,.18);background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
+.sup-pill.new{background:var(--acc);color:var(--on-acc)}
+.sup-trow .sup-pill{margin-inline-start:8px}
+.sup-trow.unread .lrow-t{font-weight:700}
+.sup-mail{text-align:center}
+
+/* The form. */
+.sup-cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:12px}
+.sup-cat{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 10px;border-radius:12px;text-align:start;font-size:15px;line-height:1.2;color:var(--label);background:var(--surface-2);border:1.5px solid transparent}
+.sup-cat .lrow-i{flex:none;margin:0}
+.sup-cat.on{border-color:var(--acc);background:var(--acc-soft);font-weight:600}
+.sup-field{padding:10px 12px}
+.sup-field+.sup-field{padding-top:0}
+.sup-field .field{width:100%}
+.sup-field textarea{min-height:140px;resize:vertical;line-height:1.4}
+.sup-pics{display:flex;flex-wrap:wrap;gap:8px}
+.sup-pic{position:relative;width:72px;height:72px;border-radius:10px;overflow:hidden;background:var(--surface-2)}
+.sup-pic img{width:100%;height:100%;object-fit:cover}
+.sup-pic button{position:absolute;top:3px;inset-inline-end:3px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:12px}
+.sup-addpic{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px dashed var(--sep);color:var(--acc-ink);background:none;font-size:15px}
+.sup-dev{margin:0;padding:6px 16px 12px;font-size:var(--fs-footnote)}
+.sup-dev>div{display:flex;gap:10px;padding:3px 0}
+.sup-dev dt{flex:0 0 70px;color:var(--label-2)}
+.sup-dev dd{margin:0;flex:1;min-width:0;overflow-wrap:anywhere}
+.sup-send{margin:4px 0 30px}
+
+/* The conversation. */
+.sup-thread{display:flex;flex-direction:column;gap:14px;margin:4px 0 18px}
+.sup-msg{display:flex;flex-direction:column;max-width:86%}
+.sup-msg.me{align-self:flex-end;align-items:flex-end}
+.sup-msg.team{align-self:flex-start}
+.sup-who{margin:0 4px 4px;font-size:var(--fs-caption);color:var(--label-2)}
+.sup-bub{padding:10px 13px;border-radius:16px;font-size:15px;line-height:1.42;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--surface);color:var(--label)}
+.sup-msg.me .sup-bub{background:var(--acc);color:var(--on-acc);border-end-end-radius:5px}
+.sup-msg.team .sup-bub{border-end-start-radius:5px}
+.sup-shots{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.sup-shot{display:block;width:110px;height:110px;border-radius:12px;overflow:hidden;background:var(--surface-2)}
+.sup-shot img{width:100%;height:100%;object-fit:cover}
+.sup-sys{align-self:center;max-width:90%;padding:4px 10px;border-radius:99px;font-size:var(--fs-caption);color:var(--label-2);background:var(--surface);text-align:center}
+.sup-done{margin-bottom:14px}
+.sup-stars{display:flex;gap:6px;margin-top:8px}
+.sup-stars button{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--surface-2);color:var(--gold-ink,#d4a20b);font-size:22px}
+.sup-stars.rated{color:var(--gold-ink,#d4a20b);font-size:20px}
+.sup-compose{display:flex;flex-direction:column;gap:10px;margin-bottom:30px}
+.sup-compose textarea{width:100%;min-height:80px;resize:vertical}
+.sup-compose-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.sup-compose-a .sup-sendbtn{margin-inline-start:auto}
+
+/* On Home. */
+.sup-home .card-head{margin-bottom:6px}
+.sup-home-q{display:flex;flex-direction:column}
+.sup-home-q button{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 2px;border-top:.5px solid var(--sep);text-align:start;font-size:15px;color:var(--label);background:none}
+.sup-home-q button>span{flex:1}
+.sup-home-q .icn:first-child{flex:none;color:var(--blue)}
+.sup-home-q .chev{flex:none;color:var(--label-3,var(--label-2))}
+.sup-dot{width:10px;height:10px;border-radius:50%;background:var(--red)}
+
+/* The cockpit's Support tab. */
+.cpt-sup-open{background:rgba(217,143,0,.2);background:color-mix(in srgb,#d98f00 20%,transparent);color:#c27c00}
+.cpt-sup-pending{background:rgba(47,127,224,.2);background:color-mix(in srgb,#2f7fe0 20%,transparent);color:#2f7fe0}
+.cpt-sup-resolved{background:rgba(12,163,12,.18);background:color-mix(in srgb,#0ca30c 18%,transparent);color:#0a8f0a}
+.cpt-sup-p-low{background:var(--surface-3)}
+.cpt-sup-p-high{background:rgba(217,143,0,.22);background:color-mix(in srgb,#d98f00 22%,transparent);color:#c27c00}
+.cpt-sup-p-urgent{background:#e0473f;color:#fff}
+.cpt-sup-unread b{font-weight:800}
+.cpt-sup-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.cpt-msg.cpt-sup-note{background:var(--surface-2);background:color-mix(in srgb,#d98f00 14%,var(--surface-2));border:1px dashed rgba(217,143,0,.5);border:1px dashed color-mix(in srgb,#d98f00 50%,transparent)}
+.cpt-sup-compose textarea.cpt-inp{width:100%;height:auto;min-height:120px;padding:10px;line-height:1.45;resize:vertical}
+.cpt-sup-drawer .sup-shot{width:140px;height:140px}

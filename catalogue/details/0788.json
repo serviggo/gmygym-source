@@ -1,0 +1,193 @@
+{
+ "id": "0788",
+ "schema": "afitapp.movement/1",
+ "slug": "standing_behind_neck_press_0788",
+ "name": "Standing behind neck press",
+ "aliases": [
+  "Behind the neck press",
+  "Standing barbell behind neck press",
+  "BNP"
+ ],
+ "summary": "A standing barbell press that moves the bar from behind the neck to overhead, training the shoulders and triceps.",
+ "description": "You press a barbell from behind your neck to full arm extension overhead while standing. It builds the shoulders and triceps and needs good shoulder mobility. Because the bar path puts the shoulders in deep external rotation under load, many coaches prefer a front press, so this suits lifters with solid shoulder range who have been cleared to use it.",
+ "instructions": [
+  "Set the bar on a rack at about shoulder height, then stand under it with feet shoulder-width apart.",
+  "Grip the bar slightly wider than shoulder width with an overhand grip and unrack it onto your upper back, behind the neck.",
+  "Brace your core and keep your chest up with your back straight.",
+  "Press the bar straight up until your elbows are fully extended overhead, keeping it over your upper back and head.",
+  "Pause briefly at the top, then lower the bar slowly back behind the neck to the starting position.",
+  "Re-rack the bar once you have finished all repetitions."
+ ],
+ "cues": [
+  "Keep your chest up and ribs down",
+  "Move the bar in a straight vertical line",
+  "Lower slowly with control"
+ ],
+ "common_mistakes": [
+  "Forcing the bar behind the neck without enough shoulder mobility",
+  "Letting the lower back arch to make the bar move",
+  "Lowering the bar too far down the back, straining the shoulders",
+  "Using momentum instead of controlled pressing"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the shoulder muscles that lift the arms overhead"
+  ],
+  "secondary": [
+   "the back of the upper arm",
+   "the upper back and top of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep core muscles",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "plate_loaded",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell, dumbbell, bench press, etc.), vigorous effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and shorter rest. Light loads with long rests land near the low MET.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.422,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.463,
+   "per_minute": 7.72
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 10,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "neck",
+   "wrists"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Limited shoulder mobility that stops the bar from reaching the top with a neutral spine",
+   "Neck or cervical spine problems",
+   "Recent shoulder or neck surgery",
+   "Anyone with shoulder or elbow pain who has not been cleared by a professional"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Build shoulder mobility first and use a light bar until the bottom position feels smooth and pain free.",
+   "Set the safety bars in the rack just below the lowest point of the bar path.",
+   "Lower the bar only to the upper back, never to the neck, and keep the head neutral.",
+   "Stop at once if you feel sharp pain, numbness or tingling in the shoulders, neck or arms.",
+   "Keep the core braced and the ribs down so the lower back does not arch."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same bar path.",
+  "Add a 2 to 3 second pause at the bottom position.",
+  "Use a slower lowering tempo of 3 to 4 seconds.",
+  "Move to heavier sets of 4 to 6 reps with full rest."
+ ],
+ "regressions": [
+  "Seated overhead barbell press in front of the body.",
+  "Standing dumbbell shoulder press.",
+  "Landmine press.",
+  "Light barbell press with the bar in front, using a shorter range of motion."
+ ],
+ "alternatives": [
+  "Seated barbell overhead press",
+  "Standing dumbbell shoulder press",
+  "Arnold press",
+  "Landmine press",
+  "Pike push-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "triceps",
+  "overhead press",
+  "barbell",
+  "strength",
+  "advanced",
+  "mobility"
+ ],
+ "source": "exercise-library"
+}

@@ -1,0 +1,190 @@
+{
+ "id": "0193",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_one_arm_straight_back_high_row_kneeling_0193",
+ "name": "Cable one arm straight back high row (kneeling)",
+ "aliases": [
+  "Kneeling one arm cable row",
+  "Kneeling single arm high cable row",
+  "Kneeling cable high row"
+ ],
+ "summary": "A kneeling single-arm cable pull that drives the elbow straight back to the chest, training the upper back and lats one side at a time.",
+ "description": "This is a kneeling one-arm row on a cable machine with the pulley set high, so you pull the handle down and back toward your chest. It builds the lats and upper back and lets each side work on its own, which helps correct strength differences. It suits people who already know basic rowing and can keep a steady trunk while pulling.",
+ "instructions": [
+  "Set the cable pulley high and attach a single handle.",
+  "Kneel facing the machine and grip the handle with one hand, arm straight.",
+  "Brace your core and keep your chest tall with your back straight.",
+  "Pull the handle toward your chest by driving the elbow back and squeezing the shoulder blade.",
+  "Pause briefly at the end of the pull without leaning back.",
+  "Slowly return the arm to full stretch, then repeat the reps before switching sides."
+ ],
+ "cues": [
+  "Lead with the elbow, not the hand",
+  "Keep your torso still and tall",
+  "Squeeze the shoulder blade back at the top",
+  "Control the handle on the way out"
+ ],
+ "common_mistakes": [
+  "Leaning back to create momentum",
+  "Rounding the lower back or shrugging the shoulder up toward the ear",
+  "Letting the arm pull the handle without the shoulder blade moving"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "horizontal_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "kneeling"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rear_delts",
+   "biceps"
+  ],
+  "stabilizers": [
+   "erectors",
+   "abs",
+   "obliques"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the broad muscles of the back, under the armpit"
+  ],
+  "secondary": [
+   "the muscles between the shoulder blades",
+   "the back of the shoulder",
+   "the front of the upper arm"
+  ],
+  "stabilizers": [
+   "the muscles along the spine",
+   "the abdominal muscles",
+   "the side waist muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "single handle attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "resistance training, moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Counted per arm. Each side is trained separately, so a set covers both sides. Load and a brief pause at the top raise the cost.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.668,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.465,
+   "per_minute": 7.75
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "lower_back",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury, unless cleared by a professional",
+   "Current lower back pain or a recent back injury",
+   "Knee pain that makes kneeling uncomfortable"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the torso square to the machine and avoid twisting through the trunk.",
+   "Use a knee pad or mat for kneeling comfort.",
+   "Pull with the back and shoulder blade, not by jerking the arm or leaning back.",
+   "Let the shoulder reach fully forward under control on the way back. Do not let the weight stack slam.",
+   "Start with a light load to learn the stance before increasing weight."
+  ]
+ },
+ "progressions": [
+  "Increase the load while keeping strict form",
+  "Add a longer pause at the chest",
+  "Move to a half-kneeling or standing one-arm cable row"
+ ],
+ "regressions": [
+  "Use a two-arm seated cable row",
+  "Use a lighter load with a shorter range",
+  "Use a resistance band row anchored at waist height"
+ ],
+ "alternatives": [
+  "Single-arm dumbbell row",
+  "Seated cable row",
+  "Chest-supported row",
+  "Lat pulldown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "upper back",
+  "single arm",
+  "cable",
+  "kneeling",
+  "row",
+  "unilateral"
+ ],
+ "source": "exercise-library"
+}

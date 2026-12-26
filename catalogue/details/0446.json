@@ -1,0 +1,176 @@
+{
+ "id": "0446",
+ "schema": "afitapp.movement/1",
+ "slug": "ez_barbell_close_grip_curl_0446",
+ "name": "EZ barbell close-grip curl",
+ "aliases": [
+  "Close-grip EZ bar curl",
+  "Narrow-grip EZ bar curl"
+ ],
+ "summary": "A standing elbow-flexion curl with an EZ bar held at a narrow grip, mainly training the biceps.",
+ "description": "You hold an EZ bar with a narrow underhand grip and curl it up toward your shoulders while your upper arms stay still. The narrow grip shifts more emphasis toward the outer part of the biceps, and the angled bar keeps the wrists more comfortable than a straight bar. It suits anyone building arm size and strength who wants a controlled, isolated curl.",
+ "instructions": [
+  "Stand tall with your feet about shoulder-width apart and hold the EZ bar with an underhand grip, hands about shoulder-width apart.",
+  "Pin your elbows close to your torso and keep your upper arms still for the whole set.",
+  "Curl the bar up toward your shoulders by bending at the elbows and squeezing your biceps.",
+  "Pause briefly at the top of the movement.",
+  "Lower the bar slowly until your arms are straight again.",
+  "Repeat for the target number of reps."
+ ],
+ "cues": [
+  "Keep your elbows pinned to your sides",
+  "Curl from the elbows, not the lower back",
+  "Squeeze the biceps at the top",
+  "Lower over about three seconds"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the bar",
+  "Letting the elbows drift forward or out",
+  "Cutting the lowering phase short",
+  "Using a load too heavy to control"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "brachialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": []
+ },
+ "muscles_plain": {
+  "primary": [
+   "the biceps on the front of the upper arm"
+  ],
+  "secondary": [
+   "the muscle under the biceps that bends the elbow",
+   "the forearm muscles that grip the bar"
+  ],
+  "stabilizers": []
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "ez_bar"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), light or moderate effort",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with the load on the bar and with slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "ez_bar",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 25,
+   "travel_m": 0.522,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 25,
+   "per_rep": 0.367,
+   "per_minute": 6.48
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent biceps tendon injury or tendon pain at the elbow",
+   "Elbow or wrist pain or instability",
+   "Anyone with a history of distal biceps or elbow surgery should ask a professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the elbows pinned to the sides and do not swing the torso to lift the bar.",
+   "Use a weight you can control on the way down, lowering for about three seconds.",
+   "Keep the wrists straight and let the angled EZ bar sit in the hands without forcing the grip.",
+   "Stop the set if you feel sharp pain in the elbow or front of the shoulder.",
+   "Do not lock out hard at the bottom; keep a slight bend to protect the elbow."
+  ]
+ },
+ "progressions": [
+  "Heavier EZ bar load over time while keeping strict form",
+  "Slower lowering phase of four to five seconds",
+  "Pause for two seconds with the biceps fully contracted at the top",
+  "21s curls: seven reps bottom half, seven top half, seven full range"
+ ],
+ "regressions": [
+  "Cable curl with a light load and a narrow rope or bar",
+  "Resistance band curl standing on the band",
+  "Dumbbell curl with a light weight, lifting one arm at a time"
+ ],
+ "alternatives": [
+  "Dumbbell hammer curl",
+  "Olympic barbell hammer curl",
+  "Dumbbell curl",
+  "Preacher curl on a preacher bench",
+  "Cable curl"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "small",
+  "noise": "moderate"
+ },
+ "tags": [
+  "biceps",
+  "curl",
+  "arms",
+  "ez bar",
+  "strength",
+  "isolation",
+  "upper arms"
+ ],
+ "source": "exercise-library"
+}

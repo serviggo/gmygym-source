@@ -1,0 +1,186 @@
+{
+ "id": "0240",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_supine_reverse_fly_0240",
+ "name": "Cable supine reverse fly",
+ "aliases": [
+  "Prone cable rear delt fly",
+  "Face down cable reverse fly",
+  "Cable rear delt raise",
+  "Bench cable reverse fly"
+ ],
+ "summary": "A cable isolation exercise done lying face down on a bench that trains the rear shoulders and upper back.",
+ "description": "You lie face down on a flat bench beside a low cable pulley and raise the handles out to the sides with straight arms. The movement mainly works the rear delts, with the upper back helping to pull the shoulder blades together. It suits lifters who want to build rear shoulder size and balance out pressing work, and it is kept light to moderate so the shoulder joint stays comfortable.",
+ "instructions": [
+  "Set a low pulley on a cable machine and attach a D-handle.",
+  "Lie face down on a flat bench with your chest supported and your head in a neutral position.",
+  "Hold a handle in each hand with palms facing each other or down, and let your arms hang toward the floor beside the bench.",
+  "Keep a slight bend in the elbows and raise your arms out to the sides until they are roughly level with your shoulders.",
+  "Pause briefly at the top while squeezing your shoulder blades gently together.",
+  "Lower the handles slowly back to the starting position under control.",
+  "Complete the set, then return the weight to the stack."
+ ],
+ "cues": [
+  "Lead the movement with your elbows, not your hands.",
+  "Keep your chest on the bench throughout.",
+  "Move slowly on the way down.",
+  "Use a weight you can control without swinging."
+ ],
+ "common_mistakes": [
+  "Using too much weight and swinging the torso or hips.",
+  "Lifting the chest off the bench to gain height.",
+  "Raising the arms above shoulder height, which shifts work to the front delts and strains the shoulder.",
+  "Rushing the lowering phase and losing tension."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "transverse"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "rear_delts"
+  ],
+  "secondary": [
+   "mid_traps",
+   "rhomboids"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "lower_traps"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back of the shoulders"
+  ],
+  "secondary": [
+   "Middle of the upper back",
+   "Muscles between the shoulder blades"
+  ],
+  "stabilizers": [
+   "Deep shoulder rotator muscles",
+   "Lower part of the upper back"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "back"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": [
+   "D-handle attachment"
+  ]
+ },
+ "equipment": {
+  "required": [
+   "cable_machine",
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, light or moderate effort, free weights or universal machine",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with cable load and tempo. Light loads and short rest keep the cost near the low end.",
+  "met_base": 3,
+  "load": {
+   "equipment": "cable_crossover",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.461,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.414,
+   "per_minute": 6.2
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent shoulder injury, rotator cuff tear or shoulder impingement, until cleared by a professional",
+   "Anyone with lower back pain who cannot lie flat on a bench comfortably"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Use a light cable weight and control the movement; do not swing the arms or use momentum.",
+   "Keep the elbows slightly bent and lead with the back of the arms rather than the hands.",
+   "Do not shrug the shoulders toward the ears; keep the neck relaxed and the head in line with the spine.",
+   "Stop if you feel pinching or pain in the front or top of the shoulder."
+  ]
+ },
+ "progressions": [
+  "Increase cable weight gradually while keeping strict form",
+  "Single-arm cable reverse fly",
+  "Slow the lowering phase to 3 to 4 seconds"
+ ],
+ "regressions": [
+  "Use a lighter cable weight or a resistance band",
+  "Perform the movement seated on the edge of a bench with the chest supported by the thighs"
+ ],
+ "alternatives": [
+  "Reverse pec deck fly",
+  "Band pull apart",
+  "Face pull",
+  "Dumbbell rear delt fly"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "rear delts",
+  "upper back",
+  "shoulders",
+  "cable",
+  "isolation",
+  "posterior deltoid",
+  "rhomboids",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

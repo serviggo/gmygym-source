@@ -1,0 +1,173 @@
+{
+ "id": "1343",
+ "schema": "afitapp.movement/1",
+ "slug": "exercise_ball_prone_leg_raise_1343",
+ "name": "Exercise ball prone leg raise",
+ "aliases": [
+  "Stability ball prone leg raise",
+  "Ball toe prone leg lift",
+  "Prone ball leg raise"
+ ],
+ "summary": "A bodyweight lift done face down with the toes resting on a stability ball, which trains the lower back and glutes.",
+ "description": "You lie face down and rest your toes on a stability ball, then lift straight legs off the floor using your lower back and glutes. The range is modest, so the movement suits people building lower back and hip extensor endurance and control. Keep the lift within a comfortable range, since pushing the legs high can overload the lower back.",
+ "instructions": [
+  "Lie face down on a mat with your legs straight and the tops of your toes resting on a stability ball.",
+  "Rest your hands on the floor beside your shoulders and brace your core.",
+  "Keep your legs straight and lift them a few centimetres off the floor by squeezing your glutes and lower back.",
+  "Pause briefly at the top without arching your lower back.",
+  "Lower your legs slowly back to the floor.",
+  "Repeat for the set number of repetitions."
+ ],
+ "cues": [
+  "Lift from the glutes and lower back, not the neck.",
+  "Keep the ribs down and the core braced.",
+  "Move slowly on the way down.",
+  "Keep the lift small and controlled."
+ ],
+ "common_mistakes": [
+  "Kicking the legs up fast with momentum.",
+  "Lifting the legs too high and arching the lower back.",
+  "Lifting the head or shoulders off the floor to help.",
+  "Letting the ball roll and losing position."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "hinge",
+  "pattern": "hip_extension",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "prone"
+ },
+ "muscles": {
+  "primary": [
+   "spinal_erectors",
+   "gluteus_maximus"
+  ],
+  "secondary": [
+   "hamstrings",
+   "rectus_abdominis"
+  ],
+  "stabilizers": [
+   "transversus_abdominis"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Muscles along the spine in the lower back",
+   "The main buttock muscle"
+  ],
+  "secondary": [
+   "Back of the thigh muscles",
+   "Abdominal wall muscles"
+  ],
+  "stabilizers": [
+   "Deep core muscles wrapping the waist"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "glutes"
+ ],
+ "tools": {
+  "required": [
+   "stability_ball"
+  ],
+  "optional": [
+   "mat"
+  ],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 2.5,
+  "met_high": 4.5,
+  "compendium_activity": "calisthenics (e.g., push ups, sit ups, pull ups, jumping jacks, abdominal crunches), light or moderate effort",
+  "rep_seconds": 3.2,
+  "basis": "per_rep",
+  "notes": "Bodyweight only, so the ball adds little load. Slow lowering and a short pause at the top keep the cost modest.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 4.29,
+   "per_rep": 0.229
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 10,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "2-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "lower_back",
+   "hips"
+  ],
+  "contraindications": [
+   "Existing lower back pain or a disc problem: check with a physiotherapist first",
+   "Recent back, spine or hip surgery or injury",
+   "Pregnancy: ask a professional before doing lying prone exercises"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Lift only as high as your lower back allows without pinching or pain; the range is meant to be gentle.",
+   "Keep the neck long and look at the floor so the head does not lift or strain the neck.",
+   "Use a stable ball on a mat, and do not push through the ball with a bouncing or jerking motion.",
+   "Stop if you feel sharp pain or numbness in the back or legs."
+  ]
+ },
+ "progressions": [
+  "Hold the top position for 3 to 5 seconds before lowering",
+  "Add light ankle weights once the bodyweight version is easy",
+  "Raise the arms overhead while lifting the legs",
+  "Lift the legs and arms together in a superman-style move"
+ ],
+ "regressions": [
+  "Prone leg raise on the floor without the ball",
+  "Lift the legs only a few centimetres at a time",
+  "Glute bridge on the mat"
+ ],
+ "alternatives": [
+  "back extension on a hyperextension bench",
+  "superman hold",
+  "glute bridge",
+  "cable pull through"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "lower back",
+  "glutes",
+  "posterior chain",
+  "bodyweight",
+  "stability ball",
+  "beginner",
+  "home workout",
+  "spinal extension"
+ ],
+ "source": "exercise-library"
+}

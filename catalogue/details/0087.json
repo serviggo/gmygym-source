@@ -1,0 +1,190 @@
+{
+ "id": "0087",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_seated_bradford_rocky_press_0087",
+ "name": "Barbell seated bradford rocky press",
+ "aliases": [
+  "Seated bradford press",
+  "Bradford rocky press",
+  "Seated barbell rocky press"
+ ],
+ "summary": "A seated barbell press that moves the bar from the front of the shoulders to overhead and back, training the shoulders and triceps.",
+ "description": "The bar travels in a continuous path from the front of the shoulders up past the face to overhead, then returns the same way, so the shoulders work through a wide range without a pause at the top. Seated support keeps the trunk still and lets you focus on the pressing. It suits lifters who already have solid overhead pressing and want more shoulder volume with control.",
+ "instructions": [
+  "Set the bench upright, sit with your back against the pad, and set your feet flat on the floor.",
+  "Grip the barbell overhand, slightly wider than shoulder width, and lift it to the front of your shoulders.",
+  "Brace your core and keep your chest up and your back against the pad throughout.",
+  "Press the bar up and slightly back past your face to overhead, finishing with elbows soft rather than hard locked.",
+  "Lower the bar along the same path back to the front of your shoulders.",
+  "Pause briefly at the shoulders, then repeat for the set."
+ ],
+ "cues": [
+  "Keep the back against the pad",
+  "Move the bar in a smooth arc",
+  "Finish overhead with soft elbows",
+  "Keep the wrists stacked over the elbows"
+ ],
+ "common_mistakes": [
+  "Arching the lower back to push the bar up",
+  "Leaning forward or back to cheat the weight",
+  "Slamming the elbows into a hard lockout at the top",
+  "Using a load too heavy to control the path"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "seated"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front shoulder muscles",
+   "side shoulder muscles"
+  ],
+  "secondary": [
+   "back of the upper arm",
+   "upper back muscles at the top of the shoulders"
+  ],
+  "stabilizers": [
+   "core muscles",
+   "deep shoulder cuff muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [
+   "squat_rack"
+  ],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "high",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "Weight lifting, free weight (barbell), vigorous effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Load raises the cost. Heavier sets with longer rest burn more per rep than light, fast sets. Calories rise with body weight.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.657,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.592,
+   "per_minute": 9.35
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 3,
+  "sets_high": 4,
+  "reps_low": 6,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff or shoulder injury",
+   "Lower back pain or a history of back injury",
+   "Uncontrolled high blood pressure",
+   "Anyone new to overhead pressing should ask a coach or physiotherapist first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use the safety pins or bars in a squat rack so you can rest the bar if you fail.",
+   "Keep your back against the bench and do not arch to get the bar up.",
+   "Stop short of full lockout if you feel shoulder pain, and never press behind the neck.",
+   "Start with an empty or light bar to learn the path from the front of the shoulders to overhead.",
+   "The catalogue text says the bar never fully locks out but the steps say to fully extend the arms. Lock out gently or stop just short, and avoid snapping the elbows straight."
+  ]
+ },
+ "progressions": [
+  "Heavier barbell loads over time",
+  "Standing barbell overhead press",
+  "Seated barbell press with a pause at the front of the shoulders"
+ ],
+ "regressions": [
+  "Seated dumbbell shoulder press",
+  "Landmine press",
+  "Light barbell with a shorter range of motion"
+ ],
+ "alternatives": [
+  "Seated dumbbell shoulder press",
+  "Seated barbell overhead press",
+  "Arnold press",
+  "Seated machine shoulder press"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "overhead press",
+  "barbell",
+  "seated",
+  "delts",
+  "triceps",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

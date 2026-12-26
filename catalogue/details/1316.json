@@ -1,0 +1,185 @@
+{
+ "id": "1316",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_bent_arm_pullover_1316",
+ "name": "Barbell bent arm pullover",
+ "aliases": [
+  "Bent arm barbell pullover",
+  "Barbell pullover"
+ ],
+ "summary": "A lying barbell arc that moves the arms overhead and back over the chest, training the lats and chest with soft elbows.",
+ "description": "Lie along a flat bench and hold a barbell above your chest with a shoulder-width grip and slightly bent elbows. Lower the bar in an arc behind your head, then bring it back over the chest using the lats and chest. It suits lifters who want to build back width and stretch the chest and lats through a long range of motion, and it is best done with a light to moderate load.",
+ "instructions": [
+  "Lie flat on a bench with your head at one end and your feet flat on the floor.",
+  "Hold a barbell with a shoulder-width grip and extend your arms straight above your chest.",
+  "Keep your elbows slightly bent and lower the barbell in an arc behind your head until you feel a stretch in your lats.",
+  "Pause briefly at the bottom without letting the bar drop.",
+  "Raise the barbell back along the same arc to the starting position over your chest."
+ ],
+ "cues": [
+  "Keep elbows soft and fixed",
+  "Move the bar in one smooth arc",
+  "Let the lats do the pulling"
+ ],
+ "common_mistakes": [
+  "Bending the elbows so much that the triceps take over",
+  "Letting the lower back arch excessively off the bench",
+  "Using a load too heavy to control the arc"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "supine"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "pecs"
+  ],
+  "stabilizers": [
+   "rotator_cuff",
+   "abs"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back wing muscles (lats)"
+  ],
+  "secondary": [
+   "Back of the upper arm (triceps)",
+   "Chest muscles (pecs)"
+  ],
+  "stabilizers": [
+   "Shoulder rotator cuff muscles",
+   "Abdominal muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "chest",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "Weight lifting, free weight, light or moderate effort",
+  "rep_seconds": 3.6,
+  "basis": "per_rep",
+  "notes": "Energy cost rises with barbell load and slower lowering. Rest between sets adds little to the total.",
+  "met_base": 3,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.395,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.413,
+   "per_minute": 6.89
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder instability, past shoulder dislocation or rotator cuff injury",
+   "Recent shoulder or elbow surgery",
+   "Painful elbows or triceps tendon problems",
+   "Anyone who cannot lie flat and lift a bar overhead with control; ask a professional first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light barbell and a stable bench; the bar is heavy and cannot be dropped safely onto the chest or face.",
+   "Lower only as far behind the head as your shoulders allow without pain or strain.",
+   "Keep elbows soft and bent slightly; do not lock them or let the bar pull the elbows apart.",
+   "Keep your lower back flat or in its natural curve, and keep your feet planted on the floor.",
+   "Have a spotter take the bar when the weight is heavy, or use safety bars if the rack allows."
+  ]
+ },
+ "progressions": [
+  "Add load gradually while keeping the same tempo and range",
+  "Slow the lowering phase to 4 to 5 seconds",
+  "Add a 2 second pause at the stretched position behind the head",
+  "Switch to a heavier barbell with a spotter"
+ ],
+ "regressions": [
+  "Dumbbell pullover, holding one dumbbell with both hands",
+  "Cable straight-arm pulldown",
+  "Shorter range of motion, stopping before the bar reaches the head",
+  "Light barbell or an empty bar"
+ ],
+ "alternatives": [
+  "Dumbbell pullover",
+  "Cable straight-arm pulldown",
+  "Lat pulldown",
+  "Straight-arm lat pushdown"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "pullover",
+  "lats",
+  "chest",
+  "triceps",
+  "barbell",
+  "bench",
+  "back",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

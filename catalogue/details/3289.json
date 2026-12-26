@@ -1,0 +1,178 @@
+{
+ "id": "3289",
+ "schema": "afitapp.movement/1",
+ "slug": "impossible_dips_3289",
+ "name": "Impossible dips",
+ "aliases": [
+  "Advanced parallel bar dips",
+  "Legs crossed dips",
+  "Crossed ankle dips"
+ ],
+ "summary": "A harder bodyweight dip on parallel bars with the legs bent and crossed, which trains the triceps and chest through a deep range.",
+ "description": "You support your body on two parallel bars and lower it by bending the elbows, then press back up. The bent, crossed legs make the lift harder to balance and control, so it demands more strength and stability than a standard dip. It suits people who can already do strict dips with good control and want more challenge for the triceps and chest. Stop short of the depth that causes shoulder pain.",
+ "instructions": [
+  "Grip the parallel bars and support your body with your arms fully straight and your feet off the floor.",
+  "Bend your knees and cross your ankles behind you.",
+  "Brace your core and keep your chest up as you lower by bending your elbows.",
+  "Lower until your upper arms are about parallel to the floor, or only as deep as your shoulders stay comfortable.",
+  "Pause briefly at the bottom without bouncing.",
+  "Press through your palms to straighten your arms and return to the start."
+ ],
+ "cues": [
+  "Keep your elbows close to your sides",
+  "Keep your chest tall and your shoulders down",
+  "Control the lowering phase",
+  "Press the bars down to lift your body"
+ ],
+ "common_mistakes": [
+  "Letting the elbows flare wide",
+  "Dropping too low and stressing the shoulders",
+  "Shrugging the shoulders up toward the ears",
+  "Swinging or kicking the legs to get the rep up"
+ ],
+ "type": {
+  "category": "calisthenics",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "other"
+ },
+ "muscles": {
+  "primary": [
+   "triceps",
+   "pecs"
+  ],
+  "secondary": [
+   "front_delts"
+  ],
+  "stabilizers": [
+   "core",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "the back of the upper arm",
+   "the chest muscles"
+  ],
+  "secondary": [
+   "the front of the shoulders"
+  ],
+  "stabilizers": [
+   "the deep abdominal muscles",
+   "the small muscles around the shoulder joint"
+  ]
+ },
+ "body_parts": [
+  "arms",
+  "chest",
+  "shoulders",
+  "core"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "dip_bars"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "bodyweight",
+  "implements": "none",
+  "per_side": false
+ },
+ "difficulty": "advanced",
+ "intensity": "very_high",
+ "impact": "low",
+ "calories": {
+  "met": 8,
+  "met_low": 5.5,
+  "met_high": 8,
+  "compendium_activity": "calisthenics, vigorous, full effort",
+  "rep_seconds": 3.8,
+  "basis": "per_rep",
+  "notes": "Body weight only, so calories depend on body weight and rep count. Crossed or lifted legs add a little load and balance demand. Slow lowering and pauses raise the cost per rep.",
+  "formula": "kcal = MET x 3.5 x body_weight_kg / 200 x minutes",
+  "per_minute": "met * 3.5 * weight_kg / 200",
+  "per_rep": "met * 3.5 * weight_kg / 200 * rep_seconds / 60",
+  "example_70kg": {
+   "per_minute": 9.8,
+   "per_rep": 0.621
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 3,
+  "reps_high": 8,
+  "hold_seconds": 0,
+  "rest_seconds": 120,
+  "tempo": "3-1-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Elbow or shoulder tendinopathy",
+   "Recent shoulder, elbow or chest surgery",
+   "Anyone who cannot do controlled parallel bar dips with good form",
+   "Beginners and anyone with unmanaged shoulder or elbow pain should ask a qualified professional first"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Only go as low as shoulder comfort allows; stop before the shoulders roll forward or pain appears.",
+   "Keep the shoulders pulled down and back and the elbows pointing back, not flared wide.",
+   "Do not bounce at the bottom or swing the legs to get up.",
+   "Build up to standard parallel bar dips first; this is an advanced variation.",
+   "Use a resistance band loop or dip assist machine to reduce load while building strength.",
+   "Stop the set when form breaks down, rather than grinding out extra reps."
+  ]
+ },
+ "progressions": [
+  "Weighted dips with a dip belt",
+  "Slower tempo dips with a longer pause at the bottom",
+  "Pause dips holding the bottom position for several seconds"
+ ],
+ "regressions": [
+  "Parallel bar dips with feet on the floor",
+  "Bench dips with feet on the floor",
+  "Band assisted dips",
+  "Negative dips lowering slowly from the top"
+ ],
+ "alternatives": [
+  "Close grip push-up",
+  "Bench dips",
+  "Weighted dips",
+  "Overhead triceps extension with dumbbell",
+  "Diamond push-up"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dips",
+  "triceps",
+  "chest",
+  "calisthenics",
+  "advanced",
+  "bodyweight",
+  "upper body",
+  "parallel bars"
+ ],
+ "source": "exercise-library"
+}

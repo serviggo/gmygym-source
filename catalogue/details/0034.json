@@ -1,0 +1,185 @@
+{
+ "id": "0034",
+ "schema": "afitapp.movement/1",
+ "slug": "barbell_decline_bent_arm_pullover_0034",
+ "name": "Barbell decline bent arm pullover",
+ "aliases": [
+  "Decline barbell pullover",
+  "Decline bent arm barbell pullover"
+ ],
+ "summary": "A decline bench pullover where you lower a barbell overhead and pull it back, mainly training the lats through shoulder extension.",
+ "description": "You lie on a decline bench with your head lower than your hips and hold a barbell above your chest with a pronated grip. Keeping your elbows slightly bent, you lower the bar behind your head and then pull it back over your chest using your lats. The decline angle stretches the lats further at the bottom, which suits lifters who want a deep stretch and back work with some chest and triceps involvement.",
+ "instructions": [
+  "Lie on a decline bench with your head lower than your hips and secure your feet.",
+  "Hold the barbell with a pronated grip and press your arms straight above your chest.",
+  "Keep your elbows slightly bent and lower the bar behind your head in a slow, controlled arc.",
+  "Pause briefly when the bar is at the bottom and feel the stretch through your lats.",
+  "Pull the bar back up over your chest by driving your elbows toward your hips and squeezing your lats.",
+  "Repeat for the set, then return the bar to the rack or floor under control."
+ ],
+ "cues": [
+  "Keep elbows soft and fixed at one angle",
+  "Move from the shoulders, not the lower back",
+  "Lower slowly and pull with the lats"
+ ],
+ "common_mistakes": [
+  "Bending the elbows too much so the triceps take over",
+  "Arching the lower back or letting the hips rise off the bench",
+  "Lowering the bar too fast or past a comfortable stretch"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "vertical_pull",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "inclined"
+ },
+ "muscles": {
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "triceps",
+   "pecs"
+  ],
+  "stabilizers": [
+   "core"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Back muscles along the sides of the ribs (lats)"
+  ],
+  "secondary": [
+   "Back of the upper arm (triceps)",
+   "Chest muscles (pecs)"
+  ],
+  "stabilizers": [
+   "Deep abdominal and trunk muscles"
+  ]
+ },
+ "body_parts": [
+  "back",
+  "chest",
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "barbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "bench"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 4,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell, dumbbell, bench or machine), light or moderate effort",
+  "rep_seconds": 4,
+  "basis": "per_rep",
+  "notes": "Load and tempo raise the cost. A slow lowering phase behind the head adds effort. Rest between sets is not counted.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "barbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 40,
+   "travel_m": 0.536,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 40,
+   "per_rep": 0.547,
+   "per_minute": 8.21
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "3-1-2-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows"
+  ],
+  "contraindications": [
+   "Shoulder impingement or rotator cuff injury",
+   "Recent shoulder or elbow injury",
+   "Lower back pain, since the decline position and arched back add strain",
+   "Neck problems or dizziness when the head is lowered",
+   "Anyone new to heavy overhead pulling movements should ask a coach or physiotherapist first"
+  ],
+  "spotter_recommended": true,
+  "warnings": [
+   "Use a light barbell until the path behind the head feels controlled.",
+   "Use a spotter or set safety bars so the barbell can be caught if it slips.",
+   "Lock the feet and the bench so the body cannot slide down the decline.",
+   "Keep a firm grip and do not let the barbell drop behind the head.",
+   "Keep the elbows slightly bent and do not let the lower back arch off the bench.",
+   "Stop if you feel a pinch or sharp pain in the shoulder or elbow."
+  ]
+ },
+ "progressions": [
+  "Add load in small steps while keeping the same form.",
+  "Lengthen the lowering phase to 4 or 5 seconds.",
+  "Add a short pause at the stretched position behind the head.",
+  "Move to a heavier barbell with the same tempo."
+ ],
+ "regressions": [
+  "Dumbbell pullover on a flat bench, holding one dumbbell with both hands.",
+  "Cable pullover with a straight bar or rope.",
+  "Lighter barbell with shorter range of motion."
+ ],
+ "alternatives": [
+  "Cable straight arm pulldown",
+  "Dumbbell pullover",
+  "Lat pulldown",
+  "Straight arm pulldown with a resistance band"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "back",
+  "lats",
+  "pullover",
+  "decline",
+  "barbell",
+  "chest stretch",
+  "triceps",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

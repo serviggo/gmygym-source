@@ -1,0 +1,186 @@
+{
+ "id": "0246",
+ "schema": "afitapp.movement/1",
+ "slug": "cable_upright_row_0246",
+ "name": "Cable upright row",
+ "aliases": [
+  "Cable upright rows",
+  "Cable high pull",
+  "Cable upright pull"
+ ],
+ "summary": "A standing cable pull that lifts the elbows up beside the body to train the shoulders and upper back.",
+ "description": "You stand facing a low cable and pull the attachment up along the front of your body, leading with the elbows until the hands reach about chest or chin height. It mainly builds the side of the shoulders, with support from the upper traps and arms. Keep the range comfortable and the elbows below shoulder height, which suits lifters who want shoulder and trap work with a cable's steady tension.",
+ "instructions": [
+  "Set the cable at a low height and attach a straight bar or rope.",
+  "Stand with feet about shoulder-width apart and knees slightly bent.",
+  "Grip the attachment with an overhand grip, hands about shoulder-width apart, arms straight down in front of your thighs.",
+  "Pull the attachment straight up along your body, leading with the elbows, until your hands reach about chest or chin height.",
+  "Pause briefly at the top with the elbows no higher than the shoulders.",
+  "Lower the attachment slowly back to the starting position with control."
+ ],
+ "cues": [
+  "Lead with the elbows",
+  "Keep the bar close to your body",
+  "Keep the elbows below shoulder height",
+  "Lower slowly, don't let the stack drop"
+ ],
+ "common_mistakes": [
+  "Pulling the elbows above shoulder height, which strains the shoulder",
+  "Swinging the torso or leaning back to lift the weight",
+  "Using a grip that is too narrow, which increases shoulder impingement risk",
+  "Rushing the lowering phase"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "pull",
+  "pattern": "shoulder_raise",
+  "planes": [
+   "frontal",
+   "sagittal"
+  ],
+  "laterality": "bilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "delts",
+   "side_delts"
+  ],
+  "secondary": [
+   "upper_traps",
+   "traps",
+   "biceps",
+   "brachialis"
+  ],
+  "stabilizers": [
+   "abs",
+   "erectors"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "Side shoulder muscles"
+  ],
+  "secondary": [
+   "Upper back and neck-base muscles",
+   "Upper arm front muscles"
+  ],
+  "stabilizers": [
+   "Abdominal muscles",
+   "Lower back muscles"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms"
+ ],
+ "tools": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [
+   "cable_machine"
+  ],
+  "optional": [],
+  "other": [
+   "straight bar or rope cable attachment"
+  ]
+ },
+ "load": {
+  "kind": "machine_stack",
+  "implements": "one",
+  "per_side": false
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "resistance training (weight lifting, free weight, body building), vigorous",
+  "rep_seconds": 3.4,
+  "basis": "per_rep",
+  "notes": "Cost rises with load and slower tempo. Light cable loads with a 2-second lowering and short rest sit near the low end. Heavy sets with 60 to 90 seconds rest sit near the high end.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "cable_machine",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 30,
+   "travel_m": 0.362,
+   "measured": "cable pulled"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 30,
+   "per_rep": 0.375,
+   "per_minute": 6.62
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 15,
+  "hold_seconds": 0,
+  "rest_seconds": 75,
+  "tempo": "2-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Anyone with shoulder impingement or a rotator cuff injury should avoid it or ask a physiotherapist first.",
+   "People with current shoulder or neck pain should avoid it until cleared."
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the elbows at or below shoulder height. Pulling them high toward the chin can pinch the shoulder joint.",
+   "Stop the pull at mid-chest if the grip or chin height causes pain.",
+   "Use a light load to learn the path before adding weight.",
+   "Keep the back upright and avoid swinging the hips or leaning back to lift the weight."
+  ]
+ },
+ "progressions": [
+  "Increase the cable load in small steps while keeping strict form.",
+  "Use a single-arm version to add core and stability demand.",
+  "Slow the lowering phase to 3 to 4 seconds."
+ ],
+ "regressions": [
+  "Use a lighter cable load and a shorter pull height.",
+  "Use a rope attachment at chest height instead of the chin."
+ ],
+ "alternatives": [
+  "dumbbell upright row",
+  "dumbbell lateral raise",
+  "cable face pull",
+  "barbell upright row with a wide grip"
+ ],
+ "environment": {
+  "home_friendly": false,
+  "space": "medium",
+  "noise": "moderate"
+ },
+ "tags": [
+  "shoulders",
+  "delts",
+  "traps",
+  "cable",
+  "upright row",
+  "strength",
+  "gym"
+ ],
+ "source": "exercise-library"
+}

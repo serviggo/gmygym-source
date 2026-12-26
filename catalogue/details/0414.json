@@ -1,0 +1,192 @@
+{
+ "id": "0414",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_standing_alternate_overhead_press_0414",
+ "name": "Dumbbell standing alternate overhead press",
+ "aliases": [
+  "Alternating dumbbell shoulder press",
+  "Standing alternating dumbbell press",
+  "One arm alternating dumbbell overhead press"
+ ],
+ "summary": "A standing overhead press done with one dumbbell at a time, which trains the shoulders and triceps while the core keeps the trunk steady.",
+ "description": "You stand and press one dumbbell overhead while the other stays at shoulder height, then lower it and switch arms. Because each arm works on its own, it is useful for building shoulder and triceps strength and for spotting differences between sides. It suits people who already know the basic overhead press and can keep their trunk braced without leaning back.",
+ "instructions": [
+  "Stand with your feet about shoulder-width apart and hold a dumbbell in each hand at shoulder height with your palms facing forward.",
+  "Brace your core and squeeze your glutes to keep your ribs down and your trunk upright.",
+  "Press one dumbbell straight up until your arm is fully extended overhead.",
+  "Lower that dumbbell under control back to shoulder height.",
+  "Press the other dumbbell overhead in the same way.",
+  "Keep alternating arms until you have completed the set."
+ ],
+ "cues": [
+  "Keep your ribs down and avoid arching your lower back.",
+  "Press the dumbbell in a straight line over your shoulder.",
+  "Lower with control rather than letting the weight drop.",
+  "Keep the other dumbbell still at shoulder height while one arm presses."
+ ],
+ "common_mistakes": [
+  "Leaning backwards to get the weight up, which turns the press into a back extension.",
+  "Letting the elbow flare far out to the side instead of pressing in line with the shoulder.",
+  "Not lowering the dumbbell fully back to shoulder height before the next press.",
+  "Rushing the reps so the trunk swings and the core does no work."
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "compound",
+  "force": "push",
+  "pattern": "vertical_push",
+  "planes": [
+   "sagittal",
+   "frontal"
+  ],
+  "laterality": "alternating",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "front_delts"
+  ],
+  "secondary": [
+   "triceps",
+   "side_delts",
+   "upper_traps"
+  ],
+  "stabilizers": [
+   "core",
+   "abs",
+   "obliques",
+   "rotator_cuff"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "front of the shoulders"
+  ],
+  "secondary": [
+   "back of the upper arms",
+   "side of the shoulders",
+   "upper back and neck muscles that help lift the arm"
+  ],
+  "stabilizers": [
+   "core and abdominals",
+   "side waist muscles",
+   "deep shoulder muscles that hold the ball of the joint in place"
+  ]
+ },
+ "body_parts": [
+  "shoulders",
+  "arms",
+  "core"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "two",
+  "per_side": true
+ },
+ "difficulty": "intermediate",
+ "intensity": "moderate",
+ "impact": "low",
+ "calories": {
+  "met": 5,
+  "met_low": 3.5,
+  "met_high": 6,
+  "compendium_activity": "weight lifting, free weight (barbell or dumbbell), vigorous, 6.0",
+  "rep_seconds": 4.4,
+  "basis": "per_rep",
+  "notes": "Heavier dumbbells and slower reps raise the cost. Each alternating rep works one arm, so count each press as one rep.",
+  "met_base": 3.5,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 2,
+   "per": "each",
+   "default_kg": 10,
+   "travel_m": 0.487,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.433,
+   "per_minute": 5.91
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 3,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 90,
+  "tempo": "2-0-1-0"
+ },
+ "safety": {
+  "joint_stress": [
+   "shoulders",
+   "elbows",
+   "wrists",
+   "lower_back"
+  ],
+  "contraindications": [
+   "Shoulder impingement or a recent rotator cuff injury, until cleared by a professional",
+   "Uncontrolled high blood pressure",
+   "Recent shoulder or elbow surgery, until cleared by a professional"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Keep the ribs down and the core braced so the lower back does not arch as the weight goes up.",
+   "Lower the dumbbell under control back to shoulder level before pressing again.",
+   "Start with light dumbbells to learn the path, and keep the wrist stacked over the elbow.",
+   "Stop if you feel sharp pain in the shoulder."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells with the same rep range",
+  "Arnold press, rotating the palms as you press",
+  "Pause for one second with the arm fully overhead before lowering",
+  "Half-kneeling alternating press to add core demand"
+ ],
+ "regressions": [
+  "Seated alternating dumbbell press with back support",
+  "Lighter dumbbells with a slower tempo",
+  "Landmine press at a light load"
+ ],
+ "alternatives": [
+  "Dumbbell shoulder press with both arms together",
+  "Barbell overhead press",
+  "Shoulder press machine",
+  "Landmine press"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "dumbbell",
+  "shoulders",
+  "overhead press",
+  "delts",
+  "triceps",
+  "alternating",
+  "standing",
+  "strength"
+ ],
+ "source": "exercise-library"
+}

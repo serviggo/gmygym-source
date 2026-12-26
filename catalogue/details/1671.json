@@ -1,0 +1,182 @@
+{
+ "id": "1671",
+ "schema": "afitapp.movement/1",
+ "slug": "dumbbell_one_arm_standing_hammer_curl_1671",
+ "name": "Dumbbell one arm standing hammer curl",
+ "aliases": [
+  "One arm standing hammer curl",
+  "Neutral grip dumbbell curl",
+  "Single arm hammer curl"
+ ],
+ "summary": "A standing curl done with one dumbbell held in a neutral, thumbs-up grip, which mainly trains the elbow bend muscles of the upper arm.",
+ "description": "This is a single-arm curl where you hold a dumbbell with your palm facing your body and curl it up toward your shoulder while your upper arm stays still. The neutral grip places more emphasis on the brachialis and forearm muscles than a standard palm-up curl does. It suits anyone building arm size and strength, and it is a useful accessory for grip and elbow stability. Use a weight you can control through the whole range.",
+ "instructions": [
+  "Stand tall with your feet hip-width apart and hold a dumbbell in one hand, palm facing your thigh.",
+  "Pin your upper arm against your side and keep your shoulder still throughout the set.",
+  "Curl the dumbbell up toward your shoulder, keeping the thumb pointing up.",
+  "Pause briefly when the forearm is near vertical and the biceps are fully contracted.",
+  "Lower the dumbbell slowly back to the starting position until the elbow is almost straight.",
+  "Complete the set on one side, then switch arms."
+ ],
+ "cues": [
+  "Keep the thumb pointing up throughout",
+  "Pin the elbow to your side",
+  "Lower slower than you lift",
+  "Move only from the elbow"
+ ],
+ "common_mistakes": [
+  "Swinging the torso to lift the weight",
+  "Letting the elbow drift forward or away from the side",
+  "Lowering the dumbbell too fast and losing control",
+  "Using a weight too heavy to control the full range"
+ ],
+ "type": {
+  "category": "strength",
+  "mechanics": "isolation",
+  "force": "pull",
+  "pattern": "elbow_flexion",
+  "planes": [
+   "sagittal"
+  ],
+  "laterality": "unilateral",
+  "position": "standing"
+ },
+ "muscles": {
+  "primary": [
+   "brachialis",
+   "biceps"
+  ],
+  "secondary": [
+   "brachioradialis",
+   "forearm_flexors"
+  ],
+  "stabilizers": [
+   "forearms"
+  ]
+ },
+ "muscles_plain": {
+  "primary": [
+   "The muscle under the biceps that bends the elbow",
+   "The biceps at the front of the upper arm"
+  ],
+  "secondary": [
+   "The forearm muscle that helps bend the elbow",
+   "The muscles on the front of the forearm that help hold the grip"
+  ],
+  "stabilizers": [
+   "The forearms, which keep the wrist and grip steady"
+  ]
+ },
+ "body_parts": [
+  "arms"
+ ],
+ "tools": {
+  "required": [
+   "dumbbell"
+  ],
+  "optional": [],
+  "other": []
+ },
+ "equipment": {
+  "required": [],
+  "optional": [],
+  "other": []
+ },
+ "load": {
+  "kind": "external",
+  "implements": "one",
+  "per_side": true
+ },
+ "difficulty": "beginner",
+ "intensity": "low",
+ "impact": "low",
+ "calories": {
+  "met": 3.5,
+  "met_low": 3,
+  "met_high": 5,
+  "compendium_activity": "weight lifting, light or moderate effort, free weights (barbells, dumbbells)",
+  "rep_seconds": 3.3,
+  "basis": "per_rep",
+  "notes": "Load raises the cost, and a heavier dumbbell pushes the MET toward the high end. Rest between sets adds little. Count each arm's reps separately if working one arm at a time.",
+  "met_base": 3,
+  "load": {
+   "equipment": "dumbbell",
+   "implements": 1,
+   "per": "total",
+   "default_kg": 10,
+   "travel_m": 0.478,
+   "measured": "held"
+  },
+  "efficiency": 0.25,
+  "lowering": 0.3,
+  "formula": "kcal per rep = met_base x 3.5 x body_weight_kg / 200 x rep_seconds / 60 + load_kg x implements x 9.81 x travel_m x (1 + lowering) / (efficiency x 4184)",
+  "per_rep": "met_base * 3.5 * weight_kg / 200 * rep_seconds / 60 + load_kg * implements * 9.81 * travel_m * (1 + lowering) / (efficiency * 4184)",
+  "per_minute": "(per_rep) * 60 / rep_seconds",
+  "example_70kg": {
+   "load_kg": 10,
+   "per_rep": 0.26,
+   "per_minute": 4.73
+  }
+ },
+ "prescription": {
+  "tracking": "reps",
+  "sets_low": 2,
+  "sets_high": 4,
+  "reps_low": 8,
+  "reps_high": 12,
+  "hold_seconds": 0,
+  "rest_seconds": 60,
+  "tempo": "3-0-1-1"
+ },
+ "safety": {
+  "joint_stress": [
+   "elbows",
+   "wrists"
+  ],
+  "contraindications": [
+   "Recent elbow, wrist or biceps tendon injury: ask a physiotherapist or doctor first",
+   "Elbow pain during curling: stop and get it checked"
+  ],
+  "spotter_recommended": false,
+  "warnings": [
+   "Do not swing the torso or jerk the weight up; the upper arm should stay still.",
+   "Keep the wrist straight and the thumb pointing up throughout.",
+   "Lower under control rather than letting the dumbbell drop.",
+   "Choose a weight you can control through the full lowering."
+  ]
+ },
+ "progressions": [
+  "Heavier dumbbells",
+  "Slower lowering tempo, such as 3 to 4 seconds down",
+  "Longer pause at the top of the curl",
+  "Seated one arm hammer curl",
+  "Cross body hammer curl"
+ ],
+ "regressions": [
+  "Lighter dumbbells",
+  "Standing two arm dumbbell hammer curl",
+  "Resistance band hammer curl with the band under the feet"
+ ],
+ "alternatives": [
+  "standing two arm dumbbell hammer curl",
+  "resistance band hammer curl",
+  "rope hammer curl",
+  "dumbbell reverse curl"
+ ],
+ "environment": {
+  "home_friendly": true,
+  "space": "small",
+  "noise": "quiet"
+ },
+ "tags": [
+  "biceps",
+  "brachialis",
+  "forearms",
+  "hammer curl",
+  "dumbbell",
+  "arms",
+  "strength",
+  "beginner"
+ ],
+ "source": "exercise-library"
+}
