@@ -6,7 +6,7 @@ users under the [GNU AGPL v3.0](LICENSE).
 gmygym is a modified version of [openGym](https://github.com/DuarteSantos8/openGym) by Duarte Santos.
 It is not made or endorsed by the openGym project. Credits and other licences: [NOTICE.md](NOTICE.md).
 
-- This copy matches gmygym commit `e4044df5eccfbeed80a2eb82ee1e02e4ad7695d1`.
+- This copy matches gmygym commit `27d788c9c7392051dd724220235839def8fdf5ad`.
 - The Gym visual exercise media of openGym is not included. gmygym does not use it, and nobody may
   reuse it without a licence from gymvisual.com.
 - Build the web app: `cd frontend && npm ci && VITE_BRAND=gmygym VITE_OWN_MEDIA=1 npm run build`

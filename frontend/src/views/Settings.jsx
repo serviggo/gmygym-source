@@ -1228,7 +1228,7 @@ export default function Settings({ page = null, find = null, via = null, entryKe
         {BRANDED && <><br />Built on <a href={UPSTREAM_URL} target="_blank" rel="noopener">{UPSTREAM_NAME}</a> by Duarte Santos
           {' · '}{t('free & open source (AGPL v3)')}
           {' · '}<a href={SOURCE_URL} target="_blank" rel="noopener">{t('Source code')}</a>
-          {' · '}<a href={UPSTREAM_URL + '/blob/main/NOTICE.md'} target="_blank" rel="noopener">NOTICE.md</a></>}
+          {' · '}<a href={SOURCE_URL + '/blob/main/NOTICE.md'} target="_blank" rel="noopener">NOTICE.md</a></>}
         {/* The 3D figure and its player: the credit their licences ask for (CC BY-SA 4.0, CC BY-SA 2.1 JP, MIT). */}
         {BRANDED && <><br />3D figure derived from <a href="https://www.z-anatomy.com/" target="_blank" rel="noopener">Z-Anatomy</a> (CC BY-SA 4.0), itself derived from BodyParts3D, © The Database Center for Life Science (CC BY-SA 2.1 Japan); our changed version is shared under CC BY-SA 4.0. 3D player: three.js (MIT).</>}
         {/* In the phone app too (App Store 5.1.1: the privacy policy is reachable inside the app): there the

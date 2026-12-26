@@ -10,7 +10,8 @@ export const APP_NAME = BUILD_BRAND || 'gmygym'
 export const BRAND_ACCENT = '#2f4bff'   // cobalt: the brand and every control
 export const BRAND_ACTIVE = '#ff6a52'   // coral: whatever is working
 // Where "Source code" in Settings points (the AGPL asks for the source of what is running).
-export const SOURCE_URL = UPSTREAM_URL   // TODO: afitapp's own public repository, once it has one
+// gmygym's is put there by scripts/afitapp/public-source.sh: update it with every release.
+export const SOURCE_URL = BRANDED ? 'https://github.com/serviggo/gmygym-source' : UPSTREAM_URL
 
 // What the files the app saves are called (gmygym-backup-2026-11-14.json), and the address
 // printouts and share cards are signed with.
