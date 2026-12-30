@@ -20,6 +20,26 @@ app package itself (Gym visual licence, Part B), never in a repository, a CI run
 can download. So the store packages are put together and signed locally, like the APK. CI only
 ever sees the repo's 180 px media.
 
+## gmygym on the App Store
+
+This is what holds for gmygym. The rest of this page was written for openGym (its bundle id, "nothing to buy", "data not
+collected", signing on Linux) and stays as background.
+
+- App: `com.serviggo.gmygym`, team `5BK5LHUVV6`, iPhone only. Build and upload on the Mac, from the iPhone worktree:
+  `scripts/ios/mac-build-release.sh`, then `UPLOAD=1 scripts/ios/mac-build-release.sh`. Raise `CURRENT_PROJECT_VERSION`
+  before each upload.
+- Price: free. In-app purchases: the subscriptions `com.serviggo.gmygym.pro.month` and `com.serviggo.gmygym.pro.year` in
+  one group. Needs the Paid Apps agreement, with bank and tax details, to be active. The first subscription is submitted
+  together with an app version.
+- App Information: App Store Server Notifications version 2, production and sandbox both
+  `https://gmygym.com/api/billing/apple/notify`. The "Apple ID" number there goes into `APP_STORE_ID`
+  (`frontend/src/lib/brand.js`).
+- Privacy URL `https://gmygym.com/privacy`, terms `https://gmygym.com/terms`. App Privacy answers: the list in
+  `ios/App/App/PrivacyInfo.xcprivacy` (linked to the person, no tracking).
+- Review notes: the app works without an account ("Use on this device"); the AI needs an account and Pro. Give the
+  reviewer an account that can sign in and has Pro.
+- The server that has `/api/billing/apple/*` has to be live before the build goes to review.
+
 ## Requirements the builds meet
 
 - **Google Play:** targets Android 16 (API 36), required for new apps and updates since

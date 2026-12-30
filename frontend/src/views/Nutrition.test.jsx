@@ -198,7 +198,6 @@ describe('Nutrition, today', () => {
     mocks.config = { coach: { enabled: false, paidOnly: true } }
     await render(<NutritionPage />)
     expect(host.textContent).toContain('AI dietitian')
-    expect(host.textContent).toContain('Payments are coming soon')
     expect(rowByText('Plan my week of meals')).toBeFalsy()
   })
   it('turns the water reminders on in the profile’s time zone', async () => {

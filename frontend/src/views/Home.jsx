@@ -271,7 +271,7 @@ export default function Home() {
     {/* A server whose AI Coach is for paid accounts (lib/plan.js): what the paid plan adds. */}
     {coachIsPaidOnly(config) && <div className="card">
       <CardHead icon="sparkles" tint="var(--purple)" eyebrow={t('Paid plan')} title={t('AI coach and dietitian')}
-        sub={t('Training plans to choose from and a week of meals, built for your gym, your weight and your goal. Payments are coming soon.')} />
+        sub={t('Training plans to choose from and a week of meals, built for your gym, your weight and your goal.')} />
     </div>}
 
     {/* Where you train (views/Gyms.jsx "Choose your gym"): the gym in use, or the way to pick one

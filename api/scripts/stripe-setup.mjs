@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // Sets afitapp's plans up at Stripe and files them in the billing tables (docs/dev/BILLING.md):
-// the Pro product with a monthly and a yearly price, a credit pack, and the webhook endpoint.
+// the Pro product with a monthly and a yearly price, and the webhook endpoint. A pack of extra AI credits
+// only when --pack names its price: none is sold for now (owner, 2026-12-29).
 // Safe to run again: prices are found by their lookup key, the webhook by its URL.
 //
 //   docker compose -p opengym exec api node scripts/stripe-setup.mjs
-//   … --currency eur --month 9.99 --year 79.99 --pack 4.99 --pack-credits 300 --trial 7
+//   … --currency usd --month 3.99 --year 35.99 --trial 7 [--pack 4.99 --pack-credits 300]
 //
 // Needs STRIPE_SECRET_KEY (start with a test key, sk_test_… or rk_test_…), DATABASE_URL and
 // ORIGIN in the environment. Prints the webhook's signing secret once, for STRIPE_WEBHOOK_SECRET.
@@ -17,7 +18,7 @@ if (!key) { console.error('STRIPE_SECRET_KEY is not set.'); process.exit(1); }
 if (!/^https:\/\//.test(origin)) { console.error('ORIGIN must be the https address of the site.'); process.exit(1); }
 const currency = String(arg('currency', 'usd')).toLowerCase();
 const minor = v => Math.round(Number(v) * 100);
-const PLAN = { month: minor(arg('month', '9.99')), year: minor(arg('year', '79.99')), trial: Number(arg('trial', '7')) };
+const PLAN = { month: minor(arg('month', '3.99')), year: minor(arg('year', '35.99')), trial: Number(arg('trial', '7')) };
 const PACK = { amount: minor(arg('pack', '4.99')), credits: Number(arg('pack-credits', '300')) };
 const live = !/_test_/.test(key);
 
@@ -48,9 +49,11 @@ const filed = async id => (await db.query("select 1 from billing_prices where id
 const pro = await product('afitapp_pro', 'gmygym Pro', 'AI coach, dietitian and training plans, with monthly AI credits');
 if (named('month') || !(await filed('pro-month'))) { const m = await price('afitapp_pro_month', pro.id, PLAN.month, 'month'); await file('pro-month', 'pro', m, 'month', { trial: PLAN.trial }); }
 if (named('year') || !(await filed('pro-year'))) { const y = await price('afitapp_pro_year', pro.id, PLAN.year, 'year'); await file('pro-year', 'pro', y, 'year', { trial: PLAN.trial }); }
-const packProduct = await product('afitapp_credits', 'gmygym AI credits', 'Extra AI credits, valid for a year');
-const packId = 'pack-' + PACK.credits;
-if (named('pack') || !(await filed(packId))) { const pk = await price('afitapp_pack_' + PACK.credits, packProduct.id, PACK.amount, null); await file(packId, null, pk, null, { credits: PACK.credits }); }
+if (named('pack')) {
+  const packProduct = await product('afitapp_credits', 'gmygym AI credits', 'Extra AI credits, valid for a year');
+  const packId = 'pack-' + PACK.credits;
+  const pk = await price('afitapp_pack_' + PACK.credits, packProduct.id, PACK.amount, null); await file(packId, null, pk, null, { credits: PACK.credits });
+}
 for (const r of (await db.query("select id, amount_minor, currency, interval, trial_days, credits from billing_prices where provider = 'stripe' and active order by amount_minor")).rows) {
   console.log(`  ${r.id}: ${(r.amount_minor / 100).toFixed(2)} ${r.currency}${r.interval ? ' a ' + r.interval + (r.trial_days ? ', ' + r.trial_days + '-day trial' : '') : ', ' + r.credits + ' credits'}`);
 }

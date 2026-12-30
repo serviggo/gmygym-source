@@ -15,6 +15,7 @@ import { useUI } from '../store/useUI.js'
 import { t } from '../lib/i18n.js'
 import { api } from '../lib/api.js'
 import { MOBILE } from '../lib/mobile.js'
+import { manageApple } from '../lib/store-purchases.js'
 import { deviceLock, confirmDeviceOwner } from '../lib/device-auth.js'
 import { passwordError, ProveOwner } from './PasswordAuth.jsx'
 import { Row, Button } from './ui.jsx'
@@ -46,6 +47,9 @@ export function DeleteAccountSheet({ close, exportBackup, exportBackupZip, hasMe
   useEffect(() => { setTimeout(() => ref.current?.focus(), 250) }, [])
   // Read as the sheet opens, so the proof step is ready by the time the name is typed.
   useEffect(() => { api('/api/account/passkeys').then(setProofs).catch(e => setErr(deleteAccountError(e))) }, [])
+  // Apple alone can end a subscription bought through it, so whoever has one is told before the account goes.
+  const [apple, setApple] = useState(false)
+  useEffect(() => { Promise.resolve(api('/api/billing')).then(b => setApple(b?.subscription?.provider === 'apple' && !b.subscription.cancels)).catch(() => {}) }, [])
   const next = ev => {
     ev.preventDefault()
     if (!match) return
@@ -69,6 +73,10 @@ export function DeleteAccountSheet({ close, exportBackup, exportBackupZip, hasMe
     <div className="muted small" style={{ marginBottom: 14, lineHeight: 1.5 }}>
       {t('Your profile, workouts, body weight, photos and videos are deleted from this server for good. There is no undo, and not even your admin can bring them back.')}
     </div>
+    {apple && <div style={{ marginBottom: 14 }}>
+      <div className="small" style={{ marginBottom: 8 }}>{t('Your Apple subscription does not end with your account. Cancel it in your Apple account, or it keeps renewing.')}</div>
+      <Button onClick={() => manageApple()}>{t('Manage subscription')}</Button>
+    </div>}
     {step === 'name' ? <>
       <div className="small" style={{ marginBottom: 8 }}>{t('Want a copy first? Export a backup. You can import it into gmygym anytime.')}</div>
       {hasMedia && exportBackupZip

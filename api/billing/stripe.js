@@ -126,7 +126,7 @@ export function createStripe({ db, billing, api, origin, portalConfig = process.
     const customer = await customerFor(user);
     const sub = !!price.interval;
     if (sub) {
-      const running = await db.query('select 1 from billing_subscriptions where uid = $1 and provider = \'stripe\' and status in (\'trialing\',\'active\',\'past_due\') and ended_at is null limit 1', [user.id]);
+      const running = await db.query('select 1 from billing_subscriptions where uid = $1 and status in (\'trialing\',\'active\',\'past_due\') and ended_at is null and (provider <> \'apple\' or current_period_end > now()) limit 1', [user.id]);
       if (running.rowCount) throw Object.assign(new Error('you already have a subscription: change it under Manage'), { status: 409, code: 'subscribed' });
     }
     // A free trial once per account: not again for someone who subscribed before.

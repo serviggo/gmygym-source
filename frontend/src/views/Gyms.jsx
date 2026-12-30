@@ -23,7 +23,8 @@ import { Section, Row, SearchField, Button, SelectRow, Switch, TextArea } from '
 import Icon from '../components/Icon.jsx'
 import GymMap from '../components/GymMap.jsx'
 import GymPinsMap from '../components/GymPinsMap.jsx'
-import { confirmSheet, equipmentProfileSheet } from '../sheets.jsx'
+import { confirmSheet, equipmentProfileSheet, menuSheet } from '../sheets.jsx'
+import { reportReasons } from '../lib/report-reasons.js'
 import { MOBILE } from '../lib/mobile.js'
 import { remoteAuth } from '../lib/api.js'
 import { appBase } from '../lib/app-base.js'
@@ -40,7 +41,7 @@ import { GYM_KINDS, kindOf, placeOf, sharedOf, isOwner, fmtCode, gymLink, gymsBy
 import { gymLabel } from '../lib/gym-inventory.js'
 import { GearShelf } from './GymDesign.jsx'
 import { canAddGym, gymLimit } from '../lib/plan.js'
-import { gymsOn, findGyms, getGym, joinGym, leaveGym, shareGym, unshareGym, syncSharedGyms, rateGym, unrateGym } from '../lib/gyms-api.js'
+import { gymsOn, findGyms, getGym, joinGym, leaveGym, shareGym, unshareGym, syncSharedGyms, rateGym, unrateGym, reportGym, blockGymPerson, unblockGymPeople } from '../lib/gyms-api.js'
 
 // How long the search waits after the last key before it asks.
 export const TYPE_PAUSE_MS = 350
@@ -82,6 +83,7 @@ export function GymsFindPage({ find = findGyms, where = whereNow }) {
     return () => { gone = true }
   }, [])
   const query = q.trim()
+  const [again, setAgain] = useState(0)
   useEffect(() => {
     if (!on) return
     const n = ++asked.current
@@ -92,7 +94,8 @@ export function GymsFindPage({ find = findGyms, where = whereNow }) {
       } catch { if (n === asked.current) setFailed(true) }
     }, query ? TYPE_PAUSE_MS : 0)
     return () => clearTimeout(timer)
-  }, [on, query, near?.lat, near?.lng])
+  }, [on, query, near?.lat, near?.lng, again])
+  const unblock = async () => { try { await unblockGymPeople(); setAgain(n => n + 1) } catch (e) { toast(said(e)) } }
 
   const open = g => nav('/settings/gym-view', { state: { id: g.id } })
   const here = async () => {
@@ -172,6 +175,10 @@ export function GymsFindPage({ find = findGyms, where = whereNow }) {
         </label>
         {typed.length > 0 && <Row icon="chevronRight" iconTint="var(--acc)" className="gym-add-row" title={t('Open this gym')} onClick={openCode} />}
       </Section>
+      {rows?.blocked > 0 && <Section>
+        <Row icon="xmark" iconTint="var(--grey)" title={t('People you blocked')} value={String(rows.blocked)} />
+        <Row className="gym-unblock" title={t('Unblock everyone')} onClick={unblock} />
+      </Section>}
     </>}
   </>
 }
@@ -193,6 +200,22 @@ function loadLines(inv, unit) {
   return out
 }
 
+/* ---------------- report and block (App Store guideline 1.2) ---------------- */
+
+// `what`: { id, code, review }, the gym (and how it was opened) or one rating of it.
+const reportSheet = (what, title) => menuSheet({ title, items: reportReasons().map(([reason, label]) => ({ label, onClick: async () => {
+  const { toast } = useUI.getState()
+  try { await reportGym({ ...what, reason }); toast(t('Thanks. Our team will review it.')) } catch (e) { toast(said(e)) }
+} })) })
+const blockSheet = (what, after) => confirmSheet({
+  title: t('Block this person?'), message: t('You won’t see their public gyms and ratings any more. They are not told.'),
+  confirmText: t('Block'), danger: true,
+  onConfirm: async () => {
+    const { toast } = useUI.getState()
+    try { await blockGymPerson(what); toast(t('Person blocked')); after?.() } catch (e) { toast(said(e)) }
+  },
+})
+
 /* ---------------- one gym: what people think of it ---------------- */
 
 const REVIEW_MAX = 500, AUTHOR_MAX = 40
@@ -212,7 +235,7 @@ const when = at => {
  * gym their own, to give, change or take back. An admin can remove somebody's comment. `onGym`
  * gets the gym as the server answers after a change.
  */
-function GymReviews({ gym, onGym }) {
+function GymReviews({ gym, code, onGym, reload }) {
   const toast = useUI(s => s.toast)
   const admin = useStore(s => !!s.user?.admin)
   const profileName = useStore(s => s.user?.name || '')
@@ -242,6 +265,13 @@ function GymReviews({ gym, onGym }) {
     confirmText: t('Remove'), danger: true,
     onConfirm: async () => { try { onGym(await unrateGym(gym.id, r.id)) } catch (e) { toast(said(e)) } },
   })
+  const options = r => {
+    const what = { id: gym.id, code, review: r.id }
+    menuSheet({ title: r.name || t('Member'), items: [
+      { label: t('Report this rating'), icon: 'flag', onClick: () => reportSheet(what, t('Report this rating')) },
+      { label: t('Block this person'), icon: 'xmark', onClick: () => blockSheet(what, reload) },
+    ] })
+  }
   return <>
     <Section title={t('Ratings and comments')} footer={gym.joined ? null : t('People who joined can rate this gym and leave a comment.')}>
       {rating.count
@@ -254,6 +284,7 @@ function GymReviews({ gym, onGym }) {
           <span className="gym-review-h"><Stars value={r.stars} /><b>{r.name || t('Member')}</b><span className="dim">{when(r.at)}</span></span>
           {r.text && <span className="gym-review-t">{r.text}</span>}
         </span>
+        {!r.mine && <button className="iconbtn" aria-label={t('Report or block')} onClick={() => options(r)}><Icon name="flag" /></button>}
         {admin && !r.mine && <button className="iconbtn" aria-label={t('Remove')} onClick={() => moderate(r)}><Icon name="trash" /></button>}
       </div>)}
     </Section>
@@ -359,7 +390,14 @@ export function GymViewPage({ load = getGym }) {
       </div>)}
       {loads.map(l => <Row key={l.key} icon={l.icon} iconTint={l.tint} title={l.title} subtitle={l.text} />)}
     </Section>
-    <GymReviews key={gym.id + (gym.joined ? ':in' : '')} gym={gym} onGym={setGym} />
+    <GymReviews key={gym.id + (gym.joined ? ':in' : '')} gym={gym} code={code || undefined} onGym={setGym}
+      reload={() => load(code ? { code } : { id }).then(setGym).catch(() => {})} />
+    {!gym.mine && <Section>
+      <Row icon="flag" iconTint="var(--orange)" className="gym-report" title={t('Report this gym')} accessory="chevron"
+        onClick={() => reportSheet({ id: gym.id, code: code || undefined }, t('Report this gym'))} />
+      <Row icon="xmark" iconTint="var(--red)" className="gym-block" title={t('Block this person')} accessory="chevron"
+        onClick={() => blockSheet({ id: gym.id, code: code || undefined }, () => nav(-1))} />
+    </Section>}
     <div className="gym-actions">
       {!inIt && <Button variant="primary" icon="plus" disabled={busy} onClick={join}>{t('Join this gym')}</Button>}
       {inIt && mine && activeId !== mine.id && <Button variant="primary" onClick={() => use(mine.id)}>{t('Train here now')}</Button>}

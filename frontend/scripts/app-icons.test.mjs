@@ -5,12 +5,42 @@ import { describe, expect, it } from 'vitest'
 import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
-import { DENSITIES, IOS_SIZE, PREVIEW, ROOT, draw, files, pngInfo, scene } from './app-icons.mjs'
+import { DENSITIES, IOS_SIZE, PREVIEW, ROOT, draw, files, kettlebell, pngInfo, scene, svgOf } from './app-icons.mjs'
 import { APP_ICON_VARIANTS } from '../src/lib/app-icon-variants.js'
+import { BRAND_ACCENT, BRAND_ACTIVE } from '../src/lib/brand.js'
 
 const read = rel => readFileSync(join(ROOT, rel), 'utf8')
 const ALT = APP_ICON_VARIANTS.filter(v => v.id !== 'default')
 const RES = 'android/app/src/main/res'
+
+const colorAt = svg => {
+  const shapes = scene(svg)
+  return (x, y) => shapes.find(s => s.hit(x, y)).color(x, y).map(Math.round)
+}
+const hex = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16))
+
+describe('the kettlebell', () => {
+  it('is on every icon in its own colours: handle and upper G, lower G, tile', () => {
+    for (const v of APP_ICON_VARIANTS.filter(x => !x.art)) {
+      const at = colorAt(svgOf(v))
+      expect(at(256, 101), v.id + ' handle').toEqual(hex(v.top))
+      expect(at(256, 218), v.id + ' upper G').toEqual(hex(v.top))
+      expect(at(256, 432), v.id + ' lower G').toEqual(hex(v.bottom))
+      expect(at(256, 158), v.id + ' through the handle').toEqual(hex(v.bg))
+      expect(at(20, 20), v.id + ' tile').toEqual(hex(v.bg))
+    }
+  })
+
+  it('is the brand\'s on the original', () => {
+    expect(APP_ICON_VARIANTS[0]).toMatchObject({ id: 'default', bg: BRAND_ACCENT, top: BRAND_ACTIVE, bottom: '#ffffff' })
+  })
+
+  it('is the same one in the hand-made icons', () => {
+    for (const v of ALT.filter(x => x.art)) {
+      expect(read(v.art), v.id).toContain(kettlebell({ top: v.top, bottom: v.bottom, ground: 'url(#night)', scale: 0.88, dy: 22 }))
+    }
+  })
+})
 
 describe('generated icon files', () => {
   it('are all committed', () => {
@@ -70,11 +100,12 @@ describe('the Halloween icon', () => {
     expect(scene(read(v.art)).length).toBeGreaterThan(10)
   })
 
-  it('is dark at the edges, orange on the dumbbell, pale on the moon', () => {
+  it('is dark at the edges, orange on the kettlebell, pale on the moon', () => {
     const shapes = scene(read(v.art))
     const at = (x, y) => shapes.find(s => s.hit(x, y)).color(x, y).map(Math.round)
-    expect(at(256, 256)).toEqual([255, 122, 26])   // the bar
-    expect(at(90, 110)).toEqual([247, 232, 180])   // the moon's lit side
+    expect(at(256, 140)).toEqual([255, 122, 26])   // the handle
+    expect(at(256, 440)).toEqual([255, 209, 102])  // the grin
+    expect(at(76, 150)).toEqual([247, 232, 180])   // the moon's lit side
     const corner = at(10, 500)
     expect(Math.max(...corner)).toBeLessThan(40)
   })
@@ -89,7 +120,7 @@ describe('the Halloween icon', () => {
       if (d >= 234 && d <= 256 && Math.max(...shapes.find(s => s.hit(x, y)).color(x, y)) > 120) lit++
     }
     expect(lit).toBeLessThan(80)
-    expect(shapes.find(s => s.hit(294, 178)).color(294, 178).map(Math.round)).toEqual([236, 223, 255])   // the spider
+    expect(shapes.find(s => s.hit(412, 228)).color(412, 228).map(Math.round)).toEqual([236, 223, 255])   // the spider
   })
 })
 
@@ -101,13 +132,13 @@ describe('the Christmas icon', () => {
     expect(scene(read(v.art)).length).toBeGreaterThan(20)
   })
 
-  it('a lime dumbbell in a Santa hat, wrapped with a red ribbon, on a dark winter night', () => {
+  it('a green and white kettlebell in a Santa hat, on a dark winter night', () => {
     const shapes = scene(read(v.art))
     const at = (x, y) => shapes.find(s => s.hit(x, y)).color(x, y).map(Math.round)
-    expect(at(256, 256)).toEqual([163, 230, 53])    // the bar, openGym lime
-    expect(at(165, 140)).toEqual([230, 57, 70])     // the hat
-    expect(at(357, 300)).toEqual([230, 57, 70])     // the ribbon
-    expect(at(150, 164)).toEqual([248, 249, 250])   // the hat's brim
+    expect(at(256, 232)).toEqual([47, 184, 102])    // the upper G
+    expect(at(256, 440)).toEqual([255, 255, 255])   // the lower G
+    expect(at(240, 80)).toEqual([230, 57, 70])      // the hat
+    expect(at(250, 130)).toEqual([248, 249, 250])   // the hat's brim
     expect(Math.max(...at(10, 500))).toBeLessThan(40)
   })
 

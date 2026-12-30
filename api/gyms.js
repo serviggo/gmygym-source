@@ -26,6 +26,11 @@
  * author leaves the gym or the account is deleted. A rating is not a change to the gym: `rev`
  * stays, so nobody's app fetches the equipment again because somebody left a comment.
  *
+ * Reports and blocks (App Store guideline 1.2): whoever sees a gym can report it (its name, note or
+ * photo) or a rating of it to the admins, and block the account behind either. The gyms and ratings
+ * of a blocked account are left out of what the blocker reads; nobody is told, and the blocker never
+ * learns whose account it is. A gym they are both in stays, without the other's rating.
+ *
  * The file is small and rewritten whole (durable.js), with a second copy like db.json has. A
  * refusal is thrown as { status, code, message } for gym-routes.js to answer with.
  */
@@ -38,7 +43,7 @@ export const GYM_KINDS = ['club', 'site', 'home', 'other'];
 export const GYM_VISIBILITY = ['code', 'public'];
 export const LIMITS = Object.freeze({
   name: 60, address: 160, note: 280, equipment: 150, owned: 20, joined: 50, members: 5000,
-  sizes: 40, weights: 120, stacks: 200, find: 50, comment: 500, author: 40, reviews: 100,
+  sizes: 40, weights: 120, stacks: 200, find: 50, comment: 500, author: 40, reviews: 100, reports: 1000, blocks: 500,
 });
 // No I, L, O, 0 or 1: a code is read off one screen and typed into another.
 const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
@@ -219,7 +224,11 @@ export function createGyms({ dataDir, now = () => Date.now(), write, rand = cryp
   const parse = raw => {
     const v = JSON.parse(raw);
     if (!isMap(v) || !Array.isArray(v.gyms)) throw new Error('not a gym list');
-    return v.gyms.filter(g => isMap(g) && typeof g.id === 'string' && typeof g.owner === 'string');
+    return {
+      gyms: v.gyms.filter(g => isMap(g) && typeof g.id === 'string' && typeof g.owner === 'string'),
+      reports: (Array.isArray(v.reports) ? v.reports : []).filter(r => isMap(r) && typeof r.id === 'string'),
+      blocks: isMap(v.blocks) ? v.blocks : {},
+    };
   };
   // A missing file is a server nobody shared a gym on yet. One that cannot be read is kept aside
   // and the copy of the last save is used; with neither, the list starts empty and says so: the
@@ -227,31 +236,46 @@ export function createGyms({ dataDir, now = () => Date.now(), write, rand = cryp
   function load() {
     let raw;
     try { raw = read(file); }
-    catch (e) { if (e.code === 'ENOENT') return []; throw e; }
+    catch (e) { if (e.code === 'ENOENT') return { gyms: [], reports: [], blocks: {} }; throw e; }
     try { return parse(raw); } catch (err) {
       const aside = `${file}.unreadable-${now()}`;
       try { write(aside, raw); } catch { /* the original stays where it is anyway */ }
       log.error(`gyms.json cannot be read (${err.message}); kept a copy as ${path.basename(aside)}`);
       try { const bak = parse(read(file + '.bak')); log.error('gyms.json: using gyms.json.bak, the copy of the last save'); return bak; }
-      catch { log.error('gyms.json: no readable gyms.json.bak either; the shared gyms start empty'); return []; }
+      catch { log.error('gyms.json: no readable gyms.json.bak either; the shared gyms start empty'); return { gyms: [], reports: [], blocks: {} }; }
     }
   }
-  let gyms = load();
+  let { gyms, reports, blocks } = load();
   function save() {
-    const out = JSON.stringify({ v: 1, gyms });
+    const out = JSON.stringify({ v: 1, gyms, reports, blocks });
     write(file, out);
     try { write(file + '.bak', out); } catch (e) { log.error('gyms.json.bak could not be written', e.message); }
   }
 
   const byId = id => (typeof id === 'string' ? gyms.find(g => g.id === id) : null) || null;
   const isMember = (g, uid) => g.owner === uid || (g.members || []).some(m => m.uid === uid);
-  const canSee = (g, uid) => g.visibility === 'public' || isMember(g, uid);
+  const blocked = (uid, other) => Object.hasOwn(blocks, uid) && blocks[uid].includes(other);
+  const canSee = (g, uid) => isMember(g, uid) || (g.visibility === 'public' && !blocked(uid, g.owner));
+  // The gym a report or a block is about: one the caller sees, or opened with its code.
+  const seen = (uid, id, code) => {
+    const g = byId(id);
+    if (!g || !(canSee(g, uid) || (code != null && normCode(code) === g.code))) throw refuse(404, 'unknown', 'no such gym');
+    return g;
+  };
+  // Whose it is: the author of the rating named, else the gym's owner. Never the caller's own.
+  const about = (g, uid, reviewId) => {
+    const review = reviewId != null ? (g.reviews || []).find(r => r.id === reviewId) : null;
+    if (reviewId != null && !review) throw refuse(404, 'review', 'no such rating');
+    const target = review ? review.uid : g.owner;
+    if (target === uid) throw refuse(400, 'own', 'that is your own');
+    return { review, target };
+  };
   const newCode = () => { for (;;) { const c = makeCode(rand); if (!gyms.some(g => g.code === c)) return c; } };
 
   // The ratings of a gym as `uid` reads them: the newest first, the caller's own marked and always
   // among them, never whose account wrote one.
   function reviewsFor(g, uid) {
-    const all = (g.reviews || []).slice().sort((a, b) => b.at - a.at);
+    const all = (g.reviews || []).filter(r => !blocked(uid, r.uid)).sort((a, b) => b.at - a.at);
     const own = all.find(r => r.uid === uid);
     const shown = all.slice(0, LIMITS.reviews);
     if (own && !shown.includes(own)) shown[shown.length - 1] = own;
@@ -294,7 +318,7 @@ export function createGyms({ dataDir, now = () => Date.now(), write, rand = cryp
       let near = null;
       try { near = cleanPlace(lat, lng); } catch { near = null; }
       const words = fold(text(q, 80)).split(' ').filter(Boolean);
-      const rows = gyms.filter(g => g.visibility === 'public' && ownerOk(g.owner))
+      const rows = gyms.filter(g => g.visibility === 'public' && ownerOk(g.owner) && !blocked(uid, g.owner))
         .filter(g => { const hay = fold(g.name + ' ' + (g.address || '')); return words.every(w => hay.includes(w)); })
         .map(g => view(g, uid, { near }));
       const far = r => (r.km == null ? Infinity : r.km);
@@ -411,15 +435,82 @@ export function createGyms({ dataDir, now = () => Date.now(), write, rand = cryp
       return { gym: view(g, uid, { full: true, reviews: true }), removed: gone };
     },
 
+    /**
+     * Reports a gym, or with `reviewId` a rating of it, to the admins. The same thing reported
+     * again by the same person is still one report. → true when it is a new one.
+     */
+    report(uid, { id, code = null, reviewId = null, reason = '' } = {}) {
+      const g = seen(uid, id, code);
+      const { review, target } = about(g, uid, reviewId);
+      if (reports.some(r => r.reporter === uid && r.gym === g.id && r.review === (review?.id || null))) return false;
+      reports = [...reports, {
+        id: 'rp_' + crypto.randomBytes(6).toString('hex'), reporter: uid, gym: g.id, review: review?.id || null, target,
+        reason: text(reason, 80), at: now(),
+      }].slice(-LIMITS.reports);
+      save();
+      return true;
+    },
+
+    /** Blocks whoever shared a gym, or with `reviewId` wrote a rating of it. */
+    block(uid, { id, code = null, reviewId = null } = {}) {
+      const { target } = about(seen(uid, id, code), uid, reviewId);
+      if (blocked(uid, target)) return;
+      const list = Object.hasOwn(blocks, uid) ? blocks[uid] : [];
+      if (list.length >= LIMITS.blocks) throw refuse(409, 'too-many', `a profile can block ${LIMITS.blocks} people`);
+      blocks = { ...blocks, [uid]: [...list, target] };
+      save();
+    },
+    /** How many people `uid` blocked here; who they are is not told. */
+    blockedCount: uid => (Object.hasOwn(blocks, uid) ? blocks[uid].length : 0),
+    /** Takes every block of `uid` back. */
+    unblockAll(uid) {
+      if (!Object.hasOwn(blocks, uid)) return;
+      const { [uid]: _, ...rest } = blocks;
+      blocks = rest;
+      save();
+    },
+
+    /** The open reports for the admins, newest first, each with what it is about as it is now. */
+    reports() {
+      return reports.slice().reverse().map(r => {
+        const g = byId(r.gym), review = r.review ? (g?.reviews || []).find(x => x.id === r.review) : null;
+        if (!g || (r.review && !review)) return null;
+        return {
+          id: r.id, reason: r.reason, at: r.at, target: r.target, gym: g.name,
+          kind: review ? 'rating' : 'gym', text: review ? [review.name, review.text].filter(Boolean).join(': ') : [g.address, g.note].filter(Boolean).join(' · '),
+          ...(!review && g.cover ? { cover: g.cover } : {}),
+        };
+      }).filter(Boolean);
+    },
+    /**
+     * An admin's answer to a report: `remove` takes the gym or the rating off, anything else leaves
+     * it. Every report of the same thing is settled with it. → { removed: the gym row, or null }.
+     */
+    settle(reportId, action) {
+      const r = reports.find(x => x.id === reportId);
+      if (!r) throw refuse(404, 'report', 'no such report');
+      const g = byId(r.gym);
+      reports = reports.filter(x => !(x.gym === r.gym && (x.review === r.review || (action === 'remove' && !r.review))));
+      let removed = null;
+      if (g && action === 'remove') {
+        if (r.review) g.reviews = (g.reviews || []).filter(x => x.id !== r.review);
+        else { gyms = gyms.filter(x => x !== g); removed = g; }
+      }
+      save();
+      return { removed };
+    },
+
     /** An account is gone: the gyms it shared go with it, and it leaves the ones it joined. */
     removeUser(uid) {
-      const before = JSON.stringify(gyms);
+      const before = JSON.stringify([gyms, reports, blocks]);
+      reports = reports.filter(r => r.reporter !== uid && r.target !== uid);
+      blocks = Object.fromEntries(Object.entries(blocks).filter(([k]) => k !== uid).map(([k, v]) => [k, v.filter(x => x !== uid)]).filter(([, v]) => v.length));
       gyms = gyms.filter(g => g.owner !== uid);
       for (const g of gyms) {
         if ((g.members || []).some(m => m.uid === uid)) g.members = g.members.filter(m => m.uid !== uid);
         if ((g.reviews || []).some(r => r.uid === uid)) g.reviews = g.reviews.filter(r => r.uid !== uid);
       }
-      if (JSON.stringify(gyms) !== before) save();
+      if (JSON.stringify([gyms, reports, blocks]) !== before) save();
     },
 
     get size() { return gyms.length; },

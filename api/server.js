@@ -66,6 +66,7 @@ import { sleepInput, sleepRemindersOn } from './coach/core/sleep.js';
 import { openBillingDb, forgetPerson as forgetBilling } from './billing/db.js';
 import { createBilling, createEntitlements } from './billing/billing.js';
 import { createStripe, stripeClient } from './billing/stripe.js';
+import { createApple } from './billing/apple.js';
 import { billingRoutes } from './billing/routes.js';
 import { cockpitRoutes } from './billing/cockpit.js';
 import { openSupportDb, forgetPerson as forgetSupport } from './support/db.js';
@@ -209,6 +210,13 @@ if (store.kind === 'postgres') console.log('documents: Postgres (DATABASE_URL)')
 const integrations = createIntegrations({ dataDir: DATA, secret: SECRET, version: '1' });
 // The gyms people share (gyms.js): DATA_DIR/gyms.json, read once here and rewritten on a change.
 const gyms = createGyms({ dataDir: DATA, store });
+// Somebody reported a message, a gym or a rating: a notice to every admin, so it is seen the same day.
+function tellAdminsOfReport() {
+  for (const u of db.users.filter(isAdmin)) {
+    messageCenter?.notice(u.id, 'New report', 'Somebody reported a message, a gym or a rating. Open Messages, then Admin, to look at it.')
+      .catch(e => console.error('report notice', e.message));
+  }
+}
 // User files (photos, videos, gym covers) in S3 when S3_* names a bucket, else under DATA_DIR.
 const S3 = s3FromEnv();
 if (S3) console.log('user files: S3 (' + process.env.S3_BUCKET + ')');
@@ -3631,7 +3639,7 @@ const routes = {
   // A gym whose owner is disabled drops off the public list until they are let back in.
   ...(GYM_SHARING ? gymRoutes({ json, readBody, readSession, gyms, isAdmin, audit, photos: gymPhotos, isPaid: plans.isPaid, aiAllowed, credits: plans, canUse,
     scan: { on: () => !!gymAsk, run: async ({ uid, images, allowed }) => parseScan(await gymAsk(uid, 'gym_scan', scanMessages(images, allowed)), allowed) },
-    gymLimit: user => plans.planOf(user)?.gyms ?? null, ownerOk: uid => db.users.some(u => u.id === uid && !u.disabled) }) : {}),
+    onReport: tellAdminsOfReport, gymLimit: user => plans.planOf(user)?.gyms ?? null, ownerOk: uid => db.users.some(u => u.id === uid && !u.disabled) }) : {}),
 
   /* ---------- photos & videos ---------- */
   // Absent, not refusing, when MEDIA_UPLOADS=0: a 404 is what a server from before the feature
@@ -3840,7 +3848,7 @@ if (!/^(0|false|no|off)$/i.test(process.env.MESSAGES || '') && process.env.DATAB
       db: mdb, dataDir: DATA, blobs: S3, readState, sendPush: (uid, p) => sendPush(uid, p), cards: () => agentCards,
       userById: id => db.users.find(u => u.id === id) || null, listUsers: () => db.users,
     });
-    Object.assign(routes, messageRoutes({ json, readBody, readSession, requireAdmin, audit, messages: messageCenter }));
+    Object.assign(routes, messageRoutes({ json, readBody, readSession, requireAdmin, audit, messages: messageCenter, onReport: tellAdminsOfReport }));
     console.log('messages: on');
   }).catch(e => console.error('messages: off,', e.message));
 }
@@ -3930,9 +3938,11 @@ if (!/^(0|false|no|off)$/i.test(process.env.BILLING || '') && process.env.DATABA
     const stripe = process.env.STRIPE_SECRET_KEY
       ? createStripe({ db: bdb, billing, api: stripeClient({ key: process.env.STRIPE_SECRET_KEY }), origin: ORIGIN, userById: id => db.users.find(u => u.id === id) || null })
       : null;
+    // App Store subscriptions (billing/apple.js): on for the app ids APPLE_BUNDLE_IDS names.
+    const apple = APPLE ? createApple({ db: bdb, billing, bundleIds: APPLE_AUDIENCES, userById: id => db.users.find(u => u.id === id) || null }) : null;
     billingForget = async uid => { if (stripe) await stripe.endFor(uid); await forgetBilling(bdb, uid); };
     Object.assign(routes, billingRoutes({
-      json, readBody, readSession, requireAdmin, audit, db: bdb, billing, stripe, webhookSecret: process.env.STRIPE_WEBHOOK_SECRET || '',
+      json, readBody, readSession, requireAdmin, audit, db: bdb, billing, stripe, apple, webhookSecret: process.env.STRIPE_WEBHOOK_SECRET || '',
       listUsers: () => db.users, isAdmin,
     }));
     Object.assign(routes, cockpitRoutes({
@@ -3962,7 +3972,7 @@ if (!/^(0|false|no|off)$/i.test(process.env.BILLING || '') && process.env.DATABA
     const trim = () => billing.trimLog().then(n => { if (n) console.log('billing: cleared', n, 'old prompts'); }).catch(e => console.error('billing trim', e.message));
     setTimeout(trim, 60000).unref(); setInterval(trim, 24 * 3600000).unref();
     setInterval(() => { billing.tick().catch(e => console.error('billing tick', e.message)); }, 60000).unref();
-    console.log('billing: on' + (stripe ? ', Stripe' : ''));
+    console.log('billing: on' + (stripe ? ', Stripe' : '') + (apple ? ', App Store' : ''));
   }).catch(e => console.error('billing: off,', e.message));
 }
 

@@ -11,7 +11,7 @@ globalThis.IS_REACT_ACT_ENVIRONMENT = true
 // and sharing of a gym of your own.
 const mocks = vi.hoisted(() => ({
   S: null, user: { id: 'u' }, config: { gyms: true }, nav: vi.fn(), toast: vi.fn(),
-  location: { state: null }, params: new URLSearchParams(), confirm: true, confirms: [],
+  location: { state: null }, params: new URLSearchParams(), confirm: true, confirms: [], menus: [],
   api: { synced: 0, joined: [], left: [], shared: [], unshared: [], gym: null, shareError: null, rated: [], unrated: [], rateError: null },
   auto: [], autoOk: true, pins: null, addr: '', picked: [], edited: [],
 }))
@@ -21,6 +21,7 @@ vi.mock('../lib/gyms-api.js', () => ({
   getGym: vi.fn(async () => mocks.api.gym),
   syncSharedGyms: async () => { mocks.api.synced++ },
   joinGym: async how => { mocks.api.joined.push(how); return { gym: { ...mocks.api.gym, joined: true, members: mocks.api.gym.members + 1 }, profileId: 'eqg1' } },
+  reportGym: async w => { mocks.api.reported.push(w) }, blockGymPerson: async w => { mocks.api.blocked.push(w) }, unblockGymPeople: async () => { mocks.api.unblocked++ },
   leaveGym: async id => { mocks.api.left.push(id) },
   shareGym: async (id, vis, o) => {
     mocks.api.shared.push([id, vis, o || null])
@@ -52,7 +53,7 @@ vi.mock('../lib/api.js', () => ({ remoteAuth: () => null }))
 vi.mock('../lib/clipboard.js', () => ({ copyText: async () => true }))
 vi.mock('../components/GymMap.jsx', () => ({ default: ({ pos }) => <div data-map="pin" data-lat={pos?.lat} /> }))
 vi.mock('../components/GymPinsMap.jsx', () => ({ default: ({ pins }) => { mocks.pins = pins; return <div data-map="pins" /> } }))
-vi.mock('../sheets.jsx', () => ({ confirmSheet: o => { mocks.confirms.push(o); if (mocks.confirm) o.onConfirm?.() }, equipmentProfileSheet: p => { mocks.edited.push(p) } }))
+vi.mock('../sheets.jsx', () => ({ menuSheet: o => { mocks.menus.push(o) }, confirmSheet: o => { mocks.confirms.push(o); if (mocks.confirm) o.onConfirm?.() }, equipmentProfileSheet: p => { mocks.edited.push(p) } }))
 vi.mock('../store/useUI.js', () => {
   const snap = () => ({ toast: mocks.toast, openSheet: render => { mocks.sheet = render } })
   const useUI = sel => (sel ? sel(snap()) : snap())
@@ -95,8 +96,8 @@ const profile = (over = {}) => ({ id: 'eq1', name: 'Garage', equipment: ['dumbbe
 beforeEach(() => {
   mocks.S = { unit: 'kg', equipProfiles: [], activeEquipId: null }
   mocks.user = { id: 'u' }; mocks.config = { gyms: true }
-  mocks.location = { state: null }; mocks.params = new URLSearchParams(); mocks.confirm = true; mocks.confirms = []
-  mocks.api = { synced: 0, joined: [], left: [], shared: [], unshared: [], gym: GYM, shareError: null, rated: [], unrated: [], rateError: null }
+  mocks.location = { state: null }; mocks.params = new URLSearchParams(); mocks.confirm = true; mocks.confirms = []; mocks.menus = []
+  mocks.api = { synced: 0, joined: [], left: [], shared: [], unshared: [], gym: GYM, shareError: null, rated: [], unrated: [], rateError: null, reported: [], blocked: [], unblocked: 0 }
   mocks.auto = []; mocks.autoOk = true; mocks.pins = null; mocks.addr = ''; mocks.picked = []; mocks.edited = []
   mocks.nav.mockClear(); mocks.toast.mockClear()
   bindUI(useUI)
@@ -200,6 +201,14 @@ describe('Find a gym', () => {
     expect(find).not.toHaveBeenCalled()
     expect(host.querySelector('.gym-code-in')).toBeNull()
     expect(host.textContent).toContain('Sign in to a server')
+  })
+  it('takes blocks back from the list', async () => {
+    const find = vi.fn(async () => Object.assign([], { blocked: 2 }))
+    await render(<GymsFindPage find={find} where={async () => null} />); await wait(5)
+    expect(rowByText('People you blocked').textContent).toContain('2')
+    await click(rowByText('Unblock everyone')); await wait(5)
+    expect(mocks.api.unblocked).toBe(1)
+    expect(find).toHaveBeenCalledTimes(2)
   })
   it('opens a gym by its code, typed any way, and refuses one of the wrong length', async () => {
     await render(<GymsFindPage find={async () => []} where={where} />)
@@ -341,15 +350,39 @@ describe('Ratings and comments', () => {
     await gmygym({ mine: true, code: 'ABCD2345' }, { unit: 'kg', activeEquipId: 'eq1', equipProfiles: [profile({ shared: { id: 'gym_1', role: 'owner', rev: 2, visibility: 'public', code: 'ABCD2345' } })] })
     expect(stars().length).toBe(0)
     expect(reviewRows().length).toBe(2)
-    expect(reviewRows()[0].querySelector('.iconbtn')).toBeFalsy()
+    expect(reviewRows()[0].querySelector('button[aria-label="Remove"]')).toBeFalsy()
   })
   it('lets an admin remove somebody’s comment, after asking', async () => {
     mocks.user = { id: 'u', admin: true }
     await gmygym()
-    await click(reviewRows()[0].querySelector('.iconbtn'))
+    await click(reviewRows()[0].querySelector('button[aria-label="Remove"]'))
     expect(mocks.confirms[0].title).toBe('Remove this comment?')
     expect(mocks.api.unrated).toEqual([['gym_1', 'rv_1']])
     expect(reviewRows().length).toBe(1)
+  })
+  it('reports a rating with a reason, and blocks who wrote it', async () => {
+    await gmygym({})
+    await click(host.querySelector('.gym-review button[aria-label="Report or block"]'))
+    const menu = mocks.menus.pop()
+    expect(menu.items.map(i => i.label)).toEqual(['Report this rating', 'Block this person'])
+    menu.items[0].onClick()
+    await act(async () => { await mocks.menus.pop().items[0].onClick() })
+    expect(mocks.api.reported).toEqual([{ id: 'gym_1', code: undefined, review: REVIEWS[0].id, reason: 'Harassment or hate' }])
+    await act(async () => { menu.items[1].onClick() }); await flush()
+    expect(mocks.api.blocked).toEqual([{ id: 'gym_1', code: undefined, review: REVIEWS[0].id }])
+  })
+  it('reports the gym itself, and leaves it once its owner is blocked', async () => {
+    await gmygym({})
+    await click(rowByText('Report this gym'))
+    await act(async () => { await mocks.menus.pop().items[2].onClick() })
+    expect(mocks.api.reported).toEqual([{ id: 'gym_1', code: undefined, reason: 'Spam or scam' }])
+    await click(rowByText('Block this person'))
+    expect(mocks.api.blocked).toEqual([{ id: 'gym_1', code: undefined }])
+    expect(mocks.nav).toHaveBeenCalledWith(-1)
+  })
+  it('has nothing to report on a gym of your own', async () => {
+    await gmygym({ mine: true })
+    expect(rowByText('Report this gym')).toBeFalsy()
   })
   it('says what the server refused', async () => {
     await gmygym({ joined: true })

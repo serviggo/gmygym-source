@@ -9,9 +9,10 @@ import { createWindow } from './rate-limit.js';
 import { cleanEquipment } from './gyms.js';
 import { decodeJpeg, MAX_SCAN } from './gym-photos.js';
 
-export function gymRoutes({ canUse = () => true, json, readBody, readSession, gyms, isAdmin = () => false, ownerOk = () => true, gymLimit = () => null, audit = () => {}, now = Date.now, photos = null, scan = null, isPaid = () => true, aiAllowed = () => true, credits = null }) {
+export function gymRoutes({ canUse = () => true, json, readBody, readSession, gyms, isAdmin = () => false, ownerOk = () => true, gymLimit = () => null, audit = () => {}, now = Date.now, photos = null, scan = null, isPaid = () => true, aiAllowed = () => true, credits = null, onReport = () => {} }) {
   const CODE_TRIES = createWindow({ max: 30, windowMs: 10 * 60000, now });
   const WRITES = createWindow({ max: 120, windowMs: 60 * 60000, now });
+  const REPORTS = createWindow({ max: 30, windowMs: 60 * 60000, now });
   const SCANS = createWindow({ max: 20, windowMs: 60 * 60000, now });
   const tooMany = (res, secs) => json(res, 429, { error: 'too many requests, try again later', code: 'slow-down', retryAfter: secs }, { 'Retry-After': String(secs) });
 
@@ -26,6 +27,7 @@ export function gymRoutes({ canUse = () => true, json, readBody, readSession, gy
     }
   };
   const idOf = body => (typeof body?.id === 'string' ? body.id.slice(0, 40) : null);
+  const aim = body => ({ id: idOf(body), code: typeof body?.code === 'string' ? body.code : null, reviewId: typeof body?.review === 'string' ? body.review.slice(0, 40) : null });
   const numOf = v => (v == null || v === '' ? null : Number(v));
 
   return {
@@ -35,7 +37,7 @@ export function gymRoutes({ canUse = () => true, json, readBody, readSession, gy
 
     'GET /api/gyms/find': guard(async (req, res, user) => {
       const p = new URL(req.url, 'http://x').searchParams;
-      json(res, 200, { gyms: gyms.find(user.id, { q: p.get('q') || '', lat: numOf(p.get('lat')), lng: numOf(p.get('lng')), limit: p.get('limit') || undefined }, ownerOk) });
+      json(res, 200, { gyms: gyms.find(user.id, { q: p.get('q') || '', lat: numOf(p.get('lat')), lng: numOf(p.get('lng')), limit: p.get('limit') || undefined }, ownerOk), blocked: gyms.blockedCount(user.id) });
     }),
 
     'GET /api/gyms/gym': guard(async (req, res, user) => {
@@ -151,6 +153,43 @@ export function gymRoutes({ canUse = () => true, json, readBody, readSession, gy
       const { gym, removed } = gyms.unreview(user.id, idOf(body), { reviewId, force: isAdmin(user) });
       if (removed.uid !== user.id) audit(req, 'admin.gym.review.delete', { user, msg: gym.name });
       json(res, 200, { gym });
+    }),
+
+    // Report a gym or one of its ratings, and block whoever is behind it (App Store guideline 1.2).
+    // `code` is for a gym opened with its code, which its id alone does not show.
+    'POST /api/gyms/report': guard(async (req, res, user) => {
+      const body = await readBody(req);
+      const wait = REPORTS.take(user.id);
+      if (wait) return tooMany(res, wait);
+      const fresh = gyms.report(user.id, { ...aim(body), reason: body.reason });
+      if (fresh) { try { onReport(); } catch (e) { console.error('gym report', e.message); } }
+      json(res, 200, { ok: true });
+    }),
+    'POST /api/gyms/block': guard(async (req, res, user) => {
+      const body = await readBody(req);
+      const wait = WRITES.take(user.id);
+      if (wait) return tooMany(res, wait);
+      gyms.block(user.id, aim(body));
+      json(res, 200, { ok: true });
+    }),
+    'POST /api/gyms/unblock': guard(async (req, res, user) => {
+      gyms.unblockAll(user.id);
+      json(res, 200, { ok: true });
+    }),
+
+    'GET /api/admin/gyms/reports': guard(async (req, res, user) => {
+      if (!isAdmin(user)) return json(res, 403, { error: 'forbidden' });
+      json(res, 200, { reports: gyms.reports() });
+    }),
+    'POST /api/admin/gyms/report': guard(async (req, res, user) => {
+      if (!isAdmin(user)) return json(res, 403, { error: 'forbidden' });
+      const body = await readBody(req);
+      const action = body.action === 'remove' ? 'remove' : 'dismiss';
+      const { removed } = gyms.settle(typeof body.id === 'string' ? body.id : '', action);
+      // The photo of a removed gym goes too: it is read by its address alone.
+      if (removed?.cover) await photos?.remove(removed.owner, removed.cover);
+      audit(req, 'admin.gym.report', { user, msg: action });
+      json(res, 200, { ok: true });
     }),
   };
 }

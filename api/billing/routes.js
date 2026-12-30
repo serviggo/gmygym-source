@@ -18,7 +18,7 @@ function readRaw(req, max = 1024 * 1024) {
   });
 }
 
-export function billingRoutes({ json, readBody, readSession, requireAdmin, audit = () => {}, db, billing, stripe = null, webhookSecret = '', listUsers = () => [], isAdmin = () => false }) {
+export function billingRoutes({ json, readBody, readSession, requireAdmin, audit = () => {}, db, billing, stripe = null, apple = null, webhookSecret = '', listUsers = () => [], isAdmin = () => false }) {
   const me = (req, res) => { const u = readSession(req); if (!u) json(res, 401, { error: 'not signed in' }); return u; };
   const fail = (res, e) => { if (e && e.status) return json(res, e.status, { error: e.message, ...(e.code ? { code: e.code } : {}) }); throw e; };
   const emailOf = u => accountEmail(u);
@@ -37,7 +37,7 @@ export function billingRoutes({ json, readBody, readSession, requireAdmin, audit
       const user = me(req, res); if (!user) return;
       await billing.ensurePeriod(user.id).catch(() => {});
       const sub = (await db.query(`select plan_id, price_id, status, current_period_end, trial_end, cancel_at_period_end, provider from billing_subscriptions
-        where uid = $1 and ended_at is null order by updated_at desc limit 1`, [user.id])).rows[0] || null;
+        where uid = $1 and ended_at is null and (provider <> 'apple' or current_period_end > now()) order by updated_at desc limit 1`, [user.id])).rows[0] || null;
       const inv = await db.query('select amount_minor, currency, status, paid_at, hosted_url from billing_invoices where uid = $1 order by coalesce(paid_at, created_at) desc limit 24', [user.id]);
       const next = (await db.query('select min(expires_at) as at from billing_credits where uid = $1 and remaining > 0 and expires_at > now()', [user.id])).rows[0]?.at || null;
       json(res, 200, {
@@ -45,6 +45,8 @@ export function billingRoutes({ json, readBody, readSession, requireAdmin, audit
         subscription: sub && { plan: sub.plan_id, price: sub.price_id, status: sub.status, renews: sub.current_period_end, trialEnd: sub.trial_end, cancels: sub.cancel_at_period_end, provider: sub.provider },
         invoices: inv.rows.map(i => ({ amount: i.amount_minor, currency: i.currency, status: i.status, at: i.paid_at, url: i.hosted_url })),
         stripe: !!stripe, prices: stripe ? await stripe.prices() : [],
+        // What the iPhone app can sell, and the id StoreKit files the purchase under (it asks with ?store=apple).
+        ...(apple && new URL(req.url || '/', 'http://x').searchParams.get('store') === 'apple' ? { apple: { products: apple.products(), token: await apple.tokenFor(user.id) } } : {}),
       });
     },
     'POST /api/billing/checkout': async (req, res) => {
@@ -64,6 +66,20 @@ export function billingRoutes({ json, readBody, readSession, requireAdmin, audit
       let ev;
       try { ev = verifyWebhook(await readRaw(req), req.headers['stripe-signature'], webhookSecret); } catch (e) { return json(res, e.status || 400, { error: e.message }); }
       try { json(res, 200, { ok: true, result: await stripe.handle(ev) }); } catch { json(res, 500, { error: 'not processed' }); } // Stripe tries again
+    },
+
+    // The iPhone app hands in a transaction Apple signed: a purchase, a renewal it saw, or a restored one.
+    'POST /api/billing/apple/verify': async (req, res) => {
+      const user = me(req, res); if (!user) return;
+      if (!apple) return json(res, 503, { error: 'payments are not set up yet', code: 'off' });
+      const body = await readBody(req);
+      try { json(res, 200, { ...await apple.claim(user, String(body.transaction || '')), plan: billing.planOf(user) }); } catch (e) { fail(res, e); }
+    },
+    // Apple calls this (App Store Server Notifications V2). No session: Apple's signature is the proof.
+    'POST /api/billing/apple/notify': async (req, res) => {
+      if (!apple) return json(res, 503, { error: 'payments are not set up yet' });
+      try { json(res, 200, { ok: true, result: await apple.handle(JSON.parse(await readRaw(req)).signedPayload) }); }
+      catch (e) { json(res, e.status || (e instanceof SyntaxError ? 400 : 500), { error: 'not processed' }); } // Apple tries again
     },
 
     /* ------------------------------ admin ------------------------------ */

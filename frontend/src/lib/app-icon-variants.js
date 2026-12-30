@@ -4,20 +4,21 @@
 //
 // `name` is the English key the row passes to t(). `ios` is the AppIcon set in the asset catalog
 // (null: the primary icon) and `android` the activity-alias in AndroidManifest.xml. `art` is a
-// hand-made SVG the script renders instead of the glyph; `bg`/`fg` are then just its main colours.
+// hand-made SVG around the kettlebell. `bg` is the tile, `top` the kettlebell's handle and upper G,
+// `bottom` its lower G; the original is the brand's own three (lib/brand.js, checked by the test).
 export const APP_ICON_VARIANTS = [
-  { id: 'default', name: 'Original', bg: '#0c0e12', fg: '#a3e635', ios: null, android: 'IconDefault' },
-  { id: 'light', name: 'Light', bg: '#ffffff', fg: '#65a30d', ios: 'AppIcon-Light', android: 'IconLight' },
-  { id: 'mono', name: 'Mono', bg: '#0c0e12', fg: '#f2f2f7', ios: 'AppIcon-Mono', android: 'IconMono' },
-  { id: 'neon', name: 'Green', bg: '#a3e635', fg: '#0c0e12', ios: 'AppIcon-Neon', android: 'IconNeon' },
-  { id: 'sky', name: 'Blue', bg: '#0a84ff', fg: '#ffffff', ios: 'AppIcon-Sky', android: 'IconSky' },
-  { id: 'orange', name: 'Orange', bg: '#ff9f0a', fg: '#0c0e12', ios: 'AppIcon-Orange', android: 'IconOrange' },
-  { id: 'pink', name: 'Pink', bg: '#ff375f', fg: '#ffffff', ios: 'AppIcon-Pink', android: 'IconPink' },
-  { id: 'violet', name: 'Purple', bg: '#bf5af2', fg: '#ffffff', ios: 'AppIcon-Violet', android: 'IconViolet' },
+  { id: 'default', name: 'Original', bg: '#2f4bff', top: '#ff6a52', bottom: '#ffffff', ios: null, android: 'IconDefault' },
+  { id: 'light', name: 'Light', bg: '#ffffff', top: '#ff6a52', bottom: '#2f4bff', ios: 'AppIcon-Light', android: 'IconLight' },
+  { id: 'mono', name: 'Mono', bg: '#0c0e12', top: '#f2f2f7', bottom: '#8e8e93', ios: 'AppIcon-Mono', android: 'IconMono' },
+  { id: 'neon', name: 'Green', bg: '#a3e635', top: '#0c0e12', bottom: '#3f7d0e', ios: 'AppIcon-Neon', android: 'IconNeon' },
+  { id: 'sky', name: 'Blue', bg: '#0a84ff', top: '#ffffff', bottom: '#062b5c', ios: 'AppIcon-Sky', android: 'IconSky' },
+  { id: 'orange', name: 'Orange', bg: '#ff9f0a', top: '#0c0e12', bottom: '#ffffff', ios: 'AppIcon-Orange', android: 'IconOrange' },
+  { id: 'pink', name: 'Pink', bg: '#ff375f', top: '#ffffff', bottom: '#6b0a26', ios: 'AppIcon-Pink', android: 'IconPink' },
+  { id: 'violet', name: 'Purple', bg: '#bf5af2', top: '#ffffff', bottom: '#40106b', ios: 'AppIcon-Violet', android: 'IconViolet' },
   // All year, Halloween theme or not: some people are spooky in March.
-  { id: 'halloween', name: 'Halloween', bg: '#0d0517', fg: '#ff7a1a', art: 'resources/icons/halloween.svg', ios: 'AppIcon-Halloween', android: 'IconHalloween' },
+  { id: 'halloween', name: 'Halloween', bg: '#0d0517', top: '#ff7a1a', bottom: '#e4570a', art: 'resources/icons/halloween.svg', ios: 'AppIcon-Halloween', android: 'IconHalloween' },
   // The same for Christmas: a Santa hat in July is nobody's business but yours.
-  { id: 'christmas', name: 'Christmas', bg: '#070b16', fg: '#a3e635', art: 'resources/icons/christmas.svg', ios: 'AppIcon-Christmas', android: 'IconChristmas' },
+  { id: 'christmas', name: 'Christmas', bg: '#070b16', top: '#2fb866', bottom: '#ffffff', art: 'resources/icons/christmas.svg', ios: 'AppIcon-Christmas', android: 'IconChristmas' },
 ]
 
 export const APP_ICON_IDS = APP_ICON_VARIANTS.map(v => v.id)

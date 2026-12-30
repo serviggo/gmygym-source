@@ -316,3 +316,34 @@ test('a long list of ratings is cut to the newest, the caller’s own always amo
   assert.equal(oldest.reviews.filter(r => r.mine).length, 1);
   assert.equal(oldest.rating.count, LIMITS.reviews + 5, 'the average counts them all');
 });
+
+test('reports and blocks: seen gyms only, never your own, once each, and kept over a restart', t => {
+  const { gyms, dataDir } = fresh(t);
+  const club = gyms.save('u_a', CLUB), home = gyms.save('u_a', HOME);
+  gyms.join('u_b', { id: club.id });
+  const review = gyms.review('u_b', club.id, { stars: 1, text: 'x' }).reviews[0].id;
+  refused(() => gyms.report('u_a', { id: club.id }), 400, 'own');
+  refused(() => gyms.report('u_c', { id: home.id }), 404, 'unknown');
+  refused(() => gyms.report('u_c', { id: club.id, reviewId: 'rv_none' }), 404, 'review');
+  assert.equal(gyms.report('u_c', { id: home.id, code: home.code, reason: 'Spam or scam' }), true, 'its code shows it');
+  assert.equal(gyms.report('u_c', { id: club.id }), true);
+  assert.equal(gyms.report('u_c', { id: club.id }), false, 'the same report again');
+  assert.equal(gyms.report('u_c', { id: club.id, reviewId: review }), true);
+
+  gyms.block('u_c', { id: club.id, reviewId: review });
+  assert.equal(gyms.get('u_c', club.id).reviews.length, 0, 'the author’s rating is left out');
+  assert.equal(gyms.get('u_a', club.id).reviews.length, 1, 'for the blocker only');
+  gyms.block('u_c', { id: club.id });
+  refused(() => gyms.get('u_c', club.id), 404, 'unknown');
+  gyms.block('u_b', { id: club.id });
+  assert.equal(gyms.get('u_b', club.id).id, club.id, 'a member keeps the gym they are in');
+
+  const again = createGyms({ dataDir, log: quiet });
+  assert.equal(again.reports().length, 3);
+  assert.equal(again.blockedCount('u_c'), 2);
+  again.removeUser('u_a');
+  assert.equal(again.reports().length, 0);
+  assert.equal(again.blockedCount('u_c'), 1);
+  again.unblockAll('u_c');
+  assert.equal(again.blockedCount('u_c'), 0);
+});

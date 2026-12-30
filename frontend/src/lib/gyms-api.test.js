@@ -37,8 +37,10 @@ describe('gymsOn', () => {
 
 describe('asking the server', () => {
   it('finds by name and place', async () => {
-    net.answer = () => ({ gyms: [GYM] })
-    expect(await findGyms({ q: 'iron yard', near: { lat: 41.5, lng: 29 } })).toEqual([GYM])
+    net.answer = () => ({ gyms: [GYM], blocked: 2 })
+    const found = await findGyms({ q: 'iron yard', near: { lat: 41.5, lng: 29 } })
+    expect([...found]).toEqual([GYM])
+    expect(found.blocked).toBe(2)
     expect(net.calls[0].path).toBe('/api/gyms/find?q=iron%20yard&lat=41.5&lng=29')
     await findGyms()
     expect(net.calls[1].path).toBe('/api/gyms/find?')

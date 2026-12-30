@@ -1,20 +1,18 @@
 #!/usr/bin/env node
 /* The alternate home-screen icons (Settings → Look & Home → App icon), drawn from
- * src/lib/app-icon-variants.js and the dumbbell in resources/icon.svg.
+ * src/lib/app-icon-variants.js and gmygym's kettlebell (src/lib/brand-mark.js).
  *
- * The glyph is five rectangles, so this draws them itself (4x4 to 8x8 samples per pixel for the
- * edges) and writes the PNGs with node:zlib: no sharp or resvg to install, and the same bytes on
- * every machine, which the test checks. A variant with `art` (Halloween) is a hand-made SVG
- * instead, drawn by the small renderer below (rect, circle, line, polyline, polygon, one radial
- * gradient). Written per variant:
- *   resources/icons/<id>.svg                                  the source (the glyph ones only)
+ * Every icon is a small SVG drawn by the renderer below (rect, circle, line, polyline, polygon, one
+ * radial gradient; 4x4 samples per pixel for the edges), and the PNGs are written with node:zlib: no
+ * sharp or resvg to install, and the same bytes on every machine, which the test checks. A variant
+ * with `art` (Halloween, Christmas) is a hand-made SVG around the same kettlebell. Written per variant:
+ *   resources/icons/<id>.svg                                  the source (the plain ones only)
  *   public/app-icons/<id>.png                                 112 px preview for the settings row
  *   ios/App/App/Assets.xcassets/AppIcon-<Name>.appiconset/    1024 px, opaque (Apple refuses alpha)
  *   android/app/src/main/res/mipmap-<dpi>/ic_launcher_<id>{,_round,_foreground}.png
  *   android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_<id>{,_round}.xml
  *   android/app/src/main/res/values/app_icons.xml             the adaptive icons' background colours
- * The default icon keeps the files @capacitor/assets made for it (docs/MOBILE.md); only its
- * preview comes from here.
+ * The default icon's own files are the brand's (brand/logo); only its preview comes from here.
  *
  * Usage: node scripts/app-icons.mjs            write everything
  *        node scripts/app-icons.mjs --check    exit 1 when a committed file differs from a fresh draw */
@@ -23,6 +21,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { APP_ICON_VARIANTS } from '../src/lib/app-icon-variants.js'
+import { MARK } from '../src/lib/brand-mark.js'
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const RES = 'android/app/src/main/res'
@@ -32,54 +31,69 @@ export const DENSITIES = { ldpi: 0.75, mdpi: 1, hdpi: 1.5, xhdpi: 2, xxhdpi: 3, 
 export const PREVIEW = 112
 export const IOS_SIZE = 1024
 
-/** The glyph's rectangles, in the 512 grid of resources/icon.svg: one source for every icon. */
-export function glyph(svg = readFileSync(join(ROOT, 'resources/icon.svg'), 'utf8')) {
-  const g = svg.match(/<g[^>]*>([\s\S]*?)<\/g>/)?.[1] || ''
-  return [...g.matchAll(/<rect\s+x="(\d+)"\s+y="(\d+)"\s+width="(\d+)"\s+height="(\d+)"/g)]
-    .map(m => m.slice(1, 5).map(Number))
+const rad = d => d * Math.PI / 180
+const list = p => p.map(q => q.map(n => +n.toFixed(2)).join(',')).join(' ')
+
+/** The kettlebell of lib/brand-mark.js as SVG in the 512 grid, in shapes the renderer below knows:
+ *  the arcs as many-sided polygons (a stroke here has round ends, the ring's are cut straight), the
+ *  handle as a thick polyline. `top` colours the upper G and the handle, `bottom` the lower G, and
+ *  `ground` what shows in the bolt's gaps: the tile, or a gradient's url(). `scale` and `dy` make
+ *  room for a hat. */
+export function kettlebell({ top, bottom, ground, scale = 1, dy = 0 }) {
+  const k = 512 / 96 * scale
+  const place = ([x, y]) => [256 + (x - 48) * k, 256 + dy + (y - 48) * k]
+  const c = Math.cos(rad(MARK.turn)), s = Math.sin(rad(MARK.turn))
+  const bell = ([x, y]) => place([MARK.center[0] + x * c - y * s, MARK.center[1] + x * s + y * c])
+  const arc = ([a0, a1]) => {
+    const n = Math.ceil((a1 - a0) / 4)
+    const side = r => Array.from({ length: n + 1 }, (_, i) => rad(a0 + (a1 - a0) * i / n)).map(a => bell([r * Math.cos(a), r * Math.sin(a)]))
+    return list([...side(MARK.r + MARK.ring / 2), ...side(MARK.r - MARK.ring / 2).reverse()])
+  }
+  const wedge = (pts, fill) => {
+    const p = pts.map(bell)
+    return `    <polyline points="${list([...p, p[0]])}" stroke="${ground}" stroke-width="${+(2 * MARK.gap * k).toFixed(2)}" stroke-linejoin="round" fill="none"/>\n`
+      + `    <polygon points="${list(p)}" fill="${fill}"/>\n`
+  }
+  // The handle's path: M, C and H only.
+  const n = MARK.handle.match(/[MCH]|-?[\d.]+/g)
+  const line = []
+  for (let i = 0; i < n.length;) {
+    const cmd = n[i++]
+    const take = q => n.slice(i, i += q).map(Number)
+    if (cmd === 'M') line.push(take(2))
+    else if (cmd === 'H') line.push([take(1)[0], line[line.length - 1][1]])
+    else {
+      const p0 = line[line.length - 1], q = take(6)
+      for (let j = 1; j <= 16; j++) {
+        const t = j / 16, u = 1 - t
+        line.push([0, 1].map(d => u ** 3 * p0[d] + 3 * u * u * t * q[d] + 3 * u * t * t * q[d + 2] + t ** 3 * q[d + 4]))
+      }
+    }
+  }
+  // The upper arc stops under its wedge: run to its full length, a speck of it shows past the gap,
+  // which the brand's coral on cobalt hides and black on lime does not.
+  const upperArc = [MARK.upperArc[0], MARK.upperArc[1] - 9]
+  return `  <g>
+    <polygon points="${arc(MARK.lowerArc)}" fill="${bottom}"/>
+    <polygon points="${arc(upperArc)}" fill="${top}"/>
+${wedge(MARK.lowerWedge, bottom)}${wedge(MARK.upperWedge, top)}    <polyline points="${list(line.map(place))}" stroke="${top}" stroke-width="${+(MARK.handleWidth * k).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+`
 }
+
+/** An icon's SVG: its hand-made art, or the kettlebell in its colours on a plain tile. */
+export const svgOf = v => v.art ? readFileSync(join(ROOT, v.art), 'utf8') : `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <!-- gmygym app icon "${v.id}", written by scripts/app-icons.mjs (the kettlebell of src/lib/brand-mark.js). -->
+  <rect width="512" height="512" fill="${v.bg}"/>
+${kettlebell({ top: v.top, bottom: v.bottom, ground: v.bg })}</svg>
+`
+
+/** One icon `size` px square, optionally cut to a circle. */
+export const draw = (v, size, opts) => drawArt(svgOf(v), size, opts)
 
 const rgb = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16))
 
-/** One icon `size` px square: the background, the glyph on it, optionally cut to a circle. */
-export function draw(v, size, { round = false, rects = glyph() } = {}) {
-  if (v.art) return drawArt(readFileSync(join(ROOT, v.art), 'utf8'), size, { round })
-  const k = size <= 256 ? 8 : 4
-  const bg = rgb(v.bg), fg = rgb(v.fg)
-  const ch = round ? 4 : 3
-  const out = Buffer.alloc(size * size * ch)
-  const scale = 512 / size
-  // Per sample row, the glyph's spans across it: the inner loop then only compares numbers.
-  const spans = []
-  for (let s = 0; s < size * k; s++) {
-    const gy = (s + 0.5) / k * scale
-    spans.push(rects.filter(([, ry, , rh]) => gy >= ry && gy < ry + rh).map(([rx, , rw]) => [rx, rx + rw]))
-  }
-  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) {
-    let inside = 0, on = 0
-    for (let sy = 0; sy < k; sy++) {
-      const py = y + (sy + 0.5) / k
-      const row = spans[y * k + sy]
-      for (let sx = 0; sx < k; sx++) {
-        const px = x + (sx + 0.5) / k
-        if (round) {
-          const dx = px - size / 2, dy = py - size / 2
-          if (dx * dx + dy * dy > (size / 2) * (size / 2)) continue
-        }
-        inside++
-        const gx = px * scale
-        for (const [a, b] of row) if (gx >= a && gx < b) { on++; break }
-      }
-    }
-    const o = (y * size + x) * ch
-    const a = inside ? on / inside : 0
-    for (let c = 0; c < 3; c++) out[o + c] = Math.round(bg[c] + (fg[c] - bg[c]) * a)
-    if (round) out[o + 3] = Math.round(255 * inside / (k * k))
-  }
-  return png(size, size, out, ch)
-}
-
-// --- the hand-made icons: a renderer for the little SVG they are allowed to use ---
+// --- a renderer for the little SVG the icons are allowed to use ---
 // Painted back to front like SVG: each sample takes the colour of the topmost shape covering it.
 // Strokes are capsules (round caps and joins), polygons fill even-odd, and a fill may be the one
 // userSpaceOnUse radialGradient with two stops. Coordinates in the 512 viewBox.
@@ -87,6 +101,19 @@ export function draw(v, size, { round = false, rects = glyph() } = {}) {
 const num = (a, k, d = 0) => (a[k] === undefined ? d : Number(a[k]))
 const attrs = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(m => [m[1], m[2]]))
 const pts = s => s.trim().split(/[\s,]+/).map(Number).reduce((o, n, i) => (i % 2 ? o[o.length - 1].push(n) : o.push([n]), o), [])
+
+/** `make(py)`, worked out once per sample row instead of once per sample. */
+const perRow = make => {
+  const rows = new Map()
+  return py => {
+    let r = rows.get(py)
+    if (!r) {
+      if (rows.size > 16) rows.clear()
+      rows.set(py, r = make(py))
+    }
+    return r
+  }
+}
 
 /** The SVG as a list of shapes, each { hit(x, y), color(x, y), box }: what drawArt paints. */
 export function scene(svg) {
@@ -124,28 +151,41 @@ export function scene(svg) {
     } else if (name === 'line' || name === 'polyline') {
       const p = name === 'line' ? [[num(a, 'x1'), num(a, 'y1')], [num(a, 'x2'), num(a, 'y2')]] : pts(a.points)
       const hw = num(a, 'stroke-width', 1) / 2
-      const segs = p.slice(1).map((q, i) => [p[i], q])
+      const segs = p.slice(1).map((q, i) => {
+        const [x1, y1] = p[i], dx = q[0] - x1, dy = q[1] - y1
+        return { x1, y1, dx, dy, l2: dx * dx + dy * dy || 1, x0: Math.min(x1, q[0]) - hw, x9: Math.max(x1, q[0]) + hw, y0: Math.min(y1, q[1]) - hw, y9: Math.max(y1, q[1]) + hw }
+      })
+      const near = perRow(py => segs.filter(s => py >= s.y0 && py <= s.y9))
       const xs = p.map(q => q[0]), ys = p.map(q => q[1])
       shapes.push({
         box: [Math.min(...xs) - hw, Math.min(...ys) - hw, Math.max(...xs) + hw, Math.max(...ys) + hw],
-        hit: (px, py) => segs.some(([[x1, y1], [x2, y2]]) => {
-          const dx = x2 - x1, dy = y2 - y1
-          const t = Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / (dx * dx + dy * dy || 1)))
-          return (px - x1 - t * dx) ** 2 + (py - y1 - t * dy) ** 2 <= hw * hw
-        }),
+        hit: (px, py) => {
+          for (const s of near(py)) {
+            if (px < s.x0 || px > s.x9) continue
+            const t = Math.max(0, Math.min(1, ((px - s.x1) * s.dx + (py - s.y1) * s.dy) / s.l2))
+            const ex = px - s.x1 - t * s.dx, ey = py - s.y1 - t * s.dy
+            if (ex * ex + ey * ey <= hw * hw) return true
+          }
+          return false
+        },
         color: paint(a.stroke),
       })
     } else if (name === 'polygon') {
       const p = pts(a.points)
       const xs = p.map(q => q[0]), ys = p.map(q => q[1])
+      const crossings = perRow(py => {
+        const at = []
+        for (let i = 0, j = p.length - 1; i < p.length; j = i++) {
+          const [xi, yi] = p[i], [xj, yj] = p[j]
+          if ((yi > py) !== (yj > py)) at.push((xj - xi) * (py - yi) / (yj - yi) + xi)
+        }
+        return at
+      })
       shapes.push({
         box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)],
         hit: (px, py) => {
           let inside = false
-          for (let i = 0, j = p.length - 1; i < p.length; j = i++) {
-            const [xi, yi] = p[i], [xj, yj] = p[j]
-            if ((yi > py) !== (yj > py) && px < (xj - xi) * (py - yi) / (yj - yi) + xi) inside = !inside
-          }
+          for (const x of crossings(py)) if (px < x) inside = !inside
           return inside
         },
         color: paint(a.fill),
@@ -155,7 +195,7 @@ export function scene(svg) {
   return shapes.reverse()   // topmost first
 }
 
-/** A hand-made icon `size` px square, 4x4 samples per pixel: opaque (iOS, Android square and
+/** An icon's SVG `size` px square, 4x4 samples per pixel: opaque (iOS, Android square and
  *  adaptive layer), or cut to a circle with alpha at the edge (Android round). */
 export function drawArt(svg, size, { round = false } = {}) {
   const shapes = scene(svg)
@@ -217,15 +257,6 @@ export function pngInfo(buf) {
   return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20), alpha: buf[25] === 6 || buf[25] === 4 }
 }
 
-const svgOf = (v, rects) => `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
-  <!-- openGym app icon "${v.id}", written by scripts/app-icons.mjs (the glyph of resources/icon.svg). -->
-  <rect width="512" height="512" fill="${v.bg}"/>
-  <g fill="${v.fg}">
-${rects.map(([x, y, w, h]) => `    <rect x="${x}" y="${y}" width="${w}" height="${h}"/>`).join('\n')}
-  </g>
-</svg>
-`
-
 // The same layers as the default icon's (mipmap-anydpi-v26/ic_launcher.xml): the whole square icon
 // as the foreground, inset to the 72 dp the launcher's mask shows, so every variant sits exactly
 // where the original does. The colour behind it only shows where a launcher moves the layers.
@@ -256,20 +287,20 @@ const iosContents = `{
 `
 
 /** Every file this script owns, as [path relative to frontend/, () => contents]: drawn on demand. */
-export function files(rects = glyph()) {
+export function files() {
   const out = []
   const colors = []
   for (const v of APP_ICON_VARIANTS) {
-    out.push([`public/app-icons/${v.id}.png`, () => draw(v, PREVIEW, { rects })])
+    out.push([`public/app-icons/${v.id}.png`, () => draw(v, PREVIEW)])
     if (v.id === 'default') continue
-    if (!v.art) out.push([`resources/icons/${v.id}.svg`, () => svgOf(v, rects)])
+    if (!v.art) out.push([`resources/icons/${v.id}.svg`, () => svgOf(v)])
     const set = `ios/App/App/Assets.xcassets/${v.ios}.appiconset`
     out.push([`${set}/Contents.json`, () => iosContents])
-    out.push([`${set}/icon-1024.png`, () => draw(v, IOS_SIZE, { rects })])
+    out.push([`${set}/icon-1024.png`, () => draw(v, IOS_SIZE)])
     for (const [dpi, f] of Object.entries(DENSITIES)) {
-      out.push([`${RES}/mipmap-${dpi}/ic_launcher_${v.id}.png`, () => draw(v, Math.round(48 * f), { rects })])
-      out.push([`${RES}/mipmap-${dpi}/ic_launcher_${v.id}_round.png`, () => draw(v, Math.round(48 * f), { rects, round: true })])
-      out.push([`${RES}/mipmap-${dpi}/ic_launcher_${v.id}_foreground.png`, () => draw(v, Math.round(108 * f), { rects })])
+      out.push([`${RES}/mipmap-${dpi}/ic_launcher_${v.id}.png`, () => draw(v, Math.round(48 * f))])
+      out.push([`${RES}/mipmap-${dpi}/ic_launcher_${v.id}_round.png`, () => draw(v, Math.round(48 * f), { round: true })])
+      out.push([`${RES}/mipmap-${dpi}/ic_launcher_${v.id}_foreground.png`, () => draw(v, Math.round(108 * f))])
     }
     out.push([`${RES}/mipmap-anydpi-v26/ic_launcher_${v.id}.xml`, () => adaptive(v.id)])
     out.push([`${RES}/mipmap-anydpi-v26/ic_launcher_${v.id}_round.xml`, () => adaptive(v.id)])

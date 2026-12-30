@@ -79,18 +79,30 @@ case "$cmd" in
     case "${1:-}" in rotate) n=4 ;; closed) n=5 ;; partial) n=6 ;; open) n=7 ;; *) echo "fold closed|partial|open|rotate" >&2; exit 2 ;; esac
     # The path to the controls was looked up once (walking `entire contents` takes minutes).
     # `open` brings Device Hub's window back when it was closed (the process keeps running without one).
-    JOB=duo-gui "$here/mac-gui.sh" "open -a /Applications/Xcode.app/Contents/Applications/DeviceHub.app; sleep 3; osascript <<'AS'
-tell application \"System Events\" to tell process \"DeviceHub\"
+    JOB=duo-gui "$here/mac-gui.sh" "mkdir -p $STATE; HP=\$(cat $STATE/hub.pid 2>/dev/null); if [ -z \"\$HP\" ] || ! ps -p \$HP -o command= | grep -q DeviceHub; then
+  pgrep -x DeviceHub | sort > $STATE/hub.before; open -n -a /Applications/Xcode.app/Contents/Applications/DeviceHub.app; sleep 12
+  HP=\$(pgrep -x DeviceHub | sort | comm -13 $STATE/hub.before - | head -1); echo \$HP > $STATE/hub.pid; fi; echo hub \$HP; [ -n \"\$HP\" ] || exit 1
+osascript <<AS
+tell application \"System Events\" to tell (first process whose unix id is \$HP)
   set frontmost to true
   repeat 60 times
     if (count of windows) > 0 then exit repeat
     delay 0.5
   end repeat
-  set base to group 1 of splitter group 1 of group 1 of splitter group 1 of group 1 of window 1
+  delay 4
   -- the window is named after the device it shows: picked already, nothing to select
   set found to (name of window 1 contains \"$NAME\")
   if not found then
-  repeat with r in rows of outline 1 of scroll area 1 of base
+  repeat with n from (count of rows of outline 1 of scroll area 1 of group 1 of splitter group 1 of group 1 of splitter group 1 of group 1 of window 1) to 1 by -1
+    try
+      set k to button 1 of UI element 1 of row n of outline 1 of scroll area 1 of group 1 of splitter group 1 of group 1 of splitter group 1 of group 1 of window 1
+      if (value of k) as text is \"Collapsed\" then
+        perform action \"AXPress\" of k
+        delay 1
+      end if
+    end try
+  end repeat
+  repeat with r in rows of outline 1 of scroll area 1 of group 1 of splitter group 1 of group 1 of splitter group 1 of group 1 of window 1
     set t to \"\"
     try
       set t to (value of every static text of UI element 1 of r) as text
@@ -102,6 +114,15 @@ tell application \"System Events\" to tell process \"DeviceHub\"
       exit repeat
     end if
   end repeat
+  end if
+  if not found then
+    set o to \"\"
+    repeat with r in rows of outline 1 of scroll area 1 of group 1 of splitter group 1 of group 1 of splitter group 1 of group 1 of window 1
+      try
+        set o to o & ((value of every static text of UI element 1 of r) as text) & \" / \"
+      end try
+    end repeat
+    error \"list: \" & o
   end if
   if not found then error \"$NAME is not in Device Hub's list (is it booted?)\"
   perform action \"AXPress\" of button $n of group 3 of splitter group 1 of group 1 of splitter group 1 of group 1 of window 1

@@ -3141,6 +3141,7 @@ paths:
                 type: object
                 properties:
                   gyms: { type: array, items: { $ref: '#/components/schemas/Gym' } }
+                  blocked: { type: integer, description: How many people the caller blocked here. }
         '401': { $ref: '#/components/responses/Unauthorized' }
 
   /api/gyms/gym:
@@ -3466,6 +3467,113 @@ paths:
           content:
             application/json:
               schema: { $ref: '#/components/schemas/Error' }
+
+  /api/gyms/report:
+    post:
+      tags: [gyms]
+      operationId: reportGym
+      summary: Report a gym or a rating
+      description: |
+        Sends it to the admins (`GET /api/admin/gyms/reports`), who get a notice. The same thing
+        reported twice by one person is one report.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [id]
+              properties:
+                id: { type: string, description: The gym. }
+                review: { type: string, description: A rating of the gym; without it, the gym itself. }
+                code: { type: string, description: The gym's code, when it was opened with one. }
+                reason: { type: string, maxLength: 80 }
+      responses:
+        '200':
+          description: Reported.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '404':
+          description: 'No such gym (`code: unknown`) or rating (`code: review`) for this caller.'
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+
+  /api/gyms/block:
+    post:
+      tags: [gyms]
+      operationId: blockGymPerson
+      summary: Block the person behind a gym or a rating
+      description: |
+        The public gyms and the ratings of that account are left out of what the caller reads.
+        The answer does not say who it is, and the other person is not told.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [id]
+              properties:
+                id: { type: string, description: The gym. }
+                review: { type: string, description: A rating of the gym; without it, the gym itself. }
+                code: { type: string, description: The gym's code, when it was opened with one. }
+      responses:
+        '200':
+          description: Blocked.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '404':
+          description: 'No such gym (`code: unknown`) or rating (`code: review`) for this caller.'
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+
+  /api/gyms/unblock:
+    post:
+      tags: [gyms]
+      operationId: unblockGymPeople
+      summary: Take back every block
+      description: |
+        Everyone the caller blocked with `/api/gyms/block` is shown again.
+      responses:
+        '200':
+          description: Unblocked.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+
+  /api/admin/gyms/reports:
+    get:
+      tags: [gyms]
+      operationId: listGymReports
+      summary: Open reports of gyms and ratings
+      description: Admins only. Newest first.
+      responses:
+        '200':
+          description: The reports.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { description: Not an admin. }
+
+  /api/admin/gyms/report:
+    post:
+      tags: [gyms]
+      operationId: settleGymReport
+      summary: Settle a report
+      description: |
+        Admins only. `remove` takes the gym (and its photo) or the rating off for everyone; `dismiss`
+        leaves it. Every report of the same thing is settled with it.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [id, action]
+              properties:
+                id: { type: string, description: The report. }
+                action: { type: string, enum: [remove, dismiss] }
+      responses:
+        '200':
+          description: Settled.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '403': { description: Not an admin. }
 
   /api/activity:
     post:
@@ -5507,7 +5615,7 @@ paths:
       operationId: getBilling
       summary: My plan, credits and invoices
       description: |
-        The account's plan and rights, the AI credits left and when they expire, what each AI action costs, its subscription and invoices, and the prices that can be bought when Stripe is set up.
+        The account's plan and rights, the AI credits left and when they expire, what each AI action costs, its subscription and invoices, and the prices that can be bought when Stripe is set up. With `?store=apple` (the iPhone app) also `apple`: the App Store `products` and the `token` a purchase is filed under.
       responses:
         '200': { description: OK }
         '401': { $ref: '#/components/responses/Unauthorized' }
@@ -5555,6 +5663,33 @@ paths:
       summary: Stripe events
       description: |
         Called by Stripe. No session: the `Stripe-Signature` header over the raw body is checked against STRIPE_WEBHOOK_SECRET. Every event is stored, then applied once.
+      security: []
+      responses:
+        '200': { description: OK }
+  /api/billing/apple/verify:
+    post:
+      tags: [billing]
+      operationId: postAppleVerify
+      summary: An App Store purchase
+      description: |
+        The iPhone app hands in a StoreKit 2 `transaction` (a JWS signed by Apple): a purchase, a renewal or a restored one. Answers `active`, `until` and the account's `plan`. 400 when Apple did not sign it or it is not one of our subscriptions, 409 `other-account` when it belongs to another account, 503 without APPLE_BUNDLE_IDS.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                transaction: { type: string }
+      responses:
+        '200': { description: OK }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+  /api/billing/apple/notify:
+    post:
+      tags: [billing]
+      operationId: postAppleNotify
+      summary: App Store Server Notifications
+      description: |
+        Called by Apple (version 2). No session: the signature of `signedPayload` is checked up to Apple's root certificate. Every notification is stored, then applied once.
       security: []
       responses:
         '200': { description: OK }

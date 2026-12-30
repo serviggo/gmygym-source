@@ -14,6 +14,8 @@ import { personaCard, personaIdOf, PERSONA_IDS } from '../lib/coach-personas.js'
 import { agentOn } from '../lib/agent-api.js'
 import { msgThreads, proGet } from '../lib/messages-api.js'
 import { fitToVisibleScreen, readLastChat, recentChatPath, rememberChat } from '../lib/message-center.js'
+import { aiAllowed } from '../lib/profile-complete.js'
+import { CONSENT_VERSION } from '../lib/coach.js'
 import AgentChat from './AgentChat.jsx'
 import MessageThread from './MessageThread.jsx'
 import '../coach.css'
@@ -59,7 +61,8 @@ export default function MessageCenter() {
   // The button opens the most recent chat, not an empty page.
   useEffect(() => {
     if (kind || !loaded) return
-    const to = recentChatPath({ threads, last: readLastChat(user?.id), coaches: ai ? PERSONA_IDS : [], persona: personaIdOf(S) })
+    // Before AI is allowed a coach's chat only leads to AI Settings: this page opens on people, notices or itself.
+    const to = recentChatPath({ threads, last: readLastChat(user?.id), coaches: ai && aiAllowed(S, CONSENT_VERSION) ? PERSONA_IDS : [], persona: personaIdOf(S) })
     if (to) nav(to, { replace: true })
   }, [kind, loaded])
   useEffect(() => { if (kind && id) rememberChat(user?.id, kind, id) }, [kind, id, user?.id])

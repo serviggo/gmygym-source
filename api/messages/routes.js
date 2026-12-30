@@ -1,5 +1,5 @@
 // The Message Center's routes (service.js holds the rules).
-export function messageRoutes({ json, readBody, readSession, requireAdmin, messages: m, audit = () => {} }) {
+export function messageRoutes({ json, readBody, readSession, requireAdmin, messages: m, audit = () => {}, onReport = () => {} }) {
   const signedIn = (req, res) => { const u = readSession(req); if (!u) json(res, 401, { error: 'not signed in' }); return u; };
   const wrap = fn => async (req, res) => {
     try { await fn(req, res); } catch (e) {
@@ -38,7 +38,7 @@ export function messageRoutes({ json, readBody, readSession, requireAdmin, messa
     'POST /api/messages/invite/preview': user(async (u, req, res) => { const b = await readBody(req); json(res, 200, await m.previewInvite(u.id, b.code)); }),
     'POST /api/messages/redeem': user(async (u, req, res) => { const b = await readBody(req); json(res, 200, await m.redeem(u.id, b.code, b.access)); }),
     'POST /api/messages/block': user(async (u, req, res) => { const b = await readBody(req); await m.block(u.id, String(b.uid || ''), b.on !== false); json(res, 200, { ok: true }); }),
-    'POST /api/messages/report': user(async (u, req, res) => { const b = await readBody(req); await m.report(u.id, id(b.message), b.reason); json(res, 200, { ok: true }); }),
+    'POST /api/messages/report': user(async (u, req, res) => { const b = await readBody(req); await m.report(u.id, id(b.message), b.reason); onReport(); json(res, 200, { ok: true }); }),
     'GET /api/messages/pro': user(async (u, req, res) => json(res, 200, { pro: await m.proProfile(u.id) })),
     'PUT /api/messages/pro': user(async (u, req, res) => json(res, 200, { pro: await m.applyPro(u.id, await readBody(req)) })),
     'GET /api/messages/clients': user(async (u, req, res) => json(res, 200, { clients: await m.clients(u.id) })),

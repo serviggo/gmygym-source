@@ -257,4 +257,7 @@
    as index.css places the plain one; its own 12px insets above are for a phone-wide screen. */
 @media (min-width:1000px){
   :root.glass #tabbar{ inset-inline: auto; left: 50%; right: auto; width: 520px; transform: translateX(-50%); bottom: 16px }
+  /* The same for a sheet: index.css centres it with left: 50% and a negative margin, which the 6px insets above
+     overrode, so it opened half outside the left edge. */
+  :root.glass .sheet{ inset-inline: auto; left: 50%; right: auto }
 }

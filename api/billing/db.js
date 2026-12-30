@@ -85,7 +85,7 @@ create table if not exists billing_events (
 // gyms that can be shared; null = no limit), channels (Telegram and WhatsApp), credits (AI
 // credits added each month; null = no limit, 0 = none).
 export const SEED_PLANS = [
-  { id: 'free', name: 'Free', rank: 0, rights: { ai: false, gyms: 2, channels: false, credits: 0 } },
+  { id: 'free', name: 'Free', rank: 0, rights: { ai: false, gyms: null, channels: false, credits: 0 } },
   { id: 'pro', name: 'Pro', rank: 10, rights: { ai: true, gyms: null, channels: true, credits: 600 } },
   { id: 'ultra', name: 'Ultra', rank: 50, rights: { ai: true, gyms: null, channels: true, credits: 2000 } },
   // The people who run the place: everything, and no credit meter on their own instance.
@@ -111,6 +111,10 @@ export async function openBillingDb(url = process.env.DATABASE_URL) {
   await makeSchema(pool, AGENT_SCHEMA); // agent_usage: the AI cost the dashboard sets against income
   await makeSchema(pool, SCHEMA);
   for (const p of SEED_PLANS) await pool.query('insert into billing_plans (id, name, rank, rights) values ($1,$2,$3,$4) on conflict (id) do nothing', [p.id, p.name, p.rank, JSON.stringify(p.rights)]);
+  // The app is free and only the AI is paid (owner, 2026-12-29): the free plan's old limit of 2 gyms goes, once, so a
+  // limit the admin sets later stays.
+  const opened = await pool.query(`insert into billing_settings (key, value) values ('free_gyms_open', 'true') on conflict (key) do nothing`);
+  if (opened.rowCount) await pool.query(`update billing_plans set rights = jsonb_set(rights, '{gyms}', 'null') where id = 'free' and rights->'gyms' = '2'`);
   for (const [kind, credits] of Object.entries(SEED_COSTS)) await pool.query('insert into billing_credit_costs (kind, credits) values ($1,$2) on conflict (kind) do nothing', [kind, credits]);
   return pool;
 }

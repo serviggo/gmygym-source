@@ -6,11 +6,11 @@
 // With PAID_EMAILS unset and PLANS not on, there are no plans at all: every profile may do
 // everything, as on a server from before this file. With plans on, a free profile
 //   - has no AI Coach (its routes answer 402, and /api/config says the Coach is not for it);
-//   - shares at most FREE_GYMS gyms of its own, and the app lets it set up that many;
+//   - sets up and shares as many gyms as it likes (FREE_GYMS; a number there is a limit);
 //   - joins and uses public gyms like anyone.
 // Pure: the environment is handed in, a user record is all it reads.
 
-export const FREE_GYMS = 2;
+export const FREE_GYMS = null; // no limit: the app is free, only the AI is paid (owner, 2026-12-29)
 
 const on = v => /^(1|true|yes|on)$/i.test(v || '');
 const fold = s => String(s || '').trim().toLowerCase();

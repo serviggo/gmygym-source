@@ -13,14 +13,25 @@ export const gymsOn = st => !!st?.user && !!st?.config?.gyms
 
 export const listMyGyms = async () => (await api('/api/gyms')).gyms || []
 /** The public gyms: by name (`q`), nearest first from `near` ({ lat, lng }). */
-export const findGyms = async ({ q = '', near = null } = {}) =>
-  (await api('/api/gyms/find?' + query({ q, lat: near?.lat, lng: near?.lng }))).gyms || []
+export const findGyms = async ({ q = '', near = null } = {}) => {
+  const r = await api('/api/gyms/find?' + query({ q, lat: near?.lat, lng: near?.lng }))
+  // `blocked`: how many people this account blocked here, so the page can offer to take it back.
+  return Object.assign(r.gyms || [], { blocked: r.blocked || 0 })
+}
 export const getGym = async ({ id, code }) => (await api('/api/gyms/gym?' + query(code != null ? { code } : { id }))).gym
 
 /** Rates a gym the account joined (or changes that rating). → the gym, with its ratings. */
 export const rateGym = async (id, { stars, text = '', name = '' }) => (await post('/api/gyms/review', { id, stars, text, name })).gym
 /** Takes the account's own rating back; with `reviewId`, an admin removes somebody else's. → the gym. */
 export const unrateGym = async (id, reviewId = null) => (await post('/api/gyms/review/delete', { id, ...(reviewId ? { review: reviewId } : {}) })).gym
+
+/** Reports a gym to the admins, or with `review` one of its ratings. `code`: how the gym was opened, if with one. */
+export const reportGym = ({ id, review, code, reason }) => post('/api/gyms/report', { id, review, code, reason })
+/** Blocks whoever shared the gym, or with `review` wrote that rating: their gyms and ratings are left out from then on. */
+export const blockGymPerson = ({ id, review, code }) => post('/api/gyms/block', { id, review, code })
+export const unblockGymPeople = () => post('/api/gyms/unblock')
+export const adminGymReports = async () => (await api('/api/admin/gyms/reports')).reports || []
+export const adminSettleGymReport = (id, action) => post('/api/admin/gyms/report', { id, action })
 
 /**
  * Brings the profiles in step with the server's list (refreshShared). Quiet: a server that

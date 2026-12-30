@@ -28,6 +28,7 @@ const { buildDemoState } = await lib('demoSeed.js')
 const { ANIM3D_APPROVED } = await lib('anim3d-data.js')
 const { EXIDX } = await lib('exercises.js')
 const { withEnergy } = await lib('workout-energy.js')
+const { APPLE_PRODUCTS } = await import(pathToFileURL(path.join(ROOT, 'api', 'billing', 'apple.js')).href)
 const { cleanNutrition, cleanFood } = await core('nutrition.js')
 
 // Exercises of the demo plan that have no approved movement, and what stands in for each.
@@ -51,7 +52,7 @@ S.week = { ...S.week, [now.getDay()]: push.id }
 S.dayPlan = {}
 S.workouts = S.workouts.filter(w => w.d !== today)
 Object.assign(S, {
-  unit: 'kg', lang: 'en', weighIn: false, _ts: Date.now(),
+  unit: 'kg', lang: 'en', weighIn: false, _ts: Date.now(), seasonal: { christmas: 'off', christmasWorkout: false, halloween: 'off', halloweenWorkout: false, },
   nutrition: { profile: cleanNutrition({ sex: 'male', birthYear: now.getFullYear() - 34, heightCm: 180, activity: 'moderate', goal: 'lose' }) },
   coach: { profile: { goal: 'muscle', experience: 'regular', daysPerWeek: 3, sessionMin: 60, equipment: [] }, consent: null, log: [] },
 })
@@ -80,7 +81,22 @@ setInterval(guard, 300);
 await until(() => document.querySelector('#tabbar'), 30000);
 await sleep(800);
 `
-const scene = body => `(async () => {${PRELUDE}\n${body}\n})().catch(e => { document.title = 'press: ' + e.message })`
+const SIGNED_IN = `
+// As someone signed in sees it: the Messages button in the tab bar is only there with an account on a server that has
+// the Message Center (lib/messages-api.js messagesOn). The page's own store is asked for it, for this run only: nothing
+// is saved, and no server is asked anything.
+const main = document.querySelector('script[type=module][src]').src;
+const parts = [...(await (await fetch(main)).text()).matchAll(/from\\s*["'\`](\\.\\/[^"'\`]+\\.js)["'\`]/g)].map(m => new URL(m[1], main).href);
+const app = (await Promise.all([main, ...new Set(parts)].map(u => import(u)))).flatMap(m => Object.values(m));
+const store = app.find(v => typeof v === 'function' && v.getState && v.getState().S);
+if (!store) throw new Error('no store');
+store.setState({ user: { id: 'press', name: 'Alex' }, config: { ...store.getState().config, messages: true } });
+if (!await until(() => document.querySelector('#tabbar .msgc'), 5000)) throw new Error('no Messages button');
+await sleep(400);
+`
+// Not in a session: it is saved as it goes, a made-up account has no server to save to, and the screen would say so. It
+// has no tab bar either.
+const scene = (name, body) => `(async () => {${PRELUDE}${name === 'workout' ? '' : SIGNED_IN}\n${body}\n})().catch(e => { document.title = 'press: ' + e.message })`
 
 // The Train today sheet up to its plan, with nothing licensed left in the list.
 const TRAIN = `
@@ -102,12 +118,25 @@ const SCENES = {
   stats: `await go('#/stats');`,
   nutrition: `await go('#/nutrition');`,
   plan: `await go('#/plan');`,
-  'train-pick': TRAIN,
+  'train-pick': TRAIN + `
+await sleep(400);
+for (let e = document.querySelector('.qs-regions'); e; e = e.parentElement) if (e.scrollTop) e.scrollTop = 0;`,
   'train-plan': PLAN,
   exercise: PLAN + `
 await tap(() => document.querySelector('.qs-thumb'));
 await until(() => document.querySelector('.ex3d canvas, .ex3d-view canvas'), 20000);
 await sleep(3500);`,
+  // For App Review: where Pro is sold. The account is made up; the prices are the App Store's own, asked by the app
+  // through StoreKit, so with none from Apple the screen has no prices and the picture is of no use.
+  membership: `
+const auth = app.find(v => typeof v === 'function' && /^function [\\w$]+\\(([\\w$]+),([\\w$]+)\\)\\{[\\w$]+=\\1\\|\\|(""|''|\`\`),[\\w$]+=\\2\\|\\|null\\}$/.test(String(v)));
+if (!auth) throw new Error('no setRemoteAuth');
+const real = window.fetch.bind(window);
+window.fetch = (u, o) => String(u?.url || u).startsWith('https://press.invalid') ? Promise.resolve(new Response(JSON.stringify(String(u).includes('/api/billing')
+  ? { plan: { plan: 'free', name: 'Free', ai: false, credits: 0, monthly: 0, until: null }, subscription: null, prices: [], costs: {}, invoices: [], stripe: false,
+    apple: { products: ${JSON.stringify(Object.entries(APPLE_PRODUCTS).map(([id, p]) => ({ id, ...p })))}, token: '00000000-0000-4000-8000-000000000000' } } : { unread: 0 }), { status: 200, headers: { 'content-type': 'application/json' } })) : real(u, o);
+auth('https://press.invalid', 'press');
+await go('#/membership');`,
   // Last: it starts a session, and a running session changes what the other screens show.
   workout: `
 await go('#/workout');
@@ -127,6 +156,6 @@ fs.writeFileSync(path.join(out, 'seed.js'), `(() => {
   localStorage.setItem('gym_state_v1', JSON.stringify(state));
   location.reload();
 })()`)
-for (const [name, body] of Object.entries(SCENES)) fs.writeFileSync(path.join(out, name + '.js'), scene(body))
-fs.writeFileSync(path.join(out, 'scenes.txt'), Object.keys(SCENES).join('\n') + '\n')
+for (const [name, body] of Object.entries(SCENES)) fs.writeFileSync(path.join(out, name + '.js'), scene(name, body))
+fs.writeFileSync(path.join(out, 'scenes.txt'), Object.keys(SCENES).filter(n => n !== 'membership').join('\n') + '\n')   // membership is for App Review, not the press page
 console.log(`press scenes in ${out}: seed + ${Object.keys(SCENES).join(', ')} (${S.workouts.length} workouts, ${Math.round(JSON.stringify(S).length / 1024)} KB of state)`)

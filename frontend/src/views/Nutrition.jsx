@@ -217,7 +217,7 @@ function Dietitian({ S, update }) {
     <div className="row" style={{ gap: 10, alignItems: 'flex-start' }}>
       <span className="lrow-i" style={{ background: 'var(--purple)' }}><Icon name="sparkles" /></span>
       <div><div className="lbl2">{t('Paid plan')}</div><b>{t('AI dietitian')}</b>
-        <div className="small muted">{t('A week of meals and recipes for your targets, your country and your allergies, with water and meal reminders. Payments are coming soon.')}</div></div>
+        <div className="small muted">{t('A week of meals and recipes for your targets, your country and your allergies, with water and meal reminders.')}</div></div>
     </div>
   </div>
   if (!on || !mealsOn) return null

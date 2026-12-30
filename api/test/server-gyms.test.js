@@ -44,7 +44,7 @@ const CLUB = { name: 'Iron Yard', kind: 'club', address: 'Bağdat Cd. 1, İstanb
 
 test('every route wants a session', async t => {
   const h = await startServer(t);
-  for (const [m, p] of [['GET', '/api/gyms'], ['GET', '/api/gyms/find'], ['GET', '/api/gyms/gym?id=x'], ['POST', '/api/gyms/save'], ['POST', '/api/gyms/delete'], ['POST', '/api/gyms/join'], ['POST', '/api/gyms/leave'], ['POST', '/api/gyms/review'], ['POST', '/api/gyms/review/delete']]) {
+  for (const [m, p] of [['GET', '/api/gyms'], ['GET', '/api/gyms/find'], ['GET', '/api/gyms/gym?id=x'], ['POST', '/api/gyms/save'], ['POST', '/api/gyms/delete'], ['POST', '/api/gyms/join'], ['POST', '/api/gyms/leave'], ['POST', '/api/gyms/review'], ['POST', '/api/gyms/review/delete'], ['POST', '/api/gyms/report'], ['POST', '/api/gyms/block'], ['POST', '/api/gyms/unblock'], ['GET', '/api/admin/gyms/reports'], ['POST', '/api/admin/gyms/report']]) {
     const r = await h.call(m, p, m === 'POST' ? {} : null, null);
     assert.equal(r.status, 401, `${m} ${p}`);
   }
@@ -176,6 +176,36 @@ test('rating a gym: a member rates and comments, everyone who sees the gym reads
   await h.call('POST', '/api/gyms/review', { id: gym.id, stars: 2 }, 'u_b');
   assert.equal((await h.call('POST', '/api/gyms/review/delete', { id: gym.id }, 'u_b')).body.gym.rating.count, 0);
   assert.equal((await h.call('POST', '/api/gyms/review/delete', { id: gym.id }, 'u_b')).body.code, 'review');
+});
+
+test('a gym and a rating are reported, and an admin settles it', async t => {
+  const h = await startServer(t);
+  const gym = (await h.call('POST', '/api/gyms/save', CLUB)).body.gym;
+  await h.call('POST', '/api/gyms/join', { id: gym.id }, 'u_b');
+  const review = (await h.call('POST', '/api/gyms/review', { id: gym.id, stars: 1, text: 'Rude words', name: 'Bea' }, 'u_b')).body.gym.reviews[0].id;
+  assert.equal((await h.call('POST', '/api/gyms/report', { id: gym.id })).body.code, 'own');
+  assert.equal((await h.call('POST', '/api/gyms/report', { id: gym.id, review, reason: 'Harassment or hate' })).status, 200);
+  assert.equal((await h.call('POST', '/api/gyms/report', { id: gym.id, reason: 'Spam or scam' }, 'u_b')).status, 200);
+  assert.equal((await h.call('GET', '/api/admin/gyms/reports', null, 'u_b')).status, 403);
+  assert.equal((await h.call('POST', '/api/admin/gyms/report', { id: 'x', action: 'remove' }, 'u_b')).status, 403);
+  const open = (await h.call('GET', '/api/admin/gyms/reports', null, 'u_admin')).body.reports;
+  assert.deepEqual(open.map(r => [r.kind, r.reason, r.gym]), [['gym', 'Spam or scam', 'Iron Yard'], ['rating', 'Harassment or hate', 'Iron Yard']]);
+  assert.equal(open[1].text, 'Bea: Rude words');
+  await h.call('POST', '/api/admin/gyms/report', { id: open[1].id, action: 'remove' }, 'u_admin');
+  assert.equal((await h.call('GET', '/api/gyms/gym?id=' + gym.id)).body.gym.rating.count, 0);
+  await h.call('POST', '/api/admin/gyms/report', { id: open[0].id, action: 'remove' }, 'u_admin');
+  assert.equal((await h.call('GET', '/api/gyms/gym?id=' + gym.id)).status, 404);
+  assert.deepEqual((await h.call('GET', '/api/admin/gyms/reports', null, 'u_admin')).body.reports, []);
+});
+
+test('a blocked person’s gyms are gone from the list until the block is taken back', async t => {
+  const h = await startServer(t);
+  const gym = (await h.call('POST', '/api/gyms/save', CLUB)).body.gym;
+  assert.equal((await h.call('POST', '/api/gyms/block', { id: gym.id }, 'u_b')).status, 200);
+  const found = (await h.call('GET', '/api/gyms/find', null, 'u_b')).body;
+  assert.deepEqual(found, { gyms: [], blocked: 1 });
+  await h.call('POST', '/api/gyms/unblock', {}, 'u_b');
+  assert.equal((await h.call('GET', '/api/gyms/find', null, 'u_b')).body.gyms.length, 1);
 });
 
 test('GYM_SHARING=0: no routes, no flag', async t => {

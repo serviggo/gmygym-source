@@ -43,6 +43,7 @@ class MainViewController: CAPBridgeViewController {
         bridge?.registerPluginInstance(WebSignInPlugin())
         bridge?.registerPluginInstance(MicrosoftSignInPlugin())
         bridge?.registerPluginInstance(AppleSignInPlugin())
+        bridge?.registerPluginInstance(PurchasesPlugin())
         bridge?.registerPluginInstance(DuoPlugin())
         WidgetPreview.runIfAsked()
         #if targetEnvironment(simulator)

@@ -94,7 +94,7 @@ export const FAQ = [
     a: () => t('Each AI action, like a message to your coach or a new training plan, uses credits from your monthly allowance. The Membership page shows how many you have left and what each action costs.') },
   { id: 'cancel', topic: 'plans',
     q: () => t('How do I cancel or change my subscription?'),
-    a: () => t('Open Membership and tap Manage subscription. On Stripe’s secure page you can change your card, switch plans or cancel. You keep your plan until the end of the period you paid for.') },
+    a: () => t('Open Membership and tap Manage subscription. If you subscribed in the iPhone app you change or cancel it with Apple, and on Stripe’s page if you subscribed on the web. You keep your plan until the end of the period you paid for.') },
   { id: 'backup', topic: 'data',
     q: () => t('Is my data backed up?'),
     a: () => t('When you are signed in, everything is kept on our server as well as on your device. You can also export a backup or a spreadsheet at any time in Settings → Data & backup.') },

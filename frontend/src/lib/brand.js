@@ -13,6 +13,10 @@ export const BRAND_ACTIVE = '#ff6a52'   // coral: whatever is working
 // gmygym's is put there by scripts/afitapp/public-source.sh: update it with every release.
 export const SOURCE_URL = BRANDED ? 'https://github.com/serviggo/gmygym-source' : UPSTREAM_URL
 
+// The app's number in App Store Connect (App Information, "Apple ID"), for "Rate gmygym on the App Store".
+// Empty: the row stays away.
+export const APP_STORE_ID = '6852455833'
+
 // What the files the app saves are called (gmygym-backup-2026-11-14.json), and the address
 // printouts and share cards are signed with.
 export const FILE_PREFIX = APP_NAME.toLowerCase().replace(/[^a-z0-9]+/g, '-')

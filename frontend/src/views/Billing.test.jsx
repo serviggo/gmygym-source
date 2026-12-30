@@ -3,7 +3,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import { act } from 'react'
 import { createRoot } from 'react-dom/client'
 
-const mocks = vi.hoisted(() => ({ nav: vi.fn(), toast: vi.fn(), mine: null, over: null, users: null, user: null, calls: [] }))
+const mocks = vi.hoisted(() => ({ nav: vi.fn(), toast: vi.fn(), mine: null, over: null, users: null, user: null, calls: [], platform: null, settled: { active: false, other: false } }))
 vi.mock('react-router-dom', () => ({ useNavigate: () => mocks.nav, useSearchParams: () => [new URLSearchParams()] }))
 vi.mock('../store/useUI.js', () => ({ useUI: sel => sel({ toast: mocks.toast }) }))
 vi.mock('../store/useStore.js', () => ({ useStore: sel => sel({ loadConfig: vi.fn() }) }))
@@ -18,6 +18,12 @@ vi.mock('../lib/billing-api.js', async () => {
     adminGrant: rec('grant'), adminRevoke: rec('revoke'), adminCredits: rec('credits'),
   }
 })
+vi.mock('../lib/mobile.js', async () => ({ ...await vi.importActual('../lib/mobile.js'), nativePlatform: async () => mocks.platform }))
+vi.mock('../lib/store-purchases.js', () => ({
+  appleOffers: async list => list.map(x => ({ ...x, price: '₺149,99', trialDays: 0 })),
+  buyApple: async (...a) => { mocks.calls.push(['apple', ...a]); return 'bought' },
+  settleApple: async o => { mocks.calls.push(['settle', o]); return mocks.settled }, manageApple: () => mocks.calls.push(['manage']),
+}))
 vi.mock('../components/ui.jsx', async () => {
   const real = await vi.importActual('../components/ui.jsx')
   return { ...real, MenuButton: ({ title, value }) => <span data-menu={title}>{value}</span> }
@@ -67,6 +73,43 @@ describe('Membership', () => {
     mocks.mine = { plan: { tier: 'free', plan: 'free', name: 'Free', ai: false, credits: 0, monthly: 0 }, costs: COSTS, stripe: false, subscription: null, invoices: [], prices: [] }
     await render(<MembershipPage />)
     expect(host.textContent).toContain('Payments are coming soon.')
+  })
+})
+
+describe('Membership in the iPhone app', () => {
+  const free = { plan: { tier: 'free', plan: 'free', name: 'Free', ai: false, credits: 0, monthly: 0 }, costs: COSTS, stripe: true, subscription: null, invoices: [],
+    prices: [{ id: 'pro-month', plan: 'pro', currency: 'USD', amount: 999, interval: 'month', trialDays: 0, credits: 0 }, { id: 'pack-300', currency: 'USD', amount: 499, interval: null, credits: 300 }],
+    apple: { token: 'tok', products: [{ id: 'com.serviggo.gmygym.pro.month', plan: 'pro', interval: 'month' }] } }
+  const row = text => [...host.querySelectorAll('.lrow')].find(r => r.textContent.includes(text))
+  beforeEach(() => { mocks.platform = 'ios' })
+  afterEach(() => { mocks.platform = null })
+  it('sells through Apple only, at Apple’s price, with the terms beside it', async () => {
+    mocks.mine = free
+    await render(<MembershipPage />); await flush()
+    expect(host.querySelectorAll('.bill-price')).toHaveLength(1)
+    expect(host.textContent).toContain('₺149,99 a month')
+    expect(host.textContent).not.toContain('Stripe'); expect(host.textContent).not.toContain('$')
+    expect([...host.querySelectorAll('a')].map(a => a.getAttribute('href'))).toEqual(['https://gmygym.com/terms', 'https://gmygym.com/privacy'])
+    await click(btn('Choose'))
+    expect(mocks.calls).toEqual([['apple', 'com.serviggo.gmygym.pro.month', 'tok']])
+  })
+  it('restores, and says when the purchase is another account’s', async () => {
+    mocks.mine = free; mocks.settled = { active: false, other: true }
+    await render(<MembershipPage />); await flush()
+    await click(row('Restore purchases'))
+    expect(mocks.calls).toEqual([['settle', { restore: true }]])
+    expect(mocks.toast.mock.calls[0][0]).toContain('another gmygym account')
+  })
+  it('sends each subscriber to where they pay, and sells no second one', async () => {
+    const pro = { ...free.plan, ai: true, credits: 10, monthly: 600 }, sub = { plan: 'pro', status: 'active', renews: '2027-01-01T00:00:00Z' }
+    mocks.mine = { ...free, plan: pro, subscription: { ...sub, provider: 'apple' } }
+    await render(<MembershipPage />); await flush()
+    expect(host.querySelectorAll('.bill-price')).toHaveLength(0)
+    await click(row('Manage subscription')); expect(mocks.calls).toEqual([['manage']])
+    act(() => root.unmount()); root = createRoot(host)
+    mocks.mine = { ...free, plan: pro, subscription: { ...sub, provider: 'stripe' } }
+    await render(<MembershipPage />); await flush()
+    expect(row('Manage subscription')).toBeFalsy(); expect(host.textContent).toContain('You subscribed on the web.')
   })
 })
 

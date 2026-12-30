@@ -5,7 +5,8 @@ import { api } from './api.js'
 
 const post = (path, body) => api(path, { method: 'POST', body: JSON.stringify(body || {}) })
 
-export const billingMine = () => api('/api/billing')
+/** `store` 'apple' (the iPhone app): also what can be bought through Apple, and the id the purchase is filed under. */
+export const billingMine = store => api('/api/billing' + (store ? '?store=' + store : ''))
 export const billingCheckout = price => post('/api/billing/checkout', { price })
 export const billingPortal = () => post('/api/billing/portal')
 

@@ -45,6 +45,7 @@
 		AA1460000000000000000002 /* WebSignInPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1460000000000000000001 /* WebSignInPlugin.swift */; };
 		AA1470000000000000000002 /* MicrosoftSignInPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1470000000000000000001 /* MicrosoftSignInPlugin.swift */; };
 		AA1470000000000000000004 /* AppleSignInPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1470000000000000000003 /* AppleSignInPlugin.swift */; };
+		AA1480000000000000000004 /* PurchasesPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1480000000000000000003 /* PurchasesPlugin.swift */; };
 		AA1470000000000000000005 /* MSAL in Frameworks */ = {isa = PBXBuildFile; productRef = AA1470000000000000000007 /* MSAL */; };
 		AA1450000000000000000004 /* AppShortcuts.strings in Resources */ = {isa = PBXBuildFile; fileRef = AA1450000000000000000003 /* AppShortcuts.strings */; };
 		AA1450000000000000000006 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = AA1450000000000000000005 /* Localizable.strings */; };
@@ -94,6 +95,7 @@
 		AA1460000000000000000001 /* WebSignInPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSignInPlugin.swift; sourceTree = "<group>"; };
 		AA1470000000000000000001 /* MicrosoftSignInPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrosoftSignInPlugin.swift; sourceTree = "<group>"; };
 		AA1470000000000000000003 /* AppleSignInPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleSignInPlugin.swift; sourceTree = "<group>"; };
+		AA1480000000000000000003 /* PurchasesPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchasesPlugin.swift; sourceTree = "<group>"; };
 		AA1451000000000000000001 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		AA1451000000000000000002 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		AA1451000000000000000003 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
@@ -208,6 +210,7 @@
 				AA1460000000000000000001 /* WebSignInPlugin.swift */,
 				AA1470000000000000000001 /* MicrosoftSignInPlugin.swift */,
 				AA1470000000000000000003 /* AppleSignInPlugin.swift */,
+				AA1480000000000000000003 /* PurchasesPlugin.swift */,
 				AA1450000000000000000003 /* AppShortcuts.strings */,
 				AA1450000000000000000005 /* Localizable.strings */,
 				AA0200000000000000000007 /* PrivacyInfo.xcprivacy */,
@@ -400,6 +403,7 @@
 				AA1460000000000000000002 /* WebSignInPlugin.swift in Sources */,
 				AA1470000000000000000002 /* MicrosoftSignInPlugin.swift in Sources */,
 				AA1470000000000000000004 /* AppleSignInPlugin.swift in Sources */,
+				AA1480000000000000000004 /* PurchasesPlugin.swift in Sources */,
 				AA1462000000000000000002 /* DrinkWidget.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -593,7 +597,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 55;
+				CURRENT_PROJECT_VERSION = 58;
 				INFOPLIST_FILE = App/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
@@ -622,7 +626,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 55;
+				CURRENT_PROJECT_VERSION = 58;
 				INFOPLIST_FILE = App/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";

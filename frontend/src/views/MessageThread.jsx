@@ -11,6 +11,7 @@ import { CareSheet, ClientSheet, roleLabel } from '../components/MessageSheets.j
 import { confirmSheet, menuSheet } from '../sheets.jsx'
 import { shrinkImage } from '../lib/agent-chat.js'
 import { scrollChatToEnd } from '../lib/message-center.js'
+import { reportReasons } from '../lib/report-reasons.js'
 import { msgThread, msgSend, msgRead, msgUpload, msgBlock, msgReport, readDataUrl, MAX_FILE_BYTES } from '../lib/messages-api.js'
 
 const POLL_MS = 5000
@@ -73,9 +74,7 @@ export default function MessageThread({ id, onChanged }) {
     setBusy(false)
   }
   const report = m => {
-    // The reason goes to the admins in English, whatever language the app is showing.
-    const reasons = [['Harassment or hate', t('Harassment or hate')], ['Sexual content', t('Sexual content')], ['Spam or scam', t('Spam or scam')], ['Dangerous advice', t('Dangerous advice')], ['Something else', t('Something else')]]
-    menuSheet({ title: t('Report this message'), items: reasons.map(([reason, label]) => ({ label, onClick: async () => { try { await msgReport(m.id, reason); toast(t('Thanks. Our team will review it.')) } catch (e) { toast(said(e)) } } })) })
+    menuSheet({ title: t('Report this message'), items: reportReasons().map(([reason, label]) => ({ label, onClick: async () => { try { await msgReport(m.id, reason); toast(t('Thanks. Our team will review it.')) } catch (e) { toast(said(e)) } } })) })
   }
 
   if (gone) return <div className="sp-empty">{t('This conversation is not available.')}</div>

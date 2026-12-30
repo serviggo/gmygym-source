@@ -7,6 +7,8 @@ import { Button, Section, Row, SelectRow, Switch } from './ui.jsx'
 import Icon from './Icon.jsx'
 import { confirmSheet } from '../sheets.jsx'
 import { getLang } from '../lib/i18n.js'
+import { adminGymReports, adminSettleGymReport } from '../lib/gyms-api.js'
+import { gymPhotoSrc } from '../lib/gym-photos.js'
 import {
   msgInvite, msgPreview, msgRedeem, proGet, proApply, proClients, proClient, proPropose, careAccess, careEnd,
   adminMessages, adminPro, adminReport, adminBroadcast,
@@ -262,10 +264,13 @@ export function AdminSheet() {
   const [title, setTitle] = useState('')
   const [body, setBody] = useState('')
   const [audience, setAudience] = useState('all')
-  const load = () => adminMessages().then(setD).catch(e => toast(said(e)))
+  const [gymReports, setGymReports] = useState([])
+  // A server without shared gyms has no such list.
+  const load = () => { adminGymReports().then(setGymReports).catch(() => {}); return adminMessages().then(setD).catch(e => toast(said(e))) }
   useEffect(() => { load() }, [])
   const review = async (uid, status) => { try { await adminPro(uid, status); load() } catch (e) { toast(said(e)) } }
   const resolve = async (id, action) => { try { await adminReport(id, action); load() } catch (e) { toast(said(e)) } }
+  const settle = async (id, action) => { try { await adminSettleGymReport(id, action); load() } catch (e) { toast(said(e)) } }
   const send = () => confirmSheet({
     title: t('Send this notice?'), message: audience === 'pros' ? t('It goes to every approved trainer and dietitian.') : t('It goes to every account.'), confirmText: t('Send'),
     onConfirm: async () => { try { const r = await adminBroadcast(title, body, audience); setTitle(''); setBody(''); toast(t('Sent to {0}', r.sent)) } catch (e) { toast(said(e)) } },
@@ -288,6 +293,11 @@ export function AdminSheet() {
     <Section title={t('Reports')} footer={d.reports.length ? null : t('None waiting.')}>
       {d.reports.map(r => <div key={r.id} className="mc-admin"><b>{r.reported}</b><div className="small">{r.excerpt}</div><div className="small muted">{r.reason}</div>
         <div className="ag-card-btns"><button type="button" className="chip nocap on" onClick={() => resolve(r.id, 'remove')}>{t('Remove message')}</button><button type="button" className="chip nocap" onClick={() => resolve(r.id, 'dismiss')}>{t('Dismiss')}</button></div></div>)}
+    </Section>
+    <Section title={t('Gym reports')} footer={gymReports.length ? null : t('None waiting.')}>
+      {gymReports.map(r => <div key={r.id} className="mc-admin"><b>{r.gym}</b><div className="small">{r.text}</div><div className="small muted">{r.reason}</div>
+        {r.cover && <img className="gym-cover" src={gymPhotoSrc(r.cover)} alt="" />}
+        <div className="ag-card-btns"><button type="button" className="chip nocap on" onClick={() => settle(r.id, 'remove')}>{t('Remove')}</button><button type="button" className="chip nocap" onClick={() => settle(r.id, 'dismiss')}>{t('Dismiss')}</button></div></div>)}
     </Section>
   </div>
 }

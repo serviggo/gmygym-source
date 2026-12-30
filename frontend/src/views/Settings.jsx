@@ -1,4 +1,4 @@
-import { APP_NAME, BRANDED, UPSTREAM_NAME, UPSTREAM_URL, SOURCE_URL, FILE_PREFIX, COMPANY, SITE, supportMail, DEFAULT_USER } from '../lib/brand.js'
+import { APP_NAME, BRANDED, UPSTREAM_NAME, UPSTREAM_URL, SOURCE_URL, FILE_PREFIX, COMPANY, SITE, APP_STORE_ID, supportMail, DEFAULT_USER } from '../lib/brand.js'
 import { useEffect, useRef, useState, forwardRef, useSyncExternalStore } from 'react'
 import { useNavigate, useParams, useLocation, Navigate } from 'react-router-dom'
 import { useStore, DEF, hasData } from '../store/useStore.js'
@@ -1182,8 +1182,8 @@ export default function Settings({ page = null, find = null, via = null, entryKe
           coffee links stay on the APK, the iPhone and the web (docs/APP_STORES.md). */}
       {/* gmygym's own pages and its author's donation links: not a branded build's (afitapp). */}
       {!BRANDED && <Section title={t('Support gmygym')} footer={play ? undefined : t('gmygym is free: no ads, no subscriptions, no tracking. A coffee keeps it that way.')}>
-        {MOBILE && ios && <Row icon="star" iconTint="var(--orange)" title={t('Rate gmygym on the App Store')} accessory="chevron"
-          onClick={() => window.open('https://apps.apple.com/app/id6822275400?action=write-review', '_blank', 'noopener')} />}
+        {MOBILE && ios && APP_STORE_ID && <Row icon="star" iconTint="var(--orange)" title={t('Rate gmygym on the App Store')} accessory="chevron"
+          onClick={() => window.open(`https://apps.apple.com/app/id${APP_STORE_ID}?action=write-review`, '_blank', 'noopener')} />}
         {play && <Row icon="star" iconTint="var(--orange)" title={t('Rate gmygym on Google Play')} accessory="chevron"
           onClick={() => window.open('https://play.google.com/store/apps/details?id=ch.duartesantos.opengym', '_blank', 'noopener')} />}
         {!play && <>

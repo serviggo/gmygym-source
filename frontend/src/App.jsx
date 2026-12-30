@@ -40,6 +40,7 @@ import { installChipDrag } from './lib/hchips.js'
 import { syncPushSubscription } from './lib/push.js'
 import { MOBILE, nativePlatform } from './lib/mobile.js'
 import { isOn } from './lib/modules.js'
+import { settleApple, onAppleTransaction } from './lib/store-purchases.js'
 import { useTour, tourState, openTour, readTour, shouldOffer, resumeAt } from './lib/tour.js'
 import { exitWorkoutEdit, startFlow, beginWorkout, bwSheet } from './sheets.jsx'
 import { withEnergy } from './lib/workout-energy.js'
@@ -179,6 +180,16 @@ function Shell() {
   // the profile is known, the app asks for the yes or says what went wrong (OutsideSignIn.jsx).
   // Signed out, the sign-in screen says it instead (Login.jsx).
   useEffect(() => { if (user && !MOBILE) handleSignedInReturn() }, [user?.id])
+  // Pro bought through Apple: what StoreKit still holds (a renewal, or a purchase whose connection dropped) goes to the
+  // server when the profile is known, and whenever StoreKit reports one. Nothing off the iPhone app.
+  useEffect(() => {
+    if (!user || !MOBILE) return
+    let stop = null, gone = false
+    const settle = () => settleApple().then(r => { if (r.active) useStore.getState().loadConfig() }).catch(() => {})
+    settle()
+    onAppleTransaction(settle).then(f => { if (gone) f(); else stop = f }).catch(() => {})
+    return () => { gone = true; stop?.() }
+  }, [user?.id])
   const lastEditPath = useRef(loc.pathname)
   // Any in-app route exit, browser back included, returns to the persisted draft and asks for a
   // save decision. Reload needs no prompt because the draft itself is already in local storage.

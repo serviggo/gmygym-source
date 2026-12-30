@@ -38,7 +38,7 @@ test('the home page sees free and the plans on sale, and nothing a visitor shoul
   const out = publicPlans(plans, prices);
   // team has no price (internal), old is off sale, a credit pack is not a plan
   assert.deepEqual(out.map(p => p.id), ['free', 'pro', 'plus']);
-  assert.deepEqual(out[0], { id: 'free', name: 'Free', ai: false, gyms: 2, channels: false, credits: 0, prices: [] });
+  assert.deepEqual(out[0], { id: 'free', name: 'Free', ai: false, gyms: null, channels: false, credits: 0, prices: [] });
   assert.deepEqual(out[1].prices, [{ amount: 900, currency: 'USD', interval: 'month', trialDays: 7 }, { amount: 9000, currency: 'USD', interval: 'year', trialDays: 7 }]);
   assert.equal(out[1].gyms, null);
   assert.equal(JSON.stringify(out).includes('secret-model'), false, 'which model a plan uses is not public');
@@ -101,7 +101,9 @@ test('billing on Postgres: grants, credits, Stripe events, the admin view', { sk
   assert.deepEqual([billing.rightsOf('owner').plan, billing.rightsOf('friend').plan, billing.rightsOf('new').plan], ['team', 'pro', 'free']);
   assert.equal(billing.planOf(users[0]).credits, null);
   assert.equal(billing.planOf(users[1]).credits, 600);
-  assert.deepEqual(billing.planOf(users[2]), { tier: 'free', plan: 'free', name: 'Free', ai: false, gyms: 2, channels: false, until: null, source: null, credits: 0, monthly: 0 });
+  const { features, ...freePlan } = billing.planOf(users[2]);
+  assert.equal(features.chat, false);
+  assert.deepEqual(freePlan, { tier: 'free', plan: 'free', name: 'Free', ai: false, gyms: null, channels: false, until: null, source: null, credits: 0, monthly: 0 });
   // A second start seeds nothing twice.
   await billing.load();
   assert.equal((await db.query("select count(*)::int n from billing_grants where source = 'migration'")).rows[0].n, 2);

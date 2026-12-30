@@ -137,7 +137,7 @@ export default function AiSharingPage() {
       {on && profile && !paid && <div className="card"><div className="row" style={{ gap: 10, alignItems: 'flex-start' }}>
         <span className="lrow-i" style={{ background: 'var(--purple)' }}><Icon name="chat" /></span>
         <div><div className="lbl2">{t('Paid plan')}</div><b>{t('Your coach, anywhere')}</b>
-          <div className="small muted">{t('Chat with your coach in the app, with reminders and photos. Payments are coming soon.')}</div></div>
+          <div className="small muted">{t('Chat with your coach in the app, with reminders and photos.')}</div></div>
       </div></div>}
       {on && profile && <AiSharingSwitches permissions={profile.permissions} onChange={permissions => saveProfile({ permissions })} busy={busy} />}
       {on && profile && hasHealth && healthOn && <Section title="Apple Health" footer={t('With this on, daily totals from Apple Health are stored with your account and sent to the AI provider when your coach needs them. Switching it off deletes them from our server. Apple Health itself is not changed.') + ' ' + t('Your AI provider is Google Cloud (Vertex AI) in the EU. It does not train on your data.')}>
